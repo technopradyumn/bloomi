@@ -1,7 +1,7 @@
 name: bloomi
 description: "Bloomi - A friendly, offline-first health and nutrition tracking app."
 publish_to: 'none'
-version: 1.0.5+6
+version: 1.0.7+8
 
 environment:
   sdk: ^3.11.0
