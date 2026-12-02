@@ -4,7 +4,9 @@ import 'package:bloomi/app/app.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
+import 'package:bloomi/services/billing/promo_remote_config_service.dart';
 import 'package:bloomi/services/notifications/legacy_notification_cleanup_service.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/date_symbol_data_local.dart';
@@ -14,6 +16,13 @@ Future<void> main() async {
   try {
     await initializeDateFormatting(null, null);
   } catch (_) {}
+
+  try {
+    await Firebase.initializeApp();
+    await PromoRemoteConfigService.instance.init();
+  } catch (e) {
+    debugPrint('Firebase initialization skipped/failed: $e');
+  }
 
   // Global Flutter error handling to catch unhandled framework errors and prevent silent freezes
   FlutterError.onError = (FlutterErrorDetails details) {

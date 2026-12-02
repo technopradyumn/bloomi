@@ -1,10 +1,13 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/food/domain/entities/food_search_result_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -22,6 +25,8 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
   String _selectedCategory = 'All';
   List<FoodSearchResultEntity> _results = [];
   bool _isLoading = false;
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
 
   final List<String> _categories = [
     'All',
@@ -41,14 +46,27 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
   @override
   void initState() {
     super.initState();
+    _checkPremium();
+    if (sl.isRegistered<BillingService>()) {
+      _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+        if (mounted) setState(() => _isPremium = val);
+      });
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       await sl<FoodRepository>().ensureSeeded();
       await _runSearch('');
     });
   }
 
+  Future<void> _checkPremium() async {
+    if (!sl.isRegistered<BillingService>()) return;
+    final prem = await sl<BillingService>().isPremium();
+    if (mounted) setState(() => _isPremium = prem);
+  }
+
   @override
   void dispose() {
+    _premiumSub?.cancel();
     _searchCtrl.dispose();
     super.dispose();
   }
@@ -161,14 +179,23 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                         height: 48,
                         padding: const EdgeInsets.symmetric(horizontal: 12),
                         alignment: Alignment.center,
-                        child: Text(
-                          'Custom +',
-                          style: TextStyle(
-                            fontFamily: 'Nunito',
-                            fontWeight: FontWeight.w800,
-                            fontSize: 13,
-                            color: context.appInk,
-                          ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(
+                              'Custom +',
+                              style: TextStyle(
+                                fontFamily: 'Nunito',
+                                fontWeight: FontWeight.w800,
+                                fontSize: 13,
+                                color: context.appInk,
+                              ),
+                            ),
+                            if (!_isPremium) ...[
+                              const SizedBox(width: 5),
+                              const ProBadgePill(),
+                            ],
+                          ],
                         ),
                       ),
                     ),

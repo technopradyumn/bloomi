@@ -74,3 +74,7 @@ flutter {
 kotlin {
     jvmToolchain(17)
 }
+
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}

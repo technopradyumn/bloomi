@@ -1,3 +1,4 @@
+import 'package:bloomi/services/billing/billing_service.dart';
 import '../../domain/repositories/settings_repository.dart';
 import '../local/settings_local_data_source.dart';
 
@@ -32,6 +33,10 @@ class SettingsRepositoryImpl implements SettingsRepository {
 
   @override
   Future<bool> restorePurchases() => localDataSource.restorePurchases();
+
+  @override
+  Future<PromoRedeemResult> redeemPromoCode(String code) =>
+      localDataSource.redeemPromoCode(code);
 
   @override
   Future<void> syncWidgets() => localDataSource.syncWidgets();

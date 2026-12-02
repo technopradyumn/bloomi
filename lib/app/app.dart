@@ -1,3 +1,5 @@
+import 'dart:async';
+import 'dart:io' show Platform;
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/app/router/app_router.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
@@ -8,12 +10,15 @@ import 'package:bloomi/core/theme/app_theme_mode.dart';
 import 'package:bloomi/core/theme/theme_cubit.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/settings/presentation/bloc/settings_bloc.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:bloomi/services/widget/widget_sync_service.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:go_router/go_router.dart';
+import 'package:in_app_update/in_app_update.dart';
 import 'package:upgrader/upgrader.dart';
 
 class BloomiApp extends StatefulWidget {
@@ -40,6 +45,24 @@ class _BloomiAppState extends State<BloomiApp> with WidgetsBindingObserver {
     // Auto-update native widgets with real SQLite & Health data on launch and listen in real time
     sl<WidgetSyncService>().startLiveListening();
     sl<WidgetSyncService>().syncToNativeWidgets();
+
+    // Sync Play Store subscriptions & check Google Play in-app updates on startup
+    if (sl.isRegistered<BillingService>()) {
+      unawaited(sl<BillingService>().syncActiveSubscriptions());
+    }
+    unawaited(_checkForAppUpdate());
+  }
+
+  Future<void> _checkForAppUpdate() async {
+    if (kIsWeb || !Platform.isAndroid) return;
+    try {
+      final info = await InAppUpdate.checkForUpdate();
+      if (info.updateAvailability == UpdateAvailability.updateAvailable) {
+        await InAppUpdate.performImmediateUpdate();
+      }
+    } catch (_) {
+      // Ignored in debug/sideloaded builds not installed from Google Play
+    }
   }
 
   @override
@@ -48,6 +71,10 @@ class _BloomiAppState extends State<BloomiApp> with WidgetsBindingObserver {
       // Whenever app is reopened or resumed from background,
       // verify that the user's account still exists.
       _authBloc.add(const AuthCheckSessionRequested());
+      // Sync Play Store subscriptions (catches Play Store promo codes & expirations)
+      if (sl.isRegistered<BillingService>()) {
+        unawaited(sl<BillingService>().syncActiveSubscriptions());
+      }
       // Auto-update native widgets with real SQLite & Health data on resume
       sl<WidgetSyncService>().syncToNativeWidgets();
     }

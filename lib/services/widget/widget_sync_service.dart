@@ -10,6 +10,7 @@ import 'package:bloomi/features/home/domain/repositories/home_repository.dart';
 import 'package:bloomi/features/insights/domain/repositories/insights_repository.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
 import 'package:bloomi/features/surroundings/domain/repositories/surroundings_repository.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -65,6 +66,7 @@ class WidgetSyncData {
 class WidgetSyncService {
   static const MethodChannel _channel = MethodChannel('com.bloomi.app/widgets');
   StreamSubscription<HomeDashboardEntity>? _dashboardSub;
+  StreamSubscription<bool>? _premiumSub;
   Timer? _debounceTimer;
   bool _isSyncing = false;
   DateTime? _lastSyncTime;
@@ -72,12 +74,20 @@ class WidgetSyncService {
   /// Starts listening to the local database to update native widgets in real time
   void startLiveListening() {
     _dashboardSub?.cancel();
+    _premiumSub?.cancel();
     try {
       _dashboardSub = sl<HomeRepository>()
           .watchDashboardData(userName: 'Friend')
           .listen((_) {
             scheduleSync();
           });
+    } catch (_) {}
+    try {
+      if (sl.isRegistered<BillingService>()) {
+        _premiumSub = sl<BillingService>().onPremiumChanged.listen((_) {
+          syncToNativeWidgets(force: true);
+        });
+      }
     } catch (_) {}
   }
 
@@ -91,6 +101,7 @@ class WidgetSyncService {
   void dispose() {
     _debounceTimer?.cancel();
     _dashboardSub?.cancel();
+    _premiumSub?.cancel();
   }
 
   /// Fetches real user metrics from local repositories
@@ -204,15 +215,23 @@ class WidgetSyncService {
   }
 
   /// Pushes latest real data to native Android AppWidgets
-  Future<bool> syncToNativeWidgets() async {
+  Future<bool> syncToNativeWidgets({bool force = false}) async {
     if (kIsWeb || !Platform.isAndroid) return false;
     if (_isSyncing) return false;
     final now = DateTime.now();
-    if (_lastSyncTime != null && now.difference(_lastSyncTime!).inSeconds < 5) {
+    if (!force &&
+        _lastSyncTime != null &&
+        now.difference(_lastSyncTime!).inSeconds < 5) {
       return false;
     }
     _isSyncing = true;
     try {
+      bool isPremium = false;
+      try {
+        if (sl.isRegistered<BillingService>()) {
+          isPremium = await sl<BillingService>().isPremium();
+        }
+      } catch (_) {}
       final data = await fetchRealWidgetData();
       _lastSyncTime = DateTime.now();
       final caloriesStr = '${data.remainingKcal} kcal';
@@ -281,6 +300,9 @@ class WidgetSyncService {
       } catch (_) {}
 
       final res = await _channel.invokeMethod<bool>('updateWidgetData', {
+        // Entitlement status so native widgets lock/unlock automatically
+        'is_premium': isPremium,
+
         // Theme & mode keys for real-time widget adaptation
         'themeMode': themeModeStr,
         'appBackground': appBackgroundStr,

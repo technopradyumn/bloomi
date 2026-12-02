@@ -1,3 +1,4 @@
+import 'package:bloomi/services/billing/billing_service.dart';
 import '../repositories/settings_repository.dart';
 
 class GetUnitsAndLanguageUseCase {
@@ -54,6 +55,14 @@ class RestorePurchasesUseCase {
   RestorePurchasesUseCase(this.repository);
 
   Future<bool> call() => repository.restorePurchases();
+}
+
+class RedeemPromoCodeUseCase {
+  final SettingsRepository repository;
+  RedeemPromoCodeUseCase(this.repository);
+
+  Future<PromoRedeemResult> call(String code) =>
+      repository.redeemPromoCode(code);
 }
 
 class SyncWidgetsUseCase {

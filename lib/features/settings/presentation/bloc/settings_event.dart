@@ -50,6 +50,24 @@ class RestorePurchasesEvent extends SettingsEvent {
   const RestorePurchasesEvent();
 }
 
+class RedeemPromoCodeEvent extends SettingsEvent {
+  final String code;
+
+  const RedeemPromoCodeEvent(this.code);
+
+  @override
+  List<Object?> get props => [code];
+}
+
+class PremiumStatusChangedEvent extends SettingsEvent {
+  final bool isPremium;
+
+  const PremiumStatusChangedEvent(this.isPremium);
+
+  @override
+  List<Object?> get props => [isPremium];
+}
+
 class SyncWidgetsEvent extends SettingsEvent {
   const SyncWidgetsEvent();
 }

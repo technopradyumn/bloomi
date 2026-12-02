@@ -308,6 +308,9 @@ Future<void> setupServiceLocator() async {
   sl.registerLazySingleton<RestorePurchasesUseCase>(
     () => RestorePurchasesUseCase(sl()),
   );
+  sl.registerLazySingleton<RedeemPromoCodeUseCase>(
+    () => RedeemPromoCodeUseCase(sl()),
+  );
   sl.registerLazySingleton<SyncWidgetsUseCase>(() => SyncWidgetsUseCase(sl()));
   sl.registerFactory<SettingsBloc>(
     () => SettingsBloc(
@@ -319,7 +322,9 @@ Future<void> setupServiceLocator() async {
       checkPremiumUseCase: sl(),
       purchasePlanUseCase: sl(),
       restorePurchasesUseCase: sl(),
+      redeemPromoCodeUseCase: sl(),
       syncWidgetsUseCase: sl(),
+      billingService: sl(),
     ),
   );
 }

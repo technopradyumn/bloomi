@@ -118,17 +118,24 @@ void main() {
 
   test('BillingService initializes with FakeInAppPurchase and processes purchases', () async {
     final fakeIap = _FakeInAppPurchase();
-    final billingService = BillingService(iap: fakeIap);
-    // Initial launch gives 7-day free trial, so isPremium is true
+    final billingService = BillingService(
+      iap: fakeIap,
+      internetChecker: () async => true,
+    );
+    await Future<void>.delayed(Duration.zero);
+
+    // Free users start without Premium until they purchase or apply a promo code
+    expect(await billingService.isPremium(), isFalse);
+
+    final success = await billingService.buyPlanById('bloomi_premium_monthly');
+    expect(success, isTrue);
     expect(await billingService.isPremium(), isTrue);
 
     await billingService.setPremium(false);
     expect(await billingService.isPremium(), isFalse);
 
-    final success = await billingService.buyPlanById('bloomi_premium_monthly');
-    expect(success, isTrue);
-
-    await billingService.setPremium(true);
+    final restored = await billingService.restorePurchases();
+    expect(restored, isTrue);
     expect(await billingService.isPremium(), isTrue);
 
     billingService.dispose();
@@ -152,9 +159,55 @@ void main() {
     );
 
     await tester.pump();
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pump();
 
     expect(find.text('Bloomi Premium'), findsOneWidget);
     expect(find.text('Bloom Without Limits'), findsOneWidget);
+    expect(find.text('Custom Foods & Recipe Builder'), findsOneWidget);
+    expect(find.text('QR & Barcode Food Scanner'), findsOneWidget);
+    expect(find.text('Home Screen Widgets & Wear OS'), findsOneWidget);
+    expect(find.text('Unlimited AI Photo Meal Scans'), findsNothing);
+    expect(find.text('Full Lab Micronutrients & RDA'), findsNothing);
+    expect(find.text('Restore Purchases'), findsNothing);
+    expect(find.text('Have a promo code?'), findsNothing);
+    expect(find.text('Google Play Plans Unavailable'), findsOneWidget);
+  });
+
+  testWidgets('PremiumPaywallPage loads plans dynamically from store products',
+      (WidgetTester tester) async {
+    await setupServiceLocator();
+    sl.unregister<AuthRepository>();
+    sl.registerSingleton<AuthRepository>(_FakeAuthRepository());
+    sl.unregister<BillingService>();
+    final fakeBilling = BillingService(
+      iap: _FakeInAppPurchase(),
+      internetChecker: () async => true,
+    );
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    sl.registerSingleton<BillingService>(fakeBilling);
+
+    final settingsBloc = sl<SettingsBloc>();
+
+    await tester.pumpWidget(
+      MaterialApp(
+        home: BlocProvider<SettingsBloc>.value(
+          value: settingsBloc,
+          child: const PremiumPaywallPage(),
+        ),
+      ),
+    );
+
+    await tester.pump();
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pump();
+
+    expect(find.text('Monthly Plan'), findsOneWidget);
+    expect(find.text('\$2.99'), findsOneWidget);
+    await tester.drag(find.byType(ListView), const Offset(0, -300));
+    await tester.pump();
+    expect(find.text('Have a promo code?'), findsOneWidget);
+    expect(find.text('Subscribe Now'), findsOneWidget);
   });
 
   testWidgets('BloomiApp initializes with UpgradeAlert wrapper',

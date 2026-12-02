@@ -35,6 +35,7 @@ open class BloomiBaseWidgetProvider : AppWidgetProvider() {
 
     companion object {
         const val PREFS_NAME = "bloomi_widget_prefs"
+        const val KEY_IS_PREMIUM = "is_premium"
         const val KEY_CALORIES = "widget_calories"
         const val KEY_CALORIES_SUB = "widget_calories_sub"
         const val KEY_WATER = "widget_water"
@@ -141,6 +142,42 @@ class BloomiAppWidgetProvider : BloomiBaseWidgetProvider() {
         fun updateAppWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val colors = getWidgetColors(context, prefs)
+            val isPremium = prefs.getBoolean(KEY_IS_PREMIUM, false)
+
+            if (!isPremium) {
+                val lockedViews = RemoteViews(context.packageName, R.layout.bloomi_widget_layout).apply {
+                    setTextViewText(R.id.widget_weather_temp_cond, "🔒 Bloomi Pro Required")
+                    setInt(R.id.widget_weather_temp_cond, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_location, "Tap to unlock Home Widgets")
+                    setInt(R.id.widget_location, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_aqi_badge, "PRO")
+                    setTextViewText(R.id.widget_uv_badge, "LOCKED")
+                    setTextViewText(R.id.widget_hub_steps_val, "--")
+                    setInt(R.id.widget_hub_steps_val, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_hub_steps_goal, "Premium")
+                    setInt(R.id.widget_hub_steps_goal, "setTextColor", colors.secondaryText)
+                    setProgressBar(R.id.widget_hub_steps_progress, 100, 0, false)
+                    setTextViewText(R.id.widget_hub_water_val, "--")
+                    setInt(R.id.widget_hub_water_val, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_hub_water_goal, "Premium")
+                    setInt(R.id.widget_hub_water_goal, "setTextColor", colors.secondaryText)
+                    setProgressBar(R.id.widget_hub_water_progress, 100, 0, false)
+                    setTextViewText(R.id.widget_hub_calories_val, "Tap to unlock")
+                    setInt(R.id.widget_hub_calories_val, "setTextColor", colors.primaryText)
+                    setProgressBar(R.id.widget_hub_calories_progress, 100, 0, false)
+                    setTextViewText(R.id.widget_hub_protein_val, "--")
+                    setInt(R.id.widget_hub_protein_val, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_hub_carbs_val, "--")
+                    setInt(R.id.widget_hub_carbs_val, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_hub_fat_val, "--")
+                    setInt(R.id.widget_hub_fat_val, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_hub_fibre_val, "--")
+                    setInt(R.id.widget_hub_fibre_val, "setTextColor", colors.secondaryText)
+                    setOnClickPendingIntent(R.id.widget_root, getLaunchIntent(context))
+                }
+                appWidgetManager.updateAppWidget(appWidgetId, lockedViews)
+                return
+            }
 
             // Surroundings
             val weatherTempCond = prefs.getString("weather_temp_cond", "28°C · Pleasant") ?: "28°C · Pleasant"
@@ -227,6 +264,27 @@ class BloomiStepsWidgetProvider : BloomiBaseWidgetProvider() {
         fun updateStepsWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val colors = getWidgetColors(context, prefs)
+            val isPremium = prefs.getBoolean(KEY_IS_PREMIUM, false)
+
+            if (!isPremium) {
+                val lockedViews = RemoteViews(context.packageName, R.layout.bloomi_widget_steps).apply {
+                    setTextViewText(R.id.widget_steps_title, "Step Counter 🔒")
+                    setInt(R.id.widget_steps_title, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_steps_count, "PRO")
+                    setInt(R.id.widget_steps_count, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_steps_target, "Bloomi Premium")
+                    setInt(R.id.widget_steps_target, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_steps_percent, "🔒")
+                    setProgressBar(R.id.widget_steps_progress, 100, 0, false)
+                    setTextViewText(R.id.widget_steps_distance, "Tap to unlock")
+                    setInt(R.id.widget_steps_distance, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_steps_calories, "👑 Pro")
+                    setInt(R.id.widget_steps_calories, "setTextColor", colors.secondaryText)
+                    setOnClickPendingIntent(R.id.widget_steps_root, getLaunchIntent(context))
+                }
+                appWidgetManager.updateAppWidget(appWidgetId, lockedViews)
+                return
+            }
 
             val stepsCount = prefs.getString("steps_count", "0") ?: "0"
             val stepsTarget = prefs.getString("steps_target", "/ 10000 target") ?: "/ 10000 target"
@@ -271,6 +329,27 @@ class BloomiWaterWidgetProvider : BloomiBaseWidgetProvider() {
         fun updateWaterWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val colors = getWidgetColors(context, prefs)
+            val isPremium = prefs.getBoolean(KEY_IS_PREMIUM, false)
+
+            if (!isPremium) {
+                val lockedViews = RemoteViews(context.packageName, R.layout.bloomi_widget_water).apply {
+                    setTextViewText(R.id.widget_water_title, "Hydration Tracker 🔒")
+                    setInt(R.id.widget_water_title, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_water_amount, "PRO")
+                    setInt(R.id.widget_water_amount, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_water_target, "Bloomi Premium")
+                    setInt(R.id.widget_water_target, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_water_percent, "🔒")
+                    setProgressBar(R.id.widget_water_progress, 100, 0, false)
+                    setTextViewText(R.id.widget_water_glasses, "🔒 Pro Feature")
+                    setInt(R.id.widget_water_glasses, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_water_remaining, "Tap to unlock")
+                    setInt(R.id.widget_water_remaining, "setTextColor", colors.secondaryText)
+                    setOnClickPendingIntent(R.id.widget_water_root, getLaunchIntent(context))
+                }
+                appWidgetManager.updateAppWidget(appWidgetId, lockedViews)
+                return
+            }
 
             val waterAmount = prefs.getString("water_amount", "0") ?: "0"
             val waterTarget = prefs.getString("water_target", "ml / 2500 ml") ?: "ml / 2500 ml"
@@ -315,6 +394,27 @@ class BloomiNutritionWidgetProvider : BloomiBaseWidgetProvider() {
         fun updateNutritionWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val colors = getWidgetColors(context, prefs)
+            val isPremium = prefs.getBoolean(KEY_IS_PREMIUM, false)
+
+            if (!isPremium) {
+                val lockedViews = RemoteViews(context.packageName, R.layout.bloomi_widget_nutrition).apply {
+                    setTextViewText(R.id.widget_nutrition_calories, "🔒 Pro Required")
+                    setInt(R.id.widget_nutrition_calories, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_nutrition_target, "Bloomi Premium")
+                    setInt(R.id.widget_nutrition_target, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_nutrition_remaining, "Locked")
+                    setInt(R.id.widget_nutrition_remaining, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_carbs_val, "Tap to unlock")
+                    setInt(R.id.widget_carbs_val, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_protein_val, "Home Widgets")
+                    setInt(R.id.widget_protein_val, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_fat_val, "👑 Pro")
+                    setInt(R.id.widget_fat_val, "setTextColor", colors.secondaryText)
+                    setOnClickPendingIntent(R.id.widget_nutrition_root, getLaunchIntent(context))
+                }
+                appWidgetManager.updateAppWidget(appWidgetId, lockedViews)
+                return
+            }
 
             val calories = prefs.getString(KEY_CALORIES, "0 kcal") ?: "0 kcal"
             val carbs = prefs.getString(KEY_CARBS, "🍞 0g") ?: "🍞 0g"
@@ -356,6 +456,20 @@ class BloomiMascotWidgetProvider : BloomiBaseWidgetProvider() {
         fun updateMascotWidget(context: Context, appWidgetManager: AppWidgetManager, appWidgetId: Int) {
             val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             val colors = getWidgetColors(context, prefs)
+            val isPremium = prefs.getBoolean(KEY_IS_PREMIUM, false)
+
+            if (!isPremium) {
+                val lockedViews = RemoteViews(context.packageName, R.layout.bloomi_widget_mascot).apply {
+                    setTextViewText(R.id.widget_mascot_status, "🔒 Bloomi Pro Required")
+                    setInt(R.id.widget_mascot_status, "setTextColor", colors.primaryText)
+                    setTextViewText(R.id.widget_mascot_quote, "Upgrade to Bloomi Premium to unlock live home screen widgets.")
+                    setInt(R.id.widget_mascot_quote, "setTextColor", colors.secondaryText)
+                    setTextViewText(R.id.widget_mascot_streak, "👑 PRO")
+                    setOnClickPendingIntent(R.id.widget_mascot_root, getLaunchIntent(context))
+                }
+                appWidgetManager.updateAppWidget(appWidgetId, lockedViews)
+                return
+            }
 
             val streak = prefs.getString(KEY_STREAK, "🌱 Day 1") ?: "🌱 Day 1"
 

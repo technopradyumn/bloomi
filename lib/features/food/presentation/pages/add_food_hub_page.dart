@@ -7,6 +7,7 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/food/data/models/nutrient_snapshot_model.dart';
 import 'package:bloomi/features/food/domain/entities/favourite_food_entity.dart';
 import 'package:bloomi/features/food/domain/entities/food_search_result_entity.dart';
@@ -300,14 +301,23 @@ class _AddFoodHubPageState extends State<AddFoodHubPage>
                     height: 48,
                     padding: const EdgeInsets.symmetric(horizontal: 12),
                     alignment: Alignment.center,
-                    child: Text(
-                      'Custom +',
-                      style: TextStyle(
-                        fontFamily: 'Nunito',
-                        fontWeight: FontWeight.w800,
-                        fontSize: 13,
-                        color: context.appInk,
-                      ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(
+                          'Custom +',
+                          style: TextStyle(
+                            fontFamily: 'Nunito',
+                            fontWeight: FontWeight.w800,
+                            fontSize: 13,
+                            color: context.appInk,
+                          ),
+                        ),
+                        if (!_isPremium) ...[
+                          const SizedBox(width: 5),
+                          const ProBadgePill(),
+                        ],
+                      ],
                     ),
                   ),
                 ),
@@ -618,7 +628,10 @@ class _AddFoodHubPageState extends State<AddFoodHubPage>
                 child: PillButton(
                   label: 'Unlock with Premium 👑',
                   variant: PillButtonVariant.primary,
-                  onPressed: () => context.push('/settings/premium'),
+                  onPressed: () async {
+                    await context.push('/settings/premium');
+                    await _checkPremium();
+                  },
                 ),
               ),
             ],

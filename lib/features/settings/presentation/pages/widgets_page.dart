@@ -141,6 +141,12 @@ class _WidgetsPageState extends State<WidgetsPage> {
   }
 
   Future<void> _handlePinWidget(String widgetType, String widgetTitle) async {
+    if (!_isPremium) {
+      await context.push('/settings/premium');
+      await _checkPremium();
+      return;
+    }
+
     if (!Platform.isAndroid) {
       BloomiToast.show(
         context,
@@ -226,6 +232,77 @@ class _WidgetsPageState extends State<WidgetsPage> {
             'All 5 widgets available in your Android widget picker. Real-time data synced from your local storage & health sensors.',
             style: TextStyle(fontSize: 12, color: context.appSlate),
           ),
+
+          if (!_isPremium) ...[
+            const SizedBox(height: AppSpacing.md),
+            Container(
+              padding: const EdgeInsets.all(AppSpacing.md),
+              decoration: BoxDecoration(
+                color: context.appSurface,
+                borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+                border: Border.all(
+                  color: context.appSoftOrange.withAlpha(120),
+                  width: 1.5,
+                ),
+                boxShadow: context.appCardShadow,
+              ),
+              child: Row(
+                children: [
+                  Container(
+                    padding: const EdgeInsets.all(10),
+                    decoration: BoxDecoration(
+                      color: context.appSoftOrange.withAlpha(35),
+                      shape: BoxShape.circle,
+                    ),
+                    child: Icon(
+                      CupertinoIcons.lock_fill,
+                      color: context.appSoftOrange,
+                      size: 20,
+                    ),
+                  ),
+                  const SizedBox(width: AppSpacing.sm),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          'Bloomi Premium Feature',
+                          style: TextStyle(
+                            fontFamily: 'Baloo 2',
+                            fontWeight: FontWeight.w700,
+                            fontSize: 15,
+                            color: context.appInk,
+                          ),
+                        ),
+                        Text(
+                          'Home screen widgets are locked. Upgrade to Bloomi Premium to add live widgets.',
+                          style: TextStyle(fontSize: 11, color: context.appSlate),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  TextButton(
+                    onPressed: () async {
+                      await context.push('/settings/premium');
+                      await _checkPremium();
+                    },
+                    style: TextButton.styleFrom(
+                      backgroundColor: AppColors.mint,
+                      foregroundColor: AppColors.ink,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                    ),
+                    child: const Text(
+                      'Unlock',
+                      style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
 
           const SizedBox(height: AppSpacing.md),
 
@@ -365,13 +442,15 @@ class _WidgetsPageState extends State<WidgetsPage> {
             child: Center(child: child),
           ),
 
-          // Bottom Action: Add to Home Screen button
+          // Bottom Action: Add to Home Screen button (or Unlock CTA for free users)
           Padding(
             padding: const EdgeInsets.all(12),
             child: SizedBox(
               width: double.infinity,
               child: PillButton(
-                label: 'Add to Home Screen 📱',
+                label: _isPremium
+                    ? 'Add to Home Screen 📱'
+                    : 'Unlock Widget with Premium 👑',
                 variant: PillButtonVariant.primary,
                 onPressed: () => _handlePinWidget(widgetType, title),
               ),

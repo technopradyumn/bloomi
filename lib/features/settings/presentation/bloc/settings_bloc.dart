@@ -1,3 +1,5 @@
+import 'dart:async';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../domain/usecases/settings_usecases.dart';
@@ -14,7 +16,9 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
   final CheckPremiumUseCase checkPremiumUseCase;
   final PurchasePlanUseCase purchasePlanUseCase;
   final RestorePurchasesUseCase restorePurchasesUseCase;
+  final RedeemPromoCodeUseCase? redeemPromoCodeUseCase;
   final SyncWidgetsUseCase syncWidgetsUseCase;
+  StreamSubscription<bool>? _premiumSub;
 
   SettingsBloc({
     required this.getUnitsAndLanguageUseCase,
@@ -25,7 +29,9 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     required this.checkPremiumUseCase,
     required this.purchasePlanUseCase,
     required this.restorePurchasesUseCase,
+    this.redeemPromoCodeUseCase,
     required this.syncWidgetsUseCase,
+    BillingService? billingService,
   }) : super(const SettingsInitial()) {
     on<LoadSettingsEvent>(_onLoadSettings);
     on<UpdateUnitsEvent>(_onUpdateUnits);
@@ -34,7 +40,17 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     on<DeleteAccountEvent>(_onDeleteAccount);
     on<PurchasePremiumEvent>(_onPurchasePremium);
     on<RestorePurchasesEvent>(_onRestorePurchases);
+    on<RedeemPromoCodeEvent>(_onRedeemPromoCode);
+    on<PremiumStatusChangedEvent>(_onPremiumStatusChanged);
     on<SyncWidgetsEvent>(_onSyncWidgets);
+
+    if (billingService != null) {
+      _premiumSub = billingService.onPremiumChanged.listen((isPrem) {
+        if (!isClosed) {
+          add(PremiumStatusChangedEvent(isPrem));
+        }
+      });
+    }
   }
 
   Future<void> _onLoadSettings(
@@ -155,6 +171,46 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     }
   }
 
+  Future<void> _onRedeemPromoCode(
+    RedeemPromoCodeEvent event,
+    Emitter<SettingsState> emit,
+  ) async {
+    try {
+      final useCase = redeemPromoCodeUseCase;
+      if (useCase == null) return;
+      final result = await useCase(event.code);
+      final current = state;
+      if (current is SettingsLoaded) {
+        emit(
+          current.copyWith(
+            isPremium: result.success ? true : current.isPremium,
+            message: result.message,
+          ),
+        );
+      } else {
+        emit(
+          SettingsLoaded(isPremium: result.success, message: result.message),
+        );
+      }
+    } catch (e) {
+      emit(SettingsError(e.toString()));
+    }
+  }
+
+  Future<void> _onPremiumStatusChanged(
+    PremiumStatusChangedEvent event,
+    Emitter<SettingsState> emit,
+  ) async {
+    final current = state;
+    if (current is SettingsLoaded) {
+      if (current.isPremium != event.isPremium) {
+        emit(current.copyWith(isPremium: event.isPremium));
+      }
+    } else {
+      emit(SettingsLoaded(isPremium: event.isPremium));
+    }
+  }
+
   Future<void> _onSyncWidgets(
     SyncWidgetsEvent event,
     Emitter<SettingsState> emit,
@@ -164,5 +220,11 @@ class SettingsBloc extends Bloc<SettingsEvent, SettingsState> {
     } catch (e) {
       emit(SettingsError(e.toString()));
     }
+  }
+
+  @override
+  Future<void> close() {
+    _premiumSub?.cancel();
+    return super.close();
   }
 }

@@ -117,7 +117,7 @@ class TermsConditionsPage extends StatelessWidget {
             icon: CupertinoIcons.bag,
             title: 'In-App Purchases & Subscriptions',
             content:
-                'Bloomi Premium features (unlimited photo meal scans, full lab micronutrients, and smartwatch widgets) are available via monthly, 6-month, or yearly subscriptions billed through Google Play Store or Apple App Store. Subscription renewals and cancellations are governed by Google Play or App Store terms.',
+                'Bloomi Premium features (custom foods and recipes, QR & barcode food scanner, home screen widgets, and smartwatch widgets) are available via weekly, monthly, 3-month, 6-month, or yearly subscriptions billed through Google Play Store or Apple App Store. Subscription renewals and cancellations are governed by Google Play or App Store terms.',
           ),
           const SizedBox(height: AppSpacing.md),
 

@@ -18,6 +18,7 @@ abstract class SettingsLocalDataSource {
   Future<bool> isPremium();
   Future<bool> purchasePlan(String planId);
   Future<bool> restorePurchases();
+  Future<PromoRedeemResult> redeemPromoCode(String code);
   Future<void> syncWidgets();
 }
 
@@ -201,19 +202,15 @@ class SettingsLocalDataSourceImpl implements SettingsLocalDataSource {
       return await _billingService.isPremium();
     }
     final prefs = await SharedPreferences.getInstance();
-    final isExplicitlyUnlocked =
-        prefs.getBool('is_bloomi_premium_unlocked') ?? false;
-    if (isExplicitlyUnlocked) return true;
-
-    int? firstInstallMs = prefs.getInt('bloomi_first_install_timestamp');
-    if (firstInstallMs == null) {
-      firstInstallMs = DateTime.now().millisecondsSinceEpoch;
-      await prefs.setInt('bloomi_first_install_timestamp', firstInstallMs);
+    if (prefs.getBool('is_bloomi_premium_unlocked') ?? false) {
+      return true;
     }
-    final firstInstallDate = DateTime.fromMillisecondsSinceEpoch(
-      firstInstallMs,
-    );
-    return DateTime.now().difference(firstInstallDate).inDays < 7;
+    if (prefs.getBool('bloomi_promo_unlocked') ?? false) {
+      final expiresAt = prefs.getInt('bloomi_promo_expires_at') ?? 0;
+      return expiresAt == 0 ||
+          DateTime.now().millisecondsSinceEpoch < expiresAt;
+    }
+    return false;
   }
 
   @override
@@ -221,13 +218,7 @@ class SettingsLocalDataSourceImpl implements SettingsLocalDataSource {
     if (_billingService != null) {
       return await _billingService.buyPlanById(planId);
     }
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      await prefs.setBool('is_bloomi_premium_unlocked', true);
-      return true;
-    } catch (_) {
-      return false;
-    }
+    return false;
   }
 
   @override
@@ -235,7 +226,21 @@ class SettingsLocalDataSourceImpl implements SettingsLocalDataSource {
     if (_billingService != null) {
       return await _billingService.restorePurchases();
     }
-    return true;
+    return false;
+  }
+
+  @override
+  Future<PromoRedeemResult> redeemPromoCode(String code) async {
+    if (_billingService != null) {
+      return await _billingService.redeemPromoCode(
+        code,
+        userId: _currentUserId,
+      );
+    }
+    return const PromoRedeemResult(
+      success: false,
+      message: 'Billing service is unavailable.',
+    );
   }
 
   @override

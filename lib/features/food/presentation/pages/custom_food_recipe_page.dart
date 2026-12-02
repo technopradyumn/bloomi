@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:flutter/cupertino.dart';
@@ -5,7 +6,9 @@ import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -17,6 +20,10 @@ class CustomFoodRecipePage extends StatefulWidget {
 }
 
 class _CustomFoodRecipePageState extends State<CustomFoodRecipePage> {
+  bool _isPremium = false;
+  bool _checkingPremium = true;
+  StreamSubscription<bool>? _premiumSub;
+
   // Custom Food Form
   final _foodNameCtrl = TextEditingController();
   final _servingSizeCtrl = TextEditingController(text: '100');
@@ -35,7 +42,37 @@ class _CustomFoodRecipePageState extends State<CustomFoodRecipePage> {
   final _ingProteinCtrl = TextEditingController();
 
   @override
+  void initState() {
+    super.initState();
+    _checkPremium();
+    if (sl.isRegistered<BillingService>()) {
+      _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+        if (mounted) {
+          setState(() {
+            _isPremium = val;
+            _checkingPremium = false;
+          });
+        }
+      });
+    }
+  }
+
+  Future<void> _checkPremium() async {
+    bool prem = false;
+    if (sl.isRegistered<BillingService>()) {
+      prem = await sl<BillingService>().isPremium();
+    }
+    if (mounted) {
+      setState(() {
+        _isPremium = prem;
+        _checkingPremium = false;
+      });
+    }
+  }
+
+  @override
   void dispose() {
+    _premiumSub?.cancel();
     _foodNameCtrl.dispose();
     _servingSizeCtrl.dispose();
     _kcalCtrl.dispose();
@@ -53,6 +90,79 @@ class _CustomFoodRecipePageState extends State<CustomFoodRecipePage> {
 
   @override
   Widget build(BuildContext context) {
+    if (_checkingPremium) {
+      return Scaffold(
+        backgroundColor: context.appBackground,
+        appBar: AppBar(
+          backgroundColor: context.appSurface,
+          elevation: 0,
+          leading: IconButton(
+            icon: Icon(CupertinoIcons.arrow_left, color: context.appInk),
+            onPressed: () => context.pop(),
+          ),
+          title: Text(
+            'Create Food or Recipe',
+            style: TextStyle(
+              fontFamily: 'Baloo 2',
+              fontWeight: FontWeight.w700,
+              fontSize: 22,
+              color: context.appInk,
+            ),
+          ),
+        ),
+        body: const Center(
+          child: CircularProgressIndicator(color: AppColors.mint),
+        ),
+      );
+    }
+
+    if (!_isPremium) {
+      return Scaffold(
+        backgroundColor: context.appBackground,
+        appBar: AppBar(
+          backgroundColor: context.appSurface,
+          elevation: 0,
+          leading: IconButton(
+            icon: Icon(CupertinoIcons.arrow_left, color: context.appInk),
+            onPressed: () => context.pop(),
+          ),
+          title: Text(
+            'Create Food or Recipe',
+            style: TextStyle(
+              fontFamily: 'Baloo 2',
+              fontWeight: FontWeight.w700,
+              fontSize: 22,
+              color: context.appInk,
+            ),
+          ),
+        ),
+        body: PremiumLockView(
+          icon: CupertinoIcons.square_pencil,
+          title: 'Custom Foods & Recipes 🍳',
+          description:
+              'Create unlimited custom foods, homemade meals, and multi-ingredient recipes with automatic per-serving nutrition.',
+          benefits: const [
+            (
+              CupertinoIcons.add_circled_solid,
+              'Save unlimited personal foods & meals',
+            ),
+            (
+              CupertinoIcons.layers_alt_fill,
+              'Multi-ingredient recipe builder with servings',
+            ),
+            (
+              CupertinoIcons.flame_fill,
+              'Automatic calories, protein, carbs, fat & fibre',
+            ),
+          ],
+          onUnlock: () async {
+            await context.push('/settings/premium');
+            await _checkPremium();
+          },
+        ),
+      );
+    }
+
     return DefaultTabController(
       length: 2,
       child: Scaffold(

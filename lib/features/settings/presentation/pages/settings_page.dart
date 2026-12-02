@@ -4,6 +4,7 @@ import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -150,6 +151,19 @@ class SettingsPage extends StatelessWidget {
             subtitle: context.tr('bloomi_pro_sub'),
             color: AppColors.softOrange,
             onTap: () => context.push('/settings/premium'),
+          ),
+          _buildSettingsTile(
+            context: context,
+            icon: CupertinoIcons.creditcard_fill,
+            title: 'Manage Subscription',
+            subtitle: 'View, change, or cancel on Google Play',
+            color: AppColors.mint,
+            onTap: () async {
+              final uri = Uri.parse(
+                'https://play.google.com/store/account/subscriptions?package=com.bloomi.app.bloomi',
+              );
+              await launchUrl(uri, mode: LaunchMode.externalApplication);
+            },
           ),
 
           const SizedBox(height: AppSpacing.md),

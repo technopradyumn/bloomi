@@ -656,7 +656,7 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
               ),
               const SizedBox(height: 8),
               Text(
-                'Instantly scan grocery and packaged food barcodes for rapid nutritional logging and automated tracking.',
+                'Instantly scan QR codes and packaged food barcodes for rapid nutritional logging and automated tracking.',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontFamily: 'Nunito',
@@ -688,7 +688,10 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
                 child: PillButton(
                   label: 'Unlock with Premium 👑',
                   variant: PillButtonVariant.primary,
-                  onPressed: () => context.push('/settings/premium'),
+                  onPressed: () async {
+                    await context.push('/settings/premium');
+                    await _checkPremium();
+                  },
                 ),
               ),
             ],

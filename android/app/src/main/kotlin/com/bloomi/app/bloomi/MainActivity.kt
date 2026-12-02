@@ -94,6 +94,7 @@ class MainActivity : FlutterActivity(), SensorEventListener {
             when (call.method) {
                 "updateWidgetData" -> {
                     try {
+                        val isPremium = call.argument<Boolean>("is_premium") ?: false
                         val themeMode = call.argument<String>("themeMode") ?: "system"
                         val appBackground = call.argument<String>("appBackground") ?: "pure"
                         val isDarkMode = call.argument<Boolean>("isDarkMode") ?: false
@@ -147,6 +148,7 @@ class MainActivity : FlutterActivity(), SensorEventListener {
 
                         val prefs = getSharedPreferences(BloomiBaseWidgetProvider.PREFS_NAME, Context.MODE_PRIVATE)
                         prefs.edit()
+                            .putBoolean(BloomiBaseWidgetProvider.KEY_IS_PREMIUM, isPremium)
                             .putString("theme_mode", themeMode)
                             .putString("app_background", appBackground)
                             .putBoolean("is_dark_mode", isDarkMode)

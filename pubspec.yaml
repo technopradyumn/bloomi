@@ -1,7 +1,7 @@
 name: bloomi
 description: "Bloomi - A friendly, offline-first health and nutrition tracking app."
 publish_to: 'none'
-version: 1.0.7+8
+version: 1.0.9+10
 
 environment:
   sdk: ^3.11.0
@@ -37,6 +37,11 @@ dependencies:
   package_info_plus: ^10.2.2
   upgrader: ^13.7.0
   in_app_purchase: ^3.3.1
+  in_app_purchase_android: ^0.5.0
+  in_app_update: ^4.2.3
+  url_launcher: ^6.3.3
+  firebase_core: ^3.8.0
+  firebase_remote_config: ^5.2.0
 
 dev_dependencies:
   flutter_test:
