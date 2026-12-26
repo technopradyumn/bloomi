@@ -1,6 +1,6 @@
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/services/country_detection_service.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/localization/app_languages.dart';
 import 'package:bloomi/core/localization/app_localizations.dart';
@@ -8,7 +8,7 @@ import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_widget.dart';
 import 'package:bloomi/features/settings/presentation/bloc/settings_bloc.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 /// Dedicated Language Settings Screen with Search & 150+ Languages.

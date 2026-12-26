@@ -5,7 +5,7 @@ import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_widget.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/services/food/photo_scan_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class PhotoAnalysingPage extends StatefulWidget {

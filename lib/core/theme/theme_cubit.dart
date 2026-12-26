@@ -3,7 +3,7 @@ import 'package:bloomi/core/theme/app_background_option.dart';
 import 'package:bloomi/core/theme/app_theme_mode.dart';
 import 'package:bloomi/services/widget/widget_sync_service.dart';
 import 'package:equatable/equatable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

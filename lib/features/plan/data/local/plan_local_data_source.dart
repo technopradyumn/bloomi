@@ -21,6 +21,7 @@ abstract class PlanLocalDataSource {
     double? targetWeightKg,
   });
   Future<void> updateStepTarget(int newStepTarget);
+  Future<void> updateWaterTarget(double newWaterMl);
   Future<Target?> getLatestTargets();
   Future<UserProfile?> getUserProfile();
   Future<List<MealLog>> getMealLogsForDate(DateTime date);
@@ -35,8 +36,7 @@ class PlanLocalDataSourceImpl implements PlanLocalDataSource {
   final String Function()? _userIdProvider;
   final _uuid = const Uuid();
 
-  PlanLocalDataSourceImpl(this._db, {String Function()? userIdProvider})
-      : _userIdProvider = userIdProvider;
+  PlanLocalDataSourceImpl(this._db, {this._userIdProvider});
 
   String get _currentUserId => _userIdProvider?.call() ?? 'default_user';
 
@@ -206,7 +206,14 @@ class PlanLocalDataSourceImpl implements PlanLocalDataSource {
   }
 
   @override
-  Future<void> updateStepTarget(int newStepTarget) async {
+  Future<void> updateStepTarget(int newStepTarget) =>
+      _updateSingleTarget(steps: newStepTarget);
+
+  @override
+  Future<void> updateWaterTarget(double newWaterMl) =>
+      _updateSingleTarget(waterMl: newWaterMl);
+
+  Future<void> _updateSingleTarget({int? steps, double? waterMl}) async {
     final existing = await getLatestTargets();
     final now = DateTime.now();
     if (existing != null) {
@@ -214,7 +221,10 @@ class PlanLocalDataSourceImpl implements PlanLocalDataSource {
             ..where((tbl) => tbl.id.equals(existing.id) & tbl.userId.equals(_currentUserId)))
           .write(
         TargetsCompanion(
-          steps: drift.Value(newStepTarget),
+          steps: steps != null ? drift.Value(steps) : const drift.Value.absent(),
+          waterMl: waterMl != null
+              ? drift.Value(waterMl)
+              : const drift.Value.absent(),
           updatedAt: drift.Value(now),
           isDirty: const drift.Value(true),
         ),
@@ -230,8 +240,8 @@ class PlanLocalDataSourceImpl implements PlanLocalDataSource {
           carbs: const drift.Value(210.0),
           fat: const drift.Value(48.0),
           fibre: const drift.Value(24.0),
-          waterMl: const drift.Value(2200.0),
-          steps: drift.Value(newStepTarget),
+          waterMl: drift.Value(waterMl ?? 2200.0),
+          steps: drift.Value(steps ?? 10000),
           sleepHours: const drift.Value(8.0),
           targetWeightKg: const drift.Value(65.0),
           createdAt: drift.Value(now),

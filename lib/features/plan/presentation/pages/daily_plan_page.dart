@@ -1,6 +1,6 @@
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'dart:async';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
@@ -12,7 +12,7 @@ import 'package:bloomi/core/widgets/step_target_sheet.dart';
 import 'package:bloomi/features/plan/domain/entities/daily_plan_entity.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class DailyPlanPage extends StatefulWidget {
@@ -343,11 +343,6 @@ class _DailyPlanPageState extends State<DailyPlanPage> {
         // Daily Checklist (Synced with real data)
         _buildSyncedChecklist(bundle),
 
-        const SizedBox(height: AppSpacing.md),
-
-        // Weekly Plan Banner Card
-        _buildWeeklyPlanBanner(bundle),
-
         const SizedBox(height: AppSpacing.xl),
       ],
     );
@@ -623,48 +618,4 @@ class _DailyPlanPageState extends State<DailyPlanPage> {
     );
   }
 
-  Widget _buildWeeklyPlanBanner(DailyPlanBundleEntity bundle) {
-    return InkWell(
-      onTap: () => context.push('/plan/weekly-plan'),
-      borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
-      child: Container(
-        padding: const EdgeInsets.all(AppSpacing.md),
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            colors: [AppColors.mint.withAlpha(120), AppColors.sky.withAlpha(120)],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-          ),
-          borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
-        ),
-        child: Row(
-          children: [
-            Icon(CupertinoIcons.calendar, color: context.appInk, size: 28),
-            const SizedBox(width: AppSpacing.md),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    'View 7-Day Weekly Plan',
-                    style: TextStyle(
-                      fontFamily: 'Baloo 2',
-                      fontWeight: FontWeight.w700,
-                      fontSize: 16,
-                      color: context.appInk,
-                    ),
-                  ),
-                  Text(
-                    'Explore planned meals, weekly calorie totals & macro split',
-                    style: TextStyle(fontSize: 12, color: context.appInk),
-                  ),
-                ],
-              ),
-            ),
-            Icon(CupertinoIcons.chevron_forward, size: 16, color: context.appInk),
-          ],
-        ),
-      ),
-    );
-  }
 }

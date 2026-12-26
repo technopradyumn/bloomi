@@ -8,8 +8,8 @@ import 'package:bloomi/features/food/data/models/nutrient_snapshot_model.dart';
 import 'package:bloomi/features/food/domain/entities/favourite_food_entity.dart';
 import 'package:bloomi/features/food/domain/entities/nutrient_snapshot_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class FavouritesRecentPage extends StatefulWidget {

@@ -13,12 +13,10 @@ class SurroundingsRepositoryImpl implements SurroundingsRepository {
   CityLocationEntity _selectedCity = kDefaultCities.first;
 
   SurroundingsRepositoryImpl({
-    required SurroundingsLocalDataSource localDataSource,
-    required SurroundingsRemoteDataSource remoteDataSource,
-    SharedPreferences? prefs,
-  })  : _localDataSource = localDataSource,
-        _remoteDataSource = remoteDataSource,
-        _prefs = prefs;
+    required this._localDataSource,
+    required this._remoteDataSource,
+    this._prefs,
+  });
 
   @override
   CityLocationEntity get selectedCity => _selectedCity;

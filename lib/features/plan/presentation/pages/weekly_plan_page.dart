@@ -1,11 +1,11 @@
 import 'package:bloomi/app/di/injection.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/features/plan/domain/entities/daily_plan_entity.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class WeeklyPlanPage extends StatefulWidget {

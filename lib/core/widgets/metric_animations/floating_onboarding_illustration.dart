@@ -2,7 +2,7 @@ import 'dart:io' show Platform;
 import 'dart:math' as math;
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Floating, looping illustration container that bobs gently up and down.
 /// Pauses automatically when the app is backgrounded or when system reduce motion is on.

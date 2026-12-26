@@ -6,6 +6,11 @@ import 'package:uuid/uuid.dart';
 abstract class HealthLocalDataSource {
   Stream<List<BodyEntry>> watchBodyEntries({String? type, int? limit});
   Future<List<BodyEntry>> getRecentBodyEntries({String? type, int limit = 20});
+  Future<List<BodyEntry>> getBodyEntriesInRange(
+    String type,
+    DateTime start,
+    DateTime end,
+  );
   Future<void> insertBodyEntry({
     required String type,
     required double value,
@@ -17,6 +22,7 @@ abstract class HealthLocalDataSource {
 
   Stream<List<WorkoutLog>> watchWorkoutLogs({DateTime? date});
   Future<List<WorkoutLog>> getWorkoutLogsForDate(DateTime date);
+  Future<List<WorkoutLog>> getWorkoutLogsInRange(DateTime start, DateTime end);
   Future<void> insertWorkoutLog({
     required String type,
     required int durationMinutes,
@@ -68,10 +74,9 @@ class HealthLocalDataSourceImpl implements HealthLocalDataSource {
 
   HealthLocalDataSourceImpl(
     this._db, {
-    String Function()? userIdProvider,
-    SharedPreferences? prefs,
-  })  : _userIdProvider = userIdProvider,
-        _prefs = prefs;
+    this._userIdProvider,
+    this._prefs,
+  });
 
   String get _currentUserId => _userIdProvider?.call() ?? 'default_user';
 
@@ -99,6 +104,23 @@ class HealthLocalDataSourceImpl implements HealthLocalDataSource {
     query.orderBy([(tbl) => drift.OrderingTerm.desc(tbl.measuredAt)]);
     query.limit(limit);
     return query.get();
+  }
+
+  @override
+  Future<List<BodyEntry>> getBodyEntriesInRange(
+    String type,
+    DateTime start,
+    DateTime end,
+  ) {
+    return (_db.select(_db.bodyEntries)
+          ..where((tbl) =>
+              tbl.userId.equals(_currentUserId) &
+              tbl.type.equals(type) &
+              tbl.deleted.equals(false) &
+              tbl.measuredAt.isBiggerOrEqualValue(start) &
+              tbl.measuredAt.isSmallerThanValue(end))
+          ..orderBy([(tbl) => drift.OrderingTerm.asc(tbl.measuredAt)]))
+        .get();
   }
 
   @override
@@ -156,9 +178,14 @@ class HealthLocalDataSourceImpl implements HealthLocalDataSource {
   }
 
   @override
-  Future<List<WorkoutLog>> getWorkoutLogsForDate(DateTime date) async {
+  Future<List<WorkoutLog>> getWorkoutLogsForDate(DateTime date) {
     final start = DateTime(date.year, date.month, date.day);
     final end = start.add(const Duration(days: 1));
+    return getWorkoutLogsInRange(start, end);
+  }
+
+  @override
+  Future<List<WorkoutLog>> getWorkoutLogsInRange(DateTime start, DateTime end) {
     return (_db.select(_db.workoutLogs)
           ..where((tbl) =>
               tbl.userId.equals(_currentUserId) &

@@ -1,6 +1,6 @@
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'dart:async';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
@@ -15,7 +15,7 @@ import 'package:bloomi/features/food/domain/entities/nutrient_snapshot_entity.da
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
 import 'package:bloomi/features/food/presentation/pages/barcode_scan_page.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class AddFoodHubPage extends StatefulWidget {
@@ -158,12 +158,28 @@ class _AddFoodHubPageState extends State<AddFoodHubPage>
             tooltip: 'Switch meal type',
             color: context.appSurface,
             onSelected: (val) {
+              if (val == 'snack' && !_isPremium) {
+                context.push('/settings/premium');
+                return;
+              }
               setState(() => _selectedMealType = val);
             },
             itemBuilder: (context) => [
               PopupMenuItem(value: 'breakfast', child: Text(context.tr('food_breakfast'))),
               PopupMenuItem(value: 'lunch', child: Text(context.tr('food_lunch'))),
-              PopupMenuItem(value: 'snack', child: Text(context.tr('food_snacks'))),
+              PopupMenuItem(
+                value: 'snack',
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(context.tr('food_snacks')),
+                    if (!_isPremium) ...[
+                      const SizedBox(width: 6),
+                      const ProBadgePill(),
+                    ],
+                  ],
+                ),
+              ),
               PopupMenuItem(value: 'dinner', child: Text(context.tr('food_dinner'))),
             ],
           ),
@@ -209,7 +225,19 @@ class _AddFoodHubPageState extends State<AddFoodHubPage>
           ],
         ),
       ),
-      body: TabBarView(
+      body: (!_isPremium && _selectedMealType.toLowerCase() == 'snack')
+          ? PremiumLockView(
+              icon: CupertinoIcons.sparkles,
+              title: 'Snacks Tracking 🔒',
+              description:
+                  'Track mid-day snacks & cravings with Bloomi Premium.',
+              benefits: const [
+                (CupertinoIcons.sparkles, 'Log snacks separately in your food diary'),
+                (CupertinoIcons.chart_pie_fill, 'Monitor snack macros & daily impact'),
+              ],
+              onUnlock: () => context.push('/settings/premium'),
+            )
+          : TabBarView(
         controller: _tabController,
         children: [
           _buildSearchTab(),

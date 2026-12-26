@@ -359,8 +359,9 @@ class HealthService {
     if (lower.contains('fitbit')) return 'Fitbit';
     if (lower.contains('garmin')) return 'Garmin';
     if (lower.contains('polar')) return 'Polar';
-    if (lower.contains('amazfit') || lower.contains('zepp'))
+    if (lower.contains('amazfit') || lower.contains('zepp')) {
       return 'Amazfit Watch';
+    }
     if (lower.contains('whoop')) return 'WHOOP';
     if (lower.contains('oura')) return 'Oura Ring';
     if (lower.contains('fitness') || lower.contains('google fit')) {
@@ -856,6 +857,17 @@ class HealthService {
   }
 
   /// Fetches historical points for a given type over a date range
+  Future<int> getTotalStepsInInterval(DateTime start, DateTime end) async {
+    try {
+      await _ensureConfigured();
+      final total = await _health.getTotalStepsInInterval(start, end);
+      return total ?? 0;
+    } catch (e) {
+      debugPrint('HealthService: getTotalStepsInInterval error: $e');
+      return 0;
+    }
+  }
+
   Future<List<HealthDataPoint>> fetchHistory(
     HealthDataType type,
     DateTime start,

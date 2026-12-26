@@ -1,12 +1,12 @@
 import 'package:bloomi/core/constants/app_colors.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
-class StepTargetSheet extends StatefulWidget {
+class StepTargetSheet extends StatelessWidget {
   final int currentTarget;
   final Future<void> Function(int newTarget) onTargetSaved;
 
@@ -17,21 +17,76 @@ class StepTargetSheet extends StatefulWidget {
   });
 
   @override
-  State<StepTargetSheet> createState() => _StepTargetSheetState();
+  Widget build(BuildContext context) {
+    return _NumericTargetSheet(
+      currentTarget: currentTarget > 0 ? currentTarget : 10000,
+      title: 'Daily Step Target',
+      subtitle: 'Change your target anytime to match your routine',
+      icon: CupertinoIcons.compass,
+      accentColor: AppColors.mint,
+      unitSuffix: 'steps/day',
+      unitWord: 'steps',
+      minTarget: 1000,
+      maxTarget: 50000,
+      stepDelta: 500,
+      presets: const [5000, 8000, 10000, 12000, 15000],
+      formatPreset: (n) => n >= 1000 ? '${n ~/ 1000}k steps' : '$n steps',
+      savedToastMessage: (val) => 'Step target updated to $val steps! 🎯',
+      onTargetSaved: onTargetSaved,
+    );
+  }
 }
 
-class _StepTargetSheetState extends State<StepTargetSheet> {
+class _NumericTargetSheet extends StatefulWidget {
+  const _NumericTargetSheet({
+    required this.currentTarget,
+    required this.title,
+    required this.subtitle,
+    required this.icon,
+    required this.accentColor,
+    required this.unitSuffix,
+    required this.unitWord,
+    required this.minTarget,
+    required this.maxTarget,
+    required this.stepDelta,
+    required this.presets,
+    required this.formatPreset,
+    required this.savedToastMessage,
+    required this.onTargetSaved,
+  });
+
+  final int currentTarget;
+  final String title;
+  final String subtitle;
+  final IconData icon;
+  final Color accentColor;
+  final String unitSuffix;
+  final String unitWord;
+  final int minTarget;
+  final int maxTarget;
+  final int stepDelta;
+  final List<int> presets;
+  final String Function(int value) formatPreset;
+  final String Function(int value) savedToastMessage;
+  final Future<void> Function(int newTarget) onTargetSaved;
+
+  @override
+  State<_NumericTargetSheet> createState() => _NumericTargetSheetState();
+}
+
+class _NumericTargetSheetState extends State<_NumericTargetSheet> {
   late final TextEditingController _controller;
   late int _selectedTarget;
   bool _isSaving = false;
   String? _errorText;
 
-  static const List<int> _presetTargets = [5000, 8000, 10000, 12000, 15000];
-
   @override
   void initState() {
     super.initState();
-    _selectedTarget = widget.currentTarget > 0 ? widget.currentTarget : 10000;
+    _selectedTarget = widget.currentTarget.clamp(
+      widget.minTarget,
+      widget.maxTarget,
+    );
     _controller = TextEditingController(text: _selectedTarget.toString());
   }
 
@@ -51,7 +106,7 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
 
   void _adjust(int delta) {
     final current = int.tryParse(_controller.text) ?? _selectedTarget;
-    final updated = (current + delta).clamp(1000, 50000);
+    final updated = (current + delta).clamp(widget.minTarget, widget.maxTarget);
     setState(() {
       _selectedTarget = updated;
       _controller.text = updated.toString();
@@ -61,15 +116,17 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
 
   Future<void> _save() async {
     final val = int.tryParse(_controller.text);
-    if (val == null || val < 1000) {
+    if (val == null || val < widget.minTarget) {
       setState(
-        () => _errorText = 'Please enter a target of at least 1,000 steps.',
+        () => _errorText =
+            'Please enter a target of at least ${widget.minTarget} ${widget.unitWord}.',
       );
       return;
     }
-    if (val > 50000) {
+    if (val > widget.maxTarget) {
       setState(
-        () => _errorText = 'Daily step target cannot exceed 50,000 steps.',
+        () => _errorText =
+            'Daily target cannot exceed ${widget.maxTarget} ${widget.unitWord}.',
       );
       return;
     }
@@ -82,13 +139,10 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
     try {
       await widget.onTargetSaved(val);
       if (mounted) {
-        BloomiToast.show(
-          context,
-          message: 'Step target updated to $val steps! 🎯',
-        );
+        BloomiToast.show(context, message: widget.savedToastMessage(val));
         Navigator.of(context).pop(val);
       }
-    } catch (e) {
+    } catch (_) {
       if (mounted) {
         setState(() {
           _isSaving = false;
@@ -149,11 +203,11 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
                         Container(
                           padding: const EdgeInsets.all(10),
                           decoration: BoxDecoration(
-                            color: AppColors.mint.withAlpha(120),
+                            color: widget.accentColor.withAlpha(120),
                             shape: BoxShape.circle,
                           ),
                           child: Icon(
-                            CupertinoIcons.compass,
+                            widget.icon,
                             color: context.appInk,
                             size: 24,
                           ),
@@ -164,7 +218,7 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                'Daily Step Target',
+                                widget.title,
                                 style: TextStyle(
                                   fontFamily: 'Baloo 2',
                                   fontWeight: FontWeight.w700,
@@ -173,7 +227,7 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
                                 ),
                               ),
                               Text(
-                                'Change your target anytime to match your routine',
+                                widget.subtitle,
                                 style: TextStyle(
                                   fontSize: 12,
                                   color: context.appSlate,
@@ -209,7 +263,7 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
                           IconButton(
                             icon: const Icon(CupertinoIcons.minus_circle),
                             color: context.appSlate,
-                            onPressed: () => _adjust(-500),
+                            onPressed: () => _adjust(-widget.stepDelta),
                           ),
                           Expanded(
                             child: TextField(
@@ -228,7 +282,7 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
                               ),
                               decoration: InputDecoration(
                                 border: InputBorder.none,
-                                suffixText: 'steps/day',
+                                suffixText: widget.unitSuffix,
                                 suffixStyle: TextStyle(
                                   fontSize: 13,
                                   fontWeight: FontWeight.w600,
@@ -248,8 +302,8 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
                           ),
                           IconButton(
                             icon: const Icon(CupertinoIcons.add_circled),
-                            color: AppColors.mint,
-                            onPressed: () => _adjust(500),
+                            color: widget.accentColor,
+                            onPressed: () => _adjust(widget.stepDelta),
                           ),
                         ],
                       ),
@@ -282,12 +336,12 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
                     Wrap(
                       spacing: 8,
                       runSpacing: 8,
-                      children: _presetTargets.map((target) {
+                      children: widget.presets.map((target) {
                         final isSelected = target == _selectedTarget;
                         return ChoiceChip(
-                          label: Text('${_formatPreset(target)} steps'),
+                          label: Text(widget.formatPreset(target)),
                           selected: isSelected,
-                          selectedColor: AppColors.mint,
+                          selectedColor: widget.accentColor,
                           backgroundColor: context.appBackground,
                           labelStyle: TextStyle(
                             fontSize: 12,
@@ -325,13 +379,6 @@ class _StepTargetSheetState extends State<StepTargetSheet> {
       ),
     );
   }
-
-  String _formatPreset(int n) {
-    if (n >= 1000) {
-      return '${n ~/ 1000}k';
-    }
-    return n.toString();
-  }
 }
 
 Future<int?> showStepTargetModal(
@@ -345,6 +392,36 @@ Future<int?> showStepTargetModal(
     backgroundColor: Colors.transparent,
     builder: (ctx) => StepTargetSheet(
       currentTarget: currentTarget,
+      onTargetSaved: onTargetSaved,
+    ),
+  );
+}
+
+Future<int?> showWaterTargetModal(
+  BuildContext context, {
+  required int currentTargetMl,
+  required Future<void> Function(int newTargetMl) onTargetSaved,
+}) {
+  return showModalBottomSheet<int>(
+    context: context,
+    isScrollControlled: true,
+    backgroundColor: Colors.transparent,
+    builder: (ctx) => _NumericTargetSheet(
+      currentTarget: currentTargetMl > 0 ? currentTargetMl : 2500,
+      title: 'Daily Water Target',
+      subtitle: 'Adjust your daily hydration goal anytime',
+      icon: CupertinoIcons.drop_fill,
+      accentColor: AppColors.sky,
+      unitSuffix: 'ml/day',
+      unitWord: 'ml',
+      minTarget: 500,
+      maxTarget: 8000,
+      stepDelta: 250,
+      presets: const [1500, 2000, 2500, 3000, 3500, 4000],
+      formatPreset: (n) => n % 1000 == 0
+          ? '${n ~/ 1000}L (${n}ml)'
+          : '${(n / 1000.0).toStringAsFixed(1)}L',
+      savedToastMessage: (val) => 'Water target updated to $val ml! 💧',
       onTargetSaved: onTargetSaved,
     ),
   );

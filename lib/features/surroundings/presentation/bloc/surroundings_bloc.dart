@@ -9,9 +9,8 @@ part 'surroundings_state.dart';
 class SurroundingsBloc extends Bloc<SurroundingsEvent, SurroundingsState> {
   final SurroundingsRepository _repository;
 
-  SurroundingsBloc({required SurroundingsRepository repository})
-      : _repository = repository,
-        super(const SurroundingsInitial()) {
+  SurroundingsBloc({required this._repository})
+      : super(const SurroundingsInitial()) {
     on<SurroundingsRequested>(_onSurroundingsRequested);
     on<SurroundingsCitySelected>(_onCitySelected);
     on<SurroundingsLocationDetected>(_onLocationDetected);

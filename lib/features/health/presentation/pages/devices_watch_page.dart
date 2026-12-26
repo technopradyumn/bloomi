@@ -1,12 +1,12 @@
 import 'package:bloomi/app/di/injection.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/features/health/domain/entities/health_overview_entity.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DevicesWatchPage extends StatefulWidget {
   const DevicesWatchPage({super.key});

@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/localization/app_localizations.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class AppShell extends StatefulWidget {

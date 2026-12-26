@@ -36,7 +36,7 @@ class BillingService {
        _httpClient = httpClient ?? http.Client(),
        _promoRedeemUrl = promoRedeemUrl ?? defaultPromoRedeemUrl,
        _internetChecker = internetChecker ?? NetworkHelper.hasInternet {
-    _init();
+    _initFuture = _init();
   }
 
   static const String _premiumPrefKey = 'is_bloomi_premium_unlocked';
@@ -74,6 +74,7 @@ class BillingService {
   final StreamController<bool> _premiumController =
       StreamController<bool>.broadcast();
 
+  late final Future<void> _initFuture;
   Completer<bool>? _pendingPurchaseCompleter;
   Completer<bool>? _pendingRestoreCompleter;
   GooglePlayPurchaseDetails? _activePlayPurchase;
@@ -168,17 +169,17 @@ class BillingService {
   /// when internet is available, so Play Store promo codes are detected and
   /// expired/cancelled subscriptions revoke access automatically.
   Future<bool> syncActiveSubscriptions() async {
+    await _initFuture;
     if (!_isAvailable) {
-      return isPremium();
-    }
-
-    if (!await _internetChecker()) {
       return isPremium();
     }
 
     if (!kIsWeb &&
         Platform.isAndroid &&
         identical(_iap, InAppPurchase.instance)) {
+      if (!await _internetChecker()) {
+        return isPremium();
+      }
       try {
         final addition = _iap
             .getPlatformAddition<InAppPurchaseAndroidPlatformAddition>();
@@ -205,14 +206,15 @@ class BillingService {
           }
 
           await setPremium(activeSub != null);
-          return isPremium();
+          return await isPremium();
         }
       } catch (e) {
         debugPrint('BillingService syncActiveSubscriptions error: $e');
       }
+      return isPremium();
     }
 
-    return isPremium();
+    return _restoreViaStreamInternal();
   }
 
   /// Returns true if the user currently has a time-limited promo trial active.
@@ -504,6 +506,10 @@ class BillingService {
       return syncActiveSubscriptions();
     }
 
+    return _restoreViaStreamInternal();
+  }
+
+  Future<bool> _restoreViaStreamInternal() async {
     final completer = Completer<bool>();
     _pendingRestoreCompleter = completer;
 

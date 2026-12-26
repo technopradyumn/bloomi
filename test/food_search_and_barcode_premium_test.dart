@@ -9,7 +9,7 @@ import 'package:bloomi/features/food/presentation/pages/barcode_scan_page.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:drift/drift.dart';
 import 'package:drift/native.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class _FakeBillingService implements BillingService {

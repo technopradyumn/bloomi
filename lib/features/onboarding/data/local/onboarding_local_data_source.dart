@@ -18,8 +18,7 @@ abstract class OnboardingLocalDataSource {
 }
 
 class OnboardingLocalDataSourceImpl implements OnboardingLocalDataSource {
-  const OnboardingLocalDataSourceImpl(this._db, {String Function()? userIdProvider})
-      : _userIdProvider = userIdProvider;
+  const OnboardingLocalDataSourceImpl(this._db, {this._userIdProvider});
   final AppDatabase _db;
   final String Function()? _userIdProvider;
 

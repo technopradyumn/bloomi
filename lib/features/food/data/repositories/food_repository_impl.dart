@@ -12,10 +12,9 @@ import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
 
 class FoodRepositoryImpl implements FoodRepository {
   FoodRepositoryImpl({
-    required FoodLocalDataSource localDataSource,
-    required FoodRemoteDataSource remoteDataSource,
-  })  : _localDataSource = localDataSource,
-        _remoteDataSource = remoteDataSource;
+    required this._localDataSource,
+    required this._remoteDataSource,
+  });
 
   final FoodLocalDataSource _localDataSource;
   final FoodRemoteDataSource _remoteDataSource;

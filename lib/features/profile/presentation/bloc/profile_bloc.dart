@@ -10,9 +10,8 @@ part 'profile_state.dart';
 class ProfileBloc extends Bloc<ProfileEvent, ProfileState> {
   final ProfileRepository _repository;
 
-  ProfileBloc({required ProfileRepository repository})
-      : _repository = repository,
-        super(const ProfileInitial()) {
+  ProfileBloc({required this._repository})
+      : super(const ProfileInitial()) {
     on<ProfileRequested>(_onProfileRequested);
     on<ProfileUpdated>(_onProfileUpdated);
   }

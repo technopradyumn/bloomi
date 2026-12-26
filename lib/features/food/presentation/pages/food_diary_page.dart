@@ -1,25 +1,60 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'dart:math' as math;
 import 'package:bloomi/app/di/injection.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_cupertino_picker.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/meal_section_header.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/core/widgets/skeleton_loader.dart';
 import 'package:bloomi/features/food/data/models/nutrient_snapshot_model.dart';
 import 'package:bloomi/features/food/domain/entities/food_diary_state_entity.dart';
 import 'package:bloomi/features/food/presentation/bloc/food_bloc.dart';
 import 'package:bloomi/features/profile/domain/repositories/profile_repository.dart';
-import 'package:flutter/material.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
-class FoodDiaryPage extends StatelessWidget {
+class FoodDiaryPage extends StatefulWidget {
   const FoodDiaryPage({super.key});
+
+  @override
+  State<FoodDiaryPage> createState() => _FoodDiaryPageState();
+}
+
+class _FoodDiaryPageState extends State<FoodDiaryPage> {
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
+
+  @override
+  void initState() {
+    super.initState();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
+  }
+
+  @override
+  void dispose() {
+    _premiumSub?.cancel();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -106,14 +141,23 @@ class FoodDiaryPage extends StatelessWidget {
                               ),
                               const SizedBox(height: AppSpacing.md),
 
-                              _buildMealSection(
-                                context: context,
-                                mealType: 'snack',
-                                title: 'Snacks',
-                                icon: CupertinoIcons.sparkles,
-                                meals: diary.snack,
-                                totals: diary.snackTotals,
-                              ),
+                              if (_isPremium)
+                                _buildMealSection(
+                                  context: context,
+                                  mealType: 'snack',
+                                  title: 'Snacks',
+                                  icon: CupertinoIcons.sparkles,
+                                  meals: diary.snack,
+                                  totals: diary.snackTotals,
+                                )
+                              else
+                                PremiumLockedTile(
+                                  title: 'Snacks',
+                                  subtitle:
+                                      'Track mid-day snacks & cravings with Bloomi Premium.',
+                                  onTap: () =>
+                                      context.push('/settings/premium'),
+                                ),
                               const SizedBox(height: AppSpacing.md),
 
                               _buildMealSection(
@@ -126,8 +170,17 @@ class FoodDiaryPage extends StatelessWidget {
                               ),
                               const SizedBox(height: AppSpacing.lg),
 
-                              // Meal Suggestions Section (Exclusively on Food Diary)
-                              const _DiaryMealSuggestionsSection(),
+                              // Meal Suggestions Section (Premium)
+                              if (_isPremium)
+                                const _DiaryMealSuggestionsSection()
+                              else
+                                PremiumLockedTile(
+                                  title: context.tr('plan_meal_suggestions'),
+                                  subtitle:
+                                      'Get personalized meal ideas tailored to your diet with Bloomi Premium.',
+                                  onTap: () =>
+                                      context.push('/settings/premium'),
+                                ),
 
                               const SizedBox(height: 80),
                             ],

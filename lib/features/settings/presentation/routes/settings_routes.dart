@@ -1,6 +1,7 @@
 import 'package:bloomi/features/onboarding/presentation/pages/permissions_page.dart';
 import 'package:bloomi/features/settings/presentation/pages/about_help_page.dart';
 import 'package:bloomi/features/settings/presentation/pages/language_page.dart';
+import 'package:bloomi/features/settings/presentation/pages/notification_settings_page.dart';
 import 'package:bloomi/features/settings/presentation/pages/premium_paywall_page.dart';
 import 'package:bloomi/features/settings/presentation/pages/privacy_policy_page.dart';
 import 'package:bloomi/features/settings/presentation/pages/settings_page.dart';
@@ -19,6 +20,10 @@ final List<RouteBase> settingsRoutes = [
       GoRoute(
         path: 'permissions',
         builder: (context, state) => const PermissionsPage(isStandalone: true),
+      ),
+      GoRoute(
+        path: 'notifications',
+        builder: (context, state) => const NotificationSettingsPage(),
       ),
       GoRoute(path: 'units', builder: (context, state) => const UnitsPage()),
       GoRoute(

@@ -1,9 +1,9 @@
 import 'dart:io' show Platform;
 import 'dart:math' as math;
 import 'package:bloomi/core/constants/app_colors.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Base mixin to pause animations when app is backgrounded or when system reduce-motion is enabled.
 mixin ResponsiveAnimationLifecycleMixin<T extends StatefulWidget> on State<T>, WidgetsBindingObserver {
@@ -1104,7 +1104,7 @@ class _AnimatedDistanceMetricState extends State<AnimatedDistanceMetric>
             alignment: Alignment.center,
             children: [
               Icon(
-                CupertinoIcons.location_solid,
+                Icons.route_rounded,
                 size: widget.size * 0.8,
                 color: distColor,
               ),

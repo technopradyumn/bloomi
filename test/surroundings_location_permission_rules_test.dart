@@ -4,7 +4,7 @@ import 'package:bloomi/features/surroundings/data/network/surroundings_remote_da
 import 'package:bloomi/features/surroundings/domain/entities/surroundings_entity.dart';
 import 'package:bloomi/features/surroundings/domain/repositories/surroundings_repository.dart';
 import 'package:bloomi/features/surroundings/presentation/pages/surroundings_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -48,13 +48,13 @@ void main() {
   setUp(() async {
     SharedPreferences.setMockInitialValues({});
     if (sl.isRegistered<SharedPreferences>()) {
-      sl.unregister<SharedPreferences>();
+      await sl.unregister<SharedPreferences>();
     }
     final prefs = await SharedPreferences.getInstance();
     sl.registerSingleton<SharedPreferences>(prefs);
 
     if (sl.isRegistered<SurroundingsRepository>()) {
-      sl.unregister<SurroundingsRepository>();
+      await sl.unregister<SurroundingsRepository>();
     }
   });
 

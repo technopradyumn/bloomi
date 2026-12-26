@@ -1,14 +1,16 @@
+import 'dart:async';
 import 'package:bloomi/app/di/injection.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
-import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/utils/health_calculators.dart';
-import 'package:bloomi/core/widgets/metric_animations/health_metric_animations.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/core/widgets/step_target_sheet.dart';
 import 'package:bloomi/features/health/domain/entities/health_overview_entity.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
-import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
+import 'package:bloomi/features/health/presentation/widgets/activity_vital_detail_view.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:go_router/go_router.dart';
 
 class MetricDetailPage extends StatefulWidget {
   final String metricType;
@@ -19,42 +21,117 @@ class MetricDetailPage extends StatefulWidget {
   State<MetricDetailPage> createState() => _MetricDetailPageState();
 }
 
-class _MetricDetailPageState extends State<MetricDetailPage>
-    with SingleTickerProviderStateMixin {
-  late TabController _tabController;
-  final List<String> _ranges = ['Day', 'Week', 'Month', 'Year'];
+class _MetricDetailPageState extends State<MetricDetailPage> {
   HealthDataBundleEntity? _bundle;
-  bool _isLoading = true;
+  VitalTimeRange _selectedRange = VitalTimeRange.day;
+  final Map<VitalTimeRange, MetricRangeData> _rangeCache = {};
+  bool _isLoadingInitial = true;
+  bool _isLoadingRange = false;
+  bool _isPremium = false;
   int _stepTarget = 10000;
-  double _workoutCalories = 0.0;
+  StreamSubscription<bool>? _premiumSub;
+
+  bool get _isStepsMetric => widget.metricType.toLowerCase() == 'steps';
 
   @override
   void initState() {
     super.initState();
-    _tabController = TabController(length: _ranges.length, vsync: this);
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     _loadData();
   }
 
-  Future<void> _loadData() async {
+  @override
+  void didUpdateWidget(covariant MetricDetailPage oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.metricType != widget.metricType) {
+      _selectedRange = VitalTimeRange.day;
+      _rangeCache.clear();
+      _isLoadingInitial = true;
+      _isLoadingRange = false;
+      _loadData();
+    }
+  }
+
+  @override
+  void dispose() {
+    _premiumSub?.cancel();
+    super.dispose();
+  }
+
+  Future<void> _checkPremium() async {
     try {
-      final b = await sl<HealthRepository>().getLatestBundle();
-      final target = await sl<HealthRepository>().getStepTarget();
-      final workouts = await sl<HealthRepository>().getWorkoutLogsForDate(
-        DateTime.now(),
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
+  }
+
+  HealthMetricTimeRange _toRepoRange(VitalTimeRange range) {
+    switch (range) {
+      case VitalTimeRange.day:
+        return HealthMetricTimeRange.day;
+      case VitalTimeRange.week:
+        return HealthMetricTimeRange.week;
+      case VitalTimeRange.month:
+        return HealthMetricTimeRange.month;
+      case VitalTimeRange.year:
+        return HealthMetricTimeRange.year;
+    }
+  }
+
+  Future<void> _loadData({bool forceRefresh = false}) async {
+    if (forceRefresh) _rangeCache.clear();
+    try {
+      final repo = sl<HealthRepository>();
+      final b = await repo.getLatestBundle(forceRefresh: forceRefresh);
+      final target = await repo.getStepTarget();
+      final rangeData = await repo.getMetricRangeData(
+        metricType: widget.metricType,
+        range: _toRepoRange(_selectedRange),
       );
-      final workoutKcal = workouts
-          .where((w) => !w.source.toLowerCase().contains('health connect'))
-          .fold<double>(0.0, (acc, w) => acc + w.calories);
       if (mounted) {
         setState(() {
           _bundle = b;
           _stepTarget = target;
-          _workoutCalories = workoutKcal;
-          _isLoading = false;
+          _rangeCache[_selectedRange] = rangeData;
+          _isLoadingInitial = false;
+          _isLoadingRange = false;
         });
       }
     } catch (_) {
-      if (mounted) setState(() => _isLoading = false);
+      if (mounted) {
+        setState(() {
+          _isLoadingInitial = false;
+          _isLoadingRange = false;
+        });
+      }
+    }
+  }
+
+  Future<void> _onRangeChanged(VitalTimeRange newRange) async {
+    setState(() {
+      _selectedRange = newRange;
+      _isLoadingRange = !_rangeCache.containsKey(newRange);
+    });
+    if (_rangeCache.containsKey(newRange)) return;
+
+    try {
+      final data = await sl<HealthRepository>().getMetricRangeData(
+        metricType: widget.metricType,
+        range: _toRepoRange(newRange),
+      );
+      if (mounted) {
+        setState(() {
+          _rangeCache[newRange] = data;
+          _isLoadingRange = false;
+        });
+      }
+    } catch (_) {
+      if (mounted) setState(() => _isLoadingRange = false);
     }
   }
 
@@ -71,799 +148,583 @@ class _MetricDetailPageState extends State<MetricDetailPage>
     );
   }
 
-  @override
-  void dispose() {
-    _tabController.dispose();
-    super.dispose();
+  String _formatInt(int n) {
+    return n.toString().replaceAllMapped(
+      RegExp(r'(\d{1,3})(?=(\d{3})+(?!\d))'),
+      (Match m) => '${m[1]},',
+    );
   }
 
-  String _getSourceLabel() {
-    final type = widget.metricType.toLowerCase();
-    if (type == 'steps') {
-      return _bundle?.stepsSourceLabel ?? 'Health Connect';
-    } else if (type == 'distance') {
-      return _bundle?.distanceSourceLabel ?? 'Health Connect';
-    } else if (type == 'calories') {
-      return _bundle?.caloriesSourceLabel ?? 'Health Connect';
+  String _formatDurationFromMinutes(int totalMinutes) {
+    if (totalMinutes <= 0) return '0m';
+    final h = totalMinutes ~/ 60;
+    final m = totalMinutes % 60;
+    if (h == 0) return '${m}m';
+    return '${h}h ${m}m';
+  }
+
+  String _rangeTag(VitalTimeRange r) {
+    switch (r) {
+      case VitalTimeRange.day:
+        return '';
+      case VitalTimeRange.week:
+        return ' (7d)';
+      case VitalTimeRange.month:
+        return ' (30d)';
+      case VitalTimeRange.year:
+        return ' (1y)';
     }
-    return _bundle?.primarySource ?? 'Health Connect';
   }
 
-  Map<String, dynamic> _getMetricConfig() {
-    final b = _bundle;
+  (String deltaText, bool isPositive, String? suffixOverride) _computeDelta({
+    required double current,
+    required double previous,
+    required VitalTimeRange range,
+    double? fallbackGoal,
+  }) {
+    if (previous > 0) {
+      final pct = (((current - previous) / previous) * 100).round();
+      return ('${pct.abs()}%', pct >= 0, null);
+    }
+    if (range == VitalTimeRange.day && fallbackGoal != null && fallbackGoal > 0) {
+      final pct = ((current / fallbackGoal) * 100).round().clamp(0, 200);
+      return ('$pct%', current > 0, 'of daily goal');
+    }
+    return (current > 0 ? 'Active' : '0%', current > 0, range.comparisonText);
+  }
 
+  String _screenTitle() {
     switch (widget.metricType.toLowerCase()) {
       case 'heart_rate':
-        final hr = b?.heartRate ?? 0.0;
-        final minHr = b?.minHeartRate ?? 0.0;
-        final maxHr = b?.maxHeartRate ?? 0.0;
-        final avgHr = b?.restingHeartRate ?? hr;
-        return {
-          'title': 'Heart Rate',
-          'unit': 'BPM',
-          'color': AppColors.peach,
-          'icon': CupertinoIcons.heart_fill,
-          'isCumulative': false,
-          'min': minHr,
-          'avg': avgHr,
-          'max': maxHr,
-          'today': hr,
-          'total': null,
-          'chartType': 'line',
-          'description':
-              'Your heart rate shows how hard your heart works throughout the day. Normal resting heart rate for adults ranges between 60 to 100 BPM.',
-        };
+        return 'Heart Rate';
       case 'spo2':
-        final spo2 = b?.spo2Percentage ?? 0.0;
-        return {
-          'title': 'Blood Oxygen (SpO2)',
-          'unit': '%',
-          'color': AppColors.sky,
-          'icon': CupertinoIcons.wind,
-          'isCumulative': false,
-          'min': spo2,
-          'avg': spo2,
-          'max': spo2,
-          'today': spo2,
-          'total': null,
-          'chartType': 'line',
-          'description':
-              'Pulse oximetry estimates the percentage of oxygen-carrying hemoglobin in your blood. Typical healthy readings are between 95% and 100%.',
-        };
+        return 'Blood Oxygen';
       case 'calories':
-        final activeKcal = b?.activeCalories ?? 0.0;
-        final totalKcal = activeKcal + _workoutCalories;
-        return {
-          'title': 'Active Calories',
-          'unit': 'kcal',
-          'color': AppColors.butter,
-          'icon': CupertinoIcons.flame_fill,
-          'isCumulative': true,
-          'min': 0.0,
-          'avg': totalKcal,
-          'max': totalKcal,
-          'today': totalKcal,
-          'total': totalKcal,
-          'chartType': 'bar',
-          'description':
-              'Active calories reflect total energy burned during daily movement, steps (${HealthCalculators.formatCalories(activeKcal)} kcal) and logged workouts (${HealthCalculators.formatCalories(_workoutCalories)} kcal).',
-        };
+        return 'Active Calories';
       case 'distance':
-        final double distMeters = (b != null && b.distanceMeters > 0)
-            ? b.distanceMeters
-            : ((b?.steps ?? 0) * 0.762);
-        final isMeters = distMeters < 1000.0;
-        final distVal = isMeters
-            ? distMeters.roundToDouble()
-            : (distMeters / 1000.0);
-        final unitStr = isMeters ? 'm' : 'km';
-        return {
-          'title': 'Distance Walked',
-          'unit': unitStr,
-          'color': AppColors.sky,
-          'icon': CupertinoIcons.location_solid,
-          'isCumulative': true,
-          'min': 0.0,
-          'avg': distVal,
-          'max': distVal,
-          'today': distVal,
-          'total': distVal,
-          'chartType': 'bar',
-          'description':
-              'Distance measured by your watch GPS or estimated from phone step cadence. Great for tracking daily mobility.',
-        };
+        return 'Distance';
       case 'blood_pressure':
-        final sys = b?.systolicBp ?? 0.0;
-        final dia = b?.diastolicBp ?? 0.0;
-        return {
-          'title': 'Blood Pressure',
-          'unit': 'mmHg',
-          'color': AppColors.peach,
-          'icon': CupertinoIcons.waveform_path_ecg,
-          'isCumulative': false,
-          'min': dia,
-          'avg': sys,
-          'max': sys,
-          'today': sys,
-          'total': null,
-          'chartType': 'line',
-          'description':
-              'Blood pressure measures systolic over diastolic pressure. Typical optimal wellness resting blood pressure is near 120/80 mmHg.',
-        };
+        return 'Blood Pressure';
       case 'steps':
       default:
-        final steps = (b?.steps ?? 0).toDouble();
-        return {
-          'title': 'Daily Steps',
-          'unit': 'steps',
-          'color': AppColors.mint,
-          'icon': CupertinoIcons.compass,
-          'isCumulative': true,
-          'min': 0.0,
-          'avg': steps,
-          'max': steps,
-          'today': steps,
-          'total': steps,
-          'chartType': 'bar',
-          'description':
-              'Daily steps keep your circulation active and support cardiovascular endurance. A steady 6,000 to 10,000 steps maintains good vitality.',
-        };
+        return 'Steps';
+    }
+  }
+
+  IconData _metricIcon(String metric) {
+    switch (metric) {
+      case 'heart_rate':
+        return Icons.favorite_rounded;
+      case 'spo2':
+        return Icons.bloodtype_rounded;
+      case 'calories':
+        return Icons.local_fire_department_rounded;
+      case 'distance':
+        return Icons.route_rounded;
+      case 'blood_pressure':
+        return Icons.monitor_heart_rounded;
+      case 'steps':
+      default:
+        return Icons.directions_walk_rounded;
+    }
+  }
+
+  IconData _topRightActionIcon(String metric) {
+    switch (metric) {
+      case 'steps':
+      case 'distance':
+        return Icons.tune_rounded;
+      case 'calories':
+        return Icons.fitness_center_rounded;
+      case 'blood_pressure':
+        return Icons.add_circle_outline_rounded;
+      case 'heart_rate':
+      case 'spo2':
+      default:
+        return Icons.watch_rounded;
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    if (_isLoading) {
+    final title = _screenTitle();
+    final metricKey = widget.metricType.toLowerCase();
+    final featureIcon = _metricIcon(metricKey);
+    final primaryStrong = context.appPrimaryStrong;
+
+    if (!_isStepsMetric && !_isPremium) {
       return Scaffold(
         backgroundColor: context.appBackground,
-        appBar: AppBar(backgroundColor: Colors.transparent, elevation: 0),
-        body: const Center(
-          child: CircularProgressIndicator(color: AppColors.mint),
+        appBar: AppBar(
+          backgroundColor: context.appBackground,
+          elevation: 0,
+          centerTitle: true,
+          leading: IconButton(
+            icon: Icon(CupertinoIcons.chevron_back, color: context.appInk),
+            onPressed: () => Navigator.of(context).maybePop(),
+          ),
+          title: Text(
+            title,
+            style: TextStyle(
+              fontFamily: 'Baloo 2',
+              fontWeight: FontWeight.w700,
+              fontSize: 20,
+              color: context.appInk,
+            ),
+          ),
+        ),
+        body: PremiumLockView(
+          icon: featureIcon,
+          title: '$title Insights 🔒',
+          description:
+              'Upgrade to Bloomi Premium to unlock detailed charts, daily ranges, vitals stats, and personalized insights for $title.',
+          benefits: const [
+            (
+              CupertinoIcons.chart_bar_fill,
+              'Interactive Day, Week, Month & Year trends',
+            ),
+            (
+              CupertinoIcons.waveform_path_ecg,
+              'Full heart rate, SpO2, BP, sleep & burn stats',
+            ),
+            (
+              CupertinoIcons.sparkles,
+              'Smart progress insights & personalized targets',
+            ),
+          ],
+          onUnlock: () => context.push('/settings/premium'),
         ),
       );
     }
 
-    final cfg = _getMetricConfig();
-    final String title = cfg['title'] as String;
-    final String unit = cfg['unit'] as String;
-    final Color color = cfg['color'] as Color;
-    final bool isCumulative = cfg['isCumulative'] as bool;
-    final double minVal = cfg['min'] as double;
-    final double avgVal = cfg['avg'] as double;
-    final double maxVal = cfg['max'] as double;
-    final double? totalVal = cfg['total'] as double?;
-    final double todayVal = (cfg['today'] as num?)?.toDouble() ?? 0.0;
-    final String chartType = cfg['chartType'] as String;
-    final String description = cfg['description'] as String;
+    if (_isLoadingInitial) {
+      return Scaffold(
+        backgroundColor: context.appBackground,
+        appBar: AppBar(
+          backgroundColor: context.appBackground,
+          elevation: 0,
+          centerTitle: true,
+          title: Text(title, style: TextStyle(color: context.appInk)),
+        ),
+        body: Center(
+          child: CircularProgressIndicator(color: primaryStrong),
+        ),
+      );
+    }
+
+    final b = _bundle;
+    final rangeData = _rangeCache[_selectedRange];
+    final metric = widget.metricType.toLowerCase();
+    final tag = _rangeTag(_selectedRange);
+
+    late final String heroValue;
+    late final String unit;
+    late final String deltaText;
+    late final bool isPositiveDelta;
+    String? suffixOverride;
+    late final List<double> series;
+    late final List<String> axisLabels;
+    late final List<VitalStatTileData> stats;
+    late final String insightTitle;
+    late final String insightSubtitle;
+    VoidCallback? onInsightTap;
+    VoidCallback? onTopRightTap;
+
+    final int stepsVal = (rangeData?.primaryValue ?? (b?.steps ?? 0).toDouble())
+        .round();
+    final double distMeters =
+        rangeData?.distanceMeters ??
+        ((b != null && b.distanceMeters > 0)
+            ? b.distanceMeters
+            : (stepsVal * 0.762));
+    final double totalKcal =
+        rangeData?.caloriesBurned ??
+        ((b?.activeCalories ?? 0.0) > 0
+            ? b!.activeCalories
+            : stepsVal * 0.04);
+    final int activeMinutes =
+        rangeData?.activeMinutes ?? (stepsVal / 115).round();
+
+    series = rangeData?.buckets ?? List<double>.filled(24, 0.0);
+    axisLabels =
+        rangeData?.axisLabels ?? const ['12AM', '6AM', '12PM', '6PM', '12AM'];
+
+    switch (metric) {
+      case 'calories':
+        final burned = rangeData?.primaryValue ?? totalKcal;
+        final activeOnly = rangeData?.caloriesBurned ?? (b?.activeCalories ?? 0.0);
+        final workoutOnly = rangeData?.workoutCalories ?? 0.0;
+        heroValue = HealthCalculators.formatCalories(burned);
+        unit = 'kcal$tag';
+        final d = _computeDelta(
+          current: burned,
+          previous: rangeData?.previousPrimaryValue ?? 0.0,
+          range: _selectedRange,
+          fallbackGoal: 500,
+        );
+        deltaText = d.$1;
+        isPositiveDelta = d.$2;
+        suffixOverride = d.$3;
+        stats = [
+          VitalStatTileData(
+            icon: Icons.local_fire_department_rounded,
+            value: '${HealthCalculators.formatCalories(activeOnly)} kcal',
+            label: 'Active Energy',
+          ),
+          VitalStatTileData(
+            icon: Icons.fitness_center_rounded,
+            value: '${HealthCalculators.formatCalories(workoutOnly)} kcal',
+            label: 'Workouts',
+          ),
+          VitalStatTileData(
+            icon: Icons.timer_outlined,
+            value: _formatDurationFromMinutes(activeMinutes),
+            label: 'Active Time',
+          ),
+        ];
+        insightTitle = burned >= 300
+            ? "You're burning strong!"
+            : burned > 0
+            ? "You're on track!"
+            : 'Start moving today!';
+        insightSubtitle = _selectedRange == VitalTimeRange.day
+            ? 'Active burn combines movement and logged workouts.'
+            : 'Total burned across ${rangeData?.activeDays ?? 0} active days in this period.';
+        onInsightTap = () => context.push('/health/workout');
+        onTopRightTap = () => context.push('/health/workout');
+        break;
+
+      case 'heart_rate':
+        final avgHr = rangeData?.avgValue ?? (b?.heartRate ?? 0.0);
+        final minHr = rangeData?.minValue ?? (b?.minHeartRate ?? 0.0);
+        final maxHr = rangeData?.maxValue ?? (b?.maxHeartRate ?? 0.0);
+        final resting = (b?.restingHeartRate ?? 0.0) > 0
+            ? b!.restingHeartRate
+            : avgHr;
+        heroValue = avgHr > 0 ? avgHr.round().toString() : '--';
+        unit = 'BPM${_selectedRange == VitalTimeRange.day ? '' : ' avg'}';
+        final d = _computeDelta(
+          current: avgHr,
+          previous: resting > 0 && avgHr > 0 ? resting : 0.0,
+          range: _selectedRange,
+        );
+        deltaText = avgHr > 0 ? d.$1 : '0%';
+        isPositiveDelta = d.$2;
+        suffixOverride = resting > 0 && avgHr > 0 ? 'vs resting' : null;
+        stats = [
+          VitalStatTileData(
+            icon: Icons.favorite_border_rounded,
+            value: resting > 0 ? '${resting.round()} bpm' : '--',
+            label: 'Resting',
+          ),
+          VitalStatTileData(
+            icon: Icons.arrow_downward_rounded,
+            value: minHr > 0 ? '${minHr.round()} bpm' : '--',
+            label: 'Minimum',
+          ),
+          VitalStatTileData(
+            icon: Icons.monitor_heart_rounded,
+            value: maxHr > 0 ? '${maxHr.round()} bpm' : '--',
+            label: 'Peak',
+          ),
+        ];
+        insightTitle = avgHr > 0
+            ? (avgHr <= 90 ? 'Healthy heart rhythm!' : 'Elevated pulse recorded')
+            : 'No heart rate synced';
+        insightSubtitle = avgHr > 0
+            ? 'Normal adult resting heart rate typically sits at 60–100 BPM.'
+            : 'Wear your smartwatch or connect Health Connect to sync BPM.';
+        onInsightTap = () => context.push('/health/devices');
+        onTopRightTap = () => context.push('/health/devices');
+        break;
+
+      case 'spo2':
+        final avgSpo2 = rangeData?.avgValue ?? (b?.spo2Percentage ?? 0.0);
+        final minSpo2 = rangeData?.minValue ?? avgSpo2;
+        heroValue = avgSpo2 > 0 ? avgSpo2.toStringAsFixed(0) : '--';
+        unit = '%${_selectedRange == VitalTimeRange.day ? '' : ' avg'}';
+        deltaText = avgSpo2 > 0 ? 'Normal' : '0%';
+        isPositiveDelta = avgSpo2 >= 95;
+        suffixOverride = 'saturation';
+        stats = [
+          VitalStatTileData(
+            icon: Icons.bloodtype_rounded,
+            value: avgSpo2 > 0 ? '${avgSpo2.toStringAsFixed(0)}%' : '--',
+            label: 'Average',
+          ),
+          VitalStatTileData(
+            icon: Icons.arrow_downward_rounded,
+            value: minSpo2 > 0 ? '${minSpo2.toStringAsFixed(0)}%' : '--',
+            label: 'Lowest',
+          ),
+          VitalStatTileData(
+            icon: Icons.verified_outlined,
+            value: avgSpo2 >= 95 ? 'Normal' : (avgSpo2 > 0 ? 'Low' : '--'),
+            label: 'Range',
+          ),
+        ];
+        insightTitle = avgSpo2 >= 95
+            ? 'Oxygen levels optimal!'
+            : avgSpo2 > 0
+            ? 'Check SpO2 sensor fit'
+            : 'No SpO2 reading yet';
+        insightSubtitle =
+            'Typical healthy blood oxygen saturation is between 95% and 100%.';
+        onInsightTap = () => context.push('/health/devices');
+        onTopRightTap = () => context.push('/health/devices');
+        break;
+
+      case 'distance':
+        final distM = rangeData?.primaryValue ?? distMeters;
+        final isMeters = distM > 0 && distM < 1000;
+        final distDisplay = isMeters
+            ? distM.round().toString()
+            : (distM / 1000.0).toStringAsFixed(1);
+        final distUnit = '${isMeters ? 'm' : 'km'}$tag';
+        heroValue = distM > 0 ? distDisplay : '0.0';
+        unit = distUnit;
+        final d = _computeDelta(
+          current: distM,
+          previous: rangeData?.previousPrimaryValue ?? 0.0,
+          range: _selectedRange,
+          fallbackGoal: 7000,
+        );
+        deltaText = d.$1;
+        isPositiveDelta = d.$2;
+        suffixOverride = d.$3;
+        final totalPeriodSteps = (distM / 0.762).round();
+        stats = [
+          VitalStatTileData(
+            icon: Icons.directions_walk_rounded,
+            value: _formatInt(totalPeriodSteps),
+            label: 'Est. Steps',
+          ),
+          VitalStatTileData(
+            icon: Icons.local_fire_department_rounded,
+            value: '${HealthCalculators.formatCalories(totalKcal)} kcal',
+            label: 'Calories',
+          ),
+          VitalStatTileData(
+            icon: Icons.timer_outlined,
+            value: _formatDurationFromMinutes(activeMinutes),
+            label: 'Active Time',
+          ),
+        ];
+        insightTitle = distM >= 5000
+            ? "You're covering great distance!"
+            : distM > 0
+            ? "You're on track!"
+            : 'Take a short walk today!';
+        insightSubtitle =
+            'Total distance tracked across ${_selectedRange == VitalTimeRange.day ? 'today' : '${rangeData?.activeDays ?? 0} active days'}.';
+        onInsightTap = _openStepTargetModal;
+        onTopRightTap = _openStepTargetModal;
+        break;
+
+      case 'blood_pressure':
+        final sys = rangeData?.primaryValue ?? (b?.systolicBp ?? 0.0);
+        final dia = (rangeData?.secondaryValue ?? 0.0) > 0
+            ? rangeData!.secondaryValue
+            : (b?.diastolicBp ?? 0.0);
+        heroValue = (sys > 0 && dia > 0)
+            ? '${sys.round()}/${dia.round()}'
+            : '--/--';
+        unit = 'mmHg$tag';
+        deltaText = sys > 0 ? (sys <= 125 ? 'Optimal' : 'Elevated') : '0%';
+        isPositiveDelta = sys <= 125;
+        suffixOverride = 'range';
+        stats = [
+          VitalStatTileData(
+            icon: Icons.arrow_upward_rounded,
+            value: sys > 0 ? '${sys.round()} mmHg' : '--',
+            label: 'Systolic',
+          ),
+          VitalStatTileData(
+            icon: Icons.arrow_downward_rounded,
+            value: dia > 0 ? '${dia.round()} mmHg' : '--',
+            label: 'Diastolic',
+          ),
+          VitalStatTileData(
+            icon: Icons.verified_outlined,
+            value: sys == 0
+                ? '--'
+                : (sys <= 120 && dia <= 80 ? 'Optimal' : 'Monitor'),
+            label: 'Status',
+          ),
+        ];
+        insightTitle = sys > 0
+            ? (sys <= 125 && dia <= 85
+                  ? 'Blood pressure in normal range!'
+                  : 'Elevated reading noted')
+            : 'Log a Blood Pressure reading';
+        insightSubtitle =
+            'Tap to record a manual blood pressure check anytime.';
+        onInsightTap = () => context.push('/health/manual-body?type=bp');
+        onTopRightTap = () => context.push('/health/manual-body?type=bp');
+        break;
+
+      case 'steps':
+      default:
+        final distKmText = distMeters >= 1000
+            ? '${(distMeters / 1000.0).toStringAsFixed(1)} km'
+            : '${distMeters.round()} m';
+        final dailyAvgSteps = (rangeData?.avgValue ?? stepsVal.toDouble()).round();
+        final d = _computeDelta(
+          current: stepsVal.toDouble(),
+          previous: rangeData?.previousPrimaryValue ?? 0.0,
+          range: _selectedRange,
+          fallbackGoal: _stepTarget.toDouble(),
+        );
+
+        heroValue = _formatInt(stepsVal);
+        unit = 'Steps$tag';
+        deltaText = d.$1;
+        isPositiveDelta = d.$2;
+        suffixOverride = d.$3;
+
+        stats = _selectedRange == VitalTimeRange.day
+            ? [
+                VitalStatTileData(
+                  icon: Icons.route_rounded,
+                  value: distKmText,
+                  label: 'Distance',
+                ),
+                VitalStatTileData(
+                  icon: Icons.local_fire_department_rounded,
+                  value: '${HealthCalculators.formatCalories(totalKcal)} kcal',
+                  label: 'Calories',
+                ),
+                VitalStatTileData(
+                  icon: Icons.timer_outlined,
+                  value: _formatDurationFromMinutes(activeMinutes),
+                  label: 'Active Time',
+                ),
+              ]
+            : [
+                VitalStatTileData(
+                  icon: Icons.directions_walk_rounded,
+                  value: _formatInt(dailyAvgSteps),
+                  label: _selectedRange == VitalTimeRange.year
+                      ? 'Avg / Month'
+                      : 'Daily Avg',
+                ),
+                VitalStatTileData(
+                  icon: Icons.route_rounded,
+                  value: distKmText,
+                  label: 'Distance',
+                ),
+                VitalStatTileData(
+                  icon: Icons.local_fire_department_rounded,
+                  value: '${HealthCalculators.formatCalories(totalKcal)} kcal',
+                  label: 'Calories',
+                ),
+              ];
+
+        insightTitle = _selectedRange == VitalTimeRange.day
+            ? (stepsVal >= _stepTarget
+                  ? 'Daily step goal reached!'
+                  : "You're on track!")
+            : '${_formatInt(stepsVal)} steps${_rangeTag(_selectedRange)}';
+        insightSubtitle = _selectedRange == VitalTimeRange.day
+            ? (stepsVal >= _stepTarget
+                  ? 'Amazing consistency! You crossed ${_formatInt(_stepTarget)} steps today.'
+                  : 'Keep going to reach your ${_formatInt(_stepTarget)} daily goal.')
+            : 'Tracked across ${rangeData?.activeDays ?? 0} active ${_selectedRange == VitalTimeRange.year ? 'months' : 'days'} (${_formatDurationFromMinutes(activeMinutes)} active).';
+        onInsightTap = _openStepTargetModal;
+        onTopRightTap = _openStepTargetModal;
+        break;
+    }
 
     return Scaffold(
       backgroundColor: context.appBackground,
       appBar: AppBar(
+        backgroundColor: context.appBackground,
+        elevation: 0,
+        centerTitle: true,
+        leading: IconButton(
+          icon: Icon(CupertinoIcons.chevron_back, color: context.appInk),
+          onPressed: () => Navigator.of(context).maybePop(),
+        ),
         title: Text(
           title,
           style: TextStyle(
             fontFamily: 'Baloo 2',
             fontWeight: FontWeight.w700,
-            fontSize: 22,
+            fontSize: 20,
             color: context.appInk,
           ),
         ),
-        backgroundColor: Colors.transparent,
-        elevation: 0,
-      ),
-      body: ListView(
-        padding: const EdgeInsets.all(AppSpacing.md),
-        children: [
-          // Range Tabs
-          Container(
-            decoration: BoxDecoration(
-              color: context.appSurface,
-              borderRadius: const BorderRadius.all(Radius.circular(24)),
-              border: Border.all(color: context.appBorderColor),
+        actions: [
+          IconButton(
+            icon: Icon(
+              _topRightActionIcon(metric),
+              color: primaryStrong,
+              size: 22,
             ),
-            child: TabBar(
-              controller: _tabController,
-              indicator: BoxDecoration(
-                color: color.withAlpha(context.isDarkMode ? 120 : 180),
-                borderRadius: const BorderRadius.all(Radius.circular(24)),
-              ),
-              indicatorSize: TabBarIndicatorSize.tab,
-              labelColor: context.appInk,
-              unselectedLabelColor: context.appSlate,
-              labelStyle: const TextStyle(
-                fontWeight: FontWeight.w700,
-                fontSize: 13,
-              ),
-              tabs: _ranges.map((r) => Tab(text: r)).toList(),
-            ),
+            tooltip: _isStepsMetric ? 'Edit Step Goal' : 'Log or Refresh',
+            onPressed: onTopRightTap,
           ),
-          const SizedBox(height: AppSpacing.md),
-
-          if (widget.metricType.toLowerCase() == 'steps') ...[
+        ],
+      ),
+      body: RefreshIndicator(
+        color: primaryStrong,
+        onRefresh: () => _loadData(forceRefresh: true),
+        child: ActivityVitalDetailView(
+          heroValue: heroValue,
+          unit: unit,
+          deltaPercentText: deltaText,
+          isPositiveDelta: isPositiveDelta,
+          comparisonSuffixOverride: suffixOverride,
+          metricIcon: featureIcon,
+          series: series,
+          axisLabels: axisLabels,
+          selectedRange: _selectedRange,
+          onRangeChanged: _onRangeChanged,
+          isLoading: _isLoadingRange,
+          stats: stats,
+          insightTitle: insightTitle,
+          insightSubtitle: insightSubtitle,
+          onInsightTap: onInsightTap,
+          footerWidgets: [
             Container(
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.md,
-                vertical: 12,
-              ),
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
               decoration: BoxDecoration(
                 color: context.appSurface,
-                borderRadius: const BorderRadius.all(
-                  Radius.circular(AppSpacing.cardRadius),
-                ),
-                boxShadow: context.appCardShadow,
+                borderRadius: BorderRadius.circular(16),
+                border: Border.all(color: context.appBorderColor),
               ),
               child: Row(
                 children: [
-                  Container(
-                    padding: const EdgeInsets.all(8),
-                    decoration: BoxDecoration(
-                      color: AppColors.mint.withAlpha(120),
-                      shape: BoxShape.circle,
-                    ),
-                    child: Icon(
-                      CupertinoIcons.flag_fill,
-                      color: context.appInk,
-                      size: 20,
-                    ),
+                  Icon(
+                    Icons.sensors_rounded,
+                    size: 16,
+                    color: primaryStrong,
                   ),
-                  const SizedBox(width: 12),
+                  const SizedBox(width: 8),
                   Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          'Daily Step Target',
-                          style: TextStyle(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w600,
-                            color: context.appSlate,
-                          ),
-                        ),
-                        Text(
-                          '$_stepTarget steps',
-                          style: TextStyle(
-                            fontFamily: 'Baloo 2',
-                            fontSize: 18,
-                            fontWeight: FontWeight.w700,
-                            color: context.appInk,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                  InkWell(
-                    onTap: _openStepTargetModal,
-                    borderRadius: BorderRadius.circular(16),
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 12,
-                        vertical: 6,
-                      ),
-                      decoration: BoxDecoration(
-                        color: AppColors.mint,
-                        borderRadius: BorderRadius.circular(16),
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Icon(
-                            CupertinoIcons.pencil,
-                            size: 14,
-                            color: context.appInk,
-                          ),
-                          const SizedBox(width: 4),
-                          Text(
-                            'Change Goal',
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w700,
-                              color: context.appInk,
-                            ),
-                          ),
-                        ],
+                    child: Text(
+                      'Source: ${b?.primarySource ?? 'Health Connect'}',
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
+                        color: context.appSlate,
                       ),
                     ),
                   ),
+                  if (_isStepsMetric)
+                    Text(
+                      'Goal: ${_formatInt(_stepTarget)}',
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
+                        color: primaryStrong,
+                      ),
+                    ),
                 ],
               ),
             ),
-            const SizedBox(height: AppSpacing.sm),
-          ],
-
-          // Primary Average Stat Card
-          Container(
-            padding: const EdgeInsets.all(AppSpacing.md),
-            decoration: BoxDecoration(
-              color: context.appSurface,
-              borderRadius: const BorderRadius.all(
-                Radius.circular(AppSpacing.cardRadius),
-              ),
-              boxShadow: context.appCardShadow,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Container(
-                      padding: const EdgeInsets.all(6),
-                      decoration: BoxDecoration(
-                        color: color.withAlpha(80),
-                        shape: BoxShape.circle,
-                      ),
-                      child: HealthMetricAnimation(
-                        metricType: widget.metricType,
-                        size: 26,
-                        color: context.appInk,
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Average ($unit)',
-                            style: TextStyle(
-                              fontSize: 12,
-                              color: context.appSlate,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                          Text(
-                            widget.metricType.toLowerCase() == 'calories'
-                                ? HealthCalculators.formatCalories(avgVal)
-                                : avgVal % 1 == 0
-                                ? avgVal.toInt().toString()
-                                : avgVal.toStringAsFixed(1),
-                            style: TextStyle(
-                              fontFamily: 'Baloo 2',
-                              fontWeight: FontWeight.w800,
-                              fontSize: 32,
-                              color: context.appInk,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 10,
-                        vertical: 5,
-                      ),
-                      decoration: BoxDecoration(
-                        color: context.appBackground,
-                        borderRadius: const BorderRadius.all(
-                          Radius.circular(12),
-                        ),
-                        border: Border.all(color: context.appBorderColor),
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Icon(
-                            CupertinoIcons.radiowaves_right,
-                            size: 14,
-                            color: context.isDarkMode
-                                ? const Color(0xFF14B8A6)
-                                : const Color(0xFF0F766E),
-                          ),
-                          const SizedBox(width: 4),
-                          Text(
-                            _getSourceLabel(),
-                            style: TextStyle(
-                              fontSize: 11,
-                              fontWeight: FontWeight.w600,
-                              color: context.appInk,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: AppSpacing.md),
-
-                // Chart Container
-                SizedBox(
-                  height: 190,
-                  child: chartType == 'bar'
-                      ? _buildBarChart(context, color, todayVal)
-                      : _buildLineChart(
-                          context,
-                          color,
-                          minVal,
-                          maxVal,
-                          todayVal,
-                        ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: AppSpacing.md),
-
-          // Min / Avg / Max / Total Row
-          Row(
-            children: [
-              Expanded(
-                child: _buildSummaryBox(
-                  context,
-                  'Minimum',
-                  widget.metricType.toLowerCase() == 'calories'
-                      ? HealthCalculators.formatCalories(minVal)
-                      : minVal % 1 == 0
-                      ? minVal.toInt().toString()
-                      : minVal.toStringAsFixed(1),
-                  unit,
-                  AppColors.sky,
-                ),
-              ),
-              const SizedBox(width: AppSpacing.sm),
-              Expanded(
-                child: _buildSummaryBox(
-                  context,
-                  'Average',
-                  widget.metricType.toLowerCase() == 'calories'
-                      ? HealthCalculators.formatCalories(avgVal)
-                      : avgVal % 1 == 0
-                      ? avgVal.toInt().toString()
-                      : avgVal.toStringAsFixed(1),
-                  unit,
-                  AppColors.mint,
-                ),
-              ),
-              const SizedBox(width: AppSpacing.sm),
-              Expanded(
-                child: _buildSummaryBox(
-                  context,
-                  'Maximum',
-                  widget.metricType.toLowerCase() == 'calories'
-                      ? HealthCalculators.formatCalories(maxVal)
-                      : maxVal % 1 == 0
-                      ? maxVal.toInt().toString()
-                      : maxVal.toStringAsFixed(1),
-                  unit,
-                  AppColors.peach,
-                ),
-              ),
-              if (isCumulative && totalVal != null) ...[
-                const SizedBox(width: AppSpacing.sm),
-                Expanded(
-                  child: _buildSummaryBox(
-                    context,
-                    'Total',
-                    widget.metricType.toLowerCase() == 'calories'
-                        ? HealthCalculators.formatCalories(totalVal)
-                        : totalVal % 1 == 0
-                        ? totalVal.toInt().toString()
-                        : totalVal.toStringAsFixed(0),
-                    unit,
-                    AppColors.butter,
-                  ),
-                ),
-              ],
-            ],
-          ),
-          const SizedBox(height: AppSpacing.md),
-
-          // Device & Source Attribution Card
-          Container(
-            padding: const EdgeInsets.all(AppSpacing.md),
-            decoration: BoxDecoration(
-              color: context.appSurface,
-              borderRadius: const BorderRadius.all(
-                Radius.circular(AppSpacing.cardRadius),
-              ),
-              boxShadow: context.appCardShadow,
-            ),
-            child: Row(
-              children: [
-                Icon(
-                  CupertinoIcons.device_desktop,
-                  size: 22,
-                  color: context.isDarkMode
-                      ? const Color(0xFF14B8A6)
-                      : const Color(0xFF0F766E),
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        'Data Source',
-                        style: TextStyle(
-                          fontSize: 12,
-                          color: context.appSlate,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                      Text(
-                        'Samsung Galaxy Watch via Health Connect',
-                        style: TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight.w700,
-                          color: context.appInk,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                Text(
-                  'Live',
-                  style: TextStyle(
-                    fontSize: 11,
-                    fontWeight: FontWeight.w700,
-                    color: context.isDarkMode
-                        ? const Color(0xFF14B8A6)
-                        : const Color(0xFF0F766E),
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: AppSpacing.md),
-
-          // Educational Description Card
-          Container(
-            padding: const EdgeInsets.all(AppSpacing.md),
-            decoration: BoxDecoration(
-              color: context.appBackground,
-              borderRadius: const BorderRadius.all(
-                Radius.circular(AppSpacing.cardRadius),
-              ),
-              border: Border.all(color: context.appBorderColor),
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Icon(
-                      CupertinoIcons.lightbulb,
-                      size: 18,
-                      color: context.appSlate,
-                    ),
-                    const SizedBox(width: 6),
-                    Text(
-                      'About this metric',
-                      style: TextStyle(
-                        fontWeight: FontWeight.w700,
-                        fontSize: 13,
-                        color: context.appInk,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  description,
-                  style: TextStyle(
-                    fontSize: 12,
-                    color: context.appSlate,
-                    height: 1.4,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: AppSpacing.xl),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildSummaryBox(
-    BuildContext context,
-    String label,
-    String value,
-    String unit,
-    Color color,
-  ) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 10),
-      decoration: BoxDecoration(
-        color: context.appSurface,
-        borderRadius: const BorderRadius.all(
-          Radius.circular(AppSpacing.cardRadius),
-        ),
-        border: Border.all(color: color.withAlpha(120)),
-        boxShadow: context.appCardShadow,
-      ),
-      child: Column(
-        children: [
-          Text(
-            label,
-            style: TextStyle(
-              fontSize: 10,
-              color: context.appSlate,
-              fontWeight: FontWeight.w600,
-            ),
-          ),
-          const SizedBox(height: 2),
-          Text(
-            value,
-            style: TextStyle(
-              fontSize: 14,
-              fontWeight: FontWeight.w800,
-              color: context.appInk,
-            ),
-          ),
-          Text(
-            unit,
-            style: TextStyle(fontSize: 9, color: context.appSlate),
-            overflow: TextOverflow.ellipsis,
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildBarChart(BuildContext context, Color color, double todayVal) {
-    if (todayVal == 0) {
-      return Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Icon(CupertinoIcons.compass, size: 36, color: color.withAlpha(160)),
-            const SizedBox(height: 8),
-            Text(
-              'No activity points recorded today yet.',
-              style: TextStyle(
-                color: context.appSlate,
-                fontSize: 13,
-                fontWeight: FontWeight.w600,
-              ),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              'Connect Google Health Connect or your wearable to auto-sync.',
-              style: TextStyle(color: context.appSlate, fontSize: 11),
-              textAlign: TextAlign.center,
-            ),
           ],
         ),
-      );
-    }
-
-    final days = ['M', 'T', 'W', 'T', 'F', 'S', 'Today'];
-    final values = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, todayVal];
-
-    return BarChart(
-      BarChartData(
-        alignment: BarChartAlignment.spaceAround,
-        maxY: (todayVal * 1.25).clamp(100.0, 50000.0),
-        barTouchData: BarTouchData(
-          enabled: true,
-          touchTooltipData: BarTouchTooltipData(
-            getTooltipItem: (group, groupIndex, rod, rodIndex) {
-              return BarTooltipItem(
-                widget.metricType.toLowerCase() == 'calories'
-                    ? HealthCalculators.formatCalories(rod.toY)
-                    : rod.toY % 1 == 0
-                        ? '${rod.toY.toInt()}'
-                        : rod.toY.toStringAsFixed(1),
-                TextStyle(color: context.appInk, fontWeight: FontWeight.bold),
-              );
-            },
-          ),
-        ),
-        titlesData: FlTitlesData(
-          show: true,
-          bottomTitles: AxisTitles(
-            sideTitles: SideTitles(
-              showTitles: true,
-              getTitlesWidget: (val, meta) {
-                final idx = val.toInt();
-                if (idx >= 0 && idx < days.length) {
-                  return Padding(
-                    padding: const EdgeInsets.only(top: 6),
-                    child: Text(
-                      days[idx],
-                      style: TextStyle(fontSize: 11, color: context.appSlate),
-                    ),
-                  );
-                }
-                return const SizedBox();
-              },
-            ),
-          ),
-          leftTitles: const AxisTitles(
-            sideTitles: SideTitles(showTitles: false),
-          ),
-          topTitles: const AxisTitles(
-            sideTitles: SideTitles(showTitles: false),
-          ),
-          rightTitles: const AxisTitles(
-            sideTitles: SideTitles(showTitles: false),
-          ),
-        ),
-        gridData: const FlGridData(show: false),
-        borderData: FlBorderData(show: false),
-        barGroups: List.generate(values.length, (i) {
-          final isToday = i == values.length - 1;
-          return BarChartGroupData(
-            x: i,
-            barRods: [
-              BarChartRodData(
-                toY: values[i],
-                color: isToday ? color : color.withAlpha(80),
-                width: 18,
-                borderRadius: const BorderRadius.vertical(
-                  top: Radius.circular(8),
-                ),
-              ),
-            ],
-          );
-        }),
-      ),
-    );
-  }
-
-  Widget _buildLineChart(
-    BuildContext context,
-    Color color,
-    double min,
-    double max,
-    double todayVal,
-  ) {
-    if (todayVal == 0) {
-      return Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Icon(
-              CupertinoIcons.waveform_path_ecg,
-              size: 36,
-              color: color.withAlpha(160),
-            ),
-            const SizedBox(height: 8),
-            Text(
-              'No vitals data recorded today yet.',
-              style: TextStyle(
-                color: context.appSlate,
-                fontSize: 13,
-                fontWeight: FontWeight.w600,
-              ),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              'Connect Google Health Connect or record manually.',
-              style: TextStyle(color: context.appSlate, fontSize: 11),
-              textAlign: TextAlign.center,
-            ),
-          ],
-        ),
-      );
-    }
-
-    final spots = [
-      FlSpot(0, min > 0 ? min : todayVal),
-      FlSpot(1, todayVal),
-      FlSpot(2, max > 0 ? max : todayVal),
-    ];
-
-    return LineChart(
-      LineChartData(
-        gridData: const FlGridData(show: false),
-        titlesData: const FlTitlesData(
-          bottomTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-          leftTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-          topTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-          rightTitles: AxisTitles(sideTitles: SideTitles(showTitles: false)),
-        ),
-        borderData: FlBorderData(show: false),
-        lineBarsData: [
-          LineChartBarData(
-            spots: spots,
-            isCurved: true,
-            color: color,
-            barWidth: 3.5,
-            isStrokeCapRound: true,
-            dotData: const FlDotData(show: true),
-            belowBarData: BarAreaData(show: true, color: color.withAlpha(45)),
-          ),
-        ],
       ),
     );
   }

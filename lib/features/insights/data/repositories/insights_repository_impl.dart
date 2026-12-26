@@ -15,10 +15,9 @@ class InsightsRepositoryImpl implements InsightsRepository {
   final PlanRepository _planRepo;
 
   InsightsRepositoryImpl({
-    required InsightsLocalDataSource localDataSource,
-    required PlanRepository planRepo,
-  }) : _localDataSource = localDataSource,
-       _planRepo = planRepo;
+    required this._localDataSource,
+    required this._planRepo,
+  });
 
   static const List<(String, String, String, String)> standardBadges = [
     (

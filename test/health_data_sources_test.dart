@@ -323,4 +323,14 @@ class _FakeHealthRemoteDataSource implements HealthRemoteDataSource {
       importedRecords: records,
     );
   }
+
+  @override
+  Future<int> getTotalStepsInInterval(DateTime start, DateTime end) async => 0;
+
+  @override
+  Future<List<HealthDataPoint>> fetchHistory(
+    HealthDataType type,
+    DateTime start,
+    DateTime end,
+  ) async => const [];
 }

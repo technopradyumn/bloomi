@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
@@ -5,11 +6,14 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/utils/health_calculators.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
 import 'package:bloomi/features/health/presentation/pages/workout_editor_page.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:drift/drift.dart' as drift;
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 class WorkoutLogPage extends StatefulWidget {
@@ -20,6 +24,33 @@ class WorkoutLogPage extends StatefulWidget {
 }
 
 class _WorkoutLogPageState extends State<WorkoutLogPage> {
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
+
+  @override
+  void initState() {
+    super.initState();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
+  }
+
+  @override
+  void dispose() {
+    _premiumSub?.cancel();
+    super.dispose();
+  }
+
   void _openAddWorkoutScreen() {
     Navigator.of(context).push(
       CupertinoPageRoute<void>(
@@ -102,14 +133,28 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
         backgroundColor: Colors.transparent,
         elevation: 0,
         actions: [
-          IconButton(
-            icon: Icon(CupertinoIcons.add, color: context.appInk),
-            tooltip: context.tr('workout_add_exercise'),
-            onPressed: _openAddWorkoutScreen,
-          ),
+          if (_isPremium)
+            IconButton(
+              icon: Icon(CupertinoIcons.add, color: context.appPrimaryStrong),
+              tooltip: context.tr('workout_add_exercise'),
+              onPressed: _openAddWorkoutScreen,
+            ),
         ],
       ),
-      body: StreamBuilder<List<WorkoutLog>>(
+      body: !_isPremium
+          ? PremiumLockView(
+              icon: Icons.fitness_center_rounded,
+              title: 'Workout Log 🔒',
+              description:
+                  'Upgrade to Bloomi Premium to log workouts, track exercise duration & intensity, and monitor burned calories.',
+              benefits: const [
+                (Icons.fitness_center_rounded, '15+ workout presets with automatic MET burn'),
+                (Icons.local_fire_department_rounded, 'Synced workout calories & active energy balance'),
+                (Icons.history_rounded, 'Complete workout history & edit logs'),
+              ],
+              onUnlock: () => context.push('/settings/premium'),
+            )
+          : StreamBuilder<List<WorkoutLog>>(
         stream: repo.watchWorkoutLogs(),
         builder: (context, snapshot) {
           final workouts = snapshot.data ?? [];
@@ -133,10 +178,14 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
                     Container(
                       padding: const EdgeInsets.all(12),
                       decoration: BoxDecoration(
-                        color: AppColors.lilac.withAlpha(context.isDarkMode ? 80 : 255),
+                        color: context.appPrimaryContainerTint,
                         shape: BoxShape.circle,
                       ),
-                      child: Icon(CupertinoIcons.bolt_fill, color: context.appInk, size: 26),
+                      child: Icon(
+                        Icons.fitness_center_rounded,
+                        color: context.appPrimaryStrong,
+                        size: 26,
+                      ),
                     ),
                     const SizedBox(width: AppSpacing.md),
                     Expanded(

@@ -6,10 +6,9 @@ import 'package:bloomi/features/onboarding/domain/repositories/onboarding_reposi
 
 class OnboardingRepositoryImpl implements OnboardingRepository {
   OnboardingRepositoryImpl({
-    required OnboardingLocalDataSource localDataSource,
-    required AuthRepository authRepository,
-  })  : _localDataSource = localDataSource,
-        _authRepository = authRepository;
+    required this._localDataSource,
+    required this._authRepository,
+  });
 
   final OnboardingLocalDataSource _localDataSource;
   final AuthRepository _authRepository;

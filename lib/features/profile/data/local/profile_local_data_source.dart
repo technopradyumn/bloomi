@@ -21,8 +21,7 @@ class ProfileLocalDataSourceImpl implements ProfileLocalDataSource {
   final AppDatabase _db;
   final String Function()? _userIdProvider;
 
-  ProfileLocalDataSourceImpl(this._db, {String Function()? userIdProvider})
-      : _userIdProvider = userIdProvider;
+  ProfileLocalDataSourceImpl(this._db, {this._userIdProvider});
 
   String get _currentUserId => _userIdProvider?.call() ?? 'default_user';
 

@@ -1,4 +1,5 @@
-import 'package:flutter/cupertino.dart';
+import 'dart:async';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
@@ -11,8 +12,9 @@ import 'package:bloomi/core/widgets/quantity_picker.dart';
 import 'package:bloomi/features/food/data/models/nutrient_snapshot_model.dart';
 import 'package:bloomi/features/food/domain/entities/favourite_food_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:drift/drift.dart' as drift;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class FoodDetailPage extends StatefulWidget {
@@ -69,6 +71,8 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
 
   late String _selectedMealType;
   bool _isFavourite = false;
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
   late final TextEditingController _weightCtrl;
 
   @override
@@ -79,11 +83,25 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
     _weightCtrl = TextEditingController(
       text: (widget.savedTotalGrams ?? 100.0).toInt().toString(),
     );
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     _loadFood();
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
   }
 
   @override
   void dispose() {
+    _premiumSub?.cancel();
     _weightCtrl.dispose();
     super.dispose();
   }
@@ -364,6 +382,10 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
   }
 
   Future<void> _saveOrUpdateMeal() async {
+    if (!_isPremium && _selectedMealType.toLowerCase() == 'snack') {
+      unawaited(context.push('/settings/premium'));
+      return;
+    }
     final name = _food?.name ?? _customFood?.name ?? widget.fallbackName ?? 'Food Item';
     final nutrients = _calculateNutrients();
 
@@ -823,14 +845,23 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
                   ),
                   const SizedBox(height: AppSpacing.sm),
                   ChipSelector<String>.single(
-                    items: const [
-                      BloomiChipItem(value: 'breakfast', label: 'Breakfast'),
-                      BloomiChipItem(value: 'lunch', label: 'Lunch'),
-                      BloomiChipItem(value: 'snack', label: 'Snack'),
-                      BloomiChipItem(value: 'dinner', label: 'Dinner'),
+                    items: [
+                      const BloomiChipItem(value: 'breakfast', label: 'Breakfast'),
+                      const BloomiChipItem(value: 'lunch', label: 'Lunch'),
+                      BloomiChipItem(
+                        value: 'snack',
+                        label: _isPremium ? 'Snack' : 'Snack 🔒',
+                      ),
+                      const BloomiChipItem(value: 'dinner', label: 'Dinner'),
                     ],
                     selectedItem: _selectedMealType,
-                    onChanged: (val) => setState(() => _selectedMealType = val),
+                    onChanged: (val) {
+                      if (val == 'snack' && !_isPremium) {
+                        context.push('/settings/premium');
+                        return;
+                      }
+                      setState(() => _selectedMealType = val);
+                    },
                   ),
                 ],
               ),

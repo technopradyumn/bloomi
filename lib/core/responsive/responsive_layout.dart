@@ -1,5 +1,5 @@
 import 'dart:math' as math;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Screen classification based on standard responsive design breakpoints.
 /// Covers phone, foldable (unfolded / dual-screen), tablet, desktop, and watch.

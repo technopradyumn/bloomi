@@ -17,7 +17,7 @@ import 'package:bloomi/features/surroundings/domain/repositories/surroundings_re
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:bloomi/services/health/health_service.dart';
 import 'package:bloomi/services/widget/widget_sync_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class _FakeBillingService implements BillingService {

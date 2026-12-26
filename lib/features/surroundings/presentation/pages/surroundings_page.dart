@@ -1,6 +1,6 @@
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/app/di/injection.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/utils/app_settings_helper.dart';
@@ -9,7 +9,7 @@ import 'package:bloomi/core/widgets/offline_banner.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/features/surroundings/domain/entities/surroundings_entity.dart';
 import 'package:bloomi/features/surroundings/domain/repositories/surroundings_repository.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:intl/intl.dart';
 import 'package:permission_handler/permission_handler.dart';

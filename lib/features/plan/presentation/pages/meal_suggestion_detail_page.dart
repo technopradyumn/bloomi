@@ -1,15 +1,18 @@
+import 'dart:async';
 import 'package:bloomi/app/di/injection.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/macro_bars.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/food/domain/entities/nutrient_snapshot_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
 import 'package:bloomi/features/plan/domain/entities/meal_suggestion_entity.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
-import 'package:flutter/material.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class MealSuggestionDetailPage extends StatefulWidget {
@@ -28,10 +31,16 @@ class MealSuggestionDetailPage extends StatefulWidget {
 class _MealSuggestionDetailPageState
     extends State<MealSuggestionDetailPage> {
   late MealSuggestionEntity _current;
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
 
   @override
   void initState() {
     super.initState();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     _current = widget.suggestion ??
         const MealSuggestionEntity(
           foodId: 'sample-1',
@@ -48,6 +57,21 @@ class _MealSuggestionDetailPageState
             fibre: 6,
           ),
         );
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
+  }
+
+  @override
+  void dispose() {
+    _premiumSub?.cancel();
+    super.dispose();
   }
 
   Future<void> _logMeal() async {
@@ -93,7 +117,20 @@ class _MealSuggestionDetailPageState
         backgroundColor: Colors.transparent,
         elevation: 0,
       ),
-      body: ListView(
+      body: !_isPremium
+          ? PremiumLockView(
+              icon: CupertinoIcons.sparkles,
+              title: 'Meal Suggestions 🔒',
+              description:
+                  'Upgrade to Bloomi Premium for personalized meal ideas, nutrition breakdown, and one-tap swaps tailored to your diet.',
+              benefits: const [
+                (CupertinoIcons.bag_fill, 'Personalized meal suggestions by diet type'),
+                (CupertinoIcons.chart_pie_fill, 'Macro & portion breakdown for every meal'),
+                (CupertinoIcons.arrow_2_circlepath, 'Instant meal swaps & one-tap diary logging'),
+              ],
+              onUnlock: () => context.push('/settings/premium'),
+            )
+          : ListView(
         padding: const EdgeInsets.all(AppSpacing.md),
         children: [
           // Hero Dish Card

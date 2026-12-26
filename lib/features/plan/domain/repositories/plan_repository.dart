@@ -21,6 +21,7 @@ abstract class PlanRepository {
     String? gender,
   });
   Future<void> updateStepTarget(int steps);
+  Future<void> updateWaterTarget(double waterMl);
   Future<Target> getTargets();
   Future<DailyPlanBundleEntity> generateDailyPlan({DateTime? date});
   Stream<DailyPlanBundleEntity> watchDailyPlan({DateTime? date});

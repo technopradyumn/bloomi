@@ -1,15 +1,19 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'dart:math' as math;
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/food/data/models/nutrient_snapshot_model.dart';
 import 'package:bloomi/features/health/domain/entities/health_overview_entity.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 class DailyDayBalance {
@@ -49,19 +53,49 @@ class CaloriesInOutCard extends StatefulWidget {
 class _CaloriesInOutCardState extends State<CaloriesInOutCard> {
   bool _show7DayView = false;
   int? _selectedDayIndex;
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
   late final Stream<HealthOverviewEntity> _healthStream;
   late final Stream<List<MealLog>> _mealStream;
 
   @override
   void initState() {
     super.initState();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     _healthStream = sl<HealthRepository>().watchHealthOverview();
     final db = sl<AppDatabase>();
     _mealStream = (db.select(db.mealLogs)..where((t) => t.deleted.equals(false))).watch();
   }
 
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
+  }
+
+  @override
+  void dispose() {
+    _premiumSub?.cancel();
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext context) {
+    if (!_isPremium) {
+      return PremiumLockedTile(
+        title: 'Calories In vs Out',
+        subtitle:
+            'Unlock daily intake vs burn balance & 7-day trend with Bloomi Premium.',
+        onTap: () => context.push('/settings/premium'),
+      );
+    }
+
     return StreamBuilder<HealthOverviewEntity>(
       stream: _healthStream,
       builder: (context, healthSnapshot) {

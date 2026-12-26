@@ -6,9 +6,8 @@ part 'splash_event.dart';
 part 'splash_state.dart';
 
 class SplashBloc extends Bloc<SplashEvent, SplashState> {
-  SplashBloc({required AuthRepository authRepository})
-      : _authRepository = authRepository,
-        super(const SplashInitialState()) {
+  SplashBloc({required this._authRepository})
+      : super(const SplashInitialState()) {
     on<SplashInitialized>(_onSplashInitialized);
   }
 

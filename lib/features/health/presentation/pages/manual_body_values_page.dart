@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
@@ -5,9 +6,12 @@ import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_cupertino_picker.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 class ManualBodyValuesPage extends StatefulWidget {
@@ -40,10 +44,16 @@ class _ManualBodyValuesPageState extends State<ManualBodyValuesPage> {
   final _notesCtrl = TextEditingController();
 
   String _sugarContext = 'Fasting'; // 'Fasting', 'Post-Meal', 'Random'
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
 
   @override
   void initState() {
     super.initState();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     if (widget.initialCategory != null) {
       _selectedCategory = widget.initialCategory!;
     }
@@ -52,6 +62,15 @@ class _ManualBodyValuesPageState extends State<ManualBodyValuesPage> {
       _loadFromExistingEntry(widget.existingEntry!);
     } else {
       _loadLatestValues();
+    }
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
     }
   }
 
@@ -153,6 +172,7 @@ class _ManualBodyValuesPageState extends State<ManualBodyValuesPage> {
 
   @override
   void dispose() {
+    _premiumSub?.cancel();
     _weightCtrl.dispose();
     _systolicCtrl.dispose();
     _diastolicCtrl.dispose();
@@ -331,7 +351,20 @@ class _ManualBodyValuesPageState extends State<ManualBodyValuesPage> {
         backgroundColor: Colors.transparent,
         elevation: 0,
       ),
-      body: ListView(
+      body: !_isPremium
+          ? PremiumLockView(
+              icon: CupertinoIcons.waveform_path_ecg,
+              title: 'Body & Vitals Logging 🔒',
+              description:
+                  'Upgrade to Bloomi Premium to log weight, blood pressure, blood glucose, temperature, and body measurements.',
+              benefits: const [
+                (CupertinoIcons.gauge, 'Log weight & body circumferences'),
+                (CupertinoIcons.heart_fill, 'Track blood pressure, glucose & temperature'),
+                (CupertinoIcons.chart_bar_fill, 'Full vitals trend charts & history'),
+              ],
+              onUnlock: () => context.push('/settings/premium'),
+            )
+          : ListView(
         padding: const EdgeInsets.all(AppSpacing.md),
         children: [
           // Measurement Category Selector Chips

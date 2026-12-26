@@ -6,7 +6,7 @@ import 'package:bloomi/features/auth/domain/repositories/auth_repository.dart';
 import 'package:bloomi/features/settings/presentation/bloc/settings_bloc.dart';
 import 'package:bloomi/features/settings/presentation/pages/premium_paywall_page.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
@@ -144,7 +144,7 @@ void main() {
   testWidgets('PremiumPaywallPage renders successfully',
       (WidgetTester tester) async {
     await setupServiceLocator();
-    sl.unregister<AuthRepository>();
+    await sl.unregister<AuthRepository>();
     sl.registerSingleton<AuthRepository>(_FakeAuthRepository());
 
     final settingsBloc = sl<SettingsBloc>();
@@ -177,9 +177,9 @@ void main() {
   testWidgets('PremiumPaywallPage loads plans dynamically from store products',
       (WidgetTester tester) async {
     await setupServiceLocator();
-    sl.unregister<AuthRepository>();
+    await sl.unregister<AuthRepository>();
     sl.registerSingleton<AuthRepository>(_FakeAuthRepository());
-    sl.unregister<BillingService>();
+    await sl.unregister<BillingService>();
     final fakeBilling = BillingService(
       iap: _FakeInAppPurchase(),
       internetChecker: () async => true,
@@ -213,7 +213,7 @@ void main() {
   testWidgets('BloomiApp initializes with UpgradeAlert wrapper',
       (WidgetTester tester) async {
     await setupServiceLocator();
-    sl.unregister<AuthRepository>();
+    await sl.unregister<AuthRepository>();
     sl.registerSingleton<AuthRepository>(_FakeAuthRepository());
 
     await tester.pumpWidget(const BloomiApp());

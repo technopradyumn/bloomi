@@ -7,8 +7,8 @@ import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/home/domain/repositories/home_repository.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class QuickAddSheet extends StatefulWidget {

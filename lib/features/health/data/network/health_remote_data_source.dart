@@ -25,6 +25,12 @@ abstract class HealthRemoteDataSource {
     String preferredSource = 'auto',
     String? userId,
   });
+  Future<int> getTotalStepsInInterval(DateTime start, DateTime end);
+  Future<List<HealthDataPoint>> fetchHistory(
+    HealthDataType type,
+    DateTime start,
+    DateTime end,
+  );
 }
 
 class HealthRemoteDataSourceImpl implements HealthRemoteDataSource {
@@ -58,6 +64,17 @@ class HealthRemoteDataSourceImpl implements HealthRemoteDataSource {
 
   @override
   Future<bool> openHealthConnectSettings() => _healthService.openHealthConnectSettings();
+
+  @override
+  Future<int> getTotalStepsInInterval(DateTime start, DateTime end) =>
+      _healthService.getTotalStepsInInterval(start, end);
+
+  @override
+  Future<List<HealthDataPoint>> fetchHistory(
+    HealthDataType type,
+    DateTime start,
+    DateTime end,
+  ) => _healthService.fetchHistory(type, start, end);
 
   @override
   Future<HealthRemoteBundleResult> fetchTodayBundle({

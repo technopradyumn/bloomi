@@ -14,18 +14,13 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
   StreamSubscription<AuthUserEntity?>? _authStateSub;
 
   AuthBloc({
-    required CheckAuthSessionUseCase checkAuthSession,
-    required SignInUseCase signIn,
-    required SignOutUseCase signOut,
-    required SetOnboardingCompletedUseCase setOnboardingCompleted,
-    required SetUnder18UseCase setUnder18,
+    required this._checkAuthSession,
+    required this._signIn,
+    required this._signOut,
+    required this._setOnboardingCompleted,
+    required this._setUnder18,
     required AuthRepository authRepository,
-  })  : _checkAuthSession = checkAuthSession,
-        _signIn = signIn,
-        _signOut = signOut,
-        _setOnboardingCompleted = setOnboardingCompleted,
-        _setUnder18 = setUnder18,
-        _authRepository = authRepository,
+  })  : _authRepository = authRepository,
         super(
           authRepository.getCachedUserSync() != null
               ? AuthAuthenticatedState(authRepository.getCachedUserSync()!)

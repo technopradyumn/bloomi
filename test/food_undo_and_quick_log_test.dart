@@ -3,7 +3,7 @@ import 'package:bloomi/features/food/data/local/food_local_data_source.dart';
 import 'package:bloomi/features/food/domain/entities/nutrient_snapshot_entity.dart';
 import 'package:bloomi/features/home/presentation/widgets/quick_add_sheet.dart';
 import 'package:drift/native.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

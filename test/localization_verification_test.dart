@@ -3,7 +3,7 @@ import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/features/settings/data/local/settings_local_data_source.dart';
 import 'package:bloomi/services/widgets/widget_bridge_service.dart';
 import 'package:drift/native.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

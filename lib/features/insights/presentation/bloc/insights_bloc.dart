@@ -9,9 +9,8 @@ part 'insights_state.dart';
 class InsightsBloc extends Bloc<InsightsEvent, InsightsState> {
   final InsightsRepository _repository;
 
-  InsightsBloc({required InsightsRepository repository})
-      : _repository = repository,
-        super(const InsightsInitial()) {
+  InsightsBloc({required this._repository})
+      : super(const InsightsInitial()) {
     on<InsightsReportRequested>(_onReportRequested);
     on<InsightsBadgeUnlocked>(_onBadgeUnlocked);
   }

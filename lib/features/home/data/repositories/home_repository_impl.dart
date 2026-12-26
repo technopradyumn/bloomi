@@ -13,8 +13,7 @@ import 'package:bloomi/features/home/domain/repositories/home_repository.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
 
 class HomeRepositoryImpl implements HomeRepository {
-  HomeRepositoryImpl({required HomeLocalDataSource localDataSource})
-      : _localDataSource = localDataSource;
+  HomeRepositoryImpl({required this._localDataSource});
 
   final HomeLocalDataSource _localDataSource;
 

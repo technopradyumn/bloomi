@@ -1,17 +1,22 @@
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'dart:async';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/step_target_sheet.dart';
 import 'package:bloomi/features/auth/domain/repositories/auth_repository.dart';
+import 'package:bloomi/features/food/presentation/widgets/water_reminder_picker.dart';
 import 'package:bloomi/features/home/data/local/home_local_data_source.dart';
 import 'package:bloomi/features/home/domain/repositories/home_repository.dart';
+import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
+import 'package:bloomi/services/notifications/reminder_notification_service.dart';
+import 'package:bloomi/services/widget/widget_sync_service.dart';
 import 'package:drift/drift.dart' as drift;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
@@ -136,6 +141,50 @@ class _WaterTrackerPageState extends State<WaterTrackerPage>
                         ),
                       ),
                     ),
+                    const SizedBox(height: AppSpacing.sm),
+
+                    // Edit Daily Water Target Chip
+                    Center(
+                      child: InkWell(
+                        onTap: () => _editWaterTarget(context, targetMl.toInt()),
+                        borderRadius: BorderRadius.circular(20),
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 14,
+                            vertical: 7,
+                          ),
+                          decoration: BoxDecoration(
+                            color: AppColors.sky.withAlpha(35),
+                            borderRadius: BorderRadius.circular(20),
+                            border: Border.all(
+                              color: AppColors.sky.withAlpha(90),
+                            ),
+                          ),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              const Icon(
+                                CupertinoIcons.pencil,
+                                size: 14,
+                                color: Color(0xFF0077B6),
+                              ),
+                              const SizedBox(width: 6),
+                              Text(
+                                'Daily Goal: ${targetMl.toInt()} ml',
+                                style: TextStyle(
+                                  fontFamily: 'Nunito',
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 13,
+                                  color: context.isDarkMode
+                                      ? const Color(0xFF90E0EF)
+                                      : const Color(0xFF0077B6),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ),
                     const SizedBox(height: AppSpacing.lg),
 
                     // 2. Quick Add Buttons Card
@@ -192,6 +241,10 @@ class _WaterTrackerPageState extends State<WaterTrackerPage>
                         ],
                       ),
                     ),
+                    const SizedBox(height: AppSpacing.md),
+
+                    // 2.5 Water Reminders Card (on/off + timing presets & custom h/m)
+                    _buildWaterReminderCard(context),
                     const SizedBox(height: AppSpacing.md),
 
                     // 3. Today's Water Logs History
@@ -354,6 +407,133 @@ class _WaterTrackerPageState extends State<WaterTrackerPage>
               }
             },
             child: Text(context.tr('add')),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _editWaterTarget(BuildContext context, int currentTargetMl) {
+    return showWaterTargetModal(
+      context,
+      currentTargetMl: currentTargetMl,
+      onTargetSaved: (newTargetMl) async {
+        await sl<PlanRepository>().updateWaterTarget(newTargetMl.toDouble());
+        if (sl.isRegistered<WidgetSyncService>()) {
+          unawaited(
+            sl<WidgetSyncService>()
+                .syncToNativeWidgets()
+                .catchError((_) => false),
+          );
+        }
+      },
+    );
+  }
+
+  Widget _buildWaterReminderCard(BuildContext context) {
+    if (!sl.isRegistered<ReminderNotificationService>()) {
+      return const SizedBox.shrink();
+    }
+    final service = sl<ReminderNotificationService>();
+    final settings = service.loadSettings();
+    final isDark = context.isDarkMode;
+    final accent = isDark ? const Color(0xFF38BDF8) : const Color(0xFF0284C7);
+
+    return Container(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      decoration: BoxDecoration(
+        color: context.appSurface,
+        borderRadius: const BorderRadius.all(
+          Radius.circular(AppSpacing.cardRadius),
+        ),
+        boxShadow: context.appCardShadow,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                padding: const EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: AppColors.sky.withAlpha(isDark ? 65 : 100),
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(CupertinoIcons.bell_fill, color: accent, size: 18),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Water Reminders',
+                      style: TextStyle(
+                        fontFamily: 'Baloo 2',
+                        fontWeight: FontWeight.w700,
+                        fontSize: 17,
+                        color: context.appInk,
+                        height: 1.1,
+                      ),
+                    ),
+                    Text(
+                      settings.waterEnabled
+                          ? 'Every ${ReminderNotificationService.formatInterval(settings.waterIntervalMinutes)}'
+                          : 'Off · Tap switch to enable',
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
+                        color: context.appSlate,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              Switch.adaptive(
+                value: settings.waterEnabled,
+                activeTrackColor: accent,
+                onChanged: (val) async {
+                  final ok = await service.setWaterReminder(
+                    enabled: val,
+                    intervalMinutes: settings.waterIntervalMinutes,
+                  );
+                  if (!mounted) return;
+                  setState(() {});
+                  if (!ok) {
+                    BloomiToast.show(
+                      this.context,
+                      message:
+                          'Please allow notification permission in Settings.',
+                    );
+                  } else {
+                    final label = ReminderNotificationService.formatInterval(
+                      settings.waterIntervalMinutes,
+                    );
+                    BloomiToast.show(
+                      this.context,
+                      message: val
+                          ? 'Water reminders on (every $label) 💧'
+                          : 'Water reminders turned off',
+                    );
+                  }
+                },
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          WaterReminderTimingChips(
+            selectedMinutes: settings.waterIntervalMinutes,
+            enabled: true,
+            onSelected: (minutes) async {
+              await service.setWaterIntervalMinutes(minutes);
+              if (!mounted) return;
+              setState(() {});
+              final label = ReminderNotificationService.formatInterval(minutes);
+              BloomiToast.show(
+                this.context,
+                message: 'Water reminder interval set to $label',
+              );
+            },
           ),
         ],
       ),

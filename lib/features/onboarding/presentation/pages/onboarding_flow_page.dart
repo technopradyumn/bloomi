@@ -11,7 +11,7 @@ import 'package:bloomi/features/onboarding/presentation/pages/lifestyle_page.dar
 import 'package:bloomi/features/onboarding/presentation/pages/onboarding_language_page.dart';
 import 'package:bloomi/features/onboarding/presentation/pages/permissions_page.dart';
 import 'package:bloomi/features/onboarding/presentation/pages/plan_ready_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 

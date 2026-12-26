@@ -1,11 +1,11 @@
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/theme/app_background_option.dart';
 import 'package:bloomi/core/theme/app_theme_mode.dart';
 import 'package:bloomi/core/theme/theme_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ThemeSettingsPage extends StatelessWidget {

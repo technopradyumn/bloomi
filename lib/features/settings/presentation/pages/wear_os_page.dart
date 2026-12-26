@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
@@ -15,7 +15,7 @@ import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
 import 'package:bloomi/features/surroundings/domain/entities/surroundings_entity.dart';
 import 'package:bloomi/features/surroundings/domain/repositories/surroundings_repository.dart';
 import 'package:bloomi/services/widget/widget_sync_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum WatchDisplayMode {
   watchFaceChrono,

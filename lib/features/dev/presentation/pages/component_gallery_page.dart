@@ -1,5 +1,5 @@
 import 'package:bloomi/core/constants/app_colors.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/chip_selector.dart';
@@ -15,7 +15,7 @@ import 'package:bloomi/core/widgets/progress_ring.dart';
 import 'package:bloomi/core/widgets/quantity_picker.dart';
 import 'package:bloomi/core/widgets/skeleton_loader.dart';
 import 'package:bloomi/core/widgets/sync_status_chip.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ComponentGalleryPage extends StatefulWidget {
   const ComponentGalleryPage({super.key});

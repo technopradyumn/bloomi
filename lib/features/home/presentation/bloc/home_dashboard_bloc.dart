@@ -9,15 +9,11 @@ part 'home_dashboard_state.dart';
 
 class HomeDashboardBloc extends Bloc<HomeDashboardEvent, HomeDashboardState> {
   HomeDashboardBloc({
-    required WatchHomeDashboardUseCase watchHomeDashboard,
-    required LogQuickWaterUseCase logQuickWater,
-    required LogQuickBodyEntryUseCase logQuickBodyEntry,
-    required LogQuickWorkoutUseCase logQuickWorkout,
-  })  : _watchHomeDashboard = watchHomeDashboard,
-        _logQuickWater = logQuickWater,
-        _logQuickBodyEntry = logQuickBodyEntry,
-        _logQuickWorkout = logQuickWorkout,
-        super(const HomeDashboardInitialState()) {
+    required this._watchHomeDashboard,
+    required this._logQuickWater,
+    required this._logQuickBodyEntry,
+    required this._logQuickWorkout,
+  })  : super(const HomeDashboardInitialState()) {
     on<HomeDashboardStarted>(_onStarted);
     on<HomeDashboardUpdated>(_onUpdated);
     on<HomeDashboardWaterQuickLogged>(_onWaterQuickLogged);

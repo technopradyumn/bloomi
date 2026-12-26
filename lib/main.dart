@@ -6,8 +6,9 @@ import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
 import 'package:bloomi/services/billing/promo_remote_config_service.dart';
 import 'package:bloomi/services/notifications/legacy_notification_cleanup_service.dart';
+import 'package:bloomi/services/notifications/reminder_notification_service.dart';
 import 'package:firebase_core/firebase_core.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/date_symbol_data_local.dart';
 
@@ -51,6 +52,13 @@ Future<void> main() async {
     await NotificationCleanupService().cancelPreviouslyScheduledNotifications();
   } catch (e) {
     debugPrint('Legacy notification cleanup failed: $e');
+  }
+
+  // Re-apply user-enabled water, food, and workout reminders without prompting.
+  try {
+    await sl<ReminderNotificationService>().syncAllSchedules();
+  } catch (e) {
+    debugPrint('Reminder notification sync failed: $e');
   }
 
   // Pre-seed offline food items in SQLite in background

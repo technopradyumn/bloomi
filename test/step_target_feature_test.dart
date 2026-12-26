@@ -5,9 +5,10 @@ import 'package:bloomi/features/health/data/network/health_remote_data_source.da
 import 'package:bloomi/features/health/data/repositories/health_repository_impl.dart';
 import 'package:bloomi/features/health/domain/entities/health_overview_entity.dart';
 import 'package:drift/native.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:health/health.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class _FakeHealthRemoteDataSource implements HealthRemoteDataSource {
@@ -38,6 +39,16 @@ class _FakeHealthRemoteDataSource implements HealthRemoteDataSource {
       importedRecords: const [],
     );
   }
+
+  @override
+  Future<int> getTotalStepsInInterval(DateTime start, DateTime end) async => 0;
+
+  @override
+  Future<List<HealthDataPoint>> fetchHistory(
+    HealthDataType type,
+    DateTime start,
+    DateTime end,
+  ) async => const [];
 }
 
 void main() {

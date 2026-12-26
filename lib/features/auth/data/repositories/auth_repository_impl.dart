@@ -9,10 +9,9 @@ import 'package:bloomi/features/auth/domain/repositories/auth_repository.dart';
 
 class AuthRepositoryImpl implements AuthRepository {
   AuthRepositoryImpl({
-    required AuthLocalDataSource localDataSource,
-    AppDatabase? db,
-  })  : _localDataSource = localDataSource,
-        _db = db;
+    required this._localDataSource,
+    this._db,
+  });
 
   final AuthLocalDataSource _localDataSource;
   final AppDatabase? _db;

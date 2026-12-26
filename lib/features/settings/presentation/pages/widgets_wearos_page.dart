@@ -1,5 +1,5 @@
 import 'package:bloomi/features/settings/presentation/pages/widgets_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Legacy redirect to [WidgetsPage].
 class WidgetsWearOsPage extends StatelessWidget {

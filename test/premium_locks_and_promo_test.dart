@@ -20,7 +20,7 @@ import 'package:bloomi/features/surroundings/domain/repositories/surroundings_re
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:bloomi/services/billing/promo_remote_config_service.dart';
 import 'package:bloomi/services/billing/used_promo_storage.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -134,7 +134,44 @@ class _GooglePlayOfferFakeIap implements InAppPurchase {
   Future<void> completePurchase(PurchaseDetails purchase) async {}
 
   @override
+  Future<void> restorePurchases({String? applicationUserName}) async {}
+
+  @override
   dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
+}
+
+class _DelayedRestorableFakeIap extends _GooglePlayOfferFakeIap {
+  _DelayedRestorableFakeIap({required this.restoredProductId});
+
+  final String restoredProductId;
+  bool completedRestoredPurchase = false;
+
+  @override
+  Future<bool> isAvailable() async {
+    await Future<void>.delayed(const Duration(milliseconds: 30));
+    return true;
+  }
+
+  @override
+  Future<void> restorePurchases({String? applicationUserName}) async {
+    _controller.add([
+      PurchaseDetails(
+        productID: restoredProductId,
+        verificationData: PurchaseVerificationData(
+          localVerificationData: 'local-restored',
+          serverVerificationData: 'server-restored',
+          source: 'google_play',
+        ),
+        transactionDate: DateTime.now().millisecondsSinceEpoch.toString(),
+        status: PurchaseStatus.restored,
+      )..pendingCompletePurchase = true,
+    ]);
+  }
+
+  @override
+  Future<void> completePurchase(PurchaseDetails purchase) async {
+    completedRestoredPurchase = true;
+  }
 }
 
 class _FakeBillingService implements BillingService {
@@ -522,7 +559,7 @@ void main() {
   testWidgets('PremiumPaywallPage promo code state machine checks internet, Remote Config, once-per-device, change/remove, and purchases promo-1month-free',
       (tester) async {
     await setupServiceLocator();
-    sl.unregister<BillingService>();
+    await sl.unregister<BillingService>();
     final fakeIap = _GooglePlayOfferFakeIap();
     final billingService = BillingService(
       iap: fakeIap,
@@ -641,4 +678,35 @@ void main() {
 
     billingService.dispose();
   });
+
+  test(
+    'BillingService syncActiveSubscriptions awaits async init and restores PurchaseStatus.restored on reinstall',
+    () async {
+      final fakeIap = _DelayedRestorableFakeIap(
+        restoredProductId: 'bloomi_premium_3months',
+      );
+      final billingService = BillingService(
+        iap: fakeIap,
+        internetChecker: () async => false,
+      );
+
+      final emissions = <bool>[];
+      final sub = billingService.onPremiumChanged.listen(emissions.add);
+
+      // Call immediately after construction without waiting for _init().
+      final synced = await billingService.syncActiveSubscriptions();
+
+      expect(synced, isTrue);
+      expect(await billingService.isPremium(), isTrue);
+      expect(
+        billingService.activeStorePlanId,
+        equals('bloomi_premium_3months'),
+      );
+      expect(fakeIap.completedRestoredPurchase, isTrue);
+      expect(emissions, contains(true));
+
+      await sub.cancel();
+      billingService.dispose();
+    },
+  );
 }

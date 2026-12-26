@@ -1,41 +1,215 @@
+import 'dart:async';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
-import 'package:drift/drift.dart' as drift;
-import 'package:bloomi/core/widgets/metric_animations/health_metric_animations.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
-import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:bloomi/features/health/presentation/widgets/activity_vital_detail_view.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
+import 'package:drift/drift.dart' as drift;
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
-class WeightBodyPage extends StatelessWidget {
+class WeightBodyPage extends StatefulWidget {
   const WeightBodyPage({super.key});
+
+  @override
+  State<WeightBodyPage> createState() => _WeightBodyPageState();
+}
+
+class _WeightBodyPageState extends State<WeightBodyPage> {
+  VitalTimeRange _selectedRange = VitalTimeRange.week;
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
+
+  @override
+  void initState() {
+    super.initState();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
+  }
+
+  @override
+  void dispose() {
+    _premiumSub?.cancel();
+    super.dispose();
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
+  }
+
+  (List<double> series, List<String> labels, List<BodyEntry> filtered)
+  _computeRangeSeries(List<BodyEntry> weightEntries) {
+    final now = DateTime.now();
+    final todayStart = DateTime(now.year, now.month, now.day);
+
+    late final DateTime start;
+    late final int slotCount;
+    late final List<String> labels;
+    late final List<(DateTime, DateTime)> slots;
+
+    switch (_selectedRange) {
+      case VitalTimeRange.day:
+        start = todayStart;
+        slotCount = 24;
+        slots = List.generate(slotCount, (i) {
+          final s = todayStart.add(Duration(hours: i));
+          return (s, s.add(const Duration(hours: 1)));
+        });
+        labels = const ['12AM', '6AM', '12PM', '6PM', '12AM'];
+        break;
+      case VitalTimeRange.week:
+        start = todayStart.subtract(const Duration(days: 6));
+        slotCount = 7;
+        slots = List.generate(slotCount, (i) {
+          final s = start.add(Duration(days: i));
+          return (s, s.add(const Duration(days: 1)));
+        });
+        labels = List.generate(
+          7,
+          (i) => i == 6 ? 'Today' : DateFormat('E').format(slots[i].$1),
+        );
+        break;
+      case VitalTimeRange.month:
+        start = todayStart.subtract(const Duration(days: 29));
+        slotCount = 30;
+        slots = List.generate(slotCount, (i) {
+          final s = start.add(Duration(days: i));
+          return (s, s.add(const Duration(days: 1)));
+        });
+        labels = [
+          DateFormat('d MMM').format(slots[0].$1),
+          DateFormat('d MMM').format(slots[9].$1),
+          DateFormat('d MMM').format(slots[19].$1),
+          'Today',
+        ];
+        break;
+      case VitalTimeRange.year:
+        start = DateTime(now.year, now.month - 11, 1);
+        slotCount = 12;
+        slots = List.generate(slotCount, (i) {
+          final s = DateTime(now.year, now.month - 11 + i, 1);
+          final e = DateTime(now.year, now.month - 10 + i, 1);
+          return (s, e);
+        });
+        labels = [
+          DateFormat('MMM').format(slots[0].$1),
+          DateFormat('MMM').format(slots[3].$1),
+          DateFormat('MMM').format(slots[6].$1),
+          DateFormat('MMM').format(slots[9].$1),
+          DateFormat('MMM').format(slots[11].$1),
+        ];
+        break;
+    }
+
+    final filtered = weightEntries
+        .where((e) => !e.measuredAt.isBefore(start))
+        .toList();
+
+    final sums = List<double>.filled(slotCount, 0.0);
+    final counts = List<int>.filled(slotCount, 0);
+    for (final e in filtered) {
+      for (int i = 0; i < slots.length; i++) {
+        if (!e.measuredAt.isBefore(slots[i].$1) &&
+            e.measuredAt.isBefore(slots[i].$2)) {
+          sums[i] += e.value;
+          counts[i] += 1;
+          break;
+        }
+      }
+    }
+    final series = List<double>.generate(
+      slotCount,
+      (i) => counts[i] > 0 ? sums[i] / counts[i] : 0.0,
+    );
+    return (series, labels, filtered);
+  }
 
   @override
   Widget build(BuildContext context) {
     final repo = sl<HealthRepository>();
+    final primaryStrong = context.appPrimaryStrong;
+
+    if (!_isPremium) {
+      return Scaffold(
+        backgroundColor: context.appBackground,
+        appBar: AppBar(
+          backgroundColor: context.appBackground,
+          elevation: 0,
+          centerTitle: true,
+          leading: IconButton(
+            icon: Icon(CupertinoIcons.chevron_back, color: context.appInk),
+            onPressed: () => Navigator.of(context).maybePop(),
+          ),
+          title: Text(
+            'Weight & Body',
+            style: TextStyle(
+              fontFamily: 'Baloo 2',
+              fontWeight: FontWeight.w700,
+              fontSize: 20,
+              color: context.appInk,
+            ),
+          ),
+        ),
+        body: PremiumLockView(
+          icon: Icons.monitor_weight_rounded,
+          title: 'Weight & Body Insights 🔒',
+          description:
+              'Upgrade to Bloomi Premium to track body weight trends, live BMI, waist/hip ratios, and measurement history.',
+          benefits: const [
+            (
+              Icons.bar_chart_rounded,
+              'Progress charts & weight change insights',
+            ),
+            (
+              Icons.monitor_weight_rounded,
+              'Live BMI & waist/hip circumference tracking',
+            ),
+            (Icons.history_rounded, 'Unlimited measurement log history'),
+          ],
+          onUnlock: () => context.push('/settings/premium'),
+        ),
+      );
+    }
 
     return Scaffold(
       backgroundColor: context.appBackground,
       appBar: AppBar(
+        backgroundColor: context.appBackground,
+        elevation: 0,
+        centerTitle: true,
+        leading: IconButton(
+          icon: Icon(CupertinoIcons.chevron_back, color: context.appInk),
+          onPressed: () => Navigator.of(context).maybePop(),
+        ),
         title: Text(
           'Weight & Body',
           style: TextStyle(
             fontFamily: 'Baloo 2',
             fontWeight: FontWeight.w700,
-            fontSize: 22,
+            fontSize: 20,
             color: context.appInk,
           ),
         ),
-        backgroundColor: Colors.transparent,
-        elevation: 0,
         actions: [
           IconButton(
-            icon: Icon(CupertinoIcons.plus, color: context.appInk),
+            icon: Icon(
+              Icons.add_circle_outline_rounded,
+              color: primaryStrong,
+              size: 22,
+            ),
             tooltip: 'Add Measurement',
             onPressed: () => context.push('/health/manual-body'),
           ),
@@ -45,215 +219,96 @@ class WeightBodyPage extends StatelessWidget {
         stream: repo.watchBodyEntries(),
         builder: (context, snapshot) {
           final entries = snapshot.data ?? [];
-          final weightEntries =
-              entries.where((e) => e.type == 'weight').toList();
+          final weightEntries = entries
+              .where((e) => e.type == 'weight')
+              .toList();
 
-          final hasWeight = weightEntries.isNotEmpty;
-          final currentWeight = hasWeight ? weightEntries.first.value : 0.0;
+          final (series, axisLabels, periodEntries) = _computeRangeSeries(
+            weightEntries,
+          );
+          final hasAnyWeight = weightEntries.isNotEmpty;
+          final periodHasWeight = periodEntries.isNotEmpty;
+          final displayWeight = periodHasWeight
+              ? (_selectedRange == VitalTimeRange.day
+                    ? periodEntries.first.value
+                    : periodEntries
+                              .map((e) => e.value)
+                              .reduce((a, b) => a + b) /
+                          periodEntries.length)
+              : (hasAnyWeight ? weightEntries.first.value : 0.0);
+
+          final prevWeight = periodEntries.length >= 2
+              ? periodEntries.last.value
+              : displayWeight;
+          final diffKg = displayWeight - prevWeight;
+          final diffPct = prevWeight > 0
+              ? ((diffKg.abs() / prevWeight) * 100).toStringAsFixed(1)
+              : '0.0';
 
           const heightM = 1.70;
-          final bmi = hasWeight ? currentWeight / (heightM * heightM) : 0.0;
-          String bmiCategory = hasWeight ? 'Healthy Weight' : 'No data';
-          Color bmiColor =
-              hasWeight ? (context.isDarkMode ? const Color(0xFF14B8A6) : const Color(0xFF0F766E)) : context.appSlate;
-          if (hasWeight) {
+          final bmi = displayWeight > 0
+              ? displayWeight / (heightM * heightM)
+              : 0.0;
+          String bmiCategory = displayWeight > 0 ? 'Healthy' : '--';
+          if (displayWeight > 0) {
             if (bmi < 18.5) {
-              bmiCategory = 'Underweight';
-              bmiColor = AppColors.sky;
+              bmiCategory = 'Under';
             } else if (bmi >= 25.0 && bmi < 30.0) {
-              bmiCategory = 'Overweight';
-              bmiColor = context.isDarkMode ? const Color(0xFFFBBF24) : const Color(0xFFD97706);
+              bmiCategory = 'Over';
             } else if (bmi >= 30.0) {
-              bmiCategory = 'High BMI';
-              bmiColor = AppColors.peach;
+              bmiCategory = 'High';
             }
           }
 
-          final waistEntry =
-              entries.where((e) => e.type == 'waist').firstOrNull;
+          final waistEntry = entries.where((e) => e.type == 'waist').firstOrNull;
           final hipEntry = entries.where((e) => e.type == 'hip').firstOrNull;
-          final chestEntry =
-              entries.where((e) => e.type == 'chest').firstOrNull;
+          final chestEntry = entries.where((e) => e.type == 'chest').firstOrNull;
 
-          return ListView(
-            padding: const EdgeInsets.all(AppSpacing.md),
-            children: [
-              // Main Weight & BMI Card
-              Container(
-                padding: const EdgeInsets.all(AppSpacing.lg),
-                decoration: BoxDecoration(
-                  color: context.appSurface,
-                  borderRadius: const BorderRadius.all(
-                      Radius.circular(AppSpacing.cardRadius)),
-                  boxShadow: context.appCardShadow,
-                ),
-                child: Column(
-                  children: [
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(
-                          crossAxisAlignment: CrossAxisAlignment.center,
-                          children: [
-                            const HealthMetricAnimation(metricType: 'weight', size: 36),
-                            const SizedBox(width: 12),
-                            Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  'Current Weight',
-                                  style: TextStyle(
-                                      fontSize: 13,
-                                      color: context.appSlate,
-                                      fontWeight: FontWeight.w600),
-                                ),
-                                const SizedBox(height: 2),
-                                Row(
-                                  crossAxisAlignment: CrossAxisAlignment.baseline,
-                                  textBaseline: TextBaseline.alphabetic,
-                                  children: [
-                                    Text(
-                                      hasWeight
-                                          ? currentWeight.toStringAsFixed(1)
-                                          : '--',
-                                      style: TextStyle(
-                                        fontFamily: 'Baloo 2',
-                                        fontWeight: FontWeight.w800,
-                                        fontSize: 34,
-                                        color: context.appInk,
-                                      ),
-                                    ),
-                                    const SizedBox(width: 4),
-                                    Text(
-                                      'kg',
-                                      style: TextStyle(
-                                        fontSize: 14,
-                                        color: context.appSlate,
-                                        fontWeight: FontWeight.w700,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ],
-                            ),
-                          ],
-                        ),
-                        // BMI Badge
-                        Container(
-                          padding: const EdgeInsets.symmetric(
-                              horizontal: 12, vertical: 8),
-                          decoration: BoxDecoration(
-                            color: bmiColor.withAlpha(40),
-                            borderRadius:
-                                const BorderRadius.all(Radius.circular(12)),
-                            border: Border.all(color: bmiColor.withAlpha(100)),
-                          ),
-                          child: Row(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              const HealthMetricAnimation(metricType: 'bmi', size: 20),
-                              const SizedBox(width: 6),
-                              Column(
-                                crossAxisAlignment: CrossAxisAlignment.end,
-                                children: [
-                                  Text(
-                                    hasWeight ? bmi.toStringAsFixed(1) : '--',
-                                    style: TextStyle(
-                                      fontFamily: 'Baloo 2',
-                                      fontWeight: FontWeight.w800,
-                                      fontSize: 18,
-                                      color: bmiColor,
-                                      height: 1,
-                                    ),
-                                  ),
-                                  Text(
-                                    bmiCategory,
-                                    style: TextStyle(
-                                      fontSize: 10,
-                                      fontWeight: FontWeight.w700,
-                                      color: bmiColor,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: AppSpacing.md),
-
-                    // Weight trend line chart
-                    SizedBox(
-                      height: 160,
-                      child: hasWeight
-                          ? LineChart(
-                              LineChartData(
-                                lineTouchData:
-                                    const LineTouchData(enabled: false),
-                                gridData: const FlGridData(show: false),
-                                titlesData: const FlTitlesData(
-                                  bottomTitles: AxisTitles(
-                                      sideTitles:
-                                          SideTitles(showTitles: false)),
-                                  leftTitles: AxisTitles(
-                                      sideTitles:
-                                          SideTitles(showTitles: false)),
-                                  topTitles: AxisTitles(
-                                      sideTitles:
-                                          SideTitles(showTitles: false)),
-                                  rightTitles: AxisTitles(
-                                      sideTitles:
-                                          SideTitles(showTitles: false)),
-                                ),
-                                borderData: FlBorderData(show: false),
-                                lineBarsData: [
-                                  LineChartBarData(
-                                    spots: weightEntries.length >= 2
-                                        ? weightEntries.reversed
-                                            .toList()
-                                            .asMap()
-                                            .entries
-                                            .map((e) => FlSpot(
-                                                e.key.toDouble(), e.value.value))
-                                            .toList()
-                                        : [
-                                            FlSpot(0, weightEntries.first.value),
-                                            FlSpot(1, weightEntries.first.value),
-                                          ],
-                                    isCurved: true,
-                                    color: context.isDarkMode ? const Color(0xFF14B8A6) : const Color(0xFF0F766E),
-                                    barWidth: 3.5,
-                                    dotData: const FlDotData(show: true),
-                                    belowBarData: BarAreaData(
-                                      show: true,
-                                      color: AppColors.mint.withAlpha(50),
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            )
-                          : Center(
-                              child: Text(
-                                'Record your weight to visualize progress over time.',
-                                style: TextStyle(
-                                    color: context.appSlate, fontSize: 13),
-                              ),
-                            ),
-                    ),
-                  ],
-                ),
+          return ActivityVitalDetailView(
+            heroValue: displayWeight > 0 ? displayWeight.toStringAsFixed(1) : '--',
+            unit: _selectedRange == VitalTimeRange.day ? 'kg' : 'kg avg',
+            deltaPercentText: '$diffPct%',
+            isPositiveDelta: diffKg <= 0,
+            metricIcon: Icons.monitor_weight_rounded,
+            series: series,
+            axisLabels: axisLabels,
+            selectedRange: _selectedRange,
+            onRangeChanged: (r) => setState(() => _selectedRange = r),
+            formatTooltipValue: (v) => '${v.toStringAsFixed(1)}kg',
+            stats: [
+              VitalStatTileData(
+                icon: Icons.accessibility_new_rounded,
+                value: displayWeight > 0 ? bmi.toStringAsFixed(1) : '--',
+                label: 'BMI ($bmiCategory)',
               ),
-              const SizedBox(height: AppSpacing.md),
-
-              // Body Circumferences Card
+              VitalStatTileData(
+                icon: Icons.swap_vert_rounded,
+                value: periodEntries.length >= 2
+                    ? '${diffKg >= 0 ? '+' : ''}${diffKg.toStringAsFixed(1)} kg'
+                    : '--',
+                label: 'Change',
+              ),
+              VitalStatTileData(
+                icon: Icons.fact_check_outlined,
+                value: '${periodEntries.length}',
+                label: 'Check-ins',
+              ),
+            ],
+            insightTitle: periodHasWeight
+                ? "You're tracking steadily!"
+                : 'No entries in this period',
+            insightSubtitle: periodHasWeight
+                ? 'Tap to record a new weight or circumference measurement.'
+                : 'Tap to log a weigh-in for this period.',
+            onInsightTap: () => context.push('/health/manual-body'),
+            footerWidgets: [
               Container(
                 padding: const EdgeInsets.all(AppSpacing.md),
                 decoration: BoxDecoration(
                   color: context.appSurface,
                   borderRadius: const BorderRadius.all(
-                      Radius.circular(AppSpacing.cardRadius)),
+                    Radius.circular(AppSpacing.cardRadius),
+                  ),
                   boxShadow: context.appCardShadow,
                 ),
                 child: Column(
@@ -273,8 +328,10 @@ class WeightBodyPage extends StatelessWidget {
                         ),
                         TextButton(
                           onPressed: () => context.push('/health/manual-body'),
-                          child: const Text('+ Record',
-                              style: TextStyle(fontWeight: FontWeight.w700)),
+                          child: const Text(
+                            '+ Record',
+                            style: TextStyle(fontWeight: FontWeight.w700),
+                          ),
                         ),
                       ],
                     ),
@@ -288,7 +345,7 @@ class WeightBodyPage extends StatelessWidget {
                             waistEntry != null
                                 ? '${waistEntry.value.toInt()} cm'
                                 : '--',
-                            CupertinoIcons.chart_bar_alt_fill,
+                            Icons.straighten_rounded,
                             AppColors.butter,
                           ),
                         ),
@@ -300,7 +357,7 @@ class WeightBodyPage extends StatelessWidget {
                             hipEntry != null
                                 ? '${hipEntry.value.toInt()} cm'
                                 : '--',
-                            CupertinoIcons.chart_bar_circle,
+                            Icons.accessibility_new_rounded,
                             AppColors.sky,
                           ),
                         ),
@@ -312,7 +369,7 @@ class WeightBodyPage extends StatelessWidget {
                             chestEntry != null
                                 ? '${chestEntry.value.toInt()} cm'
                                 : '--',
-                            CupertinoIcons.shield_lefthalf_fill,
+                            Icons.checkroom_rounded,
                             AppColors.peach,
                           ),
                         ),
@@ -322,14 +379,13 @@ class WeightBodyPage extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: AppSpacing.md),
-
-              // Log History List
               Container(
                 padding: const EdgeInsets.all(AppSpacing.md),
                 decoration: BoxDecoration(
                   color: context.appSurface,
-                  borderRadius:
-                      const BorderRadius.all(Radius.circular(AppSpacing.cardRadius)),
+                  borderRadius: const BorderRadius.all(
+                    Radius.circular(AppSpacing.cardRadius),
+                  ),
                   boxShadow: context.appCardShadow,
                 ),
                 child: Column(
@@ -347,40 +403,57 @@ class WeightBodyPage extends StatelessWidget {
                     const SizedBox(height: AppSpacing.sm),
                     if (entries.isEmpty)
                       Padding(
-                        padding:
-                            const EdgeInsets.symmetric(vertical: AppSpacing.md),
+                        padding: const EdgeInsets.symmetric(
+                          vertical: AppSpacing.md,
+                        ),
                         child: Center(
                           child: Text(
                             'No body entries recorded yet.\nTap below to record weight or waist.',
                             textAlign: TextAlign.center,
-                            style:
-                                TextStyle(color: context.appSlate, fontSize: 13),
+                            style: TextStyle(
+                              color: context.appSlate,
+                              fontSize: 13,
+                            ),
                           ),
                         ),
                       )
                     else
                       ...entries.take(12).map((e) {
-                        final dateStr =
-                            DateFormat('MMM d, h:mm a').format(e.measuredAt);
+                        final dateStr = DateFormat(
+                          'MMM d, h:mm a',
+                        ).format(e.measuredAt);
                         return ListTile(
                           contentPadding: EdgeInsets.zero,
                           leading: Container(
                             padding: const EdgeInsets.all(8),
                             decoration: BoxDecoration(
-                                color: context.appBackground,
-                                shape: BoxShape.circle),
-                            child: Icon(CupertinoIcons.gauge,
-                                size: 20, color: context.appInk),
+                              color: context.appBackground,
+                              shape: BoxShape.circle,
+                            ),
+                            child: Icon(
+                              CupertinoIcons.gauge,
+                              size: 20,
+                              color: context.appInk,
+                            ),
                           ),
                           title: Text(
                             '${e.type.toUpperCase()}: ${e.value % 1 == 0 ? e.value.toInt() : e.value} ${e.unit}',
                             style: TextStyle(
-                                fontWeight: FontWeight.w700, fontSize: 14, color: context.appInk),
+                              fontWeight: FontWeight.w700,
+                              fontSize: 14,
+                              color: context.appInk,
+                            ),
                           ),
-                          subtitle: Text('$dateStr · ${e.source}', style: TextStyle(color: context.appSlate)),
+                          subtitle: Text(
+                            '$dateStr · ${e.source}',
+                            style: TextStyle(color: context.appSlate),
+                          ),
                           trailing: IconButton(
-                            icon: Icon(CupertinoIcons.trash,
-                                color: context.appSlate, size: 18),
+                            icon: Icon(
+                              CupertinoIcons.trash,
+                              color: context.appSlate,
+                              size: 18,
+                            ),
                             onPressed: () async {
                               await repo.softDeleteBodyEntry(e.id);
                               if (context.mounted) {
@@ -388,15 +461,26 @@ class WeightBodyPage extends StatelessWidget {
                                 messenger.hideCurrentSnackBar();
                                 messenger.showSnackBar(
                                   SnackBar(
-                                    content: Text('Deleted ${e.type} measurement'),
+                                    content: Text(
+                                      'Deleted ${e.type} measurement',
+                                    ),
                                     duration: const Duration(seconds: 4),
                                     action: SnackBarAction(
                                       label: 'Undo',
-                                      textColor: Theme.of(context).colorScheme.primary,
+                                      textColor: Theme.of(
+                                        context,
+                                      ).colorScheme.primary,
                                       onPressed: () async {
                                         final db = sl<AppDatabase>();
-                                        await (db.update(db.bodyEntries)..where((tbl) => tbl.id.equals(e.id)))
-                                            .write(const BodyEntriesCompanion(deleted: drift.Value(false)));
+                                        await (db.update(db.bodyEntries)
+                                              ..where(
+                                                (tbl) => tbl.id.equals(e.id),
+                                              ))
+                                            .write(
+                                          const BodyEntriesCompanion(
+                                            deleted: drift.Value(false),
+                                          ),
+                                        );
                                       },
                                     ),
                                   ),
@@ -409,15 +493,13 @@ class WeightBodyPage extends StatelessWidget {
                   ],
                 ),
               ),
-              const SizedBox(height: AppSpacing.lg),
-
+              const SizedBox(height: AppSpacing.md),
               PillButton(
                 label: 'Record New Measurement',
                 icon: CupertinoIcons.plus,
                 variant: PillButtonVariant.primary,
                 onPressed: () => context.push('/health/manual-body'),
               ),
-              const SizedBox(height: AppSpacing.xl),
             ],
           );
         },
@@ -426,30 +508,42 @@ class WeightBodyPage extends StatelessWidget {
   }
 
   Widget _buildMeasureBox(
-      BuildContext context, String label, String value, IconData icon, Color color) {
+    BuildContext context,
+    String label,
+    String value,
+    IconData icon,
+    Color color,
+  ) {
     return Container(
       padding: const EdgeInsets.all(AppSpacing.sm),
       decoration: BoxDecoration(
         color: color.withAlpha(context.isDarkMode ? 50 : 80),
-        borderRadius:
-            const BorderRadius.all(Radius.circular(AppSpacing.cardRadius)),
+        borderRadius: const BorderRadius.all(
+          Radius.circular(AppSpacing.cardRadius),
+        ),
         border: Border.all(color: color.withAlpha(120)),
       ),
       child: Column(
         children: [
           Icon(icon, size: 18, color: context.appInk),
           const SizedBox(height: 4),
-          Text(label,
-              style: TextStyle(
-                  fontSize: 11,
-                  color: context.appSlate,
-                  fontWeight: FontWeight.w600)),
+          Text(
+            label,
+            style: TextStyle(
+              fontSize: 11,
+              color: context.appSlate,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
           const SizedBox(height: 2),
-          Text(value,
-              style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w800,
-                  color: context.appInk)),
+          Text(
+            value,
+            style: TextStyle(
+              fontSize: 14,
+              fontWeight: FontWeight.w800,
+              color: context.appInk,
+            ),
+          ),
         ],
       ),
     );

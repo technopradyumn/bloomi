@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Authentic Google 4-color "G" logo vector.
 /// Uses the exact official Google brand colors:

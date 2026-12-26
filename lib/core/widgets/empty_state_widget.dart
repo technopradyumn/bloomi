@@ -3,7 +3,7 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_widget.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class EmptyStateWidget extends StatelessWidget {
   const EmptyStateWidget({

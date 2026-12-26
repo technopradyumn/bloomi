@@ -1,8 +1,8 @@
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/localization/app_localizations.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -50,6 +50,14 @@ class SettingsPage extends StatelessWidget {
             subtitle: context.tr('appearance_theme_sub'),
             color: AppColors.mint,
             onTap: () => context.push('/settings/theme'),
+          ),
+          _buildSettingsTile(
+            context: context,
+            icon: CupertinoIcons.bell_fill,
+            title: 'Notifications',
+            subtitle: 'Water, food & workout reminders',
+            color: AppColors.sky,
+            onTap: () => context.push('/settings/notifications'),
           ),
           _buildSettingsTile(
             context: context,

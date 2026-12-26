@@ -18,7 +18,7 @@ import 'package:bloomi/features/profile/presentation/routes/profile_routes.dart'
 import 'package:bloomi/features/settings/presentation/routes/settings_routes.dart';
 import 'package:bloomi/features/splash/presentation/routes/splash_routes.dart';
 import 'package:bloomi/features/surroundings/presentation/routes/surroundings_routes.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 

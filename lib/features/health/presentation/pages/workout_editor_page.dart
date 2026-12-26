@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
@@ -5,10 +6,13 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/utils/health_calculators.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:drift/drift.dart' as drift;
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -71,12 +75,18 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
   bool _isManualCaloriesEdit = false;
   bool _isSaving = false;
   String? _errorMessage;
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
 
   bool get isEditing => widget.existingWorkout != null;
 
   @override
   void initState() {
     super.initState();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     final w = widget.existingWorkout;
     _activityCtrl = TextEditingController(text: w?.type ?? 'Walking');
     _durationCtrl = TextEditingController(
@@ -89,6 +99,15 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
     _selectedDateTime = w?.recordedAt ?? DateTime.now();
 
     _loadUserWeightAndNotes();
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
   }
 
   Future<void> _loadUserWeightAndNotes() async {
@@ -126,6 +145,7 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
 
   @override
   void dispose() {
+    _premiumSub?.cancel();
     _activityCtrl.dispose();
     _durationCtrl.dispose();
     _caloriesCtrl.dispose();
@@ -410,7 +430,7 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
           ),
         ),
         actions: [
-          if (isEditing)
+          if (_isPremium && isEditing)
             IconButton(
               icon: const Icon(CupertinoIcons.trash, color: AppColors.peach, size: 22),
               tooltip: 'Delete Workout',
@@ -418,7 +438,19 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
             ),
         ],
       ),
-      body: SafeArea(
+      body: !_isPremium
+          ? PremiumLockView(
+              icon: CupertinoIcons.bolt_fill,
+              title: 'Workout Log 🔒',
+              description:
+                  'Upgrade to Bloomi Premium to log workouts and track calories burned.',
+              benefits: const [
+                (CupertinoIcons.bolt_fill, 'Custom workouts with automatic MET calorie calculation'),
+                (CupertinoIcons.flame_fill, 'Sync burned calories into your daily energy balance'),
+              ],
+              onUnlock: () => context.push('/settings/premium'),
+            )
+          : SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(AppSpacing.screenSide),
           child: Column(

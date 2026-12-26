@@ -6,8 +6,8 @@ import 'package:bloomi/features/onboarding/presentation/bloc/onboarding_bloc.dar
 import 'package:bloomi/features/onboarding/presentation/pages/body_metrics_page.dart';
 import 'package:bloomi/features/onboarding/presentation/pages/plan_ready_page.dart';
 import 'package:drift/native.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 

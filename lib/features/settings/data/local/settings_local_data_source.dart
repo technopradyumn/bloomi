@@ -31,18 +31,13 @@ class SettingsLocalDataSourceImpl implements SettingsLocalDataSource {
   final SharedPreferences? _prefs;
 
   SettingsLocalDataSourceImpl({
-    required AppDatabase db,
-    required WidgetBridgeService widgetBridgeService,
-    BillingService? billingService,
-    AuthRepository? authRepository,
-    String Function()? userIdProvider,
-    SharedPreferences? prefs,
-  }) : _db = db,
-       _widgetBridgeService = widgetBridgeService,
-       _billingService = billingService,
-       _authRepository = authRepository,
-       _userIdProvider = userIdProvider,
-       _prefs = prefs;
+    required this._db,
+    required this._widgetBridgeService,
+    this._billingService,
+    this._authRepository,
+    this._userIdProvider,
+    this._prefs,
+  });
 
   String get _currentUserId =>
       _userIdProvider?.call() ??

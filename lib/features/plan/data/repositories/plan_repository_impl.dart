@@ -75,6 +75,11 @@ class PlanRepositoryImpl implements PlanRepository {
   }
 
   @override
+  Future<void> updateWaterTarget(double waterMl) async {
+    await _localDataSource.updateWaterTarget(waterMl);
+  }
+
+  @override
   Future<Target> getTargets() async {
     final profile = await _localDataSource.getUserProfile();
     var targets = await _localDataSource.getLatestTargets();

@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MascotWidget extends StatefulWidget {
   const MascotWidget({

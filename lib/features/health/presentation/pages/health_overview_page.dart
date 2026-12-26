@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
@@ -8,14 +9,16 @@ import 'package:drift/drift.dart' as drift;
 import 'package:bloomi/core/widgets/empty_state_widget.dart';
 import 'package:bloomi/core/widgets/pastel_stat_card.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/core/widgets/step_target_sheet.dart';
 import 'package:bloomi/features/health/domain/entities/health_overview_entity.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
 import 'package:bloomi/features/health/presentation/pages/workout_editor_page.dart';
 import 'package:bloomi/features/health/presentation/widgets/calories_in_out_card.dart';
+import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:bloomi/services/health/health_service.dart';
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:permission_handler/permission_handler.dart';
@@ -33,13 +36,28 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
   bool _hasHealthPermissions = false;
   bool _hasActivityPermission = false;
   bool _isHealthConnectSupported = true;
+  bool _isPremium = false;
+  StreamSubscription<bool>? _premiumSub;
 
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _overviewStream = sl<HealthRepository>().watchHealthOverview();
+    _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     _checkPermissions();
+  }
+
+  Future<void> _checkPremium() async {
+    try {
+      final prem = await sl<BillingService>().isPremium();
+      if (mounted) setState(() => _isPremium = prem);
+    } catch (_) {
+      if (mounted) setState(() => _isPremium = false);
+    }
   }
 
   @override
@@ -47,11 +65,13 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
     if (state == AppLifecycleState.resumed) {
       _refresh();
       _checkPermissions();
+      _checkPremium();
     }
   }
 
   @override
   void dispose() {
+    _premiumSub?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();
   }
@@ -126,7 +146,9 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
           IconButton(
             icon: Icon(CupertinoIcons.plus_circle, color: context.appInk),
             tooltip: context.tr('health_add_manual'),
-            onPressed: () => context.push('/health/manual-body'),
+            onPressed: () => context.push(
+              _isPremium ? '/health/manual-body' : '/settings/premium',
+            ),
           ),
         ],
       ),
@@ -135,8 +157,8 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
         builder: (context, snapshot) {
           if (snapshot.connectionState == ConnectionState.waiting &&
               !snapshot.hasData) {
-            return const Center(
-              child: CircularProgressIndicator(color: AppColors.mint),
+            return Center(
+              child: CircularProgressIndicator(color: context.appPrimaryStrong),
             );
           }
           if (snapshot.hasError) {
@@ -151,8 +173,8 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
 
           final data = snapshot.data;
           if (data == null) {
-            return const Center(
-              child: CircularProgressIndicator(color: AppColors.mint),
+            return Center(
+              child: CircularProgressIndicator(color: context.appPrimaryStrong),
             );
           }
 
@@ -206,7 +228,7 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
               .firstOrNull;
 
           return RefreshIndicator(
-            color: AppColors.mint,
+            color: context.appPrimaryStrong,
             onRefresh: () async {
               await sl<HealthRepository>().getLatestBundle(forceRefresh: true);
               _refresh();
@@ -214,39 +236,92 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
             child: ListView(
               padding: const EdgeInsets.all(AppSpacing.md),
               children: [
-                // Medical Disclaimer Banner
+                // Home-matched Pastel Hero Header Card
                 Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 14,
-                    vertical: 10,
-                  ),
+                  padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(
-                    color: AppColors.butter.withAlpha(90),
-                    borderRadius: const BorderRadius.all(
-                      Radius.circular(AppSpacing.cardRadius),
+                    gradient: LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: context.isDarkMode
+                          ? const [Color(0xFF152924), Color(0xFF182430)]
+                          : const [Color(0xFFEAF7F2), Color(0xFFECF6FD)],
                     ),
-                    border: Border.all(color: AppColors.butter.withAlpha(180)),
+                    borderRadius: BorderRadius.circular(24),
+                    border: Border.all(
+                      color: context.isDarkMode
+                          ? AppColors.darkMint.withAlpha(65)
+                          : AppColors.mint.withAlpha(110),
+                    ),
+                    boxShadow: context.appCardShadow,
                   ),
                   child: Row(
                     children: [
-                      Icon(
-                        CupertinoIcons.info,
-                        size: 20,
-                        color: context.isDarkMode
-                            ? const Color(0xFFFBBF24)
-                            : const Color(0xFF8A6D05),
-                      ),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(
-                          'Wellness tracker only · Not a medical device. Consult your physician for medical advice.',
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.w600,
-                            color: context.isDarkMode
-                                ? const Color(0xFFFDE68A)
-                                : const Color(0xFF6B5404),
+                      Container(
+                        width: 52,
+                        height: 52,
+                        decoration: BoxDecoration(
+                          borderRadius: BorderRadius.circular(16),
+                          border: Border.all(
+                            color: AppColors.mint.withAlpha(
+                              context.isDarkMode ? 70 : 130,
+                            ),
                           ),
+                        ),
+                        clipBehavior: Clip.antiAlias,
+                        child: Image.asset(
+                          'assets/images/home_hero_bloomi.jpg',
+                          fit: BoxFit.cover,
+                          errorBuilder: (_, _, _) => Container(
+                            color: AppColors.mintLight,
+                            child: const Icon(
+                              Icons.eco_rounded,
+                              color: AppColors.mintDark,
+                            ),
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              'Your Wellness Snapshot',
+                              style: TextStyle(
+                                fontFamily: 'Baloo 2',
+                                fontWeight: FontWeight.w700,
+                                fontSize: 17,
+                                height: 1.1,
+                                color: context.appInk,
+                              ),
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              'Wellness tracker only · Not a medical device.',
+                              style: TextStyle(
+                                fontSize: 11.5,
+                                fontWeight: FontWeight.w600,
+                                color: context.appSlate,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Container(
+                        padding: const EdgeInsets.all(8),
+                        decoration: BoxDecoration(
+                          color: context.isDarkMode
+                              ? const Color(0xFF1F3B34)
+                              : Colors.white.withAlpha(220),
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        child: Icon(
+                          CupertinoIcons.heart_fill,
+                          size: 18,
+                          color: context.isDarkMode
+                              ? const Color(0xFFFB7185)
+                              : const Color(0xFFE11D48),
                         ),
                       ),
                     ],
@@ -390,9 +465,7 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                         Icon(
                           CupertinoIcons.arrow_2_circlepath,
                           size: 18,
-                          color: context.isDarkMode
-                              ? const Color(0xFF14B8A6)
-                              : const Color(0xFF0F766E),
+                          color: context.appPrimaryStrong,
                         ),
                         const SizedBox(width: 8),
                         Expanded(
@@ -442,7 +515,7 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           color: context.appSurface,
                           borderRadius: BorderRadius.circular(14),
                           border: Border.all(
-                            color: AppColors.mint.withAlpha(160),
+                            color: context.appPrimary.withAlpha(180),
                           ),
                           boxShadow: context.appCardShadow,
                         ),
@@ -452,9 +525,7 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                             Icon(
                               CupertinoIcons.pencil,
                               size: 14,
-                              color: context.isDarkMode
-                                  ? const Color(0xFF14B8A6)
-                                  : const Color(0xFF0F766E),
+                              color: context.appPrimaryStrong,
                             ),
                             const SizedBox(width: 4),
                             Text(
@@ -462,9 +533,7 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                               style: TextStyle(
                                 fontSize: 12,
                                 fontWeight: FontWeight.w700,
-                                color: context.isDarkMode
-                                    ? const Color(0xFF14B8A6)
-                                    : const Color(0xFF0F766E),
+                                color: context.appPrimaryStrong,
                               ),
                             ),
                           ],
@@ -489,12 +558,14 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                       label: 'Steps',
                       value: bundle.steps.toString(),
                       unit: '/ ${_formatNumber(data.stepGoal)}',
-                      icon: CupertinoIcons.flame_fill,
+                      icon: Icons.directions_walk_rounded,
                       animationMetricType: 'steps',
-                      backgroundColor: AppColors.mint,
-                      trend: HealthCalculators.formatDistance(
-                        effectiveDistMeters,
-                      ),
+                      backgroundColor: const Color(0xFFE5F8F3),
+                      trend: _isPremium
+                          ? HealthCalculators.formatDistance(
+                              effectiveDistMeters,
+                            )
+                          : 'Daily Goal',
                       onTap: () async {
                         if (bundle.steps == 0) {
                           final hasPerm = await sl<HealthRepository>()
@@ -522,14 +593,18 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? bundle.heartRate.toInt().toString()
                           : '--',
                       unit: 'BPM',
-                      icon: CupertinoIcons.heart_fill,
+                      icon: Icons.favorite_rounded,
                       animationMetricType: 'heart_rate',
-                      backgroundColor: AppColors.peach,
+                      backgroundColor: const Color(0xFFFFEAF0),
                       trend: bundle.minHeartRate > 0
                           ? '${bundle.minHeartRate.toInt()}-${bundle.maxHeartRate.toInt()} bpm'
                           : '~${bundle.restingHeartRate.toInt()} bpm',
-                      onTap: () =>
-                          context.push('/health/metric-detail?type=heart_rate'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/metric-detail?type=heart_rate'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 3. Sleep
@@ -539,13 +614,18 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? '${bundle.sleepDuration.inHours}h ${bundle.sleepDuration.inMinutes % 60}m'
                           : '--',
                       unit: '',
-                      icon: CupertinoIcons.moon_fill,
+                      icon: Icons.bedtime_rounded,
                       animationMetricType: 'sleep',
-                      backgroundColor: AppColors.lilac,
+                      backgroundColor: const Color(0xFFF1ECFF),
                       trend: bundle.sleepDuration.inMinutes > 0
                           ? 'Recorded'
                           : 'No data yet',
-                      onTap: () => context.push('/health/sleep-detail'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/sleep-detail'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 4. SpO2 Blood Oxygen
@@ -555,14 +635,18 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? '${bundle.spo2Percentage.toStringAsFixed(0)}%'
                           : '--',
                       unit: '',
-                      icon: CupertinoIcons.wind,
+                      icon: Icons.bloodtype_rounded,
                       animationMetricType: 'spo2',
-                      backgroundColor: AppColors.sky,
+                      backgroundColor: const Color(0xFFE3F3FD),
                       trend: bundle.spo2Percentage > 0
                           ? 'Healthy Range'
                           : 'No reading',
-                      onTap: () =>
-                          context.push('/health/metric-detail?type=spo2'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/metric-detail?type=spo2'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 5. Active & Workout Burned Calories
@@ -572,12 +656,16 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? HealthCalculators.formatCalories(totalBurned)
                           : '--',
                       unit: totalBurned > 0 ? 'kcal' : '',
-                      icon: CupertinoIcons.flame_fill,
+                      icon: Icons.local_fire_department_rounded,
                       animationMetricType: 'burned',
-                      backgroundColor: AppColors.butter,
+                      backgroundColor: const Color(0xFFFFF0E4),
                       trend: burnedTrend,
-                      onTap: () =>
-                          context.push('/health/metric-detail?type=calories'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/metric-detail?type=calories'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 6. Weight & BMI
@@ -587,13 +675,18 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? data.latestWeightKg.toStringAsFixed(1)
                           : '--',
                       unit: data.latestWeightKg > 0 ? 'kg' : '',
-                      icon: CupertinoIcons.gauge,
+                      icon: Icons.monitor_weight_rounded,
                       animationMetricType: 'weight',
-                      backgroundColor: AppColors.mint,
+                      backgroundColor: const Color(0xFFE5F8F3),
                       trend: data.latestWeightKg > 0
                           ? 'Recorded'
                           : 'Tap to log',
-                      onTap: () => context.push('/health/weight-body'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/weight-body'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 7. Blood Pressure
@@ -605,14 +698,17 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? '${data.latestSystolicBp!.toInt()}/${data.latestDiastolicBp!.toInt()}'
                           : '--/--',
                       unit: data.latestSystolicBp != null ? 'mmHg' : '',
-                      icon: CupertinoIcons.waveform_path_ecg,
+                      icon: Icons.monitor_heart_rounded,
                       animationMetricType: 'blood_pressure',
-                      backgroundColor: AppColors.peach,
+                      backgroundColor: const Color(0xFFFFEAF0),
                       trend: data.latestSystolicBp != null
                           ? 'Recorded'
                           : 'Tap to log',
+                      isLocked: !_isPremium,
                       onTap: () => context.push(
-                        '/health/metric-detail?type=blood_pressure',
+                        _isPremium
+                            ? '/health/metric-detail?type=blood_pressure'
+                            : '/settings/premium',
                       ),
                     ),
 
@@ -621,12 +717,16 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                       label: 'Distance',
                       value: distComponents.value,
                       unit: distComponents.unit,
-                      icon: CupertinoIcons.location_solid,
+                      icon: Icons.route_rounded,
                       animationMetricType: 'distance',
-                      backgroundColor: AppColors.sky,
+                      backgroundColor: const Color(0xFFE3F3FD),
                       trend: 'Total movement',
-                      onTap: () =>
-                          context.push('/health/metric-detail?type=distance'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/metric-detail?type=distance'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 9. Blood Glucose
@@ -636,16 +736,19 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? glucoseEntry.value.toStringAsFixed(0)
                           : '--',
                       unit: glucoseEntry != null ? glucoseEntry.unit : '',
-                      icon: CupertinoIcons.drop_fill,
-                      animationMetricType: 'blood_pressure',
-                      backgroundColor: AppColors.mint,
+                      icon: Icons.water_drop_rounded,
+                      backgroundColor: const Color(0xFFE5F8F3),
                       trend: glucoseEntry != null
                           ? DateFormat(
                               'MMM d, h:mm a',
                             ).format(glucoseEntry.measuredAt)
                           : 'Tap to log',
-                      onTap: () =>
-                          context.push('/health/manual-body?type=sugar'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/manual-body?type=sugar'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 10. Temperature
@@ -655,16 +758,19 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? tempEntry.value.toStringAsFixed(1)
                           : '--',
                       unit: tempEntry != null ? tempEntry.unit : '',
-                      icon: CupertinoIcons.thermometer,
-                      animationMetricType: 'sleep',
-                      backgroundColor: AppColors.peach,
+                      icon: Icons.thermostat_rounded,
+                      backgroundColor: const Color(0xFFFFF0E4),
                       trend: tempEntry != null
                           ? DateFormat(
                               'MMM d, h:mm a',
                             ).format(tempEntry.measuredAt)
                           : 'Tap to log',
-                      onTap: () =>
-                          context.push('/health/manual-body?type=temp'),
+                      isLocked: !_isPremium,
+                      onTap: () => context.push(
+                        _isPremium
+                            ? '/health/manual-body?type=temp'
+                            : '/settings/premium',
+                      ),
                     ),
 
                     // 11. Waist & Hip
@@ -674,16 +780,18 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                           ? '${waistEntry?.value.toInt() ?? '--'}/${hipEntry?.value.toInt() ?? '--'}'
                           : '--/--',
                       unit: 'cm',
-                      icon: CupertinoIcons.chart_bar_alt_fill,
-                      animationMetricType: 'weight',
-                      backgroundColor: AppColors.butter,
+                      icon: Icons.straighten_rounded,
+                      backgroundColor: const Color(0xFFFFF8E1),
                       trend: waistEntry != null
                           ? DateFormat(
                               'MMM d, h:mm a',
                             ).format(waistEntry.measuredAt)
                           : 'Tap to log',
+                      isLocked: !_isPremium,
                       onTap: () => context.push(
-                        '/health/manual-body?type=circumference',
+                        _isPremium
+                            ? '/health/manual-body?type=circumference'
+                            : '/settings/premium',
                       ),
                     ),
                   ],
@@ -699,16 +807,24 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                 const SizedBox(height: AppSpacing.md),
 
                 // Workouts Section
-                Container(
-                  padding: const EdgeInsets.all(AppSpacing.md),
-                  decoration: BoxDecoration(
-                    color: context.appSurface,
-                    borderRadius: const BorderRadius.all(
-                      Radius.circular(AppSpacing.cardRadius),
+                if (!_isPremium)
+                  PremiumLockedTile(
+                    title: "Today's Workouts",
+                    subtitle:
+                        'Log workouts, sets & active burn with Bloomi Premium.',
+                    onTap: () => context.push('/settings/premium'),
+                  )
+                else
+                  Container(
+                    padding: const EdgeInsets.all(AppSpacing.md),
+                    decoration: BoxDecoration(
+                      color: context.appSurface,
+                      borderRadius: const BorderRadius.all(
+                        Radius.circular(AppSpacing.cardRadius),
+                      ),
+                      boxShadow: context.appCardShadow,
                     ),
-                    boxShadow: context.appCardShadow,
-                  ),
-                  child: Column(
+                    child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Row(
@@ -917,10 +1033,16 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
                   children: [
                     Expanded(
                       child: PillButton(
-                        label: 'Manual Body Entry',
+                        label: _isPremium
+                            ? 'Manual Body Entry'
+                            : 'Manual Body Entry 🔒',
                         icon: CupertinoIcons.square_pencil,
                         variant: PillButtonVariant.secondary,
-                        onPressed: () => context.push('/health/manual-body'),
+                        onPressed: () => context.push(
+                          _isPremium
+                              ? '/health/manual-body'
+                              : '/settings/premium',
+                        ),
                       ),
                     ),
                     const SizedBox(width: AppSpacing.sm),

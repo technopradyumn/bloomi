@@ -195,3 +195,60 @@ class HealthOverviewEntity extends Equatable {
       ];
 }
 
+enum HealthMetricTimeRange { day, week, month, year }
+
+class MetricRangeData extends Equatable {
+  const MetricRangeData({
+    required this.range,
+    required this.buckets,
+    required this.axisLabels,
+    required this.primaryValue,
+    required this.previousPrimaryValue,
+    required this.minValue,
+    required this.avgValue,
+    required this.maxValue,
+    required this.totalValue,
+    required this.distanceMeters,
+    required this.caloriesBurned,
+    required this.workoutCalories,
+    required this.activeMinutes,
+    required this.activeDays,
+    this.secondaryValue = 0.0,
+  });
+
+  final HealthMetricTimeRange range;
+  final List<double> buckets;
+  final List<String> axisLabels;
+  final double primaryValue;
+  final double previousPrimaryValue;
+  final double minValue;
+  final double avgValue;
+  final double maxValue;
+  final double totalValue;
+  final double distanceMeters;
+  final double caloriesBurned;
+  final double workoutCalories;
+  final int activeMinutes;
+  final int activeDays;
+  final double secondaryValue;
+
+  @override
+  List<Object?> get props => [
+        range,
+        buckets,
+        axisLabels,
+        primaryValue,
+        previousPrimaryValue,
+        minValue,
+        avgValue,
+        maxValue,
+        totalValue,
+        distanceMeters,
+        caloriesBurned,
+        workoutCalories,
+        activeMinutes,
+        activeDays,
+        secondaryValue,
+      ];
+}
+

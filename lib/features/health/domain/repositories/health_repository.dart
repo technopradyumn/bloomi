@@ -10,6 +10,10 @@ abstract class HealthRepository {
   Future<String> getPreferredHealthSource();
   Future<void> setPreferredHealthSource(String source);
   Future<HealthDataBundleEntity> getLatestBundle({bool forceRefresh = false});
+  Future<MetricRangeData> getMetricRangeData({
+    required String metricType,
+    required HealthMetricTimeRange range,
+  });
 
   Stream<List<BodyEntry>> watchBodyEntries({String? type, int? limit});
   Future<List<BodyEntry>> getRecentBodyEntries({String? type, int limit = 20});

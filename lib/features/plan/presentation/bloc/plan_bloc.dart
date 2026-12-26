@@ -10,9 +10,8 @@ class PlanBloc extends Bloc<PlanEvent, PlanState> {
   final PlanRepository _repository;
   DateTime? _currentDate;
 
-  PlanBloc({required PlanRepository repository})
-      : _repository = repository,
-        super(const PlanInitial()) {
+  PlanBloc({required this._repository})
+      : super(const PlanInitial()) {
     on<PlanRequested>(_onPlanRequested);
     on<PlanMealSwapped>(_onMealSwapped);
     on<PlanChecklistToggled>(_onChecklistToggled);

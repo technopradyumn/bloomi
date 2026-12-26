@@ -10,9 +10,8 @@ part 'health_state.dart';
 class HealthBloc extends Bloc<HealthEvent, HealthState> {
   final HealthRepository _repository;
 
-  HealthBloc({required HealthRepository repository})
-      : _repository = repository,
-        super(const HealthInitial()) {
+  HealthBloc({required this._repository})
+      : super(const HealthInitial()) {
     on<HealthOverviewRequested>(_onOverviewRequested);
     on<HealthBodyEntryLogged>(_onBodyEntryLogged);
     on<HealthWorkoutLogged>(_onWorkoutLogged);

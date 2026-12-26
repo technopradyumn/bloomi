@@ -1,9 +1,10 @@
 import 'package:bloomi/core/constants/app_colors.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/widgets/animated_card_background.dart';
 import 'package:bloomi/core/widgets/metric_animations/health_metric_animations.dart';
-import 'package:flutter/material.dart';
+import 'package:bloomi/core/widgets/premium_lock_view.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A polished, tactile stat card featuring:
 /// - Adaptive light/dark theme colors
@@ -22,6 +23,7 @@ class PastelStatCard extends StatefulWidget {
     this.onTap,
     this.animationMetricType,
     this.customAnimation,
+    this.isLocked = false,
     super.key,
   });
 
@@ -35,6 +37,7 @@ class PastelStatCard extends StatefulWidget {
   final VoidCallback? onTap;
   final String? animationMetricType;
   final Widget? customAnimation;
+  final bool isLocked;
 
   @override
   State<PastelStatCard> createState() => _PastelStatCardState();
@@ -95,8 +98,9 @@ class _PastelStatCardState extends State<PastelStatCard> {
 
     return Semantics(
       button: widget.onTap != null,
-      label:
-          '${widget.label}: ${widget.value} ${widget.unit ?? ""}. ${widget.trend != null ? "Trend: ${widget.trend}" : ""}',
+      label: widget.isLocked
+          ? '${widget.label}: Premium Feature'
+          : '${widget.label}: ${widget.value} ${widget.unit ?? ""}. ${widget.trend != null ? "Trend: ${widget.trend}" : ""}',
       child: AnimatedScale(
         scale: _isPressed ? 0.96 : 1.0,
         duration: const Duration(milliseconds: 120),
@@ -152,7 +156,9 @@ class _PastelStatCardState extends State<PastelStatCard> {
                                         )
                                       : Icon(widget.icon, color: primaryTextColor, size: 16)),
                             ),
-                            if (widget.trend != null)
+                            if (widget.isLocked)
+                              const ProBadgePill()
+                            else if (widget.trend != null)
                               Flexible(
                                 child: Container(
                                   margin: const EdgeInsets.only(left: 4),
@@ -208,34 +214,55 @@ class _PastelStatCardState extends State<PastelStatCard> {
                         FittedBox(
                           fit: BoxFit.scaleDown,
                           alignment: Alignment.centerLeft,
-                          child: Row(
-                            crossAxisAlignment: CrossAxisAlignment.baseline,
-                            textBaseline: TextBaseline.alphabetic,
-                            children: [
-                              Text(
-                                widget.value,
-                                style: TextStyle(
-                                  fontFamily: 'Baloo 2',
-                                  fontWeight: FontWeight.w700,
-                                  fontSize: 30,
-                                  height: 1.0,
-                                  color: primaryTextColor,
+                          child: widget.isLocked
+                              ? Row(
+                                  children: [
+                                    Icon(
+                                      CupertinoIcons.lock_fill,
+                                      size: 20,
+                                      color: primaryTextColor,
+                                    ),
+                                    const SizedBox(width: 6),
+                                    Text(
+                                      'Premium',
+                                      style: TextStyle(
+                                        fontFamily: 'Baloo 2',
+                                        fontWeight: FontWeight.w700,
+                                        fontSize: 22,
+                                        height: 1.0,
+                                        color: primaryTextColor,
+                                      ),
+                                    ),
+                                  ],
+                                )
+                              : Row(
+                                  crossAxisAlignment: CrossAxisAlignment.baseline,
+                                  textBaseline: TextBaseline.alphabetic,
+                                  children: [
+                                    Text(
+                                      widget.value,
+                                      style: TextStyle(
+                                        fontFamily: 'Baloo 2',
+                                        fontWeight: FontWeight.w700,
+                                        fontSize: 30,
+                                        height: 1.0,
+                                        color: primaryTextColor,
+                                      ),
+                                    ),
+                                    if (widget.unit != null) ...[
+                                      const SizedBox(width: 4),
+                                      Text(
+                                        widget.unit!,
+                                        style: TextStyle(
+                                          fontFamily: 'Nunito',
+                                          fontWeight: FontWeight.w700,
+                                          fontSize: 13,
+                                          color: primaryTextColor,
+                                        ),
+                                      ),
+                                    ],
+                                  ],
                                 ),
-                              ),
-                              if (widget.unit != null) ...[
-                                const SizedBox(width: 4),
-                                Text(
-                                  widget.unit!,
-                                  style: TextStyle(
-                                    fontFamily: 'Nunito',
-                                    fontWeight: FontWeight.w700,
-                                    fontSize: 13,
-                                    color: primaryTextColor,
-                                  ),
-                                ),
-                              ],
-                            ],
-                          ),
                         ),
                       ],
                     ),

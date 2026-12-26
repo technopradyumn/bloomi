@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
@@ -10,8 +11,8 @@ import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
 import 'package:bloomi/features/profile/domain/repositories/profile_repository.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:drift/drift.dart' as drift;
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
@@ -32,6 +33,7 @@ class _ProfilePageState extends State<ProfilePage> {
   late final Stream<BodyEntry?> _weightStream;
   late final Stream<BodyEntry?> _waistStream;
   late final Stream<BodyEntry?> _hipStream;
+  StreamSubscription<bool>? _premiumSub;
 
   @override
   void initState() {
@@ -43,7 +45,16 @@ class _ProfilePageState extends State<ProfilePage> {
     _waistStream = profileRepo.watchLatestWaist();
     _hipStream = profileRepo.watchLatestHip();
     _checkPremium();
+    _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
+      if (mounted) setState(() => _isPremium = val);
+    });
     _loadHealthStats();
+  }
+
+  @override
+  void dispose() {
+    _premiumSub?.cancel();
+    super.dispose();
   }
 
   Future<void> _checkPremium() async {
@@ -55,7 +66,7 @@ class _ProfilePageState extends State<ProfilePage> {
         });
       }
     } catch (_) {
-      if (mounted) setState(() => _isPremium = true);
+      if (mounted) setState(() => _isPremium = false);
     }
   }
 
@@ -253,23 +264,25 @@ class _ProfilePageState extends State<ProfilePage> {
                                   Expanded(
                                     child: _buildHealthCard(
                                       title: 'Weight',
-                                      value: '${weight.toStringAsFixed(1)} kg',
-                                      subtitle: weightDateStr,
-                                      icon: CupertinoIcons.gauge,
+                                      value: _isPremium ? '${weight.toStringAsFixed(1)} kg' : 'Premium',
+                                      subtitle: _isPremium ? weightDateStr : 'Unlock weight tracking',
+                                      icon: _isPremium ? CupertinoIcons.gauge : CupertinoIcons.lock_fill,
                                       color: AppColors.mint,
-                                      onTap: () => context.push('/health/weight'),
+                                      isLocked: !_isPremium,
+                                      onTap: () => context.push(_isPremium ? '/health/weight' : '/settings/premium'),
                                     ),
                                   ),
                                   const SizedBox(width: AppSpacing.sm),
                                   Expanded(
                                     child: _buildHealthCard(
                                       title: 'Live BMI',
-                                      value: bmi.toStringAsFixed(1),
-                                      subtitle: bmiCategory,
-                                      icon: CupertinoIcons.waveform_path_ecg,
+                                      value: _isPremium ? bmi.toStringAsFixed(1) : 'Premium',
+                                      subtitle: _isPremium ? bmiCategory : 'Unlock BMI insights',
+                                      icon: _isPremium ? CupertinoIcons.waveform_path_ecg : CupertinoIcons.lock_fill,
                                       color: AppColors.lilac,
-                                      badgeColor: bmiColor,
-                                      onTap: () => context.push('/profile/edit-body'),
+                                      badgeColor: _isPremium ? bmiColor : null,
+                                      isLocked: !_isPremium,
+                                      onTap: () => context.push(_isPremium ? '/profile/edit-body' : '/settings/premium'),
                                     ),
                                   ),
                                 ],
@@ -282,26 +295,40 @@ class _ProfilePageState extends State<ProfilePage> {
                                   Expanded(
                                     child: _buildHealthCard(
                                       title: 'Waist',
-                                      value: waistEntry != null
-                                          ? '${waistEntry.value.toStringAsFixed(1)} ${waistEntry.unit}'
-                                          : '-- cm',
-                                      subtitle: waistDateStr,
-                                      icon: CupertinoIcons.chart_bar_alt_fill,
+                                      value: !_isPremium
+                                          ? 'Premium'
+                                          : (waistEntry != null
+                                                ? '${waistEntry.value.toStringAsFixed(1)} ${waistEntry.unit}'
+                                                : '-- cm'),
+                                      subtitle: _isPremium ? waistDateStr : 'Unlock body log',
+                                      icon: _isPremium ? CupertinoIcons.chart_bar_alt_fill : CupertinoIcons.lock_fill,
                                       color: AppColors.sky,
-                                      onTap: () => context.push('/health/manual-body?type=circumference'),
+                                      isLocked: !_isPremium,
+                                      onTap: () => context.push(
+                                        _isPremium
+                                            ? '/health/manual-body?type=circumference'
+                                            : '/settings/premium',
+                                      ),
                                     ),
                                   ),
                                   const SizedBox(width: AppSpacing.sm),
                                   Expanded(
                                     child: _buildHealthCard(
                                       title: 'Hip',
-                                      value: hipEntry != null
-                                          ? '${hipEntry.value.toStringAsFixed(1)} ${hipEntry.unit}'
-                                          : '-- cm',
-                                      subtitle: hipDateStr,
-                                      icon: CupertinoIcons.chart_bar_circle,
+                                      value: !_isPremium
+                                          ? 'Premium'
+                                          : (hipEntry != null
+                                                ? '${hipEntry.value.toStringAsFixed(1)} ${hipEntry.unit}'
+                                                : '-- cm'),
+                                      subtitle: _isPremium ? hipDateStr : 'Unlock body log',
+                                      icon: _isPremium ? CupertinoIcons.chart_bar_circle : CupertinoIcons.lock_fill,
                                       color: AppColors.butter,
-                                      onTap: () => context.push('/health/manual-body?type=circumference'),
+                                      isLocked: !_isPremium,
+                                      onTap: () => context.push(
+                                        _isPremium
+                                            ? '/health/manual-body?type=circumference'
+                                            : '/settings/premium',
+                                      ),
                                     ),
                                   ),
                                 ],
@@ -309,7 +336,7 @@ class _ProfilePageState extends State<ProfilePage> {
                               const SizedBox(height: AppSpacing.sm),
 
                               // Waist-to-Hip Ratio (WHR) Card
-                              if (whr != null) ...[
+                              if (_isPremium && whr != null) ...[
                                 InkWell(
                                   onTap: () => context.push('/health/manual-body?type=circumference'),
                                   borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
@@ -470,7 +497,8 @@ class _ProfilePageState extends State<ProfilePage> {
                                 title: 'Weight & Body Composition',
                                 subtitle: 'Weigh-in logs, BMI timeline & progress charts',
                                 trailingLabel: 'Weight Log',
-                                onTap: () => context.push('/health/weight'),
+                                isLocked: !_isPremium,
+                                onTap: () => context.push(_isPremium ? '/health/weight' : '/settings/premium'),
                               ),
 
                               // 4. Waist, Hip & Body Measurements Log
@@ -480,7 +508,12 @@ class _ProfilePageState extends State<ProfilePage> {
                                 title: 'Waist, Hip & Body Values',
                                 subtitle: 'Circumference, blood pressure, glucose & temperature',
                                 trailingLabel: 'Body Log',
-                                onTap: () => context.push('/health/manual-body?type=circumference'),
+                                isLocked: !_isPremium,
+                                onTap: () => context.push(
+                                  _isPremium
+                                      ? '/health/manual-body?type=circumference'
+                                      : '/settings/premium',
+                                ),
                               ),
 
                               // 5. Sleep Log
@@ -490,17 +523,19 @@ class _ProfilePageState extends State<ProfilePage> {
                                 title: 'Sleep & Night Recovery',
                                 subtitle: 'Sleep duration, quality score & rest metrics',
                                 trailingLabel: 'Sleep Log',
-                                onTap: () => context.push('/health/sleep'),
+                                isLocked: !_isPremium,
+                                onTap: () => context.push(_isPremium ? '/health/sleep' : '/settings/premium'),
                               ),
 
-                              // 6. Activity & Steps Log
+                              // 6. Activity & Workouts Log
                               _buildDataLogCard(
                                 icon: CupertinoIcons.flame_fill,
                                 color: AppColors.peach,
-                                title: 'Steps, Walking & Activity',
-                                subtitle: 'Pedometer steps, active calorie burn & workouts',
-                                trailingLabel: 'Activity Log',
-                                onTap: () => context.push('/health/workout'),
+                                title: 'Workouts & Activity Log',
+                                subtitle: 'Exercise duration, intensity & active calorie burn',
+                                trailingLabel: 'Workouts',
+                                isLocked: !_isPremium,
+                                onTap: () => context.push(_isPremium ? '/health/workout' : '/settings/premium'),
                               ),
 
                               // 7. Surroundings Log
@@ -533,39 +568,107 @@ class _ProfilePageState extends State<ProfilePage> {
     required String displayName,
     required String email,
   }) {
+    final isDark = context.isDarkMode;
     return Container(
       padding: const EdgeInsets.all(AppSpacing.md),
       decoration: BoxDecoration(
         color: context.appSurface,
         borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
         boxShadow: context.appCardShadow,
-        border: Border.all(color: context.appBorderColor),
+        border: Border.all(
+          color: _isPremium
+              ? const Color(0xFFF59E0B).withAlpha(180)
+              : context.appBorderColor,
+          width: _isPremium ? 1.5 : 1.0,
+        ),
       ),
       child: Column(
         children: [
           Row(
             children: [
-              CircleAvatar(
-                radius: 34,
-                backgroundColor: Color.alphaBlend(AppColors.mint.withAlpha(64), context.appSurface),
-                child: const MascotWidget(
-                  state: MascotState.happy,
-                  size: 52,
-                ),
+              Stack(
+                clipBehavior: Clip.none,
+                children: [
+                  CircleAvatar(
+                    radius: 34,
+                    backgroundColor: Color.alphaBlend(
+                      (_isPremium ? const Color(0xFFF59E0B) : AppColors.mint)
+                          .withAlpha(56),
+                      context.appSurface,
+                    ),
+                    child: const MascotWidget(
+                      state: MascotState.happy,
+                      size: 52,
+                    ),
+                  ),
+                  if (_isPremium)
+                    Positioned(
+                      right: -2,
+                      bottom: -2,
+                      child: Container(
+                        padding: const EdgeInsets.all(4),
+                        decoration: BoxDecoration(
+                          color: const Color(0xFFF59E0B),
+                          shape: BoxShape.circle,
+                          border: Border.all(
+                            color: context.appSurface,
+                            width: 2,
+                          ),
+                        ),
+                        child: const Icon(
+                          CupertinoIcons.star_fill,
+                          size: 11,
+                          color: Colors.white,
+                        ),
+                      ),
+                    ),
+                ],
               ),
               const SizedBox(width: AppSpacing.md),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      displayName,
-                      style: TextStyle(
-                        fontFamily: 'Baloo 2',
-                        fontWeight: FontWeight.w700,
-                        fontSize: 20,
-                        color: context.appInk,
-                      ),
+                    Row(
+                      children: [
+                        Flexible(
+                          child: Text(
+                            displayName,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              fontFamily: 'Baloo 2',
+                              fontWeight: FontWeight.w700,
+                              fontSize: 20,
+                              color: context.appInk,
+                            ),
+                          ),
+                        ),
+                        if (_isPremium) ...[
+                          const SizedBox(width: 6),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 7,
+                              vertical: 2,
+                            ),
+                            decoration: BoxDecoration(
+                              gradient: const LinearGradient(
+                                colors: [Color(0xFFF59E0B), Color(0xFFD97706)],
+                              ),
+                              borderRadius: BorderRadius.circular(8),
+                            ),
+                            child: const Text(
+                              'PRO',
+                              style: TextStyle(
+                                fontSize: 10,
+                                fontWeight: FontWeight.w900,
+                                color: Colors.white,
+                                letterSpacing: 0.4,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
                     ),
                     Text(
                       email,
@@ -574,18 +677,45 @@ class _ProfilePageState extends State<ProfilePage> {
                       overflow: TextOverflow.ellipsis,
                     ),
                     const SizedBox(height: 6),
-                    Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                      decoration: BoxDecoration(
-                        color: Color.alphaBlend(AppColors.mint.withAlpha(51), context.appSurface),
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                      child: Text(
-                        '🌸 Bloomi Member',
-                        style: TextStyle(
-                          fontSize: 11,
-                          fontWeight: FontWeight.w700,
-                          color: context.isDarkMode ? AppColors.darkMint : AppColors.mintDark,
+                    InkWell(
+                      onTap: () async {
+                        await context.push('/settings/premium');
+                        await _checkPremium();
+                      },
+                      borderRadius: BorderRadius.circular(12),
+                      child: Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                        decoration: BoxDecoration(
+                          color: _isPremium
+                              ? (isDark
+                                    ? const Color(0xFFF59E0B).withAlpha(45)
+                                    : const Color(0xFFFEF3C7))
+                              : Color.alphaBlend(
+                                  AppColors.mint.withAlpha(51),
+                                  context.appSurface,
+                                ),
+                          borderRadius: BorderRadius.circular(12),
+                          border: _isPremium
+                              ? Border.all(
+                                  color: const Color(0xFFF59E0B).withAlpha(160),
+                                )
+                              : null,
+                        ),
+                        child: Text(
+                          _isPremium
+                              ? '👑 Bloomi Premium'
+                              : '🌸 Bloomi Member',
+                          style: TextStyle(
+                            fontSize: 11,
+                            fontWeight: FontWeight.w800,
+                            color: _isPremium
+                                ? (isDark
+                                      ? const Color(0xFFFDE68A)
+                                      : const Color(0xFF92400E))
+                                : (isDark
+                                      ? AppColors.darkMint
+                                      : AppColors.mintDark),
+                          ),
                         ),
                       ),
                     ),
@@ -645,78 +775,108 @@ class _ProfilePageState extends State<ProfilePage> {
     required IconData icon,
     required Color color,
     Color? badgeColor,
+    bool isLocked = false,
     required VoidCallback onTap,
   }) {
-    final solidBg = Color.alphaBlend(color.withAlpha(46), context.appSurface);
+    final isDark = context.isDarkMode;
+    final iconBg = Color.alphaBlend(
+      color.withAlpha(isDark ? 48 : 85),
+      context.appSurface,
+    );
 
-    return InkWell(
-      onTap: onTap,
-      borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
-      child: Container(
-        padding: const EdgeInsets.all(AppSpacing.md),
-        decoration: BoxDecoration(
-          color: solidBg,
-          borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
-          border: Border.all(color: color, width: 1.5),
-          boxShadow: context.appCardShadow,
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Container(
-                  padding: const EdgeInsets.all(6),
-                  decoration: BoxDecoration(
-                    color: context.appSurface,
-                    borderRadius: BorderRadius.circular(8),
-                  ),
-                  child: Icon(icon, color: context.appInk, size: 16),
-                ),
-                if (badgeColor != null)
+    return Material(
+      color: context.appSurface,
+      borderRadius: BorderRadius.circular(18),
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(18),
+        child: Container(
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(
+              color: isDark
+                  ? context.appBorderColor
+                  : color.withAlpha(110),
+              width: 1,
+            ),
+            boxShadow: context.appCardShadow,
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
                   Container(
-                    width: 10,
-                    height: 10,
+                    width: 34,
+                    height: 34,
                     decoration: BoxDecoration(
-                      color: badgeColor,
-                      shape: BoxShape.circle,
+                      color: iconBg,
+                      borderRadius: BorderRadius.circular(10),
                     ),
+                    child: Icon(icon, color: context.appInk, size: 17),
                   ),
-              ],
-            ),
-            const SizedBox(height: 10),
-            Text(
-              title,
-              style: TextStyle(
-                fontSize: 12,
-                fontWeight: FontWeight.w700,
-                color: context.appSlate,
+                  if (isLocked)
+                    Container(
+                      padding: const EdgeInsets.all(5),
+                      decoration: BoxDecoration(
+                        color: context.appBackground,
+                        shape: BoxShape.circle,
+                        border: Border.all(color: context.appBorderColor),
+                      ),
+                      child: Icon(
+                        CupertinoIcons.lock_fill,
+                        size: 11,
+                        color: context.appSlate,
+                      ),
+                    )
+                  else if (badgeColor != null)
+                    Container(
+                      width: 10,
+                      height: 10,
+                      decoration: BoxDecoration(
+                        color: badgeColor,
+                        shape: BoxShape.circle,
+                      ),
+                    ),
+                ],
               ),
-            ),
-            const SizedBox(height: 2),
-            Text(
-              value,
-              style: TextStyle(
-                fontFamily: 'Baloo 2',
-                fontWeight: FontWeight.w700,
-                fontSize: 17,
-                color: context.appInk,
+              const SizedBox(height: 12),
+              Text(
+                title,
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  color: context.appSlate,
+                ),
               ),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-            ),
-            Text(
-              subtitle,
-              style: TextStyle(
-                fontSize: 11,
-                color: context.appSlate,
-                fontWeight: FontWeight.w600,
+              const SizedBox(height: 2),
+              Text(
+                value,
+                style: TextStyle(
+                  fontFamily: 'Baloo 2',
+                  fontWeight: FontWeight.w800,
+                  fontSize: 20,
+                  height: 1.1,
+                  color: isLocked ? context.appSlate : context.appInk,
+                ),
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
               ),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-            ),
-          ],
+              const SizedBox(height: 2),
+              Text(
+                subtitle,
+                style: TextStyle(
+                  fontSize: 11.5,
+                  color: context.appSlate,
+                  fontWeight: FontWeight.w600,
+                ),
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -728,62 +888,119 @@ class _ProfilePageState extends State<ProfilePage> {
     required String title,
     required String subtitle,
     required String trailingLabel,
+    bool isLocked = false,
     required VoidCallback onTap,
   }) {
+    final isDark = context.isDarkMode;
     return Container(
-      margin: const EdgeInsets.only(bottom: AppSpacing.sm),
+      margin: const EdgeInsets.only(bottom: 10),
       decoration: BoxDecoration(
         color: context.appSurface,
-        borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+        borderRadius: BorderRadius.circular(18),
         boxShadow: context.appCardShadow,
         border: Border.all(color: context.appBorderColor),
       ),
-      child: ListTile(
-        contentPadding: const EdgeInsets.symmetric(horizontal: AppSpacing.md, vertical: 4),
-        leading: Container(
-          width: 44,
-          height: 44,
-          decoration: BoxDecoration(
-            color: Color.alphaBlend(color.withAlpha(51), context.appSurface),
-            borderRadius: BorderRadius.circular(12),
-          ),
-          child: Icon(icon, color: context.appInk, size: 22),
-        ),
-        title: Text(
-          title,
-          style: TextStyle(
-            fontWeight: FontWeight.w700,
-            fontSize: 15,
-            color: context.appInk,
-          ),
-        ),
-        subtitle: Text(
-          subtitle,
-          style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: context.appSlate),
-        ),
-        trailing: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-              decoration: BoxDecoration(
-                color: Color.alphaBlend(color.withAlpha(46), context.appSurface),
-                borderRadius: BorderRadius.circular(8),
-              ),
-              child: Text(
-                trailingLabel,
-                style: TextStyle(
-                  fontSize: 11,
-                  fontWeight: FontWeight.w700,
-                  color: context.appInk,
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(18),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+            child: Row(
+              children: [
+                Container(
+                  width: 44,
+                  height: 44,
+                  decoration: BoxDecoration(
+                    color: Color.alphaBlend(
+                      color.withAlpha(isDark ? 48 : 78),
+                      context.appSurface,
+                    ),
+                    borderRadius: BorderRadius.circular(13),
+                  ),
+                  child: Icon(icon, color: context.appInk, size: 21),
                 ),
-              ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontWeight: FontWeight.w700,
+                          fontSize: 15,
+                          color: context.appInk,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        subtitle,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
+                          color: context.appSlate,
+                          height: 1.25,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 10),
+                if (isLocked)
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 8,
+                      vertical: 5,
+                    ),
+                    decoration: BoxDecoration(
+                      color: context.appBackground,
+                      borderRadius: BorderRadius.circular(10),
+                      border: Border.all(color: context.appBorderColor),
+                    ),
+                    child: Icon(
+                      CupertinoIcons.lock_fill,
+                      size: 13,
+                      color: context.appSlate,
+                    ),
+                  )
+                else
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 9,
+                      vertical: 5,
+                    ),
+                    decoration: BoxDecoration(
+                      color: Color.alphaBlend(
+                        color.withAlpha(isDark ? 45 : 65),
+                        context.appSurface,
+                      ),
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: Text(
+                      trailingLabel,
+                      style: TextStyle(
+                        fontSize: 11,
+                        fontWeight: FontWeight.w700,
+                        color: context.appInk,
+                      ),
+                    ),
+                  ),
+                const SizedBox(width: 6),
+                Icon(
+                  CupertinoIcons.chevron_right,
+                  size: 16,
+                  color: context.appSlate,
+                ),
+              ],
             ),
-            const SizedBox(width: 4),
-            Icon(CupertinoIcons.chevron_right, color: context.appSlate),
-          ],
+          ),
         ),
-        onTap: onTap,
       ),
     );
   }

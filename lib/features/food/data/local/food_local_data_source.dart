@@ -56,9 +56,7 @@ abstract class FoodLocalDataSource {
 
 class FoodLocalDataSourceImpl implements FoodLocalDataSource {
   FoodLocalDataSourceImpl(this._db,
-      {SharedPreferences? prefs, String Function()? userIdProvider})
-      : _prefs = prefs,
-        _userIdProvider = userIdProvider;
+      {this._prefs, this._userIdProvider});
   final AppDatabase _db;
   final SharedPreferences? _prefs;
   final String Function()? _userIdProvider;

@@ -32,8 +32,7 @@ abstract class HomeLocalDataSource {
 }
 
 class HomeLocalDataSourceImpl implements HomeLocalDataSource {
-  HomeLocalDataSourceImpl(this._db, {String Function()? userIdProvider})
-      : _userIdProvider = userIdProvider;
+  HomeLocalDataSourceImpl(this._db, {this._userIdProvider});
   final AppDatabase _db;
   final String Function()? _userIdProvider;
 

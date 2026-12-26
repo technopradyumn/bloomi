@@ -49,3 +49,8 @@ app.*.map.json
 *.keystore
 **/key.properties
 
+# Firebase / Google Services configs (do not push to GitHub)
+android/app/google-services.json
+**/google-services.json
+ios/Runner/GoogleService-Info.plist
+

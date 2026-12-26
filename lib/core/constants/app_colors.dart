@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract final class AppColors {
   // Pastel Light Brand Colors
@@ -92,5 +92,35 @@ extension AppThemeContext on BuildContext {
 
   Color adaptiveSolidTint(Color tintColor, [double strength = 0.12]) =>
       Color.alphaBlend(tintColor.withAlpha((strength * 255).round()), isDarkMode ? appSurface : AppColors.surface);
+
+  /// High-contrast primary accent derived from the active theme's primary color.
+  /// Deepens pastel light primaries (such as Pure Mint) so icons, selected pills,
+  /// bars, and tooltip badges stay crisp and legible in both light and dark modes.
+  Color get appPrimaryStrong {
+    final p = appPrimary;
+    if (isDarkMode) {
+      return p.computeLuminance() < 0.22
+          ? Color.lerp(p, Colors.white, 0.30)!
+          : p;
+    }
+    if (p == AppColors.mint) {
+      return Color.lerp(p, AppColors.mintDark, 0.85)!;
+    }
+    if (p.computeLuminance() > 0.45) {
+      final hsl = HSLColor.fromColor(p);
+      return hsl
+          .withLightness((hsl.lightness * 0.65).clamp(0.24, 0.44))
+          .toColor();
+    }
+    return p;
+  }
+
+  Color get appOnPrimaryStrong =>
+      appPrimaryStrong.computeLuminance() < 0.45 ? Colors.white : AppColors.ink;
+
+  Color get appPrimaryContainerTint => Color.alphaBlend(
+    appPrimary.withAlpha(isDarkMode ? 38 : 26),
+    appSurface,
+  );
 }
 

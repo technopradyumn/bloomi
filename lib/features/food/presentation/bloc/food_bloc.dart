@@ -12,19 +12,13 @@ part 'food_state.dart';
 
 class FoodBloc extends Bloc<FoodEvent, FoodState> {
   FoodBloc({
-    required WatchFoodDiaryUseCase watchFoodDiary,
-    required SearchFoodUseCase searchFood,
-    required DeleteMealUseCase deleteMeal,
-    required RestoreMealUseCase restoreMeal,
-    required CopyMealUseCase copyMeal,
-    required FoodRepository foodRepository,
-  })  : _watchFoodDiary = watchFoodDiary,
-        _searchFood = searchFood,
-        _deleteMeal = deleteMeal,
-        _restoreMeal = restoreMeal,
-        _copyMeal = copyMeal,
-        _foodRepository = foodRepository,
-        super(FoodInitialState()) {
+    required this._watchFoodDiary,
+    required this._searchFood,
+    required this._deleteMeal,
+    required this._restoreMeal,
+    required this._copyMeal,
+    required this._foodRepository,
+  })  : super(FoodInitialState()) {
     on<FoodDiaryDateChanged>(_onDateChanged);
     on<FoodDiaryNextDayRequested>(_onNextDay);
     on<FoodDiaryPreviousDayRequested>(_onPreviousDay);

@@ -1,7 +1,7 @@
 import 'package:bloomi/core/localization/app_languages.dart';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/core/services/country_detection_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';

@@ -8,9 +8,8 @@ part 'onboarding_event.dart';
 part 'onboarding_state.dart';
 
 class OnboardingBloc extends Bloc<OnboardingEvent, OnboardingState> {
-  OnboardingBloc({required OnboardingRepository onboardingRepository})
-      : _onboardingRepository = onboardingRepository,
-        super(const OnboardingInitialState()) {
+  OnboardingBloc({required this._onboardingRepository})
+      : super(const OnboardingInitialState()) {
     on<OnboardingInitialized>(_onInitialized);
     on<OnboardingLoadExistingRequested>(_onLoadExistingRequested);
     on<OnboardingNameUpdated>(_onNameUpdated);

@@ -53,6 +53,7 @@ import 'package:bloomi/core/theme/theme_cubit.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:bloomi/services/food/barcode_service.dart';
 import 'package:bloomi/services/health/health_service.dart';
+import 'package:bloomi/services/notifications/reminder_notification_service.dart';
 import 'package:bloomi/services/widget/widget_sync_service.dart';
 import 'package:bloomi/services/widgets/widget_bridge_service.dart';
 import 'package:get_it/get_it.dart';
@@ -78,6 +79,9 @@ Future<void> setupServiceLocator() async {
   sl.registerLazySingleton<WidgetBridgeService>(() => WidgetBridgeService());
   sl.registerLazySingleton<BarcodeService>(() => BarcodeService(sl()));
   sl.registerLazySingleton<HealthService>(() => HealthService());
+  sl.registerLazySingleton<ReminderNotificationService>(
+    () => ReminderNotificationService(sl()),
+  );
 
   // 3. Feature: Auth
   sl.registerLazySingleton<AuthLocalDataSource>(

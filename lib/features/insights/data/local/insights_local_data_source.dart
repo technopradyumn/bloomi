@@ -17,8 +17,7 @@ class InsightsLocalDataSourceImpl implements InsightsLocalDataSource {
   final AppDatabase _db;
   final String Function()? _userIdProvider;
 
-  InsightsLocalDataSourceImpl(this._db, {String Function()? userIdProvider})
-      : _userIdProvider = userIdProvider;
+  InsightsLocalDataSourceImpl(this._db, {this._userIdProvider});
 
   String get _currentUserId => _userIdProvider?.call() ?? 'default_user';
 
