@@ -4,7 +4,9 @@ import 'package:bloomi/app/di/injection.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
+import 'package:bloomi/core/widgets/diet_badge.dart';
 import 'package:bloomi/core/widgets/premium_lock_view.dart';
+import 'package:bloomi/features/food/data/local/global_home_meals_seed.dart';
 import 'package:bloomi/features/food/domain/entities/food_search_result_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
@@ -23,10 +25,22 @@ class FoodSearchPage extends StatefulWidget {
 class _FoodSearchPageState extends State<FoodSearchPage> {
   final TextEditingController _searchCtrl = TextEditingController();
   String _selectedCategory = 'All';
+  String _selectedDiet = 'all';
+  List<FoodSearchResultEntity> _allResults = [];
   List<FoodSearchResultEntity> _results = [];
   bool _isLoading = false;
   bool _isPremium = false;
   StreamSubscription<bool>? _premiumSub;
+
+  static const List<(String, String)> _dietFilters = [
+    ('all', 'All Diets'),
+    ('veg', 'Veg'),
+    ('pure_veg', 'Pure Veg'),
+    ('vegan', 'Vegan'),
+    ('jain', 'Jain'),
+    ('egg', 'Egg'),
+    ('non-veg', 'Non-Veg'),
+  ];
 
   final List<String> _categories = [
     'All',
@@ -71,16 +85,32 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
     super.dispose();
   }
 
+  void _applyDietFilter() {
+    _results = _allResults.where((item) {
+      final diet = classifyFoodDiet(
+        dietTags: item.dietTags,
+        name: item.name,
+        category: item.category,
+      );
+      return matchesDietFilter(
+        filter: _selectedDiet,
+        dietType: diet,
+        name: item.name,
+      );
+    }).toList();
+  }
+
   Future<void> _runSearch(String query) async {
     setState(() => _isLoading = true);
     final results = await sl<FoodRepository>().searchFoods(
       query,
       category: _selectedCategory,
-      limit: 60,
+      limit: 1000,
     );
     if (mounted) {
       setState(() {
-        _results = results;
+        _allResults = results;
+        _applyDietFilter();
         _isLoading = false;
       });
     }
@@ -236,7 +266,67 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                 },
               ),
             ),
-            const SizedBox(height: AppSpacing.sm),
+            const SizedBox(height: 8),
+
+            // Diet Filter Pills (All & Non-Veg show ALL dishes including Veg/Vegan/Jain)
+            SizedBox(
+              height: 36,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
+                itemCount: _dietFilters.length,
+                separatorBuilder: (context, index) => const SizedBox(width: 6),
+                itemBuilder: (context, index) {
+                  final (key, label) = _dietFilters[index];
+                  final isSelected = key == _selectedDiet;
+                  return ChoiceChip(
+                    label: Text(label),
+                    selected: isSelected,
+                    selectedColor: context.appPrimaryStrong,
+                    backgroundColor: context.appSurface,
+                    labelStyle: TextStyle(
+                      fontFamily: 'Nunito',
+                      fontWeight: FontWeight.w700,
+                      fontSize: 11.5,
+                      color: isSelected
+                          ? context.appOnPrimaryStrong
+                          : context.appSlate,
+                    ),
+                    onSelected: (val) {
+                      if (val) {
+                        setState(() {
+                          _selectedDiet = key;
+                          _applyDietFilter();
+                        });
+                      }
+                    },
+                  );
+                },
+              ),
+            ),
+
+            if (!_isLoading && _results.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpacing.md,
+                  8,
+                  AppSpacing.md,
+                  2,
+                ),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: Text(
+                    '${_results.length} dishes',
+                    style: TextStyle(
+                      fontFamily: 'Nunito',
+                      fontSize: 11.5,
+                      fontWeight: FontWeight.w700,
+                      color: context.appSlate,
+                    ),
+                  ),
+                ),
+              ),
+            const SizedBox(height: 4),
 
             // Search Results List
             Expanded(
@@ -248,7 +338,67 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                             mainAxisSize: MainAxisSize.min,
                             children: [
                               Icon(CupertinoIcons.search_circle, size: 48, color: context.appSlate),
-                              const SizedBox(height: AppSpacing.sm),
+                              const SizedBox(height: 8),
+
+            // Diet Filter Pills (All & Non-Veg show ALL dishes including Veg/Vegan/Jain)
+            SizedBox(
+              height: 36,
+              child: ListView.separated(
+                scrollDirection: Axis.horizontal,
+                padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
+                itemCount: _dietFilters.length,
+                separatorBuilder: (context, index) => const SizedBox(width: 6),
+                itemBuilder: (context, index) {
+                  final (key, label) = _dietFilters[index];
+                  final isSelected = key == _selectedDiet;
+                  return ChoiceChip(
+                    label: Text(label),
+                    selected: isSelected,
+                    selectedColor: context.appPrimaryStrong,
+                    backgroundColor: context.appSurface,
+                    labelStyle: TextStyle(
+                      fontFamily: 'Nunito',
+                      fontWeight: FontWeight.w700,
+                      fontSize: 11.5,
+                      color: isSelected
+                          ? context.appOnPrimaryStrong
+                          : context.appSlate,
+                    ),
+                    onSelected: (val) {
+                      if (val) {
+                        setState(() {
+                          _selectedDiet = key;
+                          _applyDietFilter();
+                        });
+                      }
+                    },
+                  );
+                },
+              ),
+            ),
+
+            if (!_isLoading && _results.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpacing.md,
+                  8,
+                  AppSpacing.md,
+                  2,
+                ),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: Text(
+                    '${_results.length} dishes',
+                    style: TextStyle(
+                      fontFamily: 'Nunito',
+                      fontSize: 11.5,
+                      fontWeight: FontWeight.w700,
+                      color: context.appSlate,
+                    ),
+                  ),
+                ),
+              ),
+            const SizedBox(height: 4),
                               Text(
                                 'No food matches found',
                                 style: TextStyle(
@@ -279,13 +429,19 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                               Divider(height: 1, color: context.appBorderColor),
                           itemBuilder: (context, index) {
                             final item = _results[index];
+                            final displayName =
+                                GlobalHomeMealsSeed.localizedNameFor(
+                              context,
+                              foodId: item.id,
+                              fallbackName: item.name,
+                            );
                             return ListTile(
                               title: Row(
                                 children: [
                                   Expanded(
                                     child: Text.rich(
                                       TextSpan(
-                                        text: item.name,
+                                        text: displayName,
                                         style: TextStyle(
                                           fontWeight: FontWeight.w700,
                                           fontSize: 15,
@@ -293,7 +449,8 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                                         ),
                                         children: [
                                           if (item.hindiName != null &&
-                                              item.hindiName!.isNotEmpty)
+                                              item.hindiName!.isNotEmpty &&
+                                              item.hindiName != displayName)
                                             TextSpan(
                                               text: ' (${item.hindiName})',
                                               style: TextStyle(
@@ -311,13 +468,24 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                                 ],
                               ),
                               subtitle: Padding(
-                                padding: const EdgeInsets.only(top: 2),
-                                child: Text(
-                                  '${item.category} · 100g · ${item.proteinPer100g.toStringAsFixed(1)}g P · ${item.carbsPer100g.toStringAsFixed(1)}g C · ${item.fatPer100g.toStringAsFixed(1)}g F',
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: TextStyle(
-                                      fontSize: 12, color: context.appSlate),
+                                padding: const EdgeInsets.only(top: 4),
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    DietBadge.fromFood(
+                                      dietTags: item.dietTags,
+                                      name: item.name,
+                                      category: item.category,
+                                    ),
+                                    const SizedBox(height: 3),
+                                    Text(
+                                      '${item.category} · 100g · ${item.proteinPer100g.toStringAsFixed(1)}g P · ${item.carbsPer100g.toStringAsFixed(1)}g C · ${item.fatPer100g.toStringAsFixed(1)}g F',
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: TextStyle(
+                                          fontSize: 11.5, color: context.appSlate),
+                                    ),
+                                  ],
                                 ),
                               ),
                               trailing: Text(
@@ -331,7 +499,7 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                               ),
                               onTap: () {
                                 context.push(
-                                  '/food/detail/${item.id}?mealType=${widget.mealType}&name=${Uri.encodeComponent(item.name)}&kcal=${item.kcalPer100g}&p=${item.proteinPer100g}&c=${item.carbsPer100g}&f=${item.fatPer100g}&fib=${item.fibrePer100g}&isCustom=${item.isCustom}&servingGrams=${item.defaultServingGrams}',
+                                  '/food/detail/${item.id}?mealType=${widget.mealType}&name=${Uri.encodeComponent(displayName)}&kcal=${item.kcalPer100g}&p=${item.proteinPer100g}&c=${item.carbsPer100g}&f=${item.fatPer100g}&fib=${item.fibrePer100g}&isCustom=${item.isCustom}&servingGrams=${item.defaultServingGrams}',
                                 );
                               },
                             );

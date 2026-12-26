@@ -11,6 +11,7 @@ import 'package:bloomi/core/theme/theme_cubit.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/settings/presentation/bloc/settings_bloc.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
+import 'package:bloomi/services/notifications/reminder_notification_service.dart';
 import 'package:bloomi/services/widget/widget_sync_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
@@ -42,6 +43,17 @@ class _BloomiAppState extends State<BloomiApp> with WidgetsBindingObserver {
     _themeCubit = sl<ThemeCubit>();
     _settingsBloc = sl<SettingsBloc>()..add(const LoadSettingsEvent());
     _router = createRouter(_authBloc);
+
+    // Handle tapping reminder notifications (Water, Food, Workout)
+    ReminderNotificationService.onNotificationTap = _handleNotificationRoute;
+    final pendingRoute = ReminderNotificationService.pendingRoute;
+    if (pendingRoute != null && pendingRoute.isNotEmpty) {
+      ReminderNotificationService.pendingRoute = null;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        _handleNotificationRoute(pendingRoute);
+      });
+    }
+
     // Auto-update native widgets with real SQLite & Health data on launch and listen in real time
     sl<WidgetSyncService>().startLiveListening();
     sl<WidgetSyncService>().syncToNativeWidgets();
@@ -51,6 +63,14 @@ class _BloomiAppState extends State<BloomiApp> with WidgetsBindingObserver {
       unawaited(sl<BillingService>().syncActiveSubscriptions());
     }
     unawaited(_checkForAppUpdate());
+  }
+
+  void _handleNotificationRoute(String route) {
+    if (route == '/food' || route == '/home' || route == '/health') {
+      _router.go(route);
+    } else {
+      _router.push(route);
+    }
   }
 
   Future<void> _checkForAppUpdate() async {

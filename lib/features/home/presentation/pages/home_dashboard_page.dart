@@ -55,7 +55,7 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
       final bloc = context.read<HomeDashboardBloc>();
       if (bloc.state is HomeDashboardInitialState) {
         final user = context.read<AuthBloc>().state.user;
-        final userName = user?.displayName.split(' ').first ?? 'Friend';
+        final userName = user?.displayName.split(' ').first ?? '';
         bloc.add(HomeDashboardStarted(userName));
       }
     });
@@ -98,7 +98,7 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
   String _formatNumber(int n) {
     return n.toString().replaceAllMapped(
       RegExp(r'(\d{1,3})(?=(\d{3})+(?!\d))'),
-      (Match m) => '${m[1]},',
+          (Match m) => '${m[1]},',
     );
   }
 
@@ -108,7 +108,7 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
         overview?.todayWorkouts
             .where((w) => !w.source.toLowerCase().contains('health connect'))
             .fold<double>(0.0, (acc, w) => acc + w.calories) ??
-        0.0;
+            0.0;
     final activityBurned = bundle?.activeCalories ?? 0.0;
     return activityBurned + manualWorkoutBurned;
   }
@@ -157,7 +157,7 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
                         onPressed: () {
                           final user = context.read<AuthBloc>().state.user;
                           final userName =
-                              user?.displayName.split(' ').first ?? 'Friend';
+                              user?.displayName.split(' ').first ?? '';
                           context.read<HomeDashboardBloc>().add(
                             HomeDashboardStarted(userName),
                           );
@@ -206,6 +206,8 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
                         streakDays: data.streakDays,
                         onQuickAdd: () => context.push('/home/quick-add'),
                         onLiveGpsTap: () => context.push('/surroundings'),
+                        onNotificationsTap: () =>
+                            context.push('/settings/notifications'),
                       ),
                       Padding(
                         padding: const EdgeInsets.fromLTRB(
@@ -427,38 +429,38 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
   }
 
   Widget _buildTopActivityVitals(
-    BuildContext context,
-    HealthOverviewEntity? overview,
-    double totalBurned,
-  ) {
+      BuildContext context,
+      HealthOverviewEntity? overview,
+      double totalBurned,
+      ) {
     final bundle = overview?.bundle;
     final targetSteps = overview?.stepGoal ?? 10000;
     final steps = bundle?.steps ?? 0;
     final stepsProgress = targetSteps > 0 ? (steps / targetSteps) : 0.0;
     final stepsStr = steps > 0 ? _formatNumber(steps) : '--';
     final double distanceMeters =
-        (bundle != null && bundle.distanceMeters > 0)
-            ? bundle.distanceMeters
-            : (steps * 0.762);
+    (bundle != null && bundle.distanceMeters > 0)
+        ? bundle.distanceMeters
+        : (steps * 0.762);
     final stepsCaption = steps > 0
         ? (_isPremium
-              ? '${HealthCalculators.formatDistance(distanceMeters)} · ${(stepsProgress * 100).round()}%'
-              : '${(stepsProgress * 100).round()}% of ${_formatNumber(targetSteps)}')
+        ? '${HealthCalculators.formatDistance(distanceMeters)} · ${(stepsProgress * 100).round()}%'
+        : '${(stepsProgress * 100).round()}% of ${_formatNumber(targetSteps)}')
         : 'Tap to sync';
 
     final workoutBurned =
         overview?.todayWorkouts.fold<double>(
           0.0,
-          (acc, w) => acc + w.calories,
+              (acc, w) => acc + w.calories,
         ) ??
-        0.0;
+            0.0;
     final burnedStr = totalBurned > 0
         ? HealthCalculators.formatCalories(totalBurned)
         : '--';
     final burnedCaption = totalBurned > 0
         ? (workoutBurned > 0
-              ? '${HealthCalculators.formatCalories(workoutBurned)} workout kcal'
-              : 'Active energy')
+        ? '${HealthCalculators.formatCalories(workoutBurned)} workout kcal'
+        : 'Active energy')
         : 'No activity yet';
 
     return Column(
@@ -549,7 +551,7 @@ class _DashboardSkeleton extends StatelessWidget {
       padding: EdgeInsets.all(AppSpacing.screenSide),
       child: Column(
         children: [
-          SkeletonLoader(height: 56),
+          SkeletonLoader(height: 250),
           SizedBox(height: 16),
           Row(
             children: [

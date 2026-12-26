@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/database/app_database.dart';
+import 'package:bloomi/features/food/data/local/global_home_meals_seed.dart';
 import 'package:bloomi/features/food/domain/entities/favourite_food_entity.dart';
 import 'package:bloomi/features/food/domain/entities/food_search_result_entity.dart';
 import 'package:bloomi/features/food/domain/entities/nutrient_snapshot_entity.dart';
@@ -233,7 +234,7 @@ class FoodLocalDataSourceImpl implements FoodLocalDataSource {
     String query, {
     String? category,
     String? mealType,
-    int limit = 50,
+    int limit = 1000,
   }) async {
     final cleanQuery = query.trim().toLowerCase();
 
@@ -422,6 +423,7 @@ class FoodLocalDataSourceImpl implements FoodLocalDataSource {
             sugarPer100g: food.sugarPer100g,
             sodiumPer100g: food.sodiumPer100g,
             source: food.source,
+            dietTags: food.dietTags,
             defaultServingName: 'katori / serving',
             defaultServingGrams: 100.0,
           ));
@@ -624,9 +626,30 @@ class FoodLocalDataSourceImpl implements FoodLocalDataSource {
     final count = await (_db.selectOnly(_db.foodItems)..addColumns([_db.foodItems.id.count()]))
         .map((r) => r.read(_db.foodItems.id.count()) ?? 0)
         .getSingle();
-    if (count > 0) return 0;
 
     final now = DateTime.now();
+    int insertedCount = 0;
+
+    // Always ensure the 24-country global home meals catalog is seeded idempotently
+    // (even for existing users whose database already had legacy seed items).
+    final existingGlobalCount = await (_db.selectOnly(_db.foodItems)
+          ..addColumns([_db.foodItems.id.count()])
+          ..where(_db.foodItems.source.equals('global_home_seed')))
+        .map((r) => r.read(_db.foodItems.id.count()) ?? 0)
+        .getSingle();
+
+    if (existingGlobalCount < GlobalHomeMealsSeed.meals.length) {
+      for (final meal in GlobalHomeMealsSeed.meals) {
+        await _db
+            .into(_db.foodItems)
+            .insertOnConflictUpdate(meal.toCompanion(now));
+      }
+      insertedCount += GlobalHomeMealsSeed.meals.length;
+      _cachedFoodItems = null;
+    }
+
+    if (count > 0) return insertedCount;
+
     final List<FoodItemsCompanion> seedItems = [
       FoodItemsCompanion.insert(
         id: const Uuid().v4(),

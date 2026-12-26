@@ -14,6 +14,7 @@ class FoodSearchResultEntity extends Equatable {
     this.sugarPer100g,
     this.sodiumPer100g,
     required this.source,
+    this.dietTags,
     this.defaultServingName = 'serving',
     this.defaultServingGrams = 100.0,
     this.isCustom = false,
@@ -31,6 +32,7 @@ class FoodSearchResultEntity extends Equatable {
   final double? sugarPer100g;
   final double? sodiumPer100g;
   final String source;
+  final String? dietTags;
   final String defaultServingName;
   final double defaultServingGrams;
   final bool isCustom;
@@ -52,6 +54,7 @@ class FoodSearchResultEntity extends Equatable {
         sugarPer100g,
         sodiumPer100g,
         source,
+        dietTags,
         defaultServingName,
         defaultServingGrams,
         isCustom,

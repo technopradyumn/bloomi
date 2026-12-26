@@ -6,6 +6,7 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/chip_selector.dart';
+import 'package:bloomi/core/widgets/diet_badge.dart';
 import 'package:bloomi/core/widgets/macro_bars.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/core/widgets/quantity_picker.dart';
@@ -657,6 +658,13 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
                       ),
                     ),
                   ],
+                  const SizedBox(height: 8),
+                  DietBadge.fromFood(
+                    dietTags: _food?.dietTags,
+                    name: name,
+                    category: _food?.category ?? '',
+                    compact: false,
+                  ),
                   const SizedBox(height: AppSpacing.md),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,

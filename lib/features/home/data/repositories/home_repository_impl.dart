@@ -26,21 +26,37 @@ class HomeRepositoryImpl implements HomeRepository {
     required UserProfile? profile,
     required int streak,
   }) {
+    final profileName = profile?.name.trim() ?? '';
+    final passedName = userName.trim();
+    final effectiveName = profileName.isNotEmpty
+        ? profileName.split(' ').first
+        : (passedName.isNotEmpty && passedName.toLowerCase() != 'friend'
+              ? passedName.split(' ').first
+              : '');
+
     final hour = now.hour;
     String greeting;
     MascotState defaultMascotState;
 
     if (hour >= 5 && hour < 12) {
-      greeting = 'Good morning, $userName!';
+      greeting = effectiveName.isNotEmpty
+          ? 'Good morning, $effectiveName!'
+          : 'Good morning!';
       defaultMascotState = MascotState.wave;
     } else if (hour >= 12 && hour < 17) {
-      greeting = 'Good afternoon, $userName!';
+      greeting = effectiveName.isNotEmpty
+          ? 'Good afternoon, $effectiveName!'
+          : 'Good afternoon!';
       defaultMascotState = MascotState.happy;
     } else if (hour >= 17 && hour < 22) {
-      greeting = 'Good evening, $userName!';
+      greeting = effectiveName.isNotEmpty
+          ? 'Good evening, $effectiveName!'
+          : 'Good evening!';
       defaultMascotState = MascotState.idle;
     } else {
-      greeting = 'Good night, $userName!';
+      greeting = effectiveName.isNotEmpty
+          ? 'Good night, $effectiveName!'
+          : 'Good night!';
       defaultMascotState = MascotState.sleepy;
     }
 

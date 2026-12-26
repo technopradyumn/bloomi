@@ -85,229 +85,6 @@ class HomeVitalPalette {
   );
 }
 
-/// Full-bleed top hero backdrop using the Bloomi morning garden illustration
-/// directly behind the greeting and action buttons, ending cleanly where the
-/// Activity & Vitals section begins.
-class HomeHeroBackdrop extends StatelessWidget {
-  const HomeHeroBackdrop({
-    required this.greeting,
-    required this.subtitle,
-    required this.streakDays,
-    required this.onQuickAdd,
-    required this.onLiveGpsTap,
-    super.key,
-  });
-
-  final String greeting;
-  final String subtitle;
-  final int streakDays;
-  final VoidCallback onQuickAdd;
-  final VoidCallback onLiveGpsTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final isDark = context.isDarkMode;
-    final topInset = MediaQuery.of(context).padding.top;
-    final chipBg = isDark
-        ? const Color(0xFF132620).withAlpha(210)
-        : Colors.white.withAlpha(215);
-    final chipBorder = isDark
-        ? AppColors.darkMint.withAlpha(90)
-        : AppColors.mint.withAlpha(140);
-    final textPrimary = isDark ? Colors.white : const Color(0xFF0F2922);
-    final textSecondary = isDark
-        ? const Color(0xFFD1FAE5)
-        : const Color(0xFF285245);
-
-    return ClipRRect(
-      borderRadius: const BorderRadius.vertical(bottom: Radius.circular(28)),
-      child: Stack(
-        children: [
-          // Full-bleed garden illustration background
-          Positioned.fill(
-            child: Image.asset(
-              'assets/images/home_hero_bloomi.jpg',
-              fit: BoxFit.cover,
-              alignment: const Alignment(0, 0.25),
-              errorBuilder: (_, _, _) => Container(
-                color: isDark
-                    ? const Color(0xFF152924)
-                    : const Color(0xFFDDF3FA),
-              ),
-            ),
-          ),
-          // Soft readability scrim so greeting text stays crisp over the scene
-          Positioned.fill(
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: isDark
-                      ? [
-                          const Color(0xFF0E1B18).withAlpha(205),
-                          const Color(0xFF0E1B18).withAlpha(145),
-                          context.appBackground.withAlpha(215),
-                        ]
-                      : [
-                          const Color(0xFFEAF7FC).withAlpha(185),
-                          const Color(0xFFEAF7FC).withAlpha(55),
-                          context.appBackground.withAlpha(180),
-                        ],
-                  stops: const [0.0, 0.55, 1.0],
-                ),
-              ),
-            ),
-          ),
-          // Foreground greeting & quick action controls
-          Padding(
-            padding: EdgeInsets.fromLTRB(
-              20,
-              topInset + 14,
-              20,
-              24,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  children: [
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Text(
-                            greeting,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                              fontFamily: 'Baloo 2',
-                              fontSize: 25,
-                              fontWeight: FontWeight.w700,
-                              color: textPrimary,
-                              height: 1.08,
-                            ),
-                          ),
-                          const SizedBox(height: 2),
-                          Row(
-                            children: [
-                              Flexible(
-                                child: Text(
-                                  subtitle,
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: TextStyle(
-                                    fontSize: 12.5,
-                                    fontWeight: FontWeight.w700,
-                                    color: textSecondary,
-                                    height: 1.2,
-                                  ),
-                                ),
-                              ),
-                              if (streakDays > 0) ...[
-                                const SizedBox(width: 6),
-                                Container(
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 7,
-                                    vertical: 2,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: chipBg,
-                                    borderRadius: BorderRadius.circular(10),
-                                    border: Border.all(color: chipBorder),
-                                  ),
-                                  child: Row(
-                                    mainAxisSize: MainAxisSize.min,
-                                    children: [
-                                      const Icon(
-                                        Icons.local_fire_department_rounded,
-                                        size: 11,
-                                        color: Color(0xFFEA580C),
-                                      ),
-                                      const SizedBox(width: 2),
-                                      Text(
-                                        '${streakDays}d',
-                                        style: TextStyle(
-                                          fontSize: 10.5,
-                                          fontWeight: FontWeight.w800,
-                                          color: isDark
-                                              ? const Color(0xFFFDBA74)
-                                              : const Color(0xFFC2410C),
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                              ],
-                            ],
-                          ),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    Tooltip(
-                      message: context.tr('home_live_gps'),
-                      child: Material(
-                        color: chipBg,
-                        borderRadius: BorderRadius.circular(14),
-                        child: InkWell(
-                          onTap: onLiveGpsTap,
-                          borderRadius: BorderRadius.circular(14),
-                          child: Container(
-                            width: 38,
-                            height: 38,
-                            decoration: BoxDecoration(
-                              borderRadius: BorderRadius.circular(14),
-                              border: Border.all(color: chipBorder),
-                            ),
-                            child: Icon(
-                              CupertinoIcons.location_fill,
-                              size: 17,
-                              color: isDark
-                                  ? const Color(0xFF34D399)
-                                  : AppColors.mintDark,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    Tooltip(
-                      message: context.tr('home_quick_add'),
-                      child: Material(
-                        color: isDark
-                            ? AppColors.darkMint
-                            : const Color(0xFF10B981),
-                        borderRadius: BorderRadius.circular(14),
-                        child: InkWell(
-                          onTap: onQuickAdd,
-                          borderRadius: BorderRadius.circular(14),
-                          child: const SizedBox(
-                            width: 38,
-                            height: 38,
-                            child: Icon(
-                              CupertinoIcons.add,
-                              size: 20,
-                              color: Colors.white,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 98),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 /// Compact, horizontal, pastel-tinted Activity & Vitals pill card used ONLY on
 /// the Home screen — intentionally smaller and visually distinct from the large
 /// square `PastelStatCard`s on the Health Overview screen.
@@ -947,8 +724,8 @@ class HomeHydrationCard extends StatelessWidget {
                           goalReached
                               ? context.tr('home_water_goal_reached')
                               : context.tr('home_water_to_daily_goal', {
-                                  'remaining': remainingMl,
-                                }),
+                            'remaining': remainingMl,
+                          }),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
@@ -1800,6 +1577,266 @@ class HomeSectionHeader extends StatelessWidget {
             ),
           ),
       ],
+    );
+  }
+}
+
+
+
+/// One daily goal, drawn as a flower whose petals fill as [progress] grows.
+class HomeBloom {
+  const HomeBloom({
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.progress,
+    required this.color,
+    this.onTap,
+  });
+
+  final IconData icon;
+  final String label;
+  final String value;
+  final double progress;
+  final Color color;
+  final VoidCallback? onTap;
+}
+
+/// Home hero: greeting and actions over the garden, today's blooms below.
+class HomeHeroBackdrop extends StatelessWidget {
+  const HomeHeroBackdrop({
+    required this.greeting,
+    required this.subtitle,
+    required this.streakDays,
+    required this.onQuickAdd,
+    required this.onLiveGpsTap,
+    required this.onNotificationsTap,
+    super.key,
+  });
+
+  final String greeting;
+  final String subtitle;
+  final int streakDays;
+  final VoidCallback onQuickAdd;
+  final VoidCallback onLiveGpsTap;
+  final VoidCallback onNotificationsTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final isDark = context.isDarkMode;
+    final topInset = MediaQuery.paddingOf(context).top;
+    final ink = isDark ? Colors.white : const Color(0xFF0F2922);
+    final softInk = isDark ? const Color(0xFFD1FAE5) : const Color(0xFF285245);
+    final scrim = isDark ? const Color(0xFF0E1B18) : const Color(0xFFEAF7FC);
+    final glass = isDark
+        ? const Color(0xFF132620).withAlpha(230)
+        : Colors.white.withAlpha(232);
+    final bellBorder = isDark
+        ? AppColors.darkMint.withAlpha(150)
+        : const Color(0xFF10B981);
+
+    return ClipRRect(
+      borderRadius: const BorderRadius.vertical(bottom: Radius.circular(32)),
+      child: Stack(
+        children: [
+          Positioned.fill(
+            child: Image.asset(
+              'assets/images/home_hero_bloomi.jpg',
+              fit: BoxFit.cover,
+              alignment: const Alignment(0, -0.2),
+              errorBuilder: (_, _, _) => ColoredBox(color: scrim),
+            ),
+          ),
+          Positioned.fill(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    scrim.withAlpha(20),
+                    scrim.withAlpha(isDark ? 110 : 20),
+                    context.appBackground.withAlpha(130),
+                  ],
+                  stops: const [0.0, 0.55, 1.0],
+                ),
+              ),
+            ),
+          ),
+          Padding(
+            padding: EdgeInsetsDirectional.fromSTEB(16, topInset + 12, 16, 14),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          // Show greeting on first line and name on the next line at fixed size
+                          Builder(
+                            builder: (context) {
+                              final commaIndex = greeting.indexOf(',');
+                              final hasName = commaIndex != -1 &&
+                                  commaIndex + 1 < greeting.length;
+                              final greetingLine = hasName
+                                  ? greeting.substring(0, commaIndex + 1)
+                                  : greeting;
+                              final nameLine = hasName
+                                  ? greeting.substring(commaIndex + 1).trim()
+                                  : '';
+
+                              return Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  Text(
+                                    greetingLine,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      fontFamily: 'Baloo 2',
+                                      fontSize: 25,
+                                      fontWeight: FontWeight.w700,
+                                      color: ink,
+                                      height: 1.08,
+                                    ),
+                                  ),
+                                  if (nameLine.isNotEmpty)
+                                    Text(
+                                      nameLine,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: TextStyle(
+                                        fontFamily: 'Baloo 2',
+                                        fontSize: 25,
+                                        fontWeight: FontWeight.w700,
+                                        color: ink,
+                                        height: 1.08,
+                                      ),
+                                    ),
+                                ],
+                              );
+                            },
+                          ),
+                          Text(
+                            subtitle,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              fontFamily: 'Nunito',
+                              fontSize: 13,
+                              fontWeight: FontWeight.w700,
+                              color: softInk,
+                              height: 1.25,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    _HeroButton(
+                      tooltip: context.tr('home_notifications'),
+                      icon: CupertinoIcons.bell_fill,
+                      background: glass,
+                      foreground: isDark
+                          ? const Color(0xFF34D399)
+                          : AppColors.mintDark,
+                      borderColor: bellBorder,
+                      onTap: onNotificationsTap,
+                    ),
+                    const SizedBox(width: 8),
+                    _HeroButton(
+                      tooltip: context.tr('home_quick_add'),
+                      icon: CupertinoIcons.add,
+                      background: const Color(0xFF059669),
+                      foreground: Colors.white,
+                      onTap: onQuickAdd,
+                    ),
+                  ],
+                ),
+                if (streakDays > 0) ...[
+                  const SizedBox(height: 8),
+                  DecoratedBox(
+                    decoration: BoxDecoration(
+                      color: glass,
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 9,
+                        vertical: 4,
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Icon(
+                            CupertinoIcons.flame_fill,
+                            size: 13,
+                            color: Color(0xFFEA580C),
+                          ),
+                          const SizedBox(width: 4),
+                          Text(
+                            '${streakDays}d',
+                            style: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w800,
+                              color: ink,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
+                const SizedBox(height: 110),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _HeroButton extends StatelessWidget {
+  const _HeroButton({
+    required this.tooltip,
+    required this.icon,
+    required this.background,
+    required this.foreground,
+    required this.onTap,
+    this.borderColor,
+  });
+
+  final String tooltip;
+  final IconData icon;
+  final Color background;
+  final Color foreground;
+  final VoidCallback onTap;
+  final Color? borderColor;
+
+  @override
+  Widget build(BuildContext context) {
+    return Tooltip(
+      message: tooltip,
+      child: Material(
+        color: background,
+        shape: CircleBorder(
+          side: borderColor != null
+              ? BorderSide(color: borderColor!, width: 1.5)
+              : BorderSide.none,
+        ),
+        child: InkWell(
+          onTap: onTap,
+          customBorder: const CircleBorder(),
+          child: SizedBox.square(
+            dimension: 44,
+            child: Icon(icon, size: 20, color: foreground),
+          ),
+        ),
+      ),
     );
   }
 }

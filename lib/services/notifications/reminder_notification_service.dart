@@ -69,6 +69,12 @@ class ReminderNotificationService {
   bool _initialized = false;
   bool _tzInitialized = false;
 
+  /// Callback invoked when the user taps a local reminder notification.
+  static void Function(String route)? onNotificationTap;
+
+  /// Route captured from a notification tap during cold launch before UI is ready.
+  static String? pendingRoute;
+
   static const String keyWaterEnabled = 'notif_water_enabled';
   static const String keyWaterIntervalMinutes = 'notif_water_interval_minutes';
   static const String keyFoodEnabled = 'notif_food_enabled';
@@ -241,7 +247,31 @@ class ReminderNotificationService {
         requestSoundPermission: false,
       ),
     );
-    await _plugin.initialize(settings: settings);
+    await _plugin.initialize(
+      settings: settings,
+      onDidReceiveNotificationResponse: (NotificationResponse response) {
+        final payload = response.payload?.trim();
+        if (payload == null || payload.isEmpty) return;
+        if (onNotificationTap != null) {
+          onNotificationTap!(payload);
+        } else {
+          pendingRoute = payload;
+        }
+      },
+    );
+    try {
+      final launchDetails = await _plugin.getNotificationAppLaunchDetails();
+      if (launchDetails?.didNotificationLaunchApp == true) {
+        final payload = launchDetails?.notificationResponse?.payload?.trim();
+        if (payload != null && payload.isNotEmpty) {
+          if (onNotificationTap != null) {
+            onNotificationTap!(payload);
+          } else {
+            pendingRoute = payload;
+          }
+        }
+      }
+    } catch (_) {}
     _initialized = true;
   }
 

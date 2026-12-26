@@ -54,3 +54,5 @@ android/app/google-services.json
 **/google-services.json
 ios/Runner/GoogleService-Info.plist
 
+# Widget Preview related
+.widget_preview/

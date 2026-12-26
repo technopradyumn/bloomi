@@ -330,9 +330,10 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
             title: 'Water Intake Reminders',
             subtitle: _settings.waterEnabled
                 ? 'Every ${ReminderNotificationService.formatInterval(_settings.waterIntervalMinutes)} (${ReminderNotificationService.formatTimeOfDay(_settings.activeStartMinutes)}–${ReminderNotificationService.formatTimeOfDay(_settings.activeEndMinutes)})'
-                : 'Off · Tap switch to get hydration nudges',
+                : 'Off · Tap card to open Water Tracker',
             value: _settings.waterEnabled,
             onChanged: _toggleWater,
+            onTap: () => context.push('/food/water'),
             footer: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -366,10 +367,11 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
                 isDark ? const Color(0xFF153229) : const Color(0xFFE5F8F0),
             title: 'Food & Meal Reminders',
             subtitle: _settings.foodEnabled
-                ? 'Breakfast, lunch & dinner within active hours'
-                : 'Off · Get nudges to log your meals',
+                ? 'Breakfast, lunch & dinner · Tap to open Food'
+                : 'Off · Tap card to open Food Diary',
             value: _settings.foodEnabled,
             onChanged: _toggleFood,
+            onTap: () => context.go('/food'),
           ),
 
           const SizedBox(height: AppSpacing.sm),
@@ -383,10 +385,11 @@ class _NotificationSettingsPageState extends State<NotificationSettingsPage> {
                 isDark ? const Color(0xFF352014) : const Color(0xFFFFEFE3),
             title: 'Workout Reminders',
             subtitle: _settings.workoutEnabled
-                ? 'On · Daily reminder to stay active'
-                : 'Off · Daily nudge to move & log workouts',
+                ? 'Daily reminder · Tap to open Workouts'
+                : 'Off · Tap card to open Workouts',
             value: _settings.workoutEnabled,
             onChanged: _toggleWorkout,
+            onTap: () => context.push('/health/workout'),
           ),
         ],
       ),
@@ -468,6 +471,7 @@ class _ReminderCard extends StatelessWidget {
     required this.subtitle,
     required this.value,
     required this.onChanged,
+    this.onTap,
     this.footer,
   });
 
@@ -478,68 +482,76 @@ class _ReminderCard extends StatelessWidget {
   final String subtitle;
   final bool value;
   final ValueChanged<bool> onChanged;
+  final VoidCallback? onTap;
   final Widget? footer;
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.all(14),
-      decoration: BoxDecoration(
-        color: context.appSurface,
+    return Material(
+      color: context.appSurface,
+      borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+      child: InkWell(
+        onTap: onTap,
         borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
-        border: Border.all(color: context.appBorderColor),
-        boxShadow: context.appCardShadow,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
+        child: Container(
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+            border: Border.all(color: context.appBorderColor),
+            boxShadow: context.appCardShadow,
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Container(
-                width: 42,
-                height: 42,
-                decoration: BoxDecoration(
-                  color: iconBg,
-                  borderRadius: BorderRadius.circular(13),
-                ),
-                child: Icon(icon, color: iconColor, size: 21),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: TextStyle(
-                        fontFamily: 'Baloo 2',
-                        fontWeight: FontWeight.w700,
-                        fontSize: 16,
-                        color: context.appInk,
-                        height: 1.15,
-                      ),
+              Row(
+                children: [
+                  Container(
+                    width: 42,
+                    height: 42,
+                    decoration: BoxDecoration(
+                      color: iconBg,
+                      borderRadius: BorderRadius.circular(13),
                     ),
-                    const SizedBox(height: 1),
-                    Text(
-                      subtitle,
-                      style: TextStyle(
-                        fontSize: 12,
-                        fontWeight: FontWeight.w600,
-                        color: context.appSlate,
-                      ),
+                    child: Icon(icon, color: iconColor, size: 21),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          title,
+                          style: TextStyle(
+                            fontFamily: 'Baloo 2',
+                            fontWeight: FontWeight.w700,
+                            fontSize: 16,
+                            color: context.appInk,
+                            height: 1.15,
+                          ),
+                        ),
+                        const SizedBox(height: 1),
+                        Text(
+                          subtitle,
+                          style: TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.w600,
+                            color: context.appSlate,
+                          ),
+                        ),
+                      ],
                     ),
-                  ],
-                ),
+                  ),
+                  Switch.adaptive(
+                    value: value,
+                    activeTrackColor: iconColor,
+                    onChanged: onChanged,
+                  ),
+                ],
               ),
-              Switch.adaptive(
-                value: value,
-                activeTrackColor: iconColor,
-                onChanged: onChanged,
-              ),
+              ?footer,
             ],
           ),
-          ?footer,
-        ],
+        ),
       ),
     );
   }
