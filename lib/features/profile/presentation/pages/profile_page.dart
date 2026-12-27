@@ -4,6 +4,7 @@ import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
+import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_widget.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
@@ -102,17 +103,28 @@ class _ProfilePageState extends State<ProfilePage> {
           style: TextStyle(
             fontFamily: 'Baloo 2',
             fontWeight: FontWeight.w700,
-            fontSize: 22,
+            fontSize: 24,
             color: context.appInk,
           ),
         ),
-        backgroundColor: context.appSurface,
+        backgroundColor: context.appBackground,
         elevation: 0,
         actions: [
-          IconButton(
-            icon: Icon(CupertinoIcons.settings, color: context.appInk),
-            tooltip: context.tr('settings'),
-            onPressed: () => context.push('/settings'),
+          Padding(
+            padding: const EdgeInsets.only(right: 6),
+            child: IconButton(
+              icon: BloomiIconBadge(
+                icon: CupertinoIcons.settings,
+                accent: context.isDarkMode
+                    ? const Color(0xFF2DD4BF)
+                    : const Color(0xFF0D9488),
+                size: 36,
+                iconSize: 18,
+                borderRadius: 12,
+              ),
+              tooltip: context.tr('settings'),
+              onPressed: () => context.push('/settings'),
+            ),
           ),
         ],
       ),
@@ -235,27 +247,11 @@ class _ProfilePageState extends State<ProfilePage> {
                               ],
 
                               // Health & Body Snapshot Header
-                              Row(
-                                children: [
-                                  Container(
-                                    padding: const EdgeInsets.all(6),
-                                    decoration: BoxDecoration(
-                                      color: Color.alphaBlend(AppColors.mint.withAlpha(64), context.appSurface),
-                                      borderRadius: BorderRadius.circular(8),
-                                    ),
-                                    child: const Icon(CupertinoIcons.heart_fill, size: 16, color: AppColors.mintDark),
-                                  ),
-                                  const SizedBox(width: 8),
-                                  Text(
-                                    'HEALTH & BODY OVERVIEW',
-                                    style: TextStyle(
-                                      fontSize: 12,
-                                      fontWeight: FontWeight.w800,
-                                      color: context.appSlate,
-                                      letterSpacing: 0.6,
-                                    ),
-                                  ),
-                                ],
+                              const BloomiSectionHeader(
+                                title: 'Health & Body Overview',
+                                icon: CupertinoIcons.heart_fill,
+                                accentLight: Color(0xFF0D9488),
+                                accentDark: Color(0xFF2DD4BF),
                               ),
                               const SizedBox(height: AppSpacing.sm),
 
@@ -441,27 +437,11 @@ class _ProfilePageState extends State<ProfilePage> {
                               const SizedBox(height: AppSpacing.lg),
 
                               // DATA LOGS & HISTORY (Direct log entries access)
-                              Row(
-                                children: [
-                                  Container(
-                                    padding: const EdgeInsets.all(6),
-                                    decoration: BoxDecoration(
-                                      color: Color.alphaBlend(AppColors.sky.withAlpha(64), context.appSurface),
-                                      borderRadius: BorderRadius.circular(8),
-                                    ),
-                                    child: const Icon(CupertinoIcons.clock_fill, size: 16, color: Colors.blue),
-                                  ),
-                                  const SizedBox(width: 8),
-                                  Text(
-                                    'MY TRACKED DATA & LOGS',
-                                    style: TextStyle(
-                                      fontSize: 12,
-                                      fontWeight: FontWeight.w800,
-                                      color: context.appSlate,
-                                      letterSpacing: 0.6,
-                                    ),
-                                  ),
-                                ],
+                              const BloomiSectionHeader(
+                                title: 'My Tracked Data & Logs',
+                                icon: CupertinoIcons.clock_fill,
+                                accentLight: Color(0xFF0284C7),
+                                accentDark: Color(0xFF38BDF8),
                               ),
                               const SizedBox(height: 4),
                               Text(
@@ -570,15 +550,27 @@ class _ProfilePageState extends State<ProfilePage> {
   }) {
     final isDark = context.isDarkMode;
     return Container(
-      padding: const EdgeInsets.all(AppSpacing.md),
+      padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: context.appSurface,
-        borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: _isPremium
+              ? (isDark
+                  ? const [Color(0xFF352815), Color(0xFF1E2228)]
+                  : const [Color(0xFFFFF8E6), Color(0xFFFFFFFF)])
+              : (isDark
+                  ? const [Color(0xFF152924), Color(0xFF182430)]
+                  : const [Color(0xFFEAF7F2), Color(0xFFECF6FD)]),
+        ),
+        borderRadius: BorderRadius.circular(24),
         boxShadow: context.appCardShadow,
         border: Border.all(
           color: _isPremium
-              ? const Color(0xFFF59E0B).withAlpha(180)
-              : context.appBorderColor,
+              ? const Color(0xFFF59E0B).withAlpha(150)
+              : (isDark
+                  ? AppColors.darkMint.withAlpha(60)
+                  : AppColors.mint.withAlpha(110)),
           width: _isPremium ? 1.5 : 1.0,
         ),
       ),

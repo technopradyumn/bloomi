@@ -31,6 +31,7 @@ class MainActivity : FlutterActivity(), SensorEventListener {
 
     private val prefsName = "bloomi_hardware_step_prefs"
     private val keyLastDate = "key_last_step_date"
+    private val keyLastDetectorDate = "key_last_detector_date"
     private val keyBaselineSteps = "key_baseline_steps"
     private val keyTotalBootSteps = "key_total_boot_steps"
     private val keyDetectorStepsToday = "key_detector_steps_today"
@@ -331,14 +332,19 @@ class MainActivity : FlutterActivity(), SensorEventListener {
         val prefs = getPrefs()
         val today = getTodayDateString()
         val lastDate = prefs.getString(keyLastDate, "") ?: ""
+        val lastDetectorDate = prefs.getString(keyLastDetectorDate, "") ?: ""
 
         val totalBootSteps = prefs.getInt(keyTotalBootSteps, 0)
         var baseline = prefs.getInt(keyBaselineSteps, 0)
         var stepsBeforeReboot = prefs.getInt(keyStepsBeforeRebootToday, 0)
-        val detectorSteps = prefs.getInt(keyDetectorStepsToday, 0)
+        val lastRecorded = prefs.getInt(keyLastRecordedBootSteps, 0)
+        val detectorSteps = if (today == lastDetectorDate) {
+            prefs.getInt(keyDetectorStepsToday, 0)
+        } else {
+            0
+        }
 
         if (today != lastDate) {
-            val lastRecorded = prefs.getInt(keyLastRecordedBootSteps, 0)
             val bootTime = System.currentTimeMillis() - SystemClock.elapsedRealtime()
             val startOfToday = getMidnightMillis()
 
@@ -357,6 +363,12 @@ class MainActivity : FlutterActivity(), SensorEventListener {
                 .putString(keyLastDate, today)
                 .putInt(keyBaselineSteps, baseline)
                 .putInt(keyStepsBeforeRebootToday, 0)
+                .apply()
+        }
+
+        if (today != lastDetectorDate) {
+            prefs.edit()
+                .putString(keyLastDetectorDate, today)
                 .putInt(keyDetectorStepsToday, 0)
                 .apply()
         }
@@ -376,8 +388,8 @@ class MainActivity : FlutterActivity(), SensorEventListener {
                 }
             }
             if (totalBootSteps < baseline) {
-                // Phone rebooted: accumulate previous count and rebase
-                stepsBeforeReboot += max(0, baseline)
+                // Phone rebooted: accumulate steps walked today prior to reboot and rebase
+                stepsBeforeReboot += max(0, lastRecorded - baseline)
                 baseline = 0
                 prefs.edit()
                     .putInt(keyBaselineSteps, 0)
@@ -423,7 +435,6 @@ class MainActivity : FlutterActivity(), SensorEventListener {
                 editor.putString(keyLastDate, today)
                 editor.putInt(keyBaselineSteps, baseline)
                 editor.putInt(keyStepsBeforeRebootToday, 0)
-                editor.putInt(keyDetectorStepsToday, 0)
             } else if (totalBoot < baseline) {
                 // Phone rebooted mid-day: preserve steps accumulated prior to reboot
                 stepsBeforeReboot += max(0, lastRecorded - baseline)
@@ -442,11 +453,12 @@ class MainActivity : FlutterActivity(), SensorEventListener {
             }
             editor.apply()
         } else if (event.sensor.type == Sensor.TYPE_STEP_DETECTOR) {
+            val lastDetectorDate = prefs.getString(keyLastDetectorDate, "") ?: ""
             var detectorSteps = prefs.getInt(keyDetectorStepsToday, 0)
             val editor = prefs.edit()
-            if (today != lastDate) {
+            if (today != lastDetectorDate) {
                 detectorSteps = 1
-                editor.putString(keyLastDate, today)
+                editor.putString(keyLastDetectorDate, today)
                 editor.putInt(keyDetectorStepsToday, 1)
             } else {
                 detectorSteps += 1

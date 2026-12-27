@@ -5,6 +5,7 @@ import 'package:bloomi/features/health/data/local/health_local_data_source.dart'
 import 'package:bloomi/features/health/data/network/health_remote_data_source.dart';
 import 'package:bloomi/features/health/domain/entities/health_overview_entity.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
+import 'package:bloomi/services/health/health_service.dart';
 import 'package:health/health.dart';
 import 'package:intl/intl.dart';
 
@@ -17,6 +18,8 @@ class HealthRepositoryImpl implements HealthRepository {
   String? _cachedUserId;
   String? _cachedPreferredSource;
   DateTime? _lastFetchTime;
+  final StreamController<HealthDataBundleEntity> _bundleController =
+      StreamController<HealthDataBundleEntity>.broadcast();
 
   HealthRepositoryImpl({
     required this._localDataSource,
@@ -85,6 +88,9 @@ class HealthRepositoryImpl implements HealthRepository {
     _cachedUserId = currentUid;
     _cachedPreferredSource = preferredSource;
     _lastFetchTime = now;
+    if (!_bundleController.isClosed) {
+      _bundleController.add(result.bundle);
+    }
 
     // Persist imported records idempotently
     await _localDataSource.saveImportedRecords(result.importedRecords);
@@ -300,26 +306,46 @@ class HealthRepositoryImpl implements HealthRepository {
     );
 
     if (metric == 'steps' || metric == 'distance') {
+      final preferredSource = await _localDataSource.getPreferredHealthSource();
       final buckets = List<double>.filled(slots.length, 0.0);
       double prevSteps = 0.0;
 
       if (range == HealthMetricTimeRange.day) {
-        final stepPoints = await _remoteDataSource.fetchHistory(
+        final rawStepPoints = await _remoteDataSource.fetchHistory(
           HealthDataType.STEPS,
           todayStart,
           now,
         );
-        for (final p in stepPoints) {
+        final dedupSteps = HealthService.deduplicateCumulativeRecords(
+          rawStepPoints,
+          preferredSource: preferredSource,
+          metricName: 'Steps',
+        );
+        for (final p in dedupSteps.selectedPoints) {
           final idx = bucketForTime(p.dateFrom);
           if (idx >= 0) {
             buckets[idx] += numericVal(p);
           }
         }
         final sumPoints = buckets.fold<double>(0.0, (a, b) => a + b);
-        if (todayBundle.steps > sumPoints) {
-          buckets[now.hour.clamp(0, 23)] += todayBundle.steps - sumPoints;
-        } else if (sumPoints == 0 && todayBundle.steps > 0) {
-          buckets[now.hour.clamp(0, 23)] = todayBundle.steps.toDouble();
+        final authoritativeSteps = todayBundle.steps.toDouble();
+        if (authoritativeSteps > 0) {
+          if (sumPoints == 0) {
+            buckets[now.hour.clamp(0, 23)] = authoritativeSteps;
+          } else if (authoritativeSteps > sumPoints) {
+            buckets[now.hour.clamp(0, 23)] += authoritativeSteps - sumPoints;
+          } else if (sumPoints > authoritativeSteps) {
+            // Scale hourly bars so their sum matches the authoritative today count
+            final scale = authoritativeSteps / sumPoints;
+            for (int i = 0; i < buckets.length; i++) {
+              buckets[i] *= scale;
+            }
+          }
+        } else if (sumPoints > 0) {
+          // Bundle is 0 (e.g. sensor not ready); clear stale bars so day total matches Home
+          for (int i = 0; i < buckets.length; i++) {
+            buckets[i] = 0.0;
+          }
         }
         prevSteps = (await _remoteDataSource.getTotalStepsInInterval(
           prevStart,
@@ -337,7 +363,7 @@ class HealthRepositoryImpl implements HealthRepository {
         for (int i = 0; i < counts.length; i++) {
           buckets[i] = counts[i].toDouble();
         }
-        if (buckets.isNotEmpty && todayBundle.steps > buckets.last) {
+        if (buckets.isNotEmpty && todayBundle.steps > 0) {
           buckets[buckets.length - 1] = todayBundle.steps.toDouble();
         }
         prevSteps = (await _remoteDataSource.getTotalStepsInInterval(
@@ -389,7 +415,9 @@ class HealthRepositoryImpl implements HealthRepository {
         );
         activeCalSum = calPoints.fold<double>(0.0, (a, p) => a + numericVal(p));
       }
-      final totalSteps = buckets.fold<double>(0.0, (a, b) => a + b);
+      final totalSteps = range == HealthMetricTimeRange.day
+          ? todayBundle.steps.toDouble()
+          : buckets.fold<double>(0.0, (a, b) => a + b);
       final totalCaloriesBurned = (activeCalSum > 0 ? activeCalSum : totalSteps * 0.04) +
           manualWorkoutKcal;
       final activeMins = totalWorkoutMins > 0
@@ -779,11 +807,13 @@ class HealthRepositoryImpl implements HealthRepository {
     final subBody = _localDataSource.watchBodyEntries(limit: 20).listen((_) => refreshFromLocal());
     final subTargets = _localDataSource.watchTargets().listen((_) => refreshFromLocal());
     final subWorkouts = _localDataSource.watchWorkoutLogs().listen((_) => refreshFromLocal());
+    final subBundle = _bundleController.stream.listen((_) => refreshFromLocal());
 
     controller.onCancel = () {
       subBody.cancel();
       subTargets.cancel();
       subWorkouts.cancel();
+      subBundle.cancel();
     };
 
     return controller.stream;

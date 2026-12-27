@@ -6,6 +6,7 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/utils/health_calculators.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:drift/drift.dart' as drift;
+import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/empty_state_widget.dart';
 import 'package:bloomi/core/widgets/pastel_stat_card.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
@@ -139,15 +140,34 @@ class _HealthOverviewPageState extends State<HealthOverviewPage>
         elevation: 0,
         actions: [
           IconButton(
-            icon: Icon(CupertinoIcons.device_laptop, color: context.appInk),
+            icon: BloomiIconBadge(
+              icon: CupertinoIcons.device_laptop,
+              accent: context.isDarkMode
+                  ? const Color(0xFFA78BFA)
+                  : const Color(0xFF7C3AED),
+              size: 36,
+              iconSize: 17,
+              borderRadius: 12,
+            ),
             tooltip: context.tr('health_devices_hub'),
             onPressed: () => context.push('/health/devices'),
           ),
-          IconButton(
-            icon: Icon(CupertinoIcons.plus_circle, color: context.appInk),
-            tooltip: context.tr('health_add_manual'),
-            onPressed: () => context.push(
-              _isPremium ? '/health/manual-body' : '/settings/premium',
+          Padding(
+            padding: const EdgeInsets.only(right: 6),
+            child: IconButton(
+              icon: BloomiIconBadge(
+                icon: CupertinoIcons.plus,
+                accent: context.isDarkMode
+                    ? const Color(0xFF2DD4BF)
+                    : const Color(0xFF0D9488),
+                size: 36,
+                iconSize: 18,
+                borderRadius: 12,
+              ),
+              tooltip: context.tr('health_add_manual'),
+              onPressed: () => context.push(
+                _isPremium ? '/health/manual-body' : '/settings/premium',
+              ),
             ),
           ),
         ],

@@ -410,49 +410,38 @@ class HealthService {
       }
     }
 
+    void addNonOverlapping(
+      List<HealthDataPoint> candidates,
+      List<HealthDataPoint> target,
+    ) {
+      for (final candidate in candidates) {
+        final overlaps = target.any(
+          (sel) =>
+              candidate.dateFrom.isBefore(sel.dateTo) &&
+              candidate.dateTo.isAfter(sel.dateFrom),
+        );
+        if (!overlaps) {
+          target.add(candidate);
+        }
+      }
+    }
+
     final selectedPoints = <HealthDataPoint>[];
 
     if (pref == 'watch') {
-      selectedPoints.addAll(watchPoints);
+      addNonOverlapping(watchPoints, selectedPoints);
     } else if (pref == 'phone') {
-      selectedPoints.addAll(phonePoints);
+      addNonOverlapping(phonePoints, selectedPoints);
       if (selectedPoints.isEmpty) {
-        selectedPoints.addAll(otherPoints);
+        addNonOverlapping(otherPoints, selectedPoints);
       }
     } else {
-      // Auto: prefer watch for each window; fall back to phone for non-overlapping windows
-      selectedPoints.addAll(watchPoints);
-
-      final nonOverlappingPhone = <HealthDataPoint>[];
-      for (final phoneP in phonePoints) {
-        bool overlapsWithWatch = false;
-        for (final watchP in watchPoints) {
-          // Overlap condition: startA < endB && endA > startB
-          if (phoneP.dateFrom.isBefore(watchP.dateTo) &&
-              phoneP.dateTo.isAfter(watchP.dateFrom)) {
-            overlapsWithWatch = true;
-            break;
-          }
-        }
-        if (overlapsWithWatch) continue;
-
-        // Ensure multiple phone apps recording the same window do not double-count
-        bool overlapsWithSelectedPhone = false;
-        for (final sel in nonOverlappingPhone) {
-          if (phoneP.dateFrom.isBefore(sel.dateTo) &&
-              phoneP.dateTo.isAfter(sel.dateFrom)) {
-            overlapsWithSelectedPhone = true;
-            break;
-          }
-        }
-        if (!overlapsWithSelectedPhone) {
-          nonOverlappingPhone.add(phoneP);
-        }
-      }
-      selectedPoints.addAll(nonOverlappingPhone);
+      // Auto: prefer watch for each window; fall back to phone/other for non-overlapping windows
+      addNonOverlapping(watchPoints, selectedPoints);
+      addNonOverlapping(phonePoints, selectedPoints);
 
       if (selectedPoints.isEmpty) {
-        selectedPoints.addAll(otherPoints);
+        addNonOverlapping(otherPoints, selectedPoints);
       }
     }
 
@@ -584,8 +573,10 @@ class HealthService {
           debugPrint('HealthService: watch steps query exception: $e');
         }
       } else {
-        // Use the same de-duplicated records as the source-specific modes so all
-        // app surfaces receive one consistent count.
+        // Auto mode: prefer the OS-native aggregated total (Health Connect
+        // COUNT_TOTAL / Apple HealthKit statistics) so our step count matches
+        // the device's system health app exactly. Also fetch raw records for
+        // source labeling, local import storage, and fallback.
         try {
           final stepPoints = await _health.getHealthDataFromTypes(
             types: [HealthDataType.STEPS],
@@ -611,6 +602,20 @@ class HealthService {
         } catch (e) {
           debugPrint(
             'HealthService: getHealthDataFromTypes(STEPS) exception: $e',
+          );
+        }
+
+        try {
+          final aggregatedSteps = await _health.getTotalStepsInInterval(
+            startOfDay,
+            now,
+          );
+          if (aggregatedSteps != null && aggregatedSteps > 0) {
+            steps = aggregatedSteps;
+          }
+        } catch (e) {
+          debugPrint(
+            'HealthService: getTotalStepsInInterval(STEPS) exception: $e',
           );
         }
 

@@ -116,6 +116,64 @@ void main() {
       expect(watchResult.totalValue.toInt(), 500);
       expect(phoneResult.totalValue.toInt(), 480);
     });
+
+    test('4b. Overlapping watch records from multiple apps are not double-counted', () {
+      final secondWatchPoint = HealthDataPoint(
+        uuid: 'watch_step_2',
+        value: NumericHealthValue(numericValue: 490),
+        type: HealthDataType.STEPS,
+        unit: HealthDataUnit.COUNT,
+        dateFrom: walkStart,
+        dateTo: walkEnd,
+        sourcePlatform: HealthPlatformType.googleHealthConnect,
+        sourceDeviceId: 'pixel_watch_2',
+        sourceId: 'com.google.android.apps.wear.health',
+        sourceName: 'Pixel Watch',
+      );
+
+      final result = HealthService.deduplicateCumulativeRecords(
+        [watchPoint, secondWatchPoint],
+        preferredSource: 'auto',
+      );
+
+      expect(result.selectedPoints.length, 1);
+      expect(result.totalValue.toInt(), 500);
+    });
+
+    test('4c. Overlapping unknown-source records are not double-counted', () {
+      final unknown1 = HealthDataPoint(
+        uuid: 'unk_1',
+        value: NumericHealthValue(numericValue: 320),
+        type: HealthDataType.STEPS,
+        unit: HealthDataUnit.COUNT,
+        dateFrom: walkStart,
+        dateTo: walkEnd,
+        sourcePlatform: HealthPlatformType.googleHealthConnect,
+        sourceDeviceId: 'dev_a',
+        sourceId: 'com.example.tracker_a',
+        sourceName: 'Tracker A',
+      );
+      final unknown2 = HealthDataPoint(
+        uuid: 'unk_2',
+        value: NumericHealthValue(numericValue: 310),
+        type: HealthDataType.STEPS,
+        unit: HealthDataUnit.COUNT,
+        dateFrom: walkStart,
+        dateTo: walkEnd,
+        sourcePlatform: HealthPlatformType.googleHealthConnect,
+        sourceDeviceId: 'dev_b',
+        sourceId: 'com.example.tracker_b',
+        sourceName: 'Tracker B',
+      );
+
+      final result = HealthService.deduplicateCumulativeRecords(
+        [unknown1, unknown2],
+        preferredSource: 'auto',
+      );
+
+      expect(result.selectedPoints.length, 1);
+      expect(result.totalValue.toInt(), 320);
+    });
   });
 
   group('HealthRepository & Database Idempotence & Multi-Source Storage', () {
@@ -244,6 +302,28 @@ void main() {
       expect(user1Records.first.id.startsWith('user_1_'), isTrue);
       expect(user2Records.first.id.startsWith('user_2_'), isTrue);
     });
+
+    test('8. Day steps range data matches todayBundle.steps even when history has overlapping records', () async {
+      final fakeRemote = _FakeHealthRemoteDataSource(points: [watchPoint, phonePoint]);
+      final repo = HealthRepositoryImpl(
+        localDataSource: localDataSource,
+        remoteDataSource: fakeRemote,
+        userIdProvider: () => currentUserId,
+      );
+
+      final bundle = await repo.getLatestBundle(forceRefresh: true);
+      final rangeData = await repo.getMetricRangeData(
+        metricType: 'steps',
+        range: HealthMetricTimeRange.day,
+      );
+
+      expect(bundle.steps, 500);
+      expect(rangeData.primaryValue.round(), bundle.steps);
+      expect(
+        rangeData.buckets.fold<double>(0.0, (a, b) => a + b).round(),
+        bundle.steps,
+      );
+    });
   });
 }
 
@@ -332,5 +412,6 @@ class _FakeHealthRemoteDataSource implements HealthRemoteDataSource {
     HealthDataType type,
     DateTime start,
     DateTime end,
-  ) async => const [];
+  ) async =>
+      type == HealthDataType.STEPS ? points : const [];
 }

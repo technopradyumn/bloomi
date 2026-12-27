@@ -5,6 +5,7 @@ import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/utils/health_calculators.dart';
+import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
@@ -134,10 +135,21 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
         elevation: 0,
         actions: [
           if (_isPremium)
-            IconButton(
-              icon: Icon(CupertinoIcons.add, color: context.appPrimaryStrong),
-              tooltip: context.tr('workout_add_exercise'),
-              onPressed: _openAddWorkoutScreen,
+            Padding(
+              padding: const EdgeInsets.only(right: 6),
+              child: IconButton(
+                icon: BloomiIconBadge(
+                  icon: CupertinoIcons.add,
+                  accent: context.isDarkMode
+                      ? const Color(0xFFFB923C)
+                      : const Color(0xFFEA580C),
+                  size: 36,
+                  iconSize: 18,
+                  borderRadius: 12,
+                ),
+                tooltip: context.tr('workout_add_exercise'),
+                onPressed: _openAddWorkoutScreen,
+              ),
             ),
         ],
       ),
@@ -165,98 +177,117 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
           return ListView(
             padding: const EdgeInsets.all(AppSpacing.md),
             children: [
-              // Summary Banner
-              Container(
-                padding: const EdgeInsets.all(AppSpacing.md),
-                decoration: BoxDecoration(
-                  color: context.appSurface,
-                  borderRadius: const BorderRadius.all(Radius.circular(AppSpacing.cardRadius)),
-                  boxShadow: context.appCardShadow,
-                ),
-                child: Row(
-                  children: [
-                    Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: context.appPrimaryContainerTint,
-                        shape: BoxShape.circle,
-                      ),
-                      child: Icon(
-                        Icons.fitness_center_rounded,
-                        color: context.appPrimaryStrong,
-                        size: 26,
-                      ),
-                    ),
-                    const SizedBox(width: AppSpacing.md),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Total Activity Recorded',
-                            style: TextStyle(fontSize: 12, color: context.appSlate, fontWeight: FontWeight.w600),
-                          ),
-                          const SizedBox(height: 2),
-                          Text(
-                            '$totalMinutes mins · ${HealthCalculators.formatCalories(totalCalories)} kcal',
-                            style: TextStyle(
-                              fontFamily: 'Baloo 2',
-                              fontWeight: FontWeight.w800,
-                              fontSize: 22,
-                              color: context.appInk,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
+              // Home-matched Pastel Workout Hero Banner
+              const BloomiPastelHeroBanner(
+                title: 'Movement & Energy',
+                subtitle: 'Log workouts & keep your daily burn in balance.',
+                icon: Icons.fitness_center_rounded,
+                accentLight: Color(0xFFEA580C),
+                accentDark: Color(0xFFFB923C),
+                bgTopLight: Color(0xFFFFF2E7),
+                bgBottomLight: Color(0xFFFFF9F0),
+                bgTopDark: Color(0xFF352014),
+                bgBottomDark: Color(0xFF281D16),
               ),
               const SizedBox(height: AppSpacing.md),
 
-              // Workout History List
+              // 3 Pastel Mini Stat Pills (Sessions / Minutes / Burned)
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Text(
-                    'Recorded Workouts',
-                    style: TextStyle(
-                      fontFamily: 'Baloo 2',
-                      fontWeight: FontWeight.w700,
-                      fontSize: 18,
-                      color: context.appInk,
-                    ),
+                  _workoutStatPill(
+                    context,
+                    '${workouts.length}',
+                    'Sessions',
+                    const Color(0xFF7C3AED),
+                    const Color(0xFFA78BFA),
+                    const Color(0xFFF3EEFF),
+                    const Color(0xFF251D3D),
                   ),
-                  TextButton.icon(
-                    onPressed: _openAddWorkoutScreen,
-                    icon: const Icon(CupertinoIcons.add, size: 18),
-                    label: Text(context.tr('workout_add_exercise')),
+                  const SizedBox(width: 8),
+                  _workoutStatPill(
+                    context,
+                    '$totalMinutes',
+                    'Minutes',
+                    const Color(0xFF0284C7),
+                    const Color(0xFF38BDF8),
+                    const Color(0xFFE3F3FD),
+                    const Color(0xFF142B3A),
+                  ),
+                  const SizedBox(width: 8),
+                  _workoutStatPill(
+                    context,
+                    HealthCalculators.formatCalories(totalCalories),
+                    'kcal Burned',
+                    const Color(0xFFEA580C),
+                    const Color(0xFFFB923C),
+                    const Color(0xFFFFF0E4),
+                    const Color(0xFF352014),
                   ),
                 ],
               ),
-              const SizedBox(height: AppSpacing.xs),
+              const SizedBox(height: AppSpacing.lg),
+
+              // Workout History List Header
+              BloomiSectionHeader(
+                title: 'Recorded Workouts',
+                icon: CupertinoIcons.flame_fill,
+                accentLight: const Color(0xFFEA580C),
+                accentDark: const Color(0xFFFB923C),
+                actionLabel: context.tr('workout_add_exercise'),
+                onActionTap: _openAddWorkoutScreen,
+              ),
+              const SizedBox(height: AppSpacing.sm),
 
               if (workouts.isEmpty)
                 Container(
                   padding: const EdgeInsets.all(AppSpacing.xl),
                   decoration: BoxDecoration(
-                    color: context.appSurface,
-                    borderRadius: const BorderRadius.all(Radius.circular(AppSpacing.cardRadius)),
+                    gradient: LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: context.isDarkMode
+                          ? const [Color(0xFF2A1D16), Color(0xFF1E2228)]
+                          : const [Color(0xFFFFF5EC), Color(0xFFFFFFFF)],
+                    ),
+                    borderRadius: BorderRadius.circular(24),
+                    border: Border.all(
+                      color: const Color(0xFFEA580C).withAlpha(
+                        context.isDarkMode ? 55 : 48,
+                      ),
+                    ),
+                    boxShadow: context.appCardShadow,
                   ),
                   child: Center(
                     child: Column(
                       children: [
-                        Icon(CupertinoIcons.flame_fill, size: 48, color: context.appSlate),
-                        const SizedBox(height: AppSpacing.sm),
+                        BloomiIconBadge(
+                          icon: CupertinoIcons.flame_fill,
+                          accent: context.isDarkMode
+                              ? const Color(0xFFFB923C)
+                              : const Color(0xFFEA580C),
+                          size: 56,
+                          iconSize: 26,
+                          borderRadius: 18,
+                        ),
+                        const SizedBox(height: AppSpacing.md),
                         Text(
                           'No workouts logged yet',
-                          style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16, color: context.appInk),
+                          style: TextStyle(
+                            fontFamily: 'Baloo 2',
+                            fontWeight: FontWeight.w700,
+                            fontSize: 18,
+                            color: context.appInk,
+                          ),
                         ),
                         const SizedBox(height: 4),
                         Text(
                           'Wear your connected watch or record your sessions manually here.',
                           textAlign: TextAlign.center,
-                          style: TextStyle(color: context.appSlate, fontSize: 13),
+                          style: TextStyle(
+                            color: context.appSlate,
+                            fontSize: 12.5,
+                            fontWeight: FontWeight.w600,
+                          ),
                         ),
                         const SizedBox(height: AppSpacing.md),
                         PillButton(
@@ -271,42 +302,88 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
               else
                 ...workouts.map((w) {
                   final dateStr = DateFormat('MMM d, h:mm a').format(w.recordedAt);
+                  final accent = _getActivityAccent(context, w.type);
                   return Container(
-                    margin: const EdgeInsets.only(bottom: AppSpacing.sm),
+                    margin: const EdgeInsets.only(bottom: 10),
                     decoration: BoxDecoration(
                       color: context.appSurface,
-                      borderRadius: const BorderRadius.all(Radius.circular(AppSpacing.cardRadius)),
+                      borderRadius: BorderRadius.circular(20),
+                      border: Border.all(
+                        color: accent.withAlpha(context.isDarkMode ? 55 : 52),
+                      ),
+                      boxShadow: context.appCardShadow,
                     ),
-                    child: ListTile(
-                      leading: Container(
-                        padding: const EdgeInsets.all(10),
-                        decoration: BoxDecoration(
-                          color: _getActivityColor(w.type).withAlpha(context.isDarkMode ? 80 : 255),
-                          shape: BoxShape.circle,
-                        ),
-                        child: Icon(_getActivityIcon(w.type), color: context.appInk, size: 20),
-                      ),
-                      title: Text(
-                        w.type,
-                        style: TextStyle(fontWeight: FontWeight.w700, fontSize: 15, color: context.appInk),
-                      ),
-                      subtitle: Text('${w.durationMinutes} mins · ${HealthCalculators.formatCalories(w.calories)} kcal · $dateStr', style: TextStyle(color: context.appSlate)),
-                      trailing: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          IconButton(
-                            icon: Icon(CupertinoIcons.pencil, color: context.isDarkMode ? AppColors.darkMint : AppColors.mintDark, size: 20),
-                            tooltip: context.tr('edit'),
-                            onPressed: () => _openEditWorkoutScreen(w),
-                          ),
-                          IconButton(
-                            icon: Icon(CupertinoIcons.trash, color: context.appSlate, size: 20),
-                            tooltip: context.tr('delete'),
-                            onPressed: () => _confirmAndDelete(w),
-                          ),
-                        ],
-                      ),
+                    child: InkWell(
+                      borderRadius: BorderRadius.circular(20),
                       onTap: () => _openEditWorkoutScreen(w),
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 12,
+                        ),
+                        child: Row(
+                          children: [
+                            BloomiIconBadge(
+                              icon: _getActivityIcon(w.type),
+                              accent: accent,
+                              size: 44,
+                              iconSize: 20,
+                              borderRadius: 14,
+                            ),
+                            const SizedBox(width: 12),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(
+                                    w.type,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      fontFamily: 'Baloo 2',
+                                      fontWeight: FontWeight.w700,
+                                      fontSize: 16,
+                                      color: context.appInk,
+                                      height: 1.15,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 2),
+                                  Text(
+                                    '${w.durationMinutes} mins · ${HealthCalculators.formatCalories(w.calories)} kcal · $dateStr',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      fontSize: 11.5,
+                                      fontWeight: FontWeight.w600,
+                                      color: context.appSlate,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                            IconButton(
+                              icon: Icon(
+                                CupertinoIcons.pencil,
+                                color: context.isDarkMode
+                                    ? AppColors.darkMint
+                                    : AppColors.mintDark,
+                                size: 18,
+                              ),
+                              tooltip: context.tr('edit'),
+                              onPressed: () => _openEditWorkoutScreen(w),
+                            ),
+                            IconButton(
+                              icon: Icon(
+                                CupertinoIcons.trash,
+                                color: context.appSlate,
+                                size: 18,
+                              ),
+                              tooltip: context.tr('delete'),
+                              onPressed: () => _confirmAndDelete(w),
+                            ),
+                          ],
+                        ),
+                      ),
                     ),
                   );
                 }),
@@ -318,20 +395,72 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
     );
   }
 
-  Color _getActivityColor(String type) {
+  Widget _workoutStatPill(
+    BuildContext context,
+    String value,
+    String label,
+    Color accentLight,
+    Color accentDark,
+    Color bgLight,
+    Color bgDark,
+  ) {
+    final isDark = context.isDarkMode;
+    final accent = isDark ? accentDark : accentLight;
+    final bg = isDark ? bgDark : bgLight;
+    return Expanded(
+      child: Container(
+        padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 8),
+        decoration: BoxDecoration(
+          color: bg,
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: accent.withAlpha(isDark ? 55 : 40)),
+        ),
+        child: Column(
+          children: [
+            Text(
+              value,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontFamily: 'Baloo 2',
+                fontWeight: FontWeight.w800,
+                fontSize: 19,
+                height: 1.05,
+                color: accent,
+              ),
+            ),
+            const SizedBox(height: 2),
+            Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontSize: 10.5,
+                fontWeight: FontWeight.w700,
+                color: context.appSlate,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Color _getActivityAccent(BuildContext context, String type) {
+    final isDark = context.isDarkMode;
     switch (type.toLowerCase()) {
       case 'running':
       case 'hiit':
-        return AppColors.peach;
+        return isDark ? const Color(0xFFFB923C) : const Color(0xFFEA580C);
       case 'yoga':
-        return AppColors.lilac;
+        return isDark ? const Color(0xFFA78BFA) : const Color(0xFF7C3AED);
       case 'cycling':
       case 'swimming':
-        return AppColors.sky;
+        return isDark ? const Color(0xFF38BDF8) : const Color(0xFF0284C7);
       case 'strength training':
-        return AppColors.butter;
+        return isDark ? const Color(0xFFFBBF24) : const Color(0xFFD97706);
       default:
-        return AppColors.mint;
+        return isDark ? const Color(0xFF2DD4BF) : const Color(0xFF0D9488);
     }
   }
 

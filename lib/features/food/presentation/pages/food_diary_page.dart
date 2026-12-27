@@ -8,6 +8,7 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_cupertino_picker.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
+import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/meal_section_header.dart';
 import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/core/widgets/skeleton_loader.dart';
@@ -66,33 +67,46 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
         return Scaffold(
           backgroundColor: context.appBackground,
           appBar: AppBar(
-            backgroundColor: context.appSurface,
+            backgroundColor: context.appBackground,
             elevation: 0,
             title: Text(
               context.tr('food_diary_title'),
               style: TextStyle(
                 fontFamily: 'Baloo 2',
                 fontWeight: FontWeight.w700,
-                fontSize: 22,
+                fontSize: 24,
                 color: context.appInk,
               ),
             ),
             actions: [
               IconButton(
-                icon: Icon(
-                  CupertinoIcons.chart_pie,
-                  color: context.appInk,
+                icon: BloomiIconBadge(
+                  icon: CupertinoIcons.chart_pie_fill,
+                  accent: context.isDarkMode
+                      ? const Color(0xFF34D399)
+                      : const Color(0xFF059669),
+                  size: 36,
+                  iconSize: 17,
+                  borderRadius: 12,
                 ),
                 tooltip: context.tr('food_nutrition_details_title'),
                 onPressed: () => context.push('/food/nutrition-detail'),
               ),
-              IconButton(
-                icon: Icon(
-                  CupertinoIcons.bookmark,
-                  color: context.appInk,
+              Padding(
+                padding: const EdgeInsets.only(right: 6),
+                child: IconButton(
+                  icon: BloomiIconBadge(
+                    icon: CupertinoIcons.bookmark_fill,
+                    accent: context.isDarkMode
+                        ? const Color(0xFFFBBF24)
+                        : const Color(0xFFD97706),
+                    size: 36,
+                    iconSize: 16,
+                    borderRadius: 12,
+                  ),
+                  tooltip: context.tr('food_favourites'),
+                  onPressed: () => context.push('/food/favourites'),
                 ),
-                tooltip: context.tr('food_favourites'),
-                onPressed: () => context.push('/food/favourites'),
               ),
             ],
           ),
@@ -120,14 +134,18 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
                               _buildSummaryCard(context, diary),
                               const SizedBox(height: AppSpacing.md),
 
-                              // Four Meal Sections
+                              // Four Meal Sections with soft Home-matched pastel tints
                               _buildMealSection(
                                 context: context,
                                 mealType: 'breakfast',
                                 title: 'Breakfast',
-                                icon: CupertinoIcons.sun_max,
+                                icon: CupertinoIcons.sun_max_fill,
                                 meals: diary.breakfast,
                                 totals: diary.breakfastTotals,
+                                tintLight: const Color(0xFFFFFBEB),
+                                tintDark: const Color(0xFF2B2414),
+                                accentLight: const Color(0xFFD97706),
+                                accentDark: const Color(0xFFFBBF24),
                               ),
                               const SizedBox(height: AppSpacing.md),
 
@@ -135,9 +153,13 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
                                 context: context,
                                 mealType: 'lunch',
                                 title: 'Lunch',
-                                icon: CupertinoIcons.sun_max_fill,
+                                icon: CupertinoIcons.flame_fill,
                                 meals: diary.lunch,
                                 totals: diary.lunchTotals,
+                                tintLight: const Color(0xFFFFF4EC),
+                                tintDark: const Color(0xFF2D1E15),
+                                accentLight: const Color(0xFFEA580C),
+                                accentDark: const Color(0xFFFB923C),
                               ),
                               const SizedBox(height: AppSpacing.md),
 
@@ -149,6 +171,10 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
                                   icon: CupertinoIcons.sparkles,
                                   meals: diary.snack,
                                   totals: diary.snackTotals,
+                                  tintLight: const Color(0xFFF5F1FF),
+                                  tintDark: const Color(0xFF231B38),
+                                  accentLight: const Color(0xFF7C3AED),
+                                  accentDark: const Color(0xFFA78BFA),
                                 )
                               else
                                 PremiumLockedTile(
@@ -167,6 +193,10 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
                                 icon: CupertinoIcons.moon_fill,
                                 meals: diary.dinner,
                                 totals: diary.dinnerTotals,
+                                tintLight: const Color(0xFFEDF8FE),
+                                tintDark: const Color(0xFF142636),
+                                accentLight: const Color(0xFF0284C7),
+                                accentDark: const Color(0xFF38BDF8),
                               ),
                               const SizedBox(height: AppSpacing.lg),
 
@@ -205,68 +235,86 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
     final dateLabel = isToday
         ? 'Today'
         : DateFormat('EEE, d MMM').format(selectedDate);
+    final isDark = context.isDarkMode;
+    final accent = isDark ? const Color(0xFF34D399) : const Color(0xFF059669);
 
-    return Container(
-      color: context.appSurface,
-      padding: const EdgeInsets.symmetric(
-        horizontal: AppSpacing.md,
-        vertical: 8,
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.lg,
+        4,
+        AppSpacing.lg,
+        4,
       ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          IconButton(
-            icon: Icon(CupertinoIcons.chevron_left, color: context.appInk),
-            onPressed: () {
-              context.read<FoodBloc>().add(
-                const FoodDiaryPreviousDayRequested(),
-              );
-            },
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
+        decoration: BoxDecoration(
+          color: context.appSurface,
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(
+            color: accent.withAlpha(isDark ? 55 : 65),
           ),
-          InkWell(
-            onTap: () async {
-              final picked = await BloomiCupertinoPicker.showDatePicker(
-                context,
-                initialDate: selectedDate,
-                firstDate: DateTime(2020),
-                lastDate: DateTime.now().add(const Duration(days: 365)),
-                title: 'Select Diary Date',
-              );
-              if (picked != null && context.mounted) {
-                context.read<FoodBloc>().add(FoodDiaryDateChanged(picked));
-              }
-            },
-            borderRadius: BorderRadius.circular(20),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-              child: Row(
-                children: [
-                  Icon(
-                    CupertinoIcons.calendar_today,
-                    size: 16,
-                    color: context.appInk,
-                  ),
-                  const SizedBox(width: 8),
-                  Text(
-                    dateLabel,
-                    style: TextStyle(
-                      fontFamily: 'Baloo 2',
-                      fontWeight: FontWeight.w700,
-                      fontSize: 16,
-                      color: context.appInk,
+          boxShadow: context.appCardShadow,
+        ),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            IconButton(
+              icon: Icon(CupertinoIcons.chevron_left, color: context.appInk, size: 19),
+              onPressed: () {
+                context.read<FoodBloc>().add(
+                  const FoodDiaryPreviousDayRequested(),
+                );
+              },
+            ),
+            InkWell(
+              onTap: () async {
+                final picked = await BloomiCupertinoPicker.showDatePicker(
+                  context,
+                  initialDate: selectedDate,
+                  firstDate: DateTime(2020),
+                  lastDate: DateTime.now().add(const Duration(days: 365)),
+                  title: 'Select Diary Date',
+                );
+                if (picked != null && context.mounted) {
+                  context.read<FoodBloc>().add(FoodDiaryDateChanged(picked));
+                }
+              },
+              borderRadius: BorderRadius.circular(16),
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+                decoration: BoxDecoration(
+                  color: accent.withAlpha(isDark ? 36 : 22),
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Row(
+                  children: [
+                    Icon(
+                      CupertinoIcons.calendar_today,
+                      size: 15,
+                      color: accent,
                     ),
-                  ),
-                ],
+                    const SizedBox(width: 7),
+                    Text(
+                      dateLabel,
+                      style: TextStyle(
+                        fontFamily: 'Baloo 2',
+                        fontWeight: FontWeight.w700,
+                        fontSize: 16,
+                        color: context.appInk,
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ),
-          ),
-          IconButton(
-            icon: Icon(CupertinoIcons.chevron_right, color: context.appInk),
-            onPressed: () {
-              context.read<FoodBloc>().add(const FoodDiaryNextDayRequested());
-            },
-          ),
-        ],
+            IconButton(
+              icon: Icon(CupertinoIcons.chevron_right, color: context.appInk, size: 19),
+              onPressed: () {
+                context.read<FoodBloc>().add(const FoodDiaryNextDayRequested());
+              },
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -274,96 +322,174 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
   Widget _buildSummaryCard(BuildContext context, FoodDiaryStateEntity state) {
     final remaining = state.caloriesRemaining;
     final progress = state.calorieProgress;
+    final isDark = context.isDarkMode;
+    final topTint = isDark ? const Color(0xFF152924) : const Color(0xFFEFFBF6);
+    final accent = isDark ? const Color(0xFF34D399) : const Color(0xFF059669);
 
     return Container(
-      padding: const EdgeInsets.all(AppSpacing.md),
+      padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
-        color: context.appSurface,
-        borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [topTint, context.appSurface],
+        ),
+        borderRadius: BorderRadius.circular(22),
         boxShadow: context.appCardShadow,
-        border: Border.all(color: context.appBorderColor),
+        border: Border.all(
+          color: isDark
+              ? AppColors.darkMint.withAlpha(55)
+              : AppColors.mint.withAlpha(95),
+        ),
       ),
       child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+          Row(
             children: [
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      // Distinct Animated Plate Icon unique to this screen
-                      const AnimatedFoodDiaryPlateMetric(size: 26),
-                      const SizedBox(width: 8),
-                      Text(
-                        context.tr('home_calories_budget'),
-                        style: TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight.w700,
-                          color: context.appSlate,
-                        ),
-                      ),
-                    ],
+              Container(
+                width: 42,
+                height: 42,
+                decoration: BoxDecoration(
+                  color: const Color(0xFFEBF7F2),
+                  borderRadius: BorderRadius.circular(13),
+                  border: Border.all(
+                    color: AppColors.mint.withAlpha(isDark ? 60 : 120),
                   ),
-                  const SizedBox(width: 8),
-                  Flexible(
-                    child: Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 8,
-                        vertical: 6,
-                      ),
-                      decoration: BoxDecoration(
-                        color: Color.alphaBlend(
-                          AppColors.mint.withAlpha(51),
-                          context.appSurface,
-                        ),
-                        borderRadius: BorderRadius.circular(
-                          AppSpacing.chipRadius,
-                        ),
-                      ),
-                      child: FittedBox(
-                        fit: BoxFit.scaleDown,
-                        child: Text(
-                          '${state.dayTotals.calories.toInt()} / ${state.targetCalories.toInt()} kcal',
-                          maxLines: 1,
-                          softWrap: false,
-                          style: TextStyle(
-                            fontFamily: 'Nunito',
-                            fontWeight: FontWeight.w700,
-                            fontSize: 12,
-                            color: context.appInk,
-                          ),
-                        ),
+                ),
+                clipBehavior: Clip.antiAlias,
+                child: Image.asset(
+                  'assets/images/home_nutrition_bowl.jpg',
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, _, _) => const Center(
+                    child: AnimatedFoodDiaryPlateMetric(size: 24),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      context.tr('home_calories_budget'),
+                      style: TextStyle(
+                        fontFamily: 'Baloo 2',
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                        color: context.appInk,
+                        height: 1.05,
                       ),
                     ),
-                  ),
-                ],
+                    Text(
+                      context.tr('home_calories_remaining', {
+                        'kcal': remaining.toInt(),
+                      }),
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w700,
+                        color: accent,
+                      ),
+                    ),
+                  ],
+                ),
               ),
-              const SizedBox(height: 4),
-              Text(
-                context.tr('home_calories_remaining', {'kcal': remaining.toInt()}),
-                style: TextStyle(
-                  fontFamily: 'Baloo 2',
-                  fontSize: 22,
-                  fontWeight: FontWeight.w700,
-                  color: context.appInk,
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 9,
+                  vertical: 4,
+                ),
+                decoration: BoxDecoration(
+                  color: accent.withAlpha(isDark ? 42 : 26),
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Text(
+                  '${state.dayTotals.calories.toInt()} / ${state.targetCalories.toInt()} kcal',
+                  maxLines: 1,
+                  softWrap: false,
+                  style: TextStyle(
+                    fontFamily: 'Nunito',
+                    fontWeight: FontWeight.w800,
+                    fontSize: 11,
+                    color: context.appInk,
+                  ),
                 ),
               ),
             ],
           ),
-          const SizedBox(height: AppSpacing.sm),
+          const SizedBox(height: 10),
           ClipRRect(
-            borderRadius: BorderRadius.circular(4),
+            borderRadius: BorderRadius.circular(6),
             child: LinearProgressIndicator(
               value: progress,
-              backgroundColor: context.appBorderColor,
-              valueColor: const AlwaysStoppedAnimation<Color>(AppColors.mint),
-              minHeight: 8,
+              backgroundColor: accent.withAlpha(isDark ? 40 : 35),
+              valueColor: AlwaysStoppedAnimation<Color>(accent),
+              minHeight: 7,
             ),
           ),
+          const SizedBox(height: 9),
+          Row(
+            children: [
+              _miniMacroPill(context, 'Protein', '${state.dayTotals.protein.toInt()}g', const Color(0xFFEA580C), const Color(0xFFFB923C), const Color(0xFFFFEFE6), const Color(0xFF332119)),
+              const SizedBox(width: 6),
+              _miniMacroPill(context, 'Carbs', '${state.dayTotals.carbs.toInt()}g', const Color(0xFFD97706), const Color(0xFFFBBF24), const Color(0xFFFFF8E1), const Color(0xFF332B14)),
+              const SizedBox(width: 6),
+              _miniMacroPill(context, 'Fat', '${state.dayTotals.fat.toInt()}g', const Color(0xFF7C3AED), const Color(0xFFA78BFA), const Color(0xFFF3EEFF), const Color(0xFF251D3D)),
+              const SizedBox(width: 6),
+              _miniMacroPill(context, 'Fibre', '${state.dayTotals.fibre.toInt()}g', const Color(0xFF0284C7), const Color(0xFF38BDF8), const Color(0xFFE7F6FB), const Color(0xFF142B36)),
+            ],
+          ),
         ],
+      ),
+    );
+  }
+
+  Widget _miniMacroPill(
+    BuildContext context,
+    String label,
+    String value,
+    Color accentLight,
+    Color accentDark,
+    Color bgLight,
+    Color bgDark,
+  ) {
+    final isDark = context.isDarkMode;
+    final accent = isDark ? accentDark : accentLight;
+    final bg = isDark ? bgDark : bgLight;
+    return Expanded(
+      child: Container(
+        padding: const EdgeInsets.symmetric(vertical: 7, horizontal: 4),
+        decoration: BoxDecoration(
+          color: bg,
+          borderRadius: BorderRadius.circular(12),
+        ),
+        child: Column(
+          children: [
+            Text(
+              value,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontFamily: 'Baloo 2',
+                fontWeight: FontWeight.w700,
+                fontSize: 14,
+                height: 1.0,
+                color: accent,
+              ),
+            ),
+            const SizedBox(height: 1),
+            Text(
+              label,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                fontSize: 10,
+                fontWeight: FontWeight.w700,
+                color: context.appSlate,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -375,14 +501,28 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
     required IconData icon,
     required List<MealLog> meals,
     required DayMealTotals totals,
+    Color tintLight = const Color(0xFFEFFBF6),
+    Color tintDark = const Color(0xFF152924),
+    Color accentLight = const Color(0xFF059669),
+    Color accentDark = const Color(0xFF34D399),
   }) {
+    final isDark = context.isDarkMode;
+    final topTint = isDark ? tintDark : tintLight;
+    final accent = isDark ? accentDark : accentLight;
+
     return Container(
-      padding: const EdgeInsets.all(AppSpacing.md),
+      padding: const EdgeInsets.all(15),
       decoration: BoxDecoration(
-        color: context.appSurface,
-        borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [topTint, context.appSurface],
+        ),
+        borderRadius: BorderRadius.circular(22),
         boxShadow: context.appCardShadow,
-        border: Border.all(color: context.appBorderColor),
+        border: Border.all(
+          color: accent.withAlpha(isDark ? 55 : 60),
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
