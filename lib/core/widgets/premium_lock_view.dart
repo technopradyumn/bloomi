@@ -13,6 +13,7 @@ class PremiumLockView extends StatelessWidget {
     required this.benefits,
     required this.onUnlock,
     this.buttonLabel = 'Unlock with Premium 👑',
+    this.scrollable = true,
   });
 
   final IconData icon;
@@ -21,15 +22,13 @@ class PremiumLockView extends StatelessWidget {
   final List<(IconData, String)> benefits;
   final VoidCallback onUnlock;
   final String buttonLabel;
+  final bool scrollable;
 
   @override
   Widget build(BuildContext context) {
-    return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.all(AppSpacing.lg),
-        child: Container(
-          padding: const EdgeInsets.all(AppSpacing.lg),
-          decoration: BoxDecoration(
+    final card = Container(
+      padding: const EdgeInsets.all(AppSpacing.lg),
+      decoration: BoxDecoration(
             color: context.appSurface,
             borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
             boxShadow: context.appCardShadow,
@@ -153,7 +152,15 @@ class PremiumLockView extends StatelessWidget {
               ),
             ],
           ),
-        ),
+        );
+
+    if (!scrollable) {
+      return card;
+    }
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(AppSpacing.lg),
+        child: card,
       ),
     );
   }

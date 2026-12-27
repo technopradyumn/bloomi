@@ -1611,6 +1611,7 @@ class HomeHeroBackdrop extends StatelessWidget {
     required this.onQuickAdd,
     required this.onLiveGpsTap,
     required this.onNotificationsTap,
+    this.bottomCard,
     super.key,
   });
 
@@ -1620,13 +1621,13 @@ class HomeHeroBackdrop extends StatelessWidget {
   final VoidCallback onQuickAdd;
   final VoidCallback onLiveGpsTap;
   final VoidCallback onNotificationsTap;
+  final Widget? bottomCard;
 
   @override
   Widget build(BuildContext context) {
     final isDark = context.isDarkMode;
     final topInset = MediaQuery.paddingOf(context).top;
     final ink = isDark ? Colors.white : const Color(0xFF0F2922);
-    final softInk = isDark ? const Color(0xFFD1FAE5) : const Color(0xFF285245);
     final scrim = isDark ? const Color(0xFF0E1B18) : const Color(0xFFEAF7FC);
     final glass = isDark
         ? const Color(0xFF132620).withAlpha(230)
@@ -1671,68 +1672,17 @@ class HomeHeroBackdrop extends StatelessWidget {
                 Row(
                   children: [
                     Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          // Show greeting on first line and name on the next line at fixed size
-                          Builder(
-                            builder: (context) {
-                              final commaIndex = greeting.indexOf(',');
-                              final hasName = commaIndex != -1 &&
-                                  commaIndex + 1 < greeting.length;
-                              final greetingLine = hasName
-                                  ? greeting.substring(0, commaIndex + 1)
-                                  : greeting;
-                              final nameLine = hasName
-                                  ? greeting.substring(commaIndex + 1).trim()
-                                  : '';
-
-                              return Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  Text(
-                                    greetingLine,
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
-                                    style: TextStyle(
-                                      fontFamily: 'Baloo 2',
-                                      fontSize: 25,
-                                      fontWeight: FontWeight.w700,
-                                      color: ink,
-                                      height: 1.08,
-                                    ),
-                                  ),
-                                  if (nameLine.isNotEmpty)
-                                    Text(
-                                      nameLine,
-                                      maxLines: 1,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: TextStyle(
-                                        fontFamily: 'Baloo 2',
-                                        fontSize: 25,
-                                        fontWeight: FontWeight.w700,
-                                        color: ink,
-                                        height: 1.08,
-                                      ),
-                                    ),
-                                ],
-                              );
-                            },
-                          ),
-                          Text(
-                            subtitle,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                              fontFamily: 'Nunito',
-                              fontSize: 13,
-                              fontWeight: FontWeight.w700,
-                              color: softInk,
-                              height: 1.25,
-                            ),
-                          ),
-                        ],
+                      child: Text(
+                        subtitle,
+                        maxLines: 3,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontFamily: 'Baloo 2',
+                          fontSize: 19.5,
+                          fontWeight: FontWeight.w700,
+                          color: ink,
+                          height: 1.18,
+                        ),
                       ),
                     ),
                     const SizedBox(width: 8),
@@ -1790,7 +1740,11 @@ class HomeHeroBackdrop extends StatelessWidget {
                     ),
                   ),
                 ],
-                const SizedBox(height: 110),
+                if (bottomCard != null) ...[
+                  const SizedBox(height: 14),
+                  bottomCard!,
+                ] else
+                  const SizedBox(height: 110),
               ],
             ),
           ),

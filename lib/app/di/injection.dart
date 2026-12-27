@@ -5,6 +5,10 @@ import 'package:bloomi/features/auth/data/repositories/auth_repository_impl.dart
 import 'package:bloomi/features/auth/domain/repositories/auth_repository.dart';
 import 'package:bloomi/features/auth/domain/usecases/auth_usecases.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
+import 'package:bloomi/features/exercise/data/datasources/exercise_local_data_source.dart';
+import 'package:bloomi/features/exercise/data/repositories/exercise_repository_impl.dart';
+import 'package:bloomi/features/exercise/domain/repositories/exercise_repository.dart';
+import 'package:bloomi/features/exercise/domain/services/exercise_voice_service.dart';
 import 'package:bloomi/features/food/data/local/food_local_data_source.dart';
 import 'package:bloomi/features/food/data/network/food_remote_data_source.dart';
 import 'package:bloomi/features/food/data/repositories/food_repository_impl.dart';
@@ -331,4 +335,13 @@ Future<void> setupServiceLocator() async {
       billingService: sl(),
     ),
   );
+
+  // 14. Feature: Guided Exercise (Offline-first, no paywall)
+  sl.registerLazySingleton<ExerciseLocalDataSource>(
+    () => ExerciseLocalDataSource(sl()),
+  );
+  sl.registerLazySingleton<ExerciseRepository>(
+    () => ExerciseRepositoryImpl(sl()),
+  );
+  sl.registerLazySingleton<ExerciseVoiceService>(() => ExerciseVoiceService());
 }

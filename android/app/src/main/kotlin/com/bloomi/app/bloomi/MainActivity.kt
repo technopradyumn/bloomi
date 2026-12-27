@@ -8,10 +8,16 @@ import android.hardware.Sensor
 import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
 import android.hardware.SensorManager
+import android.media.AudioAttributes
+import android.media.AudioFocusRequest
+import android.media.AudioManager
 import android.net.Uri
 import android.os.Build
 import android.os.SystemClock
 import android.provider.Settings
+import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
+import android.speech.tts.Voice
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -21,9 +27,20 @@ import java.util.Date
 import java.util.Locale
 import kotlin.math.max
 
-class MainActivity : FlutterActivity(), SensorEventListener {
+class MainActivity : FlutterActivity(), SensorEventListener, TextToSpeech.OnInitListener {
     private val settingsChannelName = "com.bloomi.app/settings"
     private val sensorChannelName = "com.bloomi.app/sensors"
+    private val ttsChannelName = "com.bloomi.app/tts"
+    private var tts: TextToSpeech? = null
+    private var ttsReady: Boolean = false
+    private var defaultTtsVoice: Voice? = null
+    private var defaultTtsLanguage: Locale = Locale.US
+    private var ttsUtteranceSeq: Long = 0L
+    private val ttsPendingActions = mutableListOf<() -> Unit>()
+    private var currentVoiceName: String? = null
+    private var ttsEnginePackage: String? = null
+    private var audioManager: AudioManager? = null
+    private var audioFocusRequest: AudioFocusRequest? = null
 
     private var sensorManager: SensorManager? = null
     private var stepCounterSensor: Sensor? = null
@@ -238,9 +255,205 @@ class MainActivity : FlutterActivity(), SensorEventListener {
             }
         }
 
+        // Realistic system TextToSpeech channel for guided workout voice cues.
+        // Prefer Google Speech Services (`com.google.android.tts`) when installed,
+        // because many OEM default engines use older robotic voices.
+        audioManager = getSystemService(Context.AUDIO_SERVICE) as? AudioManager
+        try {
+            val preferredEngine = "com.google.android.tts"
+            val hasGoogleTts = try {
+                packageManager.getPackageInfo(preferredEngine, 0)
+                true
+            } catch (_: Exception) {
+                false
+            }
+            ttsEnginePackage = if (hasGoogleTts) preferredEngine else null
+            tts = if (hasGoogleTts) {
+                TextToSpeech(this, this, preferredEngine)
+            } else {
+                TextToSpeech(this, this)
+            }
+        } catch (_: Exception) {
+            try {
+                ttsEnginePackage = null
+                tts = TextToSpeech(this, this)
+            } catch (_: Exception) {}
+        }
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, ttsChannelName).setMethodCallHandler { call, result ->
+            when (call.method) {
+                "speak" -> {
+                    val text = call.argument<String>("text") ?: ""
+                    val interrupt = call.argument<Boolean>("interrupt") ?: true
+                    // Keep pitch strictly close to 1.0 so voices sound natural & human, never robotic.
+                    val pitch = (call.argument<Double>("pitch") ?: 1.0).toFloat().coerceIn(0.92f, 1.08f)
+                    val speechRate = (call.argument<Double>("speechRate") ?: 0.96).toFloat().coerceIn(0.82f, 1.15f)
+                    val voiceName = call.argument<String>("voiceName")
+                    val genderHint = call.argument<String>("genderHint")
+                    val clearVoice = call.argument<Boolean>("clearVoice") ?: false
+                    runWhenTtsReady(
+                        onReady = {
+                            if (text.isBlank()) {
+                                result.success(false)
+                                return@runWhenTtsReady
+                            }
+                            if (interrupt) {
+                                tts?.stop()
+                            }
+                            if (clearVoice) {
+                                if (currentVoiceName != defaultTtsVoice?.name) {
+                                    restoreDefaultVoice()
+                                }
+                            } else if (!voiceName.isNullOrBlank()) {
+                                if (voiceName != currentVoiceName) {
+                                    applyVoiceByName(voiceName)
+                                }
+                            } else if (!genderHint.isNullOrBlank()) {
+                                selectBestVoiceForGender(genderHint)
+                            } else if (currentVoiceName == null) {
+                                restoreDefaultVoice()
+                            }
+                            tts?.setPitch(pitch)
+                            tts?.setSpeechRate(speechRate)
+                            requestSpeechAudioFocus()
+                            val mode = if (interrupt) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
+                            val uttId = "bloomi_coach_${++ttsUtteranceSeq}"
+                            val rc = tts?.speak(text, mode, null, uttId)
+                            result.success(rc == TextToSpeech.SUCCESS)
+                        },
+                        onUnavailable = { result.success(false) },
+                    )
+                }
+                "setVoice" -> {
+                    val pitch = (call.argument<Double>("pitch") ?: 1.0).toFloat().coerceIn(0.92f, 1.08f)
+                    val speechRate = (call.argument<Double>("speechRate") ?: 0.96).toFloat().coerceIn(0.82f, 1.15f)
+                    val voiceName = call.argument<String>("voiceName")
+                    val genderHint = call.argument<String>("genderHint")
+                    val clearVoice = call.argument<Boolean>("clearVoice") ?: false
+                    runWhenTtsReady(
+                        onReady = {
+                            tts?.stop()
+                            abandonSpeechAudioFocus()
+                            val ok = if (clearVoice) {
+                                restoreDefaultVoice()
+                            } else if (!voiceName.isNullOrBlank()) {
+                                applyVoiceByName(voiceName)
+                            } else if (!genderHint.isNullOrBlank()) {
+                                selectBestVoiceForGender(genderHint)
+                            } else {
+                                restoreDefaultVoice()
+                            }
+                            // Apply pitch and speech rate AFTER setVoice so engine resets never stick.
+                            tts?.setPitch(pitch)
+                            tts?.setSpeechRate(speechRate)
+                            result.success(ok)
+                        },
+                        onUnavailable = { result.success(false) },
+                    )
+                }
+                "clearVoice" -> {
+                    runWhenTtsReady(
+                        onReady = {
+                            tts?.stop()
+                            abandonSpeechAudioFocus()
+                            val ok = restoreDefaultVoice()
+                            tts?.setPitch(1.0f)
+                            tts?.setSpeechRate(0.96f)
+                            result.success(ok)
+                        },
+                        onUnavailable = { result.success(false) },
+                    )
+                }
+                "getVoices" -> {
+                    runWhenTtsReady(
+                        onReady = {
+                            val ranked = getRankedVoices()
+                            val hasHighQuality = ranked.any { it.quality >= Voice.QUALITY_HIGH }
+                            val filtered = if (hasHighQuality) {
+                                ranked.filter { it.quality >= Voice.QUALITY_HIGH }
+                            } else {
+                                ranked
+                            }
+                            val list = filtered
+                                .take(14)
+                                .map {
+                                    mapOf(
+                                        "name" to it.name,
+                                        "locale" to it.locale.toString(),
+                                        "displayLanguage" to it.locale.getDisplayName(Locale.getDefault()),
+                                        "network" to it.isNetworkConnectionRequired.toString(),
+                                        "quality" to it.quality.toString(),
+                                        "qualityLabel" to qualityLabelForVoice(it),
+                                        "gender" to (guessVoiceGender(it) ?: ""),
+                                    )
+                                }
+                            result.success(list)
+                        },
+                        onUnavailable = { result.success(emptyList<Map<String, String>>()) },
+                    )
+                }
+                "getEngineInfo" -> {
+                    runWhenTtsReady(
+                        onReady = {
+                            val ranked = getRankedVoices()
+                            val bestQuality = ranked.maxOfOrNull { it.quality } ?: Voice.QUALITY_NORMAL
+                            result.success(
+                                mapOf(
+                                    "engine" to (tts?.defaultEngine ?: ttsEnginePackage ?: "system"),
+                                    "activeVoice" to (currentVoiceName ?: defaultTtsVoice?.name ?: ""),
+                                    "bestQuality" to bestQuality.toString(),
+                                    "hasHdVoice" to (bestQuality >= Voice.QUALITY_HIGH).toString(),
+                                )
+                            )
+                        },
+                        onUnavailable = {
+                            result.success(
+                                mapOf(
+                                    "engine" to "unavailable",
+                                    "activeVoice" to "",
+                                    "bestQuality" to "0",
+                                    "hasHdVoice" to "false",
+                                )
+                            )
+                        },
+                    )
+                }
+                "openTtsSettings" -> {
+                    try {
+                        val intent = Intent("com.android.settings.TTS_SETTINGS").apply {
+                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        }
+                        startActivity(intent)
+                        result.success(true)
+                    } catch (_: Exception) {
+                        openAppDetailsFallback()
+                        result.success(false)
+                    }
+                }
+                "stop" -> {
+                    runOnUiThread {
+                        tts?.stop()
+                        abandonSpeechAudioFocus()
+                        result.success(true)
+                    }
+                }
+                else -> result.notImplemented()
+            }
+        }
+
         // Settings intent channel
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, settingsChannelName).setMethodCallHandler { call, result ->
             when (call.method) {
+                "setKeepScreenOn" -> {
+                    val enabled = call.argument<Boolean>("enabled") ?: false
+                    runOnUiThread {
+                        if (enabled) {
+                            window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                        } else {
+                            window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+                        }
+                    }
+                    result.success(true)
+                }
                 "openAppPermissionSettings" -> {
                     try {
                         val intent = Intent("android.intent.action.MANAGE_APP_PERMISSIONS").apply {
@@ -470,9 +683,235 @@ class MainActivity : FlutterActivity(), SensorEventListener {
 
     override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
 
+    private fun requestSpeechAudioFocus() {
+        val am = audioManager ?: return
+        try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                val req = audioFocusRequest ?: AudioFocusRequest.Builder(
+                    AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK
+                )
+                    .setAudioAttributes(
+                        AudioAttributes.Builder()
+                            .setUsage(AudioAttributes.USAGE_MEDIA)
+                            .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                            .build()
+                    )
+                    .setAcceptsDelayedFocusGain(false)
+                    .build()
+                    .also { audioFocusRequest = it }
+                am.requestAudioFocus(req)
+            } else {
+                @Suppress("DEPRECATION")
+                am.requestAudioFocus(
+                    null,
+                    AudioManager.STREAM_MUSIC,
+                    AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK
+                )
+            }
+        } catch (_: Exception) {}
+    }
+
+    private fun abandonSpeechAudioFocus() {
+        val am = audioManager ?: return
+        try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                audioFocusRequest?.let { am.abandonAudioFocusRequest(it) }
+            } else {
+                @Suppress("DEPRECATION")
+                am.abandonAudioFocus(null)
+            }
+        } catch (_: Exception) {}
+    }
+
+    private fun guessVoiceGender(voice: Voice): String? {
+        val lower = voice.name.lowercase(Locale.US)
+        val features = voice.features?.joinToString(" ")?.lowercase(Locale.US) ?: ""
+        return when {
+            lower.contains("female") || features.contains("female") ||
+                lower.contains("-sfg") || lower.contains("-tpf") ||
+                lower.contains("-iob") || lower.contains("-iol") ||
+                lower.contains("-gba") || lower.contains("-gbc") ||
+                lower.contains("-ena") || lower.contains("-enc") ||
+                lower.contains("-iog") || lower.endsWith("-f") -> "female"
+            lower.contains("male") || features.contains("male") ||
+                lower.contains("-iom") || lower.contains("-tpc") ||
+                lower.contains("-tpd") || lower.contains("-gbb") ||
+                lower.contains("-gbd") || lower.contains("-enb") ||
+                lower.contains("-end") || lower.contains("-iod") ||
+                lower.endsWith("-m") -> "male"
+            else -> null
+        }
+    }
+
+    private fun qualityLabelForVoice(voice: Voice): String {
+        val n = voice.name.lowercase(Locale.US)
+        val isNeural = voice.quality >= Voice.QUALITY_VERY_HIGH ||
+            n.contains("network") || n.contains("wavenet") || n.contains("neural") || n.contains("studio")
+        return when {
+            isNeural -> "HD"
+            voice.quality >= Voice.QUALITY_HIGH -> "Natural"
+            else -> "Basic"
+        }
+    }
+
+    private fun getRankedVoices(): List<Voice> {
+        val engine = tts ?: return emptyList()
+        val voices = try { engine.voices } catch (_: Exception) { null } ?: return emptyList()
+        val deviceLocale = Locale.getDefault()
+        val currentLang = deviceLocale.language
+
+        return voices
+            .filter { it.locale.language == currentLang || it.locale.language == "en" }
+            .sortedWith(
+                compareByDescending<Voice> { it.quality }
+                    .thenByDescending { !it.isNetworkConnectionRequired && it.quality >= Voice.QUALITY_VERY_HIGH }
+                    .thenByDescending { it.locale.language == currentLang && it.locale.country == deviceLocale.country }
+                    .thenByDescending { it.locale.country == "US" || it.locale.country == "GB" }
+                    .thenBy { it.name }
+            )
+    }
+
+    private fun selectBestVoiceForGender(genderHint: String): Boolean {
+        val ranked = getRankedVoices()
+        val candidate = ranked.firstOrNull { guessVoiceGender(it) == genderHint }
+            ?: ranked.firstOrNull()
+            ?: return restoreDefaultVoice()
+        return applyVoiceByName(candidate.name)
+    }
+
+    private fun runWhenTtsReady(onReady: () -> Unit, onUnavailable: () -> Unit) {
+        if (ttsReady && tts != null) {
+            runOnUiThread(onReady)
+        } else if (tts != null) {
+            synchronized(ttsPendingActions) {
+                ttsPendingActions.add(onReady)
+            }
+        } else {
+            runOnUiThread(onUnavailable)
+        }
+    }
+
+    private fun applyVoiceByName(voiceName: String): Boolean {
+        val engine = tts ?: return false
+        val match = engine.voices?.firstOrNull { it.name == voiceName } ?: return false
+        val rc = try {
+            engine.setVoice(match)
+        } catch (_: Exception) {
+            TextToSpeech.ERROR
+        }
+        return if (rc == TextToSpeech.SUCCESS) {
+            currentVoiceName = match.name
+            true
+        } else {
+            restoreDefaultVoice()
+            false
+        }
+    }
+
+    private fun restoreDefaultVoice(): Boolean {
+        val engine = tts ?: return false
+        var ok = false
+        val def = defaultTtsVoice
+        if (def != null) {
+            ok = try {
+                engine.setVoice(def) == TextToSpeech.SUCCESS
+            } catch (_: Exception) {
+                false
+            }
+        }
+        if (!ok) {
+            val langRes = try {
+                engine.setLanguage(defaultTtsLanguage)
+            } catch (_: Exception) {
+                TextToSpeech.LANG_NOT_SUPPORTED
+            }
+            ok = langRes != TextToSpeech.LANG_MISSING_DATA && langRes != TextToSpeech.LANG_NOT_SUPPORTED
+        }
+        currentVoiceName = def?.name
+        return ok
+    }
+
+    override fun onInit(status: Int) {
+        if (status == TextToSpeech.SUCCESS) {
+            val engine = tts ?: return
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+                val attrs = AudioAttributes.Builder()
+                    .setUsage(AudioAttributes.USAGE_MEDIA)
+                    .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                    .build()
+                engine.setAudioAttributes(attrs)
+            }
+            engine.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                override fun onStart(utteranceId: String?) {}
+                override fun onDone(utteranceId: String?) {
+                    abandonSpeechAudioFocus()
+                }
+                @Deprecated("Deprecated in Java")
+                override fun onError(utteranceId: String?) {
+                    abandonSpeechAudioFocus()
+                }
+                override fun onStop(utteranceId: String?, interrupted: Boolean) {
+                    abandonSpeechAudioFocus()
+                }
+            })
+
+            val preferredLocale = Locale.getDefault()
+            val res = engine.setLanguage(preferredLocale)
+            defaultTtsLanguage = if (res == TextToSpeech.LANG_MISSING_DATA || res == TextToSpeech.LANG_NOT_SUPPORTED) {
+                engine.setLanguage(Locale.US)
+                Locale.US
+            } else {
+                preferredLocale
+            }
+
+            // Pick the highest-quality natural/HD voice installed as our true default!
+            val bestVoice = getRankedVoices().firstOrNull()
+            if (bestVoice != null) {
+                try {
+                    engine.setVoice(bestVoice)
+                } catch (_: Exception) {}
+            }
+            defaultTtsVoice = try {
+                bestVoice ?: engine.defaultVoice ?: engine.voice
+            } catch (_: Exception) {
+                null
+            }
+            currentVoiceName = defaultTtsVoice?.name
+            engine.setPitch(1.0f)
+            engine.setSpeechRate(0.96f)
+            ttsReady = true
+
+            val actions: List<() -> Unit>
+            synchronized(ttsPendingActions) {
+                actions = ttsPendingActions.toList()
+                ttsPendingActions.clear()
+            }
+            runOnUiThread {
+                for (action in actions) {
+                    try {
+                        action()
+                    } catch (_: Exception) {}
+                }
+            }
+        } else {
+            ttsReady = false
+            synchronized(ttsPendingActions) {
+                ttsPendingActions.clear()
+            }
+        }
+    }
+
     override fun onDestroy() {
         super.onDestroy()
         sensorManager?.unregisterListener(this)
+        synchronized(ttsPendingActions) {
+            ttsPendingActions.clear()
+        }
+        abandonSpeechAudioFocus()
+        tts?.stop()
+        tts?.shutdown()
+        tts = null
+        ttsReady = false
     }
 
     private fun openAppDetailsFallback() {

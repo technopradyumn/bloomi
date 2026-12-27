@@ -11,8 +11,12 @@ import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/core/widgets/skeleton_loader.dart';
 import 'package:bloomi/core/widgets/step_target_sheet.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
+import 'package:bloomi/features/exercise/domain/entities/exercise_entities.dart';
+import 'package:bloomi/features/exercise/domain/repositories/exercise_repository.dart';
+import 'package:bloomi/features/exercise/presentation/widgets/guided_workouts_hero_card.dart';
 import 'package:bloomi/features/health/domain/entities/health_overview_entity.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
+import 'package:bloomi/features/home/data/health_motivation_quotes.dart';
 import 'package:bloomi/features/home/presentation/bloc/home_dashboard_bloc.dart';
 import 'package:bloomi/features/home/presentation/widgets/home_redesign_widgets.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
@@ -37,6 +41,8 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
     with WidgetsBindingObserver {
   bool _isPremium = false;
   bool _hasHealthPermission = true;
+  WorkoutSessionSnapshot? _pendingWorkout;
+  late String _motivationQuote;
   StreamSubscription<bool>? _premiumSub;
   late final Stream<HealthOverviewEntity> _healthOverviewStream;
 
@@ -44,9 +50,11 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    _motivationQuote = HealthMotivationQuotes.forSession();
     _healthOverviewStream = sl<HealthRepository>().watchHealthOverview();
     _checkPremium();
     _checkHealthPermission();
+    _loadPendingWorkout();
     _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
       if (mounted) setState(() => _isPremium = val);
     });
@@ -76,11 +84,139 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
     } catch (_) {}
   }
 
+  Future<void> _loadPendingWorkout() async {
+    try {
+      if (!sl.isRegistered<ExerciseRepository>()) return;
+      final snap = await sl<ExerciseRepository>().loadSnapshot();
+      if (mounted) setState(() => _pendingWorkout = snap);
+    } catch (_) {}
+  }
+
+  Future<void> _openGuidedWorkouts() async {
+    if (_isPremium) {
+      await context.push('/exercise');
+    } else {
+      await context.push('/settings/premium');
+    }
+    await _loadPendingWorkout();
+  }
+
+  Future<void> _resumePendingWorkout(WorkoutSessionSnapshot snap) async {
+    if (!_isPremium) {
+      await context.push('/settings/premium');
+      return;
+    }
+    await context.push('/exercise/player', extra: {
+      'snapshot': snap,
+      'workoutTitle': snap.workoutTitle,
+    });
+    await _loadPendingWorkout();
+  }
+
+  Widget _buildResumeWorkoutCard(
+    BuildContext context,
+    WorkoutSessionSnapshot snap,
+  ) {
+    final accent =
+        context.isDarkMode ? const Color(0xFFFB923C) : const Color(0xFFEA580C);
+    final total = snap.exerciseIds.length;
+    final current = (snap.currentIndex + 1).clamp(1, total > 0 ? total : 1);
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: context.appSurface,
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(color: accent.withAlpha(110)),
+        boxShadow: context.appCardShadow,
+      ),
+      child: Row(
+        children: [
+          Container(
+            width: 42,
+            height: 42,
+            decoration: BoxDecoration(
+              color: accent.withAlpha(context.isDarkMode ? 45 : 28),
+              borderRadius: BorderRadius.circular(14),
+            ),
+            child: Icon(
+              CupertinoIcons.play_fill,
+              size: 18,
+              color: accent,
+            ),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  context.tr('ex_resume_banner_title'),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontFamily: 'Baloo 2',
+                    fontWeight: FontWeight.w700,
+                    fontSize: 16,
+                    color: context.appInk,
+                    height: 1.1,
+                  ),
+                ),
+                Text(
+                  '${snap.workoutTitle} · $current/$total',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontFamily: 'Nunito',
+                    fontSize: 12,
+                    fontWeight: FontWeight.w600,
+                    color: context.appSlate,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          CupertinoButton(
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+            minimumSize: const Size(44, 40),
+            onPressed: () async {
+              await sl<ExerciseRepository>().clearSnapshot();
+              if (mounted) setState(() => _pendingWorkout = null);
+            },
+            child: Text(
+              context.tr('ex_dismiss'),
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w700,
+                color: context.appSlate,
+              ),
+            ),
+          ),
+          CupertinoButton(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+            color: accent,
+            borderRadius: BorderRadius.circular(16),
+            minimumSize: const Size(48, 38),
+            onPressed: () => _resumePendingWorkout(snap),
+            child: Text(
+              context.tr('ex_resume_banner_action'),
+              style: const TextStyle(
+                fontSize: 12.5,
+                fontWeight: FontWeight.w700,
+                color: Color(0xFFFFFFFF),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       _checkPremium();
       _checkHealthPermission();
+      _loadPendingWorkout();
       sl<HealthRepository>().getLatestBundle(forceRefresh: true).then((_) {
         if (mounted) setState(() {});
         sl<WidgetSyncService>().syncToNativeWidgets();
@@ -198,16 +334,20 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      // 1. Full-bleed garden illustration behind greeting,
-                      // ending right where Activity & Vitals begins.
+                      // 1. Full-bleed garden illustration behind random motivation quote,
+                      // with Guided Workouts card nested directly inside the top bar.
                       HomeHeroBackdrop(
-                        greeting: data.greeting,
-                        subtitle: context.tr('home_ready_mindful_day'),
+                        greeting: '',
+                        subtitle: _motivationQuote,
                         streakDays: data.streakDays,
                         onQuickAdd: () => context.push('/home/quick-add'),
                         onLiveGpsTap: () => context.push('/surroundings'),
                         onNotificationsTap: () =>
                             context.push('/settings/notifications'),
+                        bottomCard: GuidedWorkoutsHeroCard(
+                          showProBadge: !_isPremium,
+                          onTap: _openGuidedWorkouts,
+                        ),
                       ),
                       Padding(
                         padding: const EdgeInsets.fromLTRB(
@@ -221,6 +361,13 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
+                              if (_pendingWorkout != null) ...[
+                                _buildResumeWorkoutCard(
+                                  context,
+                                  _pendingWorkout!,
+                                ),
+                                const SizedBox(height: HomeLayout.sectionGap),
+                              ],
                               if (!_hasHealthPermission) ...[
                                 _buildMandatoryHealthBanner(context),
                                 const SizedBox(height: HomeLayout.sectionGap),

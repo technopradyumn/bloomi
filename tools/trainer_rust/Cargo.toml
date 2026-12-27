@@ -1,0 +1,7 @@
+[package]
+name = "bloomi_trainer_cli"
+version = "0.1.0"
+edition = "2021"
+description = "Rust CLI tool for validating Bloomi exercise catalog and Lottie trainer assets."
+
+[dependencies]

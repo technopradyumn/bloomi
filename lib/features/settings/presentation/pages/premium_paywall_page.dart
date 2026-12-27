@@ -371,7 +371,7 @@ class _PremiumPaywallPageState extends State<PremiumPaywallPage>
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 24),
                       child: Text(
-                        'Unlock Custom Foods, QR & Barcode Food Scanner, and Home Screen Widgets.',
+                        'Unlock Guided 3D Workouts, Custom Foods, QR & Barcode Food Scanner, and Home Screen Widgets.',
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontSize: 13,
@@ -393,6 +393,13 @@ class _PremiumPaywallPageState extends State<PremiumPaywallPage>
                 ),
                 child: Column(
                   children: [
+                    _buildPerkRow(
+                      CupertinoIcons.flame_fill,
+                      'Guided 3D Workouts & Voice Coach',
+                      '116 guided exercises across 11 categories with male & female 3D trainers, front/side views, and natural voice coaching.',
+                      AppColors.mint,
+                    ),
+                    const Divider(height: 16),
                     _buildPerkRow(
                       CupertinoIcons.square_pencil,
                       'Custom Foods & Recipe Builder',

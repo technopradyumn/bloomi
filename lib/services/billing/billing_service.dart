@@ -144,7 +144,24 @@ class BillingService {
     }
   }
 
+  /// Automatically unlocks Premium in debug/development builds running on a
+  /// real Android/iOS device or emulator, while keeping release builds paid
+  /// and unit/widget tests (`FLUTTER_TEST`) testing real lock/unlock behavior.
+  static bool get isDevPremiumUnlocked {
+    if (!kDebugMode || kIsWeb) return false;
+    try {
+      return (Platform.isAndroid || Platform.isIOS) &&
+          !Platform.environment.containsKey('FLUTTER_TEST');
+    } catch (_) {
+      return false;
+    }
+  }
+
   Future<bool> _calculateIsPremium(SharedPreferences prefs) async {
+    if (isDevPremiumUnlocked) {
+      return true;
+    }
+
     final isStoreUnlocked = prefs.getBool(_premiumPrefKey) ?? false;
     if (isStoreUnlocked) {
       return true;

@@ -4,6 +4,8 @@ import 'package:bloomi/app/shell/app_shell.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/auth/presentation/routes/auth_routes.dart';
 import 'package:bloomi/features/dev/presentation/routes/dev_routes.dart';
+import 'package:bloomi/features/exercise/presentation/pages/guided_library_page.dart';
+import 'package:bloomi/features/exercise/presentation/routes/exercise_routes.dart';
 import 'package:bloomi/features/food/presentation/routes/food_routes.dart';
 import 'package:bloomi/features/health/presentation/bloc/health_bloc.dart';
 import 'package:bloomi/core/database/app_database.dart';
@@ -117,6 +119,7 @@ GoRouter createRouter(AuthBloc authBloc) {
       ...onboardingRoutes,
       ...planRoutes,
       ...insightsRoutes,
+      ...buildExerciseRoutes(rootNavigatorKey),
 
       // 5-Tab Shell Navigation
       StatefulShellRoute.indexedStack(
@@ -130,9 +133,13 @@ GoRouter createRouter(AuthBloc authBloc) {
           // Tab 1: Food Diary (Sky)
           StatefulShellBranch(routes: foodRoutes),
 
-          // Tab 2: Workout Log (Orange)
+          // Tab 2: Exercise (Guided Workouts + Workout Log flow)
           StatefulShellBranch(
             routes: [
+              GoRoute(
+                path: '/exercises',
+                builder: (context, state) => const GuidedLibraryPage(),
+              ),
               GoRoute(
                 path: '/workout',
                 builder: (context, state) => BlocProvider<HealthBloc>(

@@ -8,6 +8,7 @@ import 'package:bloomi/core/utils/health_calculators.dart';
 import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/core/widgets/premium_lock_view.dart';
+import 'package:bloomi/features/exercise/presentation/widgets/guided_workouts_hero_card.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
 import 'package:bloomi/features/health/presentation/pages/workout_editor_page.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
@@ -27,10 +28,12 @@ class WorkoutLogPage extends StatefulWidget {
 class _WorkoutLogPageState extends State<WorkoutLogPage> {
   bool _isPremium = false;
   StreamSubscription<bool>? _premiumSub;
+  late final Stream<List<WorkoutLog>> _workoutsStream;
 
   @override
   void initState() {
     super.initState();
+    _workoutsStream = sl<HealthRepository>().watchWorkoutLogs();
     _checkPremium();
     _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
       if (mounted) setState(() => _isPremium = val);
@@ -117,8 +120,6 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
 
   @override
   Widget build(BuildContext context) {
-    final repo = sl<HealthRepository>();
-
     return Scaffold(
       backgroundColor: context.appBackground,
       appBar: AppBar(
@@ -154,21 +155,69 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
         ],
       ),
       body: !_isPremium
-          ? PremiumLockView(
-              icon: Icons.fitness_center_rounded,
-              title: 'Workout Log 🔒',
-              description:
-                  'Upgrade to Bloomi Premium to log workouts, track exercise duration & intensity, and monitor burned calories.',
-              benefits: const [
-                (Icons.fitness_center_rounded, '15+ workout presets with automatic MET burn'),
-                (Icons.local_fire_department_rounded, 'Synced workout calories & active energy balance'),
-                (Icons.history_rounded, 'Complete workout history & edit logs'),
+          ? ListView(
+              padding: const EdgeInsets.all(AppSpacing.md),
+              children: [
+                GuidedWorkoutsHeroCard(
+                  showProBadge: true,
+                  onTap: () => context.push('/settings/premium'),
+                ),
+                const SizedBox(height: AppSpacing.md),
+                PremiumLockView(
+                  scrollable: false,
+                  icon: Icons.fitness_center_rounded,
+                  title: 'Workout Log 🔒',
+                  description:
+                      'Upgrade to Bloomi Premium to log workouts, track exercise duration & intensity, and monitor burned calories.',
+                  benefits: const [
+                    (Icons.fitness_center_rounded, '15+ workout presets with automatic MET burn'),
+                    (Icons.local_fire_department_rounded, 'Synced workout calories & active energy balance'),
+                    (Icons.history_rounded, 'Complete workout history & edit logs'),
+                  ],
+                  onUnlock: () => context.push('/settings/premium'),
+                ),
               ],
-              onUnlock: () => context.push('/settings/premium'),
             )
           : StreamBuilder<List<WorkoutLog>>(
-        stream: repo.watchWorkoutLogs(),
+        stream: _workoutsStream,
         builder: (context, snapshot) {
+          if (snapshot.hasError) {
+            return ListView(
+              padding: const EdgeInsets.all(AppSpacing.md),
+              children: [
+                GuidedWorkoutsHeroCard(
+                  showProBadge: true,
+                  onTap: () => context.push('/settings/premium'),
+                ),
+                const SizedBox(height: AppSpacing.lg),
+                Center(
+                  child: Column(
+                    children: [
+                      Icon(
+                        CupertinoIcons.exclamationmark_circle,
+                        size: 40,
+                        color: context.appSlate,
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        'Could not load workout logs.',
+                        style: TextStyle(
+                          fontFamily: 'Nunito',
+                          fontWeight: FontWeight.w700,
+                          color: context.appInk,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      PillButton(
+                        label: 'Retry',
+                        onPressed: () => setState(() {}),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            );
+          }
           final workouts = snapshot.data ?? [];
 
           final totalMinutes = workouts.fold<int>(0, (acc, w) => acc + w.durationMinutes);
@@ -177,6 +226,14 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
           return ListView(
             padding: const EdgeInsets.all(AppSpacing.md),
             children: [
+              // Guided Workouts Entry Hero Card (Free, no paywall)
+              GuidedWorkoutsHeroCard(
+                showProBadge: !_isPremium,
+                onTap: () => context.push(
+                  _isPremium ? '/exercise' : '/settings/premium',
+                ),
+              ),
+              const SizedBox(height: AppSpacing.md),
               // Home-matched Pastel Workout Hero Banner
               const BloomiPastelHeroBanner(
                 title: 'Movement & Energy',

@@ -1,0 +1,3568 @@
+{
+  "version": 3,
+  "categories": [
+    {
+      "id": "warm_up",
+      "nameKey": "ex_cat_warm_up",
+      "colorToken": "butter",
+      "exerciseIds": [
+        "march_in_place",
+        "arm_circles",
+        "hip_circles",
+        "shoulder_rolls",
+        "neck_tilts",
+        "torso_twists",
+        "leg_swings",
+        "knee_circles",
+        "ankle_circles",
+        "step_jacks"
+      ]
+    },
+    {
+      "id": "cardio",
+      "nameKey": "ex_cat_cardio",
+      "colorToken": "softOrange",
+      "exerciseIds": [
+        "jumping_jack",
+        "high_knees",
+        "butt_kicks",
+        "seal_jacks",
+        "skaters",
+        "mountain_climbers",
+        "squat_jacks",
+        "shadow_boxing",
+        "skipping_without_rope",
+        "fast_feet"
+      ]
+    },
+    {
+      "id": "full_body",
+      "nameKey": "ex_cat_full_body",
+      "colorToken": "peach",
+      "exerciseIds": [
+        "squat_to_reach",
+        "step_back_burpee",
+        "inchworm",
+        "burpee",
+        "squat_thrust",
+        "bear_crawl",
+        "crab_walk",
+        "plank_jacks",
+        "lunge_with_twist"
+      ]
+    },
+    {
+      "id": "upper_body",
+      "nameKey": "ex_cat_upper_body",
+      "colorToken": "sky",
+      "exerciseIds": [
+        "push_up",
+        "knee_push_up",
+        "pike_push_up",
+        "wall_push_up",
+        "wide_push_up",
+        "diamond_push_up",
+        "decline_push_up",
+        "chair_triceps_dip",
+        "plank_shoulder_tap",
+        "plank_up_down"
+      ]
+    },
+    {
+      "id": "back_posture",
+      "nameKey": "ex_cat_back_posture",
+      "colorToken": "lilac",
+      "exerciseIds": [
+        "superman",
+        "swimmers",
+        "reverse_snow_angel",
+        "prone_y_raise",
+        "prone_t_raise",
+        "wall_angel",
+        "scapular_push_up",
+        "good_morning"
+      ]
+    },
+    {
+      "id": "core_abs",
+      "nameKey": "ex_cat_core",
+      "colorToken": "lilac",
+      "exerciseIds": [
+        "plank",
+        "crunch",
+        "dead_bug",
+        "side_plank",
+        "bird_dog",
+        "heel_taps",
+        "reverse_crunch",
+        "bicycle_crunch",
+        "sit_up",
+        "leg_raise",
+        "flutter_kicks",
+        "russian_twist",
+        "hollow_hold",
+        "v_up"
+      ]
+    },
+    {
+      "id": "lower_body",
+      "nameKey": "ex_cat_lower_body",
+      "colorToken": "mint",
+      "exerciseIds": [
+        "squat",
+        "reverse_lunge",
+        "glute_bridge",
+        "sumo_squat",
+        "jump_squat",
+        "wall_sit",
+        "forward_lunge",
+        "side_lunge",
+        "curtsy_lunge",
+        "single_leg_glute_bridge",
+        "donkey_kick",
+        "fire_hydrant",
+        "calf_raise"
+      ]
+    },
+    {
+      "id": "yoga",
+      "nameKey": "ex_cat_yoga",
+      "colorToken": "mint",
+      "exerciseIds": [
+        "mountain_pose",
+        "downward_dog",
+        "childs_pose",
+        "tree_pose",
+        "chair_pose",
+        "warrior_one",
+        "warrior_two",
+        "triangle_pose",
+        "cat_cow",
+        "cobra_pose",
+        "boat_pose",
+        "corpse_pose",
+        "surya_namaskar"
+      ]
+    },
+    {
+      "id": "stretching",
+      "nameKey": "ex_cat_stretching",
+      "colorToken": "sky",
+      "exerciseIds": [
+        "standing_hamstring_stretch",
+        "standing_quad_stretch",
+        "cross_body_shoulder_stretch",
+        "overhead_triceps_stretch",
+        "chest_opener",
+        "side_bend_stretch",
+        "calf_stretch",
+        "hip_flexor_stretch",
+        "figure_four_stretch",
+        "butterfly_stretch",
+        "knees_to_chest",
+        "lying_spinal_twist"
+      ]
+    },
+    {
+      "id": "office_desk",
+      "nameKey": "ex_cat_office_desk",
+      "colorToken": "butter",
+      "exerciseIds": [
+        "sit_to_stand",
+        "seated_march",
+        "seated_leg_extension",
+        "seated_neck_stretch",
+        "seated_cat_cow",
+        "seated_spinal_twist",
+        "shoulder_shrug",
+        "wrist_circles",
+        "desk_push_up"
+      ]
+    },
+    {
+      "id": "balance_mobility",
+      "nameKey": "ex_cat_balance_mobility",
+      "colorToken": "peach",
+      "exerciseIds": [
+        "single_leg_stand",
+        "heel_to_toe_walk",
+        "knee_raise_hold",
+        "single_leg_reach",
+        "worlds_greatest_stretch",
+        "hip_90_90_switch",
+        "open_book_rotation",
+        "deep_squat_hold"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "march_in_place",
+      "categoryId": "warm_up",
+      "nameKey": "ex_march_in_place",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 3.5,
+      "muscles": [
+        "Legs",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "march_in_place",
+      "phases": [
+        {
+          "textKey": "ex_p1_march_in_place",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_march_in_place",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "arm_circles",
+      "categoryId": "warm_up",
+      "nameKey": "ex_arm_circles",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 2.8,
+      "muscles": [
+        "Shoulders",
+        "Upper back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "arm_circles",
+      "phases": [
+        {
+          "textKey": "ex_p1_arm_circles",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_arm_circles",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hip_circles",
+      "categoryId": "warm_up",
+      "nameKey": "ex_hip_circles",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 2.5,
+      "muscles": [
+        "Hips",
+        "Lower back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "hip_circles",
+      "phases": [
+        {
+          "textKey": "ex_p1_hip_circles",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_hip_circles",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "shoulder_rolls",
+      "categoryId": "warm_up",
+      "nameKey": "ex_shoulder_rolls",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.3,
+      "muscles": [
+        "Shoulders",
+        "Neck"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "shoulder_rolls",
+      "phases": [
+        {
+          "textKey": "ex_p1_shoulder_rolls",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_shoulder_rolls",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "neck_tilts",
+      "categoryId": "warm_up",
+      "nameKey": "ex_neck_tilts",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 1.8,
+      "muscles": [
+        "Neck",
+        "Traps"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "neck_tilts",
+      "phases": [
+        {
+          "textKey": "ex_p1_neck_tilts",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_neck_tilts",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "torso_twists",
+      "categoryId": "warm_up",
+      "nameKey": "ex_torso_twists",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 2.8,
+      "muscles": [
+        "Core",
+        "Spine"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "torso_twists",
+      "phases": [
+        {
+          "textKey": "ex_p1_torso_twists",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_torso_twists",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "leg_swings",
+      "categoryId": "warm_up",
+      "nameKey": "ex_leg_swings",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 3.0,
+      "muscles": [
+        "Hips",
+        "Hamstrings"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "leg_swings",
+      "phases": [
+        {
+          "textKey": "ex_p1_leg_swings",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_leg_swings",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "knee_circles",
+      "categoryId": "warm_up",
+      "nameKey": "ex_knee_circles",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 2.2,
+      "muscles": [
+        "Knees",
+        "Calves"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "knee_circles",
+      "phases": [
+        {
+          "textKey": "ex_p1_knee_circles",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_knee_circles",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "ankle_circles",
+      "categoryId": "warm_up",
+      "nameKey": "ex_ankle_circles",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 2.0,
+      "muscles": [
+        "Ankles",
+        "Calves"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "ankle_circles",
+      "phases": [
+        {
+          "textKey": "ex_p1_ankle_circles",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_ankle_circles",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "step_jacks",
+      "categoryId": "warm_up",
+      "nameKey": "ex_step_jacks",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 4.5,
+      "muscles": [
+        "Cardio",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "step_jacks",
+      "phases": [
+        {
+          "textKey": "ex_p1_step_jacks",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_step_jacks",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "jumping_jack",
+      "categoryId": "cardio",
+      "nameKey": "ex_jumping_jack",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 8.0,
+      "muscles": [
+        "Cardio",
+        "Calves",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "jumping_jack",
+      "phases": [
+        {
+          "textKey": "ex_p1_jumping_jack",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_jumping_jack",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "high_knees",
+      "categoryId": "cardio",
+      "nameKey": "ex_high_knees",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 8.0,
+      "muscles": [
+        "Cardio",
+        "Hip flexors",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "high_knees",
+      "phases": [
+        {
+          "textKey": "ex_p1_high_knees",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_high_knees",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "butt_kicks",
+      "categoryId": "cardio",
+      "nameKey": "ex_butt_kicks",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 7.0,
+      "muscles": [
+        "Hamstrings",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "butt_kicks",
+      "phases": [
+        {
+          "textKey": "ex_p1_butt_kicks",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_butt_kicks",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "seal_jacks",
+      "categoryId": "cardio",
+      "nameKey": "ex_seal_jacks",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 7.2,
+      "muscles": [
+        "Cardio",
+        "Chest",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "seal_jacks",
+      "phases": [
+        {
+          "textKey": "ex_p1_seal_jacks",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_seal_jacks",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "skaters",
+      "categoryId": "cardio",
+      "nameKey": "ex_skaters",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 7.0,
+      "muscles": [
+        "Glutes",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "skaters",
+      "phases": [
+        {
+          "textKey": "ex_p1_skaters",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_skaters",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "mountain_climbers",
+      "categoryId": "cardio",
+      "nameKey": "ex_mountain_climbers",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 8.0,
+      "muscles": [
+        "Core",
+        "Cardio",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "mountain_climbers",
+      "phases": [
+        {
+          "textKey": "ex_p1_mountain_climbers",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_mountain_climbers",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "squat_jacks",
+      "categoryId": "cardio",
+      "nameKey": "ex_squat_jacks",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 8.0,
+      "muscles": [
+        "Quads",
+        "Glutes",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "squat_jacks",
+      "phases": [
+        {
+          "textKey": "ex_p1_squat_jacks",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_squat_jacks",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "shadow_boxing",
+      "categoryId": "cardio",
+      "nameKey": "ex_shadow_boxing",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 6.5,
+      "muscles": [
+        "Shoulders",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "shadow_boxing",
+      "phases": [
+        {
+          "textKey": "ex_p1_shadow_boxing",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_shadow_boxing",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "skipping_without_rope",
+      "categoryId": "cardio",
+      "nameKey": "ex_skipping_without_rope",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 7.5,
+      "muscles": [
+        "Calves",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "skipping_without_rope",
+      "phases": [
+        {
+          "textKey": "ex_p1_skipping_without_rope",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_skipping_without_rope",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "fast_feet",
+      "categoryId": "cardio",
+      "nameKey": "ex_fast_feet",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 20,
+      "met": 7.5,
+      "muscles": [
+        "Calves",
+        "Quads",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "fast_feet",
+      "phases": [
+        {
+          "textKey": "ex_p1_fast_feet",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_fast_feet",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "squat_to_reach",
+      "categoryId": "full_body",
+      "nameKey": "ex_squat_to_reach",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Quads",
+        "Glutes",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "squat_to_reach",
+      "phases": [
+        {
+          "textKey": "ex_p1_squat_to_reach",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_squat_to_reach",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "step_back_burpee",
+      "categoryId": "full_body",
+      "nameKey": "ex_step_back_burpee",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 6.5,
+      "muscles": [
+        "Full body",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "step_back_burpee",
+      "phases": [
+        {
+          "textKey": "ex_p1_step_back_burpee",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_step_back_burpee",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "inchworm",
+      "categoryId": "full_body",
+      "nameKey": "ex_inchworm",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 6,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.5,
+      "muscles": [
+        "Hamstrings",
+        "Core",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "inchworm",
+      "phases": [
+        {
+          "textKey": "ex_p1_inchworm",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_inchworm",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "burpee",
+      "categoryId": "full_body",
+      "nameKey": "ex_burpee",
+      "difficulty": "advanced",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 8.0,
+      "muscles": [
+        "Full body",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "burpee",
+      "phases": [
+        {
+          "textKey": "ex_p1_burpee",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_burpee",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "squat_thrust",
+      "categoryId": "full_body",
+      "nameKey": "ex_squat_thrust",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 7.2,
+      "muscles": [
+        "Full body",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "squat_thrust",
+      "phases": [
+        {
+          "textKey": "ex_p1_squat_thrust",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_squat_thrust",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "bear_crawl",
+      "categoryId": "full_body",
+      "nameKey": "ex_bear_crawl",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 20,
+      "met": 5.5,
+      "muscles": [
+        "Core",
+        "Shoulders",
+        "Quads"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "bear_crawl",
+      "phases": [
+        {
+          "textKey": "ex_p1_bear_crawl",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_bear_crawl",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "crab_walk",
+      "categoryId": "full_body",
+      "nameKey": "ex_crab_walk",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Triceps",
+        "Glutes",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "crab_walk",
+      "phases": [
+        {
+          "textKey": "ex_p1_crab_walk",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_crab_walk",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "plank_jacks",
+      "categoryId": "full_body",
+      "nameKey": "ex_plank_jacks",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 20,
+      "met": 6.5,
+      "muscles": [
+        "Core",
+        "Shoulders",
+        "Cardio"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "plank_jacks",
+      "phases": [
+        {
+          "textKey": "ex_p1_plank_jacks",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_plank_jacks",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "lunge_with_twist",
+      "categoryId": "full_body",
+      "nameKey": "ex_lunge_with_twist",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.5,
+      "muscles": [
+        "Legs",
+        "Obliques"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "lunge_with_twist",
+      "phases": [
+        {
+          "textKey": "ex_p1_lunge_with_twist",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_lunge_with_twist",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "push_up",
+      "categoryId": "upper_body",
+      "nameKey": "ex_push_up",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 8.0,
+      "muscles": [
+        "Chest",
+        "Triceps",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "knee_push_up",
+      "categoryId": "upper_body",
+      "nameKey": "ex_knee_push_up",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.5,
+      "muscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "knee_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_knee_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_knee_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "pike_push_up",
+      "categoryId": "upper_body",
+      "nameKey": "ex_pike_push_up",
+      "difficulty": "advanced",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 6.0,
+      "muscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "pike_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_pike_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_pike_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "wall_push_up",
+      "categoryId": "upper_body",
+      "nameKey": "ex_wall_push_up",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.0,
+      "muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "wall_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_wall_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_wall_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "wide_push_up",
+      "categoryId": "upper_body",
+      "nameKey": "ex_wide_push_up",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 7.5,
+      "muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "wide_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_wide_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_wide_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "diamond_push_up",
+      "categoryId": "upper_body",
+      "nameKey": "ex_diamond_push_up",
+      "difficulty": "advanced",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 7.8,
+      "muscles": [
+        "Triceps",
+        "Chest"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "diamond_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_diamond_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_diamond_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "decline_push_up",
+      "categoryId": "upper_body",
+      "nameKey": "ex_decline_push_up",
+      "difficulty": "advanced",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 8.0,
+      "muscles": [
+        "Upper chest",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "decline_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_decline_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_decline_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "chair_triceps_dip",
+      "categoryId": "upper_body",
+      "nameKey": "ex_chair_triceps_dip",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.5,
+      "muscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "chair_triceps_dip",
+      "phases": [
+        {
+          "textKey": "ex_p1_chair_triceps_dip",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_chair_triceps_dip",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "plank_shoulder_tap",
+      "categoryId": "upper_body",
+      "nameKey": "ex_plank_shoulder_tap",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "plank_shoulder_tap",
+      "phases": [
+        {
+          "textKey": "ex_p1_plank_shoulder_tap",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_plank_shoulder_tap",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "plank_up_down",
+      "categoryId": "upper_body",
+      "nameKey": "ex_plank_up_down",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 6.0,
+      "muscles": [
+        "Arms",
+        "Shoulders",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "plank_up_down",
+      "phases": [
+        {
+          "textKey": "ex_p1_plank_up_down",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_plank_up_down",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "superman",
+      "categoryId": "back_posture",
+      "nameKey": "ex_superman",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.8,
+      "muscles": [
+        "Lower back",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "superman",
+      "phases": [
+        {
+          "textKey": "ex_p1_superman",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_superman",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "swimmers",
+      "categoryId": "back_posture",
+      "nameKey": "ex_swimmers",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 20,
+      "met": 4.0,
+      "muscles": [
+        "Lower back",
+        "Upper back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "swimmers",
+      "phases": [
+        {
+          "textKey": "ex_p1_swimmers",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_swimmers",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "reverse_snow_angel",
+      "categoryId": "back_posture",
+      "nameKey": "ex_reverse_snow_angel",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.2,
+      "muscles": [
+        "Upper back",
+        "Rear delts"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "reverse_snow_angel",
+      "phases": [
+        {
+          "textKey": "ex_p1_reverse_snow_angel",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_reverse_snow_angel",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "prone_y_raise",
+      "categoryId": "back_posture",
+      "nameKey": "ex_prone_y_raise",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.0,
+      "muscles": [
+        "Upper back",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "prone_y_raise",
+      "phases": [
+        {
+          "textKey": "ex_p1_prone_y_raise",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_prone_y_raise",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "prone_t_raise",
+      "categoryId": "back_posture",
+      "nameKey": "ex_prone_t_raise",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.0,
+      "muscles": [
+        "Mid back",
+        "Rear delts"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "prone_t_raise",
+      "phases": [
+        {
+          "textKey": "ex_p1_prone_t_raise",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_prone_t_raise",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "wall_angel",
+      "categoryId": "back_posture",
+      "nameKey": "ex_wall_angel",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 2.5,
+      "muscles": [
+        "Upper back",
+        "Posture"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "wall_angel",
+      "phases": [
+        {
+          "textKey": "ex_p1_wall_angel",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_wall_angel",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "scapular_push_up",
+      "categoryId": "back_posture",
+      "nameKey": "ex_scapular_push_up",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.2,
+      "muscles": [
+        "Serratus",
+        "Upper back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "scapular_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_scapular_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_scapular_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "good_morning",
+      "categoryId": "back_posture",
+      "nameKey": "ex_good_morning",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.8,
+      "muscles": [
+        "Hamstrings",
+        "Lower back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "good_morning",
+      "phases": [
+        {
+          "textKey": "ex_p1_good_morning",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_good_morning",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "plank",
+      "categoryId": "core_abs",
+      "nameKey": "ex_plank",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 4.0,
+      "muscles": [
+        "Core",
+        "Shoulders",
+        "Back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "plank",
+      "phases": [
+        {
+          "textKey": "ex_p1_plank",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_plank",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "crunch",
+      "categoryId": "core_abs",
+      "nameKey": "ex_crunch",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.8,
+      "muscles": [
+        "Abs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "crunch",
+      "phases": [
+        {
+          "textKey": "ex_p1_crunch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_crunch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dead_bug",
+      "categoryId": "core_abs",
+      "nameKey": "ex_dead_bug",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.5,
+      "muscles": [
+        "Deep core",
+        "Hip flexors"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "dead_bug",
+      "phases": [
+        {
+          "textKey": "ex_p1_dead_bug",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_dead_bug",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "side_plank",
+      "categoryId": "core_abs",
+      "nameKey": "ex_side_plank",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 15,
+      "met": 3.8,
+      "muscles": [
+        "Obliques",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "side_plank",
+      "phases": [
+        {
+          "textKey": "ex_p1_side_plank",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_side_plank",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "bird_dog",
+      "categoryId": "core_abs",
+      "nameKey": "ex_bird_dog",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.5,
+      "muscles": [
+        "Back",
+        "Core",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "bird_dog",
+      "phases": [
+        {
+          "textKey": "ex_p1_bird_dog",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_bird_dog",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "heel_taps",
+      "categoryId": "core_abs",
+      "nameKey": "ex_heel_taps",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 14,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.5,
+      "muscles": [
+        "Obliques",
+        "Abs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "heel_taps",
+      "phases": [
+        {
+          "textKey": "ex_p1_heel_taps",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_heel_taps",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "reverse_crunch",
+      "categoryId": "core_abs",
+      "nameKey": "ex_reverse_crunch",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.0,
+      "muscles": [
+        "Lower abs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "reverse_crunch",
+      "phases": [
+        {
+          "textKey": "ex_p1_reverse_crunch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_reverse_crunch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "bicycle_crunch",
+      "categoryId": "core_abs",
+      "nameKey": "ex_bicycle_crunch",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 14,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Abs",
+        "Obliques"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "bicycle_crunch",
+      "phases": [
+        {
+          "textKey": "ex_p1_bicycle_crunch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_bicycle_crunch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sit_up",
+      "categoryId": "core_abs",
+      "nameKey": "ex_sit_up",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.5,
+      "muscles": [
+        "Abs",
+        "Hip flexors"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "sit_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_sit_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_sit_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "leg_raise",
+      "categoryId": "core_abs",
+      "nameKey": "ex_leg_raise",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.5,
+      "muscles": [
+        "Lower abs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "leg_raise",
+      "phases": [
+        {
+          "textKey": "ex_p1_leg_raise",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_leg_raise",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "flutter_kicks",
+      "categoryId": "core_abs",
+      "nameKey": "ex_flutter_kicks",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 20,
+      "met": 4.8,
+      "muscles": [
+        "Lower abs",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "flutter_kicks",
+      "phases": [
+        {
+          "textKey": "ex_p1_flutter_kicks",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_flutter_kicks",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "russian_twist",
+      "categoryId": "core_abs",
+      "nameKey": "ex_russian_twist",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 14,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.2,
+      "muscles": [
+        "Obliques",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "russian_twist",
+      "phases": [
+        {
+          "textKey": "ex_p1_russian_twist",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_russian_twist",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hollow_hold",
+      "categoryId": "core_abs",
+      "nameKey": "ex_hollow_hold",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 20,
+      "restSec": 20,
+      "met": 4.5,
+      "muscles": [
+        "Deep core",
+        "Abs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "hollow_hold",
+      "phases": [
+        {
+          "textKey": "ex_p1_hollow_hold",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_hollow_hold",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "v_up",
+      "categoryId": "core_abs",
+      "nameKey": "ex_v_up",
+      "difficulty": "advanced",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 5.5,
+      "muscles": [
+        "Abs",
+        "Hip flexors"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "v_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_v_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_v_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "squat",
+      "categoryId": "lower_body",
+      "nameKey": "ex_squat",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Quads",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "squat",
+      "phases": [
+        {
+          "textKey": "ex_p1_squat",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_squat",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "reverse_lunge",
+      "categoryId": "lower_body",
+      "nameKey": "ex_reverse_lunge",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Glutes",
+        "Quads"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "reverse_lunge",
+      "phases": [
+        {
+          "textKey": "ex_p1_reverse_lunge",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_reverse_lunge",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "glute_bridge",
+      "categoryId": "lower_body",
+      "nameKey": "ex_glute_bridge",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.8,
+      "muscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "glute_bridge",
+      "phases": [
+        {
+          "textKey": "ex_p1_glute_bridge",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_glute_bridge",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sumo_squat",
+      "categoryId": "lower_body",
+      "nameKey": "ex_sumo_squat",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Inner thighs",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "sumo_squat",
+      "phases": [
+        {
+          "textKey": "ex_p1_sumo_squat",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_sumo_squat",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "jump_squat",
+      "categoryId": "lower_body",
+      "nameKey": "ex_jump_squat",
+      "difficulty": "advanced",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 7.5,
+      "muscles": [
+        "Quads",
+        "Glutes",
+        "Power"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "jump_squat",
+      "phases": [
+        {
+          "textKey": "ex_p1_jump_squat",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_jump_squat",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "wall_sit",
+      "categoryId": "lower_body",
+      "nameKey": "ex_wall_sit",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 4.5,
+      "muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "wall_sit",
+      "phases": [
+        {
+          "textKey": "ex_p1_wall_sit",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_wall_sit",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "forward_lunge",
+      "categoryId": "lower_body",
+      "nameKey": "ex_forward_lunge",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.2,
+      "muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "forward_lunge",
+      "phases": [
+        {
+          "textKey": "ex_p1_forward_lunge",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_forward_lunge",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "side_lunge",
+      "categoryId": "lower_body",
+      "nameKey": "ex_side_lunge",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.8,
+      "muscles": [
+        "Adductors",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "side_lunge",
+      "phases": [
+        {
+          "textKey": "ex_p1_side_lunge",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_side_lunge",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "curtsy_lunge",
+      "categoryId": "lower_body",
+      "nameKey": "ex_curtsy_lunge",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 5.0,
+      "muscles": [
+        "Glutes",
+        "Outer hips"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "curtsy_lunge",
+      "phases": [
+        {
+          "textKey": "ex_p1_curtsy_lunge",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_curtsy_lunge",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "single_leg_glute_bridge",
+      "categoryId": "lower_body",
+      "nameKey": "ex_single_leg_glute_bridge",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 4.2,
+      "muscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "single_leg_glute_bridge",
+      "phases": [
+        {
+          "textKey": "ex_p1_single_leg_glute_bridge",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_single_leg_glute_bridge",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "donkey_kick",
+      "categoryId": "lower_body",
+      "nameKey": "ex_donkey_kick",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.8,
+      "muscles": [
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "donkey_kick",
+      "phases": [
+        {
+          "textKey": "ex_p1_donkey_kick",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_donkey_kick",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "fire_hydrant",
+      "categoryId": "lower_body",
+      "nameKey": "ex_fire_hydrant",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.6,
+      "muscles": [
+        "Outer hips",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "fire_hydrant",
+      "phases": [
+        {
+          "textKey": "ex_p1_fire_hydrant",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_fire_hydrant",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "calf_raise",
+      "categoryId": "lower_body",
+      "nameKey": "ex_calf_raise",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 15,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.0,
+      "muscles": [
+        "Calves"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "calf_raise",
+      "phases": [
+        {
+          "textKey": "ex_p1_calf_raise",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_calf_raise",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "mountain_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_mountain_pose",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.5,
+      "muscles": [
+        "Posture",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "mountain_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_mountain_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_mountain_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "downward_dog",
+      "categoryId": "yoga",
+      "nameKey": "ex_downward_dog",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 3.0,
+      "muscles": [
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "downward_dog",
+      "phases": [
+        {
+          "textKey": "ex_p1_downward_dog",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_downward_dog",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "childs_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_childs_pose",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.3,
+      "muscles": [
+        "Hips",
+        "Back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "childs_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_childs_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_childs_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tree_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_tree_pose",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 2.5,
+      "muscles": [
+        "Balance",
+        "Legs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "tree_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_tree_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_tree_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "chair_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_chair_pose",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 15,
+      "met": 3.8,
+      "muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "chair_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_chair_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_chair_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "warrior_one",
+      "categoryId": "yoga",
+      "nameKey": "ex_warrior_one",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 3.2,
+      "muscles": [
+        "Legs",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "warrior_one",
+      "phases": [
+        {
+          "textKey": "ex_p1_warrior_one",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_warrior_one",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "warrior_two",
+      "categoryId": "yoga",
+      "nameKey": "ex_warrior_two",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 3.2,
+      "muscles": [
+        "Hips",
+        "Legs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "warrior_two",
+      "phases": [
+        {
+          "textKey": "ex_p1_warrior_two",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_warrior_two",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "triangle_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_triangle_pose",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 2.8,
+      "muscles": [
+        "Sides",
+        "Hamstrings"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "triangle_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_triangle_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_triangle_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "cat_cow",
+      "categoryId": "yoga",
+      "nameKey": "ex_cat_cow",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 2.5,
+      "muscles": [
+        "Spine",
+        "Lower back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "cat_cow",
+      "phases": [
+        {
+          "textKey": "ex_p1_cat_cow",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_cat_cow",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "cobra_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_cobra_pose",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 15,
+      "met": 2.6,
+      "muscles": [
+        "Spine",
+        "Chest"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "cobra_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_cobra_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_cobra_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "boat_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_boat_pose",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 15,
+      "met": 3.8,
+      "muscles": [
+        "Core",
+        "Hip flexors"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "boat_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_boat_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_boat_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "corpse_pose",
+      "categoryId": "yoga",
+      "nameKey": "ex_corpse_pose",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 40,
+      "restSec": 10,
+      "met": 1.5,
+      "muscles": [
+        "Relaxation",
+        "Breath"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "corpse_pose",
+      "phases": [
+        {
+          "textKey": "ex_p1_corpse_pose",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_corpse_pose",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "surya_namaskar",
+      "categoryId": "yoga",
+      "nameKey": "ex_surya_namaskar",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 4,
+      "seconds": 0,
+      "restSec": 25,
+      "met": 4.0,
+      "muscles": [
+        "Full body",
+        "Flexibility"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "surya_namaskar",
+      "phases": [
+        {
+          "textKey": "ex_p1_surya_namaskar",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_surya_namaskar",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "standing_hamstring_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_standing_hamstring_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.3,
+      "muscles": [
+        "Hamstrings"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "standing_hamstring_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_standing_hamstring_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_standing_hamstring_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "standing_quad_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_standing_quad_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.3,
+      "muscles": [
+        "Quads"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "standing_quad_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_standing_quad_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_standing_quad_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "cross_body_shoulder_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_cross_body_shoulder_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 2.0,
+      "muscles": [
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "cross_body_shoulder_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_cross_body_shoulder_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_cross_body_shoulder_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "overhead_triceps_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_overhead_triceps_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 2.0,
+      "muscles": [
+        "Triceps"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "overhead_triceps_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_overhead_triceps_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_overhead_triceps_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "chest_opener",
+      "categoryId": "stretching",
+      "nameKey": "ex_chest_opener",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 2.2,
+      "muscles": [
+        "Chest",
+        "Posture"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "chest_opener",
+      "phases": [
+        {
+          "textKey": "ex_p1_chest_opener",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_chest_opener",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "side_bend_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_side_bend_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 2.1,
+      "muscles": [
+        "Obliques",
+        "Ribs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "side_bend_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_side_bend_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_side_bend_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "calf_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_calf_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.3,
+      "muscles": [
+        "Calves"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "calf_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_calf_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_calf_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hip_flexor_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_hip_flexor_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.3,
+      "muscles": [
+        "Hip flexors"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "hip_flexor_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_hip_flexor_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_hip_flexor_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "figure_four_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_figure_four_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.2,
+      "muscles": [
+        "Glutes",
+        "Hips"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "figure_four_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_figure_four_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_figure_four_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "butterfly_stretch",
+      "categoryId": "stretching",
+      "nameKey": "ex_butterfly_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.0,
+      "muscles": [
+        "Inner thighs"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "butterfly_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_butterfly_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_butterfly_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "knees_to_chest",
+      "categoryId": "stretching",
+      "nameKey": "ex_knees_to_chest",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 1.8,
+      "muscles": [
+        "Lower back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "knees_to_chest",
+      "phases": [
+        {
+          "textKey": "ex_p1_knees_to_chest",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_knees_to_chest",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "lying_spinal_twist",
+      "categoryId": "stretching",
+      "nameKey": "ex_lying_spinal_twist",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 1.8,
+      "muscles": [
+        "Spine",
+        "Lower back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "lying_spinal_twist",
+      "phases": [
+        {
+          "textKey": "ex_p1_lying_spinal_twist",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_lying_spinal_twist",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sit_to_stand",
+      "categoryId": "office_desk",
+      "nameKey": "ex_sit_to_stand",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.8,
+      "muscles": [
+        "Quads",
+        "Glutes"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "sit_to_stand",
+      "phases": [
+        {
+          "textKey": "ex_p1_sit_to_stand",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_sit_to_stand",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "seated_march",
+      "categoryId": "office_desk",
+      "nameKey": "ex_seated_march",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 10,
+      "met": 2.5,
+      "muscles": [
+        "Hip flexors",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "seated_march",
+      "phases": [
+        {
+          "textKey": "ex_p1_seated_march",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_seated_march",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "seated_leg_extension",
+      "categoryId": "office_desk",
+      "nameKey": "ex_seated_leg_extension",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 2.8,
+      "muscles": [
+        "Quads"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "seated_leg_extension",
+      "phases": [
+        {
+          "textKey": "ex_p1_seated_leg_extension",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_seated_leg_extension",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "seated_neck_stretch",
+      "categoryId": "office_desk",
+      "nameKey": "ex_seated_neck_stretch",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 1.8,
+      "muscles": [
+        "Neck",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "seated_neck_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_seated_neck_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_seated_neck_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "seated_cat_cow",
+      "categoryId": "office_desk",
+      "nameKey": "ex_seated_cat_cow",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 10,
+      "met": 2.0,
+      "muscles": [
+        "Spine",
+        "Back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "seated_cat_cow",
+      "phases": [
+        {
+          "textKey": "ex_p1_seated_cat_cow",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_seated_cat_cow",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "seated_spinal_twist",
+      "categoryId": "office_desk",
+      "nameKey": "ex_seated_spinal_twist",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 2.0,
+      "muscles": [
+        "Spine",
+        "Back"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "seated_spinal_twist",
+      "phases": [
+        {
+          "textKey": "ex_p1_seated_spinal_twist",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_seated_spinal_twist",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "shoulder_shrug",
+      "categoryId": "office_desk",
+      "nameKey": "ex_shoulder_shrug",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 12,
+      "seconds": 0,
+      "restSec": 10,
+      "met": 2.0,
+      "muscles": [
+        "Traps",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "shoulder_shrug",
+      "phases": [
+        {
+          "textKey": "ex_p1_shoulder_shrug",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_shoulder_shrug",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "wrist_circles",
+      "categoryId": "office_desk",
+      "nameKey": "ex_wrist_circles",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 10,
+      "met": 1.8,
+      "muscles": [
+        "Wrists",
+        "Forearms"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "wrist_circles",
+      "phases": [
+        {
+          "textKey": "ex_p1_wrist_circles",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_wrist_circles",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "desk_push_up",
+      "categoryId": "office_desk",
+      "nameKey": "ex_desk_push_up",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 10,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.8,
+      "muscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "desk_push_up",
+      "phases": [
+        {
+          "textKey": "ex_p1_desk_push_up",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_desk_push_up",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "single_leg_stand",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_single_leg_stand",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 2.5,
+      "muscles": [
+        "Balance",
+        "Ankles"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "single_leg_stand",
+      "phases": [
+        {
+          "textKey": "ex_p1_single_leg_stand",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_single_leg_stand",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "heel_to_toe_walk",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_heel_to_toe_walk",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 15,
+      "met": 2.8,
+      "muscles": [
+        "Balance",
+        "Core"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "heel_to_toe_walk",
+      "phases": [
+        {
+          "textKey": "ex_p1_heel_to_toe_walk",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_heel_to_toe_walk",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "knee_raise_hold",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_knee_raise_hold",
+      "difficulty": "beginner",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 25,
+      "restSec": 15,
+      "met": 2.8,
+      "muscles": [
+        "Hip flexors",
+        "Balance"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "knee_raise_hold",
+      "phases": [
+        {
+          "textKey": "ex_p1_knee_raise_hold",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_knee_raise_hold",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "single_leg_reach",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_single_leg_reach",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 3.2,
+      "muscles": [
+        "Balance",
+        "Hamstrings"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "single_leg_reach",
+      "phases": [
+        {
+          "textKey": "ex_p1_single_leg_reach",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_single_leg_reach",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "worlds_greatest_stretch",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_worlds_greatest_stretch",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 6,
+      "seconds": 0,
+      "restSec": 20,
+      "met": 3.8,
+      "muscles": [
+        "Hips",
+        "Spine"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "worlds_greatest_stretch",
+      "phases": [
+        {
+          "textKey": "ex_p1_worlds_greatest_stretch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_worlds_greatest_stretch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hip_90_90_switch",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_hip_90_90_switch",
+      "difficulty": "intermediate",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 2.8,
+      "muscles": [
+        "Hips",
+        "Mobility"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "front",
+      "clip": "hip_90_90_switch",
+      "phases": [
+        {
+          "textKey": "ex_p1_hip_90_90_switch",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_hip_90_90_switch",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "open_book_rotation",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_open_book_rotation",
+      "difficulty": "beginner",
+      "mode": "reps",
+      "reps": 8,
+      "seconds": 0,
+      "restSec": 15,
+      "met": 2.3,
+      "muscles": [
+        "Upper spine",
+        "Chest"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "open_book_rotation",
+      "phases": [
+        {
+          "textKey": "ex_p1_open_book_rotation",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_open_book_rotation",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "deep_squat_hold",
+      "categoryId": "balance_mobility",
+      "nameKey": "ex_deep_squat_hold",
+      "difficulty": "intermediate",
+      "mode": "hold",
+      "reps": 0,
+      "seconds": 30,
+      "restSec": 20,
+      "met": 3.5,
+      "muscles": [
+        "Hips",
+        "Ankles"
+      ],
+      "safetyKey": "ex_safety_general",
+      "camera": "side",
+      "clip": "deep_squat_hold",
+      "phases": [
+        {
+          "textKey": "ex_p1_deep_squat_hold",
+          "seconds": 2.0
+        },
+        {
+          "textKey": "ex_p2_deep_squat_hold",
+          "seconds": 2.0
+        }
+      ],
+      "enabled": true
+    }
+  ]
+}

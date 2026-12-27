@@ -45,6 +45,7 @@ dependencies:
   url_launcher: ^6.3.3
   firebase_core: ^3.8.0
   firebase_remote_config: ^5.2.0
+  lottie: ^3.3.1
 
 dev_dependencies:
   flutter_test:
@@ -64,6 +65,14 @@ flutter:
     - assets/images/
     - assets/data/
     - assets/l10n/
+    - assets/trainer/male/front/
+    - assets/trainer/male/side/
+    - assets/trainer/female/front/
+    - assets/trainer/female/side/
+    - assets/trainer_3d/male/front/
+    - assets/trainer_3d/male/side/
+    - assets/trainer_3d/female/front/
+    - assets/trainer_3d/female/side/
 
   fonts:
     - family: Baloo 2

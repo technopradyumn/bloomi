@@ -10,6 +10,7 @@
 - Testing track: new personal developer accounts may need a closed test with a minimum number of testers for a minimum period before production. Check the current requirement in Play Console and plan the time.
 - Store listing: app name with keywords (30 characters), short description (80), full description (4000), icon 512x512, feature graphic 1024x500, at least 4 phone screenshots with captions, and a disclaimer line that the app is not medical advice.
 - Food data licences: confirm usage and attribution terms for every food data source and show credits in S49.
+- Guided exercise safety disclaimer: before a user's first guided exercise session, display a one-time notice stating *"This is not medical advice. Stop if you feel pain or dizziness."* Guided exercises are general wellness demonstrations only, require no extra Health Connect permissions, and are free of paywall gating.
 
 # 11. Final acceptance checklist
 

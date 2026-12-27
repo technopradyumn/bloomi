@@ -34,7 +34,7 @@ class _AppShellState extends State<AppShell>
       selectedIcon: CupertinoIcons.cart_fill,
     ),
     _TabItemData(
-      labelKey: 'nav_workout',
+      labelKey: 'nav_exercise',
       color: Color(0xFFF97316), // Orange / Flame
       unselectedIcon: CupertinoIcons.flame,
       selectedIcon: CupertinoIcons.flame_fill,
