@@ -1,11 +1,9 @@
 import 'dart:io';
 import 'dart:ui' as ui;
-
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/features/exercise/domain/entities/trainer_types.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:lottie/lottie.dart';
 
