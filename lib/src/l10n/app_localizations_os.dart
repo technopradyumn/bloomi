@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get offline => 'Офлайн режим';
 
   @override
-  String get offline_sub =>
-      'Ивддзинæдтæ синхронизацигонд æрцæудзысты, ногæй куы баиу уой, уæд';
+  String get offline_sub => 'Ивддзинæдтæ синхронизацигонд æрцæудзысты, ногæй куы баиу уой, уæд';
 
   @override
   String get undo => 'Æрæвæрын';
@@ -303,8 +301,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get home_insights_title => 'Абоны æмбарынад';
 
   @override
-  String get home_quote =>
-      'Чысыл æнæниз равзæрстытæ æвзæрын кæнынц дидинæг калæг ивддзинæдтæ.';
+  String get home_quote => 'Чысыл æнæниз равзæрстытæ æвзæрын кæнынц дидинæг калæг ивддзинæдтæ.';
 
   @override
   String get home_ai_coach_tip => 'Блумийы тренер';
@@ -364,8 +361,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get food_empty_diary => 'Ацы бон хæринæгтæ нæй фыст';
 
   @override
-  String get food_log_first_meal =>
-      'Æрцауындзут +, цæмæй ныффыссат уæ фыццаг адджын хæринаг';
+  String get food_log_first_meal => 'Æрцауындзут +, цæмæй ныффыссат уæ фыццаг адджын хæринаг';
 
   @override
   String get food_quick_add => 'Тагъд бафтауын';
@@ -392,8 +388,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get food_macro_summary => 'Макроэлементты ныппырх';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Æцæг дæ фæнды ацы дзаума аиуварс кæнын?';
+  String get food_delete_meal_confirm => 'Æцæг дæ фæнды ацы дзаума аиуварс кæнын?';
 
   @override
   String get food_item_deleted => 'Хæринаг ист æрцыд';
@@ -428,8 +423,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get foodSearch_popular => 'Популярон хæринæгтæ';
 
   @override
-  String get foodSearch_no_results =>
-      'Нæй хæринæгтæ, кæцытæ æмбæлынц дæ агурæнмæ';
+  String get foodSearch_no_results => 'Нæй хæринæгтæ, кæцытæ æмбæлынц дæ агурæнмæ';
 
   @override
   String get barcode_title => 'Штрих-кодты сканер';
@@ -441,8 +435,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get barcode_not_found => 'Продукт нæ ссардæуыд бæрæггæнæнты базæйы';
 
   @override
-  String get barcode_premium_feature =>
-      'Штрих-код сканер кæнын гæнæн ис Bloomi Pro-йы фæрцы';
+  String get barcode_premium_feature => 'Штрих-код сканер кæнын гæнæн ис Bloomi Pro-йы фæрцы';
 
   @override
   String get camera_title => 'AI хæринаджы сканер';
@@ -505,8 +498,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get water_custom_amount => 'Æмбæлон бæрц';
 
   @override
-  String get water_reminder_tip =>
-      'Æнæхъæн бон æдзухдæр нуаз дон, цæмæй дæ хъару уа æнæфæцудгæ.';
+  String get water_reminder_tip => 'Æнæхъæн бон æдзухдæр нуаз дон, цæмæй дæ хъару уа æнæфæцудгæ.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -675,50 +667,43 @@ class AppLocalizationsOs extends AppLocalizations {
   String get appearance_theme => 'Æддаг бакаст æмæ темæ';
 
   @override
-  String get appearance_theme_sub =>
-      'Тар, рухс, системон режим æмæ æфтуаны фоны опцитæ';
+  String get appearance_theme_sub => 'Тар, рухс, системон режим æмæ æфтуаны фоны опцитæ';
 
   @override
   String get permissions => 'Бартæ æмæ системæмæ бацæуæн';
 
   @override
-  String get permissions_sub =>
-      'Æнæниздзинады бастдзинад, къахдзæфты датчиктæ, GPS, хъусынгæнинæгтæ æмæ камерæ';
+  String get permissions_sub => 'Æнæниздзинады бастдзинад, къахдзæфты датчиктæ, GPS, хъусынгæнинæгтæ æмæ камерæ';
 
   @override
   String get reminders_notifications => 'Зæрдылдарæнтæ æмæ хъусынгæнинæгтæ';
 
   @override
-  String get reminders_sub =>
-      'Хæрыны рæстæг, дон, уæз æмæ хуыссæны размæ зæрдылдарæнтæ';
+  String get reminders_sub => 'Хæрыны рæстæг, дон, уæз æмæ хуыссæны размæ зæрдылдарæнтæ';
 
   @override
   String get units_of_measurement => 'Барæн иуæгтæ';
 
   @override
-  String get units_sub =>
-      'Метрикон (кг, см, мл, км) кæнæ империалон (фунт, фут/дюйм, фл унци)';
+  String get units_sub => 'Метрикон (кг, см, мл, км) кæнæ империалон (фунт, фут/дюйм, фл унци)';
 
   @override
   String get app_language => 'Приложенийы æвзаг';
 
   @override
-  String get language_sub =>
-      'Англисаг, हिन्दी (хинди), хинглиш æмæ 195+ дунеон æвзæгтæ';
+  String get language_sub => 'Англисаг, हिन्दी (хинди), хинглиш æмæ 195+ дунеон æвзæгтæ';
 
   @override
   String get home_screen_widgets => 'Хæдзарон экраны виджеттæ';
 
   @override
-  String get widgets_sub =>
-      'Комкоммæ Android-ы виджеттæ: Хаб, Къахдзæфтæ, Дон, Хæлцад æмæ Талисман';
+  String get widgets_sub => 'Комкоммæ Android-ы виджеттæ: Хаб, Къахдзæфтæ, Дон, Хæлцад æмæ Талисман';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Смарт-сахаты æмбал, плиткæтæ, вазыгджындзинæдтæ æмæ æнæмæнгхъæуæг æрмæг';
+  String get wear_os_sub => 'Смарт-сахаты æмбал, плиткæтæ, вазыгджындзинæдтæ æмæ æнæмæнгхъæуæг æрмæг';
 
   @override
   String get goals_wellness => 'НЫСАНТÆ ÆМÆ ÆНÆНИЗДЗИНАДЫ ÆМБÆРСТÆ';
@@ -727,15 +712,13 @@ class AppLocalizationsOs extends AppLocalizations {
   String get nutrition_targets => 'Хæлцады нысантæ æмæ макро дих';
 
   @override
-  String get nutrition_targets_sub =>
-      'Калориты нысан, протеин, углеводтæ, ссад æмæ доны нысан';
+  String get nutrition_targets_sub => 'Калориты нысан, протеин, углеводтæ, ссад æмæ доны нысан';
 
   @override
   String get weekly_recap => 'Æрвылкъуырион æнæниздзинады хатдзæгтæ';
 
   @override
-  String get weekly_recap_sub =>
-      '7-бонон калориты астæуккаг, макроæмвæзад æмæ хуыздæр бон';
+  String get weekly_recap_sub => '7-бонон калориты астæуккаг, макроæмвæзад æмæ хуыздæр бон';
 
   @override
   String get streaks_milestones => 'Æнтыстдзинæдтæ æмæ æнтыстытæ';
@@ -750,22 +733,19 @@ class AppLocalizationsOs extends AppLocalizations {
   String get devices_hub => 'Аппараттæ æмæ смартсахатты центр';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Алфамбылай æмæ боныхъæд';
 
   @override
-  String get surroundings_sub =>
-      'Уæлдæфы хæрзхъæддзинад (AQI), УФ-индекс æмæ боныхъæды æнæниздзинад хъахъхъæныны уынаффæтæ';
+  String get surroundings_sub => 'Уæлдæфы хæрзхъæддзинад (AQI), УФ-индекс æмæ боныхъæды æнæниздзинад хъахъхъæныны уынаффæтæ';
 
   @override
   String get bloomi_pro => 'Bloomi Pro-йы рафыст';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 хæдзарон экраны виджеты æмæ æнæмæнгхъæуæг хъуыддæгты фæдыл цæуын';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 хæдзарон экраны виджеты æмæ æнæмæнгхъæуæг хъуыддæгты фæдыл цæуын';
 
   @override
   String get about_security => 'ÆДАСДЗИНАДЫ ФÆДЫЛ';
@@ -780,33 +760,28 @@ class AppLocalizationsOs extends AppLocalizations {
   String get privacy_policy => 'Конфиденциалондзинады политикæ';
 
   @override
-  String get privacy_policy_sub =>
-      'Офлайн-фыццаг, кусæнгарзы бæрæггæнæнты архитектурæ';
+  String get privacy_policy_sub => 'Офлайн-фыццаг, кусæнгарзы бæрæггæнæнты архитектурæ';
 
   @override
   String get terms_conditions => 'Уагæвæрдтæ æмæ уавæртæ';
 
   @override
-  String get terms_conditions_sub =>
-      'Лæггады уавæртæ æмæ æнæниздзинады уагæвæрдтæ';
+  String get terms_conditions_sub => 'Лæггады уавæртæ æмæ æнæниздзинады уагæвæрдтæ';
 
   @override
   String get delete_account => 'Хыгъд æмæ бæрæггæнæнтæ фесафын';
 
   @override
-  String get delete_account_sub =>
-      'Æнæфæстæмæздæхгæйæ фесафын бынæттон SQLite бæрæггæнæнтæ æмæ мигъон резервон копитæ';
+  String get delete_account_sub => 'Æнæфæстæмæздæхгæйæ фесафын бынæттон SQLite бæрæггæнæнтæ æмæ мигъон резервон копитæ';
 
   @override
-  String get healthy_habits =>
-      'Фæлмæн, æнæфæцудгæ æнæниздзинады æгъдæуттæ аразын';
+  String get healthy_habits => 'Фæлмæн, æнæфæцудгæ æнæниздзинады æгъдæуттæ аразын';
 
   @override
   String get all_logs => 'Мæ фæдæвзарæн бæрæггæнæнтæ æмæ журналтæ';
 
   @override
-  String get search_language =>
-      'Агур æвзагмæ гæсгæ кæнæ мадæлон фыссынадмæ гæсгæ...';
+  String get search_language => 'Агур æвзагмæ гæсгæ кæнæ мадæлон фыссынадмæ гæсгæ...';
 
   @override
   String get languages_available => 'Æвзæгтæ, кæцытæ ис';
@@ -815,8 +790,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get no_matching_languages => 'Æмхуызон æвзæгтæ нæ ссардтой';
 
   @override
-  String get try_searching =>
-      'Бафæлварут агурын мадæлон фыссынадмæ гæсгæ кæнæ англисаг растфыссынадмæ гæсгæ';
+  String get try_searching => 'Бафæлварут агурын мадæлон фыссынадмæ гæсгæ кæнæ англисаг растфыссынадмæ гæсгæ';
 
   @override
   String get partially_translated => 'Æрдæгæй тæлмацгонд';
@@ -845,8 +819,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get surroundings_humidity => 'Уымæл';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Ныртæккæйы боныхъæды уавæрты дæхи хорз æнæдонæй æфсæст кæн.';
+  String get surroundings_hydration_advice => 'Ныртæккæйы боныхъæды уавæрты дæхи хорз æнæдонæй æфсæст кæн.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -891,8 +864,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get notifications => 'Хъусынгæнинæгтæ';
 
   @override
-  String get reminders_breakfast_title =>
-      'Райсомæй хæрыны тыххæй зæрдылдарæн 🍳';
+  String get reminders_breakfast_title => 'Райсомæй хæрыны тыххæй зæрдылдарæн 🍳';
 
   @override
   String reminders_breakfast_body(Object time) {
@@ -943,8 +915,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get onboard_welcome => 'Хорзæх уæ уæд Bloomi-мæ';
 
   @override
-  String get onboard_sub =>
-      'Дæ хæларзæрдæ, офлайн-фыццаг æнæниздзинад æмæ хæлцады æмбал.';
+  String get onboard_sub => 'Дæ хæларзæрдæ, офлайн-фыццаг æнæниздзинад æмæ хæлцады æмбал.';
 
   @override
   String get onboard_get_started => 'Райдай';
@@ -980,15 +951,13 @@ class AppLocalizationsOs extends AppLocalizations {
   String get onboard_permissions_title => 'Бартæ æмæ системæмæ бацæуæн';
 
   @override
-  String get onboard_permissions_sub =>
-      'Раттут бар синхронизацийы къахдзæфтæм, тренировкæтæм æмæ зæрдылдарæнтæм.';
+  String get onboard_permissions_sub => 'Раттут бар синхронизацийы къахдзæфтæм, тренировкæтæм æмæ зæрдылдарæнтæм.';
 
   @override
   String get onboard_plan_ready_title => 'Дæ æмбæлон пълан цæттæ у!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Мах сарæзтам фæлмæн, персоналон хæлцад æмæ æнæниздзинады фæндагон картæ æрмæстдæр сымахæн.';
+  String get onboard_plan_ready_sub => 'Мах сарæзтам фæлмæн, персоналон хæлцад æмæ æнæниздзинады фæндагон картæ æрмæстдæр сымахæн.';
 
   @override
   String get onboard_enter_bloomi => 'Бацæут Блумимæ';
@@ -1072,12 +1041,10 @@ class AppLocalizationsOs extends AppLocalizations {
   String get home_unable_load => 'Нæй гæнæн æрбакæнын панел';
 
   @override
-  String get home_health_permission_req =>
-      'Æнæниздзинады бастдзинады бар хъæуы';
+  String get home_health_permission_req => 'Æнæниздзинады бастдзинады бар хъæуы';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi-йæн хъæуы Health Connect-ы барлæвæрд, цæмæй æххæст кæна реалон къахдзæфтæ, зæрдæйы æхситт æмæ синхронизаци кæна мобилон хæдзары виджеттæ реалон рæстæджы.';
+  String get home_health_permission_desc => 'Bloomi-йæн хъæуы Health Connect-ы барлæвæрд, цæмæй æххæст кæна реалон къахдзæфтæ, зæрдæйы æхситт æмæ синхронизаци кæна мобилон хæдзары виджеттæ реалон рæстæджы.';
 
   @override
   String get home_allow_health => 'Æнæниздзинады бастдзинады бар раттын';
@@ -1114,8 +1081,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get home_details => 'Бæлвырддæр';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Ногдзинад, цæмæй æрвылбонон нысантæ æмæ AI пълан байгом кæнат';
+  String get home_upgrade_plan_desc => 'Ногдзинад, цæмæй æрвылбонон нысантæ æмæ AI пълан байгом кæнат';
 
   @override
   String get home_unlock => 'Рахгæн 👑';
@@ -1157,8 +1123,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get food_barcode_found => 'Ссардтой продукт!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Гом базæйы нæ ссардтам ацы штрих-код. Дæ бон у йæ бафтауын куыд æмбæлон хæринаг.';
+  String get food_barcode_not_found_desc => 'Гом базæйы нæ ссардтам ацы штрих-код. Дæ бон у йæ бафтауын куыд æмбæлон хæринаг.';
 
   @override
   String get food_add_custom_btn => 'Бафтаут æмбæлон хæринаг';
@@ -1170,8 +1135,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get food_review_items => 'Æркæсын рабæрæггонд хæринæгтæм';
 
   @override
-  String get food_review_hint =>
-      'Бæрцтæ æрæвæрут кæнæ æнæзонгæ дзаумæттæ аиуварс кæнут';
+  String get food_review_hint => 'Бæрцтæ æрæвæрут кæнæ æнæзонгæ дзаумæттæ аиуварс кæнут';
 
   @override
   String get food_log_selected => 'Æвзæрст хæринæгтæ ныффыссут';
@@ -1183,15 +1147,13 @@ class AppLocalizationsOs extends AppLocalizations {
   String get food_recent_title => 'Фæстаг хæринæгтæ';
 
   @override
-  String get food_no_favourites =>
-      'Нырма уарзон хæринæгтæ нæй. Зæрдæйæ ныккæнут цыфæнды хæринаг дæр, цæмæй ам бахъахъхъæнат.';
+  String get food_no_favourites => 'Нырма уарзон хæринæгтæ нæй. Зæрдæйæ ныккæнут цыфæнды хæринаг дæр, цæмæй ам бахъахъхъæнат.';
 
   @override
   String get food_no_recents => 'Æрæджы фыст хæринæгтæ нæ ссардтой.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Æрвылбонон хæлцады лыстæгдзинæдтæ';
+  String get food_nutrition_details_title => 'Æрвылбонон хæлцады лыстæгдзинæдтæ';
 
   @override
   String get food_macro_protein_label => 'Протеины ныппырх';
@@ -1238,8 +1200,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get water_intake_history => 'Абоны доны æрфыст';
 
   @override
-  String get water_no_logs_today =>
-      'Абон нырма дон нæй. Æрæвæрут æмæ æрцауындзут тагъд бафтауыны кнопкæ!';
+  String get water_no_logs_today => 'Абон нырма дон нæй. Æрæвæрут æмæ æрцауындзут тагъд бафтауыны кнопкæ!';
 
   @override
   String get water_adjust_goal => 'Æрвылбонон нысан сраст кæнын';
@@ -1248,8 +1209,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get health_connect_banner => 'Баст у Health Connect-имæ';
 
   @override
-  String get health_vitals_summary =>
-      'Æрвылбонон æнæниздзинады ахсджиаг æууæлтæ';
+  String get health_vitals_summary => 'Æрвылбонон æнæниздзинады ахсджиаг æууæлтæ';
 
   @override
   String get health_latest_heart_rate => 'Фæстаг зæрдæйы æхст';
@@ -1276,8 +1236,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get health_history_trends => 'Историон тенденцитæ';
 
   @override
-  String get health_sync_success =>
-      'Æнæниздзинады бæрæггæнæнтæ æнтыстджынæй синхронизацигонд æрцыдысты!';
+  String get health_sync_success => 'Æнæниздзинады бæрæггæнæнтæ æнтыстджынæй синхронизацигонд æрцыдысты!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1313,8 +1272,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get health_devices_title => 'Баст кусæнгæрзтæ æмæ дарæн дзаумæттæ';
 
   @override
-  String get health_devices_desc =>
-      'Æххæст кæнут дыууæйон смарт-сахаттæ, фитнес-трекертæ æмæ æнæниздзинады датчиктæ.';
+  String get health_devices_desc => 'Æххæст кæнут дыууæйон смарт-сахаттæ, фитнес-трекертæ æмæ æнæниздзинады датчиктæ.';
 
   @override
   String get health_workout_editor_title => 'Тренировкæ ивын';
@@ -1332,8 +1290,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get health_workout_date_label => 'Датæ æмæ рæстæг';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'Дæ персонализацигонд фæндагон картæ';
+  String get plan_daily_wellness_roadmap => 'Дæ персонализацигонд фæндагон картæ';
 
   @override
   String get plan_morning_routine => 'Райсомы æгъдау';
@@ -1400,8 +1357,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get profile_gender_other => 'Æндæр / Нæ уарзын зæгъын';
 
   @override
-  String get profile_activity_sedentary =>
-      'Бадгæ (Чысыл кæнæ æппындæр нæ ахуыр кæнын)';
+  String get profile_activity_sedentary => 'Бадгæ (Чысыл кæнæ æппындæр нæ ахуыр кæнын)';
 
   @override
   String get profile_activity_light => 'Лæгъз активон (1-3 боны/къуыри)';
@@ -1416,15 +1372,13 @@ class AppLocalizationsOs extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Æрæвæрут Bloomi-йы плиткæ æмæ вазыгджындзинад уæ Wear OS-ы сахатыл, цæмæй æркæсат калоритæм, донмæ æмæ къахдзæфтæм.';
+  String get settings_wear_os_desc => 'Æрæвæрут Bloomi-йы плиткæ æмæ вазыгджындзинад уæ Wear OS-ы сахатыл, цæмæй æркæсат калоритæм, донмæ æмæ къахдзæфтæм.';
 
   @override
   String get settings_widgets_header => 'Интерактивон Android-виджеттæ';
 
   @override
-  String get settings_widgets_desc =>
-      'Æвæрут виджеттæ реалон рæстæджы уæ аппараты сæйраг экраныл, цæмæй æвæстиатæй ногдзинæдтæ райсат.';
+  String get settings_widgets_desc => 'Æвæрут виджеттæ реалон рæстæджы уæ аппараты сæйраг экраныл, цæмæй æвæстиатæй ногдзинæдтæ райсат.';
 
   @override
   String get settings_about_header => 'Блумийы тыххæй';
@@ -1436,8 +1390,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get settings_about_build => 'Сараз 100';
 
   @override
-  String get settings_about_credits =>
-      'Арæзт у æнæниз, æнæниз цардæн лæмбынæгæй.';
+  String get settings_about_credits => 'Арæзт у æнæниз, æнæниз цардæн лæмбынæгæй.';
 
   @override
   String get settings_terms_header => 'Уагæвæрдтæ æмæ уавæртæ';
@@ -1449,8 +1402,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get settings_delete_header => 'Хыгъд æмæ бæрæггæнæнтæ фесафын';
 
   @override
-  String get settings_delete_warning =>
-      'Ацы архайд фæстæмæ раздахæн нæй. Дæ хæринæгтæ, тренировкæтæ, æнæмæнгхъæуæг æрмæг æмæ дæ профил æнæмæнгæй фесæфдзысты.';
+  String get settings_delete_warning => 'Ацы архайд фæстæмæ раздахæн нæй. Дæ хæринæгтæ, тренировкæтæ, æнæмæнгхъæуæг æрмæг æмæ дæ профил æнæмæнгæй фесæфдзысты.';
 
   @override
   String get settings_delete_confirm_btn => 'Æнустæм фесафын';
@@ -1459,8 +1411,7 @@ class AppLocalizationsOs extends AppLocalizations {
   String get onboard_welcome_headline => 'Хорзæх уæ уæд Bloomi-мæ ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Фæлмæн, æнæзивæг æнæниздзинады фæдыл цæуын, арæзт у дæ царды алыварс.';
+  String get onboard_welcome_tagline => 'Фæлмæн, æнæзивæг æнæниздзинады фæдыл цæуын, арæзт у дæ царды алыварс.';
 
   @override
   String get onboard_step_about => 'Дæу тыххæй';
@@ -1499,31 +1450,25 @@ class AppLocalizationsOs extends AppLocalizations {
   String get notif_channel_hydration_name => 'Гидратацийы æххуыс';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Фæлмæн доны зæрдылдарæнтæ æнæхъæн бон';
+  String get notif_channel_hydration_desc => 'Фæлмæн доны зæрдылдарæнтæ æнæхъæн бон';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Хæринæгтæ æмæ хойраджы тыххæй зæрдылдарæнтæ';
+  String get notif_channel_nutrition_name => 'Хæринæгтæ æмæ хойраджы тыххæй зæрдылдарæнтæ';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Райсомæй, æхсæвæр æмæ сихор зæрдылдарæн хъусынгæнинæгтæ';
+  String get notif_channel_nutrition_desc => 'Райсомæй, æхсæвæр æмæ сихор зæрдылдарæн хъусынгæнинæгтæ';
 
   @override
   String get notif_channel_steps_name => 'Къахдзæфты æвдисæнтæ';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Бæрæгбæттæ æрвылбонон къахдзæфты нысантæм куы бахæццæ вæййынц, уæд';
+  String get notif_channel_steps_desc => 'Бæрæгбæттæ æрвылбонон къахдзæфты нысантæм куы бахæццæ вæййынц, уæд';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Æнæниздзинад æмæ æнæмæнгхъæуæгдзинады бæрæггæнæнтæ';
+  String get notif_channel_vitals_name => 'Æнæниздзинад æмæ æнæмæнгхъæуæгдзинады бæрæггæнæнтæ';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Уæз æмæ хуыссæны агъоммæ æрулæфыны зæрдылдарæнтæ';
+  String get notif_channel_vitals_desc => 'Уæз æмæ хуыссæны агъоммæ æрулæфыны зæрдылдарæнтæ';
 
   @override
   String get notif_action_log_water => '💧 Лог +250мл';

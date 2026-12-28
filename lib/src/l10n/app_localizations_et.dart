@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get offline => 'Võrguühenduseta režiim';
 
   @override
-  String get offline_sub =>
-      'Muudatused sünkroonitakse pärast uuesti ühendamist';
+  String get offline_sub => 'Muudatused sünkroonitakse pärast uuesti ühendamist';
 
   @override
   String get undo => 'Võta tagasi';
@@ -303,8 +301,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get home_insights_title => 'Tänased ülevaated';
 
   @override
-  String get home_quote =>
-      'Väikesed tervislikud valikud loovad õitsevaid muutusi.';
+  String get home_quote => 'Väikesed tervislikud valikud loovad õitsevaid muutusi.';
 
   @override
   String get home_ai_coach_tip => 'Boomi AI treener';
@@ -358,16 +355,13 @@ class AppLocalizationsEt extends AppLocalizations {
   String get food_total_calories => 'Kalorid kokku';
 
   @override
-  String get food_empty_meal =>
-      'Selle toidukorra jaoks pole veel ühtegi toitu logitud';
+  String get food_empty_meal => 'Selle toidukorra jaoks pole veel ühtegi toitu logitud';
 
   @override
-  String get food_empty_diary =>
-      'Sellel päeval pole ühtegi sööki registreeritud';
+  String get food_empty_diary => 'Sellel päeval pole ühtegi sööki registreeritud';
 
   @override
-  String get food_log_first_meal =>
-      'Puudutage +, et registreerida oma esimene maitsev eine';
+  String get food_log_first_meal => 'Puudutage +, et registreerida oma esimene maitsev eine';
 
   @override
   String get food_quick_add => 'Quick Add';
@@ -394,8 +388,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get food_macro_summary => 'Macronutrient Breakdown';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Kas olete kindel, et soovite selle üksuse eemaldada?';
+  String get food_delete_meal_confirm => 'Kas olete kindel, et soovite selle üksuse eemaldada?';
 
   @override
   String get food_item_deleted => 'Food item removed';
@@ -442,8 +435,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get barcode_not_found => 'Toodet andmebaasist ei leitud';
 
   @override
-  String get barcode_premium_feature =>
-      'Vöötkoodi skannimine on saadaval Boomi Pro abil';
+  String get barcode_premium_feature => 'Vöötkoodi skannimine on saadaval Boomi Pro abil';
 
   @override
   String get camera_title => 'AI toiduskanner';
@@ -506,8 +498,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get water_custom_amount => 'Custom Amount';
 
   @override
-  String get water_reminder_tip =>
-      'Jooge kogu päeva jooksul regulaarselt vett, et saada energiat.';
+  String get water_reminder_tip => 'Jooge kogu päeva jooksul regulaarselt vett, et saada energiat.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -676,50 +667,43 @@ class AppLocalizationsEt extends AppLocalizations {
   String get appearance_theme => 'Välimus ja teema';
 
   @override
-  String get appearance_theme_sub =>
-      'Tume, hele, süsteemirežiimi ja rakenduse taustavalikud';
+  String get appearance_theme_sub => 'Tume, hele, süsteemirežiimi ja rakenduse taustavalikud';
 
   @override
   String get permissions => 'Load ja juurdepääs süsteemile';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, sammuandurid, GPS, märguanded ja kaamera';
+  String get permissions_sub => 'Health Connect, sammuandurid, GPS, märguanded ja kaamera';
 
   @override
   String get reminders_notifications => 'Meeldetuletused ja teated';
 
   @override
-  String get reminders_sub =>
-      'Söögiajad, vesi, kaalu registreerimine ja uneaja meeldetuletused';
+  String get reminders_sub => 'Söögiajad, vesi, kaalu registreerimine ja uneaja meeldetuletused';
 
   @override
   String get units_of_measurement => 'Mõõtühikud';
 
   @override
-  String get units_sub =>
-      'Meetriline (kg, cm, ml, km) või keiserlik (naelad, jalga tolli kohta, fl oz)';
+  String get units_sub => 'Meetriline (kg, cm, ml, km) või keiserlik (naelad, jalga tolli kohta, fl oz)';
 
   @override
   String get app_language => 'Rakenduse keel';
 
   @override
-  String get language_sub =>
-      'inglise, हिन्दी (hindi), hingli ja 195+ globaalset keelt';
+  String get language_sub => 'inglise, हिन्दी (hindi), hingli ja 195+ globaalset keelt';
 
   @override
   String get home_screen_widgets => 'Avakuva vidinad';
 
   @override
-  String get widgets_sub =>
-      'Reaalajas Androidi vidinad: jaotur, sammud, vesi, toitumine ja maskott';
+  String get widgets_sub => 'Reaalajas Androidi vidinad: jaotur, sammud, vesi, toitumine ja maskott';
 
   @override
   String get wear_os_watch_app => 'Wear OS-i kellarakendus';
 
   @override
-  String get wear_os_sub =>
-      'Nutikellakaaslane, plaadid, komplikatsioonid ja reaalajas elutähtsad andmed';
+  String get wear_os_sub => 'Nutikellakaaslane, plaadid, komplikatsioonid ja reaalajas elutähtsad andmed';
 
   @override
   String get goals_wellness => 'EESMÄRGID JA TERVIST TEADUSED';
@@ -728,15 +712,13 @@ class AppLocalizationsEt extends AppLocalizations {
   String get nutrition_targets => 'Toitumise eesmärgid ja makrojaotus';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kalorieesmärk, valkude, süsivesikute, rasvade ja vee eesmärk';
+  String get nutrition_targets_sub => 'Kalorieesmärk, valkude, süsivesikute, rasvade ja vee eesmärk';
 
   @override
   String get weekly_recap => 'Iganädalane tervisekokkuvõte';
 
   @override
-  String get weekly_recap_sub =>
-      '7 päeva kalorite keskmine, makrosuhe ja parim päev';
+  String get weekly_recap_sub => '7 päeva kalorite keskmine, makrosuhe ja parim päev';
 
   @override
   String get streaks_milestones => 'Triibud ja verstapostid';
@@ -751,22 +733,19 @@ class AppLocalizationsEt extends AppLocalizations {
   String get devices_hub => 'Seadmed ja nutikellade keskus';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Ümbruskond ja ilm';
 
   @override
-  String get surroundings_sub =>
-      'Õhukvaliteedi (AQI), UV-indeksi ja ilmastiku niisutamise näpunäited';
+  String get surroundings_sub => 'Õhukvaliteedi (AQI), UV-indeksi ja ilmastiku niisutamise näpunäited';
 
   @override
   String get bloomi_pro => 'Boomi Pro tellimus';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 avaekraani vidinat ja elutähtsate andmete jälgimine';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 avaekraani vidinat ja elutähtsate andmete jälgimine';
 
   @override
   String get about_security => 'TEAVE JA TURVALISUS';
@@ -775,15 +754,13 @@ class AppLocalizationsEt extends AppLocalizations {
   String get about_bloomi => 'Bloomi kohta';
 
   @override
-  String get about_bloomi_sub =>
-      'Järgu spetsifikatsioonid, versioon, omistamised';
+  String get about_bloomi_sub => 'Järgu spetsifikatsioonid, versioon, omistamised';
 
   @override
   String get privacy_policy => 'Privaatsuspoliitika';
 
   @override
-  String get privacy_policy_sub =>
-      'Võrguühenduseta esmalt seadmesisene andmearhitektuur';
+  String get privacy_policy_sub => 'Võrguühenduseta esmalt seadmesisene andmearhitektuur';
 
   @override
   String get terms_conditions => 'Tingimused';
@@ -795,8 +772,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get delete_account => 'Kustuta konto ja andmed';
 
   @override
-  String get delete_account_sub =>
-      'Kustutage pöördumatult kohalikud SQLite\'i andmed ja pilvevarukoopiad';
+  String get delete_account_sub => 'Kustutage pöördumatult kohalikud SQLite\'i andmed ja pilvevarukoopiad';
 
   @override
   String get healthy_habits => 'Looge õrnad ja püsivad heaoluharjumused';
@@ -814,8 +790,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get no_matching_languages => 'Ühtegi sobivat keelt ei leitud';
 
   @override
-  String get try_searching =>
-      'Proovige otsida emakeele või inglise keele õigekirja järgi';
+  String get try_searching => 'Proovige otsida emakeele või inglise keele õigekirja järgi';
 
   @override
   String get partially_translated => 'Osaliselt tõlgitud';
@@ -844,8 +819,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get surroundings_humidity => 'Niiskus';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Olge praegustes ilmastikutingimustes hästi hüdreeritud.';
+  String get surroundings_hydration_advice => 'Olge praegustes ilmastikutingimustes hästi hüdreeritud.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -941,8 +915,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get onboard_welcome => 'Tere tulemast Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Teie sõbralik, võrguühenduseta esimene tervise- ja toitumiskaaslane.';
+  String get onboard_sub => 'Teie sõbralik, võrguühenduseta esimene tervise- ja toitumiskaaslane.';
 
   @override
   String get onboard_get_started => 'Alustage';
@@ -978,15 +951,13 @@ class AppLocalizationsEt extends AppLocalizations {
   String get onboard_permissions_title => 'Load ja juurdepääs süsteemile';
 
   @override
-  String get onboard_permissions_sub =>
-      'Andke juurdepääs sammude, treeningute ja meeldetuletuste sünkroonimisele.';
+  String get onboard_permissions_sub => 'Andke juurdepääs sammude, treeningute ja meeldetuletuste sünkroonimisele.';
 
   @override
   String get onboard_plan_ready_title => 'Teie kohandatud plaan on valmis!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Koostasime just teie jaoks õrna, isikupärastatud toitumise ja heaolu tegevuskava.';
+  String get onboard_plan_ready_sub => 'Koostasime just teie jaoks õrna, isikupärastatud toitumise ja heaolu tegevuskava.';
 
   @override
   String get onboard_enter_bloomi => 'Sisene Bloom';
@@ -1073,8 +1044,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get home_health_permission_req => 'Nõutav on Health Connecti luba';
 
   @override
-  String get home_health_permission_desc =>
-      'Boomil on reaalsete sammude, pulsisageduse ja mobiilse kodu vidinate reaalajas sünkroonimiseks vaja Health Connecti luba.';
+  String get home_health_permission_desc => 'Boomil on reaalsete sammude, pulsisageduse ja mobiilse kodu vidinate reaalajas sünkroonimiseks vaja Health Connecti luba.';
 
   @override
   String get home_allow_health => 'Luba Health Connect';
@@ -1111,8 +1081,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get home_details => 'Üksikasjad';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Täiendage, et avada isikupärastatud igapäevased eesmärgid ja AI plaan';
+  String get home_upgrade_plan_desc => 'Täiendage, et avada isikupärastatud igapäevased eesmärgid ja AI plaan';
 
   @override
   String get home_unlock => 'Avage 👑';
@@ -1154,8 +1123,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get food_barcode_found => 'Toode leitud!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Me ei leidnud seda vöötkoodi avatud andmebaasist. Saate seda lisada kohandatud toiduna.';
+  String get food_barcode_not_found_desc => 'Me ei leidnud seda vöötkoodi avatud andmebaasist. Saate seda lisada kohandatud toiduna.';
 
   @override
   String get food_add_custom_btn => 'Lisa kohandatud toit';
@@ -1167,8 +1135,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get food_review_items => 'Vaadake üle tuvastatud toidud';
 
   @override
-  String get food_review_hint =>
-      'Reguleerige koguseid või eemaldage tundmatud üksused';
+  String get food_review_hint => 'Reguleerige koguseid või eemaldage tundmatud üksused';
 
   @override
   String get food_log_selected => 'Logi sisse valitud toidud';
@@ -1180,8 +1147,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get food_recent_title => 'Viimased toidud';
 
   @override
-  String get food_no_favourites =>
-      'Lemmiktoite pole veel. Siin salvestamiseks puudutage mis tahes toidu südant.';
+  String get food_no_favourites => 'Lemmiktoite pole veel. Siin salvestamiseks puudutage mis tahes toidu südant.';
 
   @override
   String get food_no_recents => 'Hiljuti logitud toiduaineid ei leitud.';
@@ -1234,8 +1200,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get water_intake_history => 'Tänased veepalgid';
 
   @override
-  String get water_no_logs_today =>
-      'Täna pole vett veel laetud. Niisutage ja puudutage kiire lisamise nuppu!';
+  String get water_no_logs_today => 'Täna pole vett veel laetud. Niisutage ja puudutage kiire lisamise nuppu!';
 
   @override
   String get water_adjust_goal => 'Reguleerige igapäevast eesmärki';
@@ -1307,8 +1272,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get health_devices_title => 'Ühendatud seadmed ja kantavad seadmed';
 
   @override
-  String get health_devices_desc =>
-      'Hallake seotud nutikellasid, treeningujälgijaid ja terviseandureid.';
+  String get health_devices_desc => 'Hallake seotud nutikellasid, treeningujälgijaid ja terviseandureid.';
 
   @override
   String get health_workout_editor_title => 'Redigeeri treeningut';
@@ -1399,8 +1363,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get profile_activity_light => 'Kergelt aktiivne (1-3 päeva nädalas)';
 
   @override
-  String get profile_activity_moderate =>
-      'Mõõdukalt aktiivne (3-5 päeva nädalas)';
+  String get profile_activity_moderate => 'Mõõdukalt aktiivne (3-5 päeva nädalas)';
 
   @override
   String get profile_activity_very => 'Väga aktiivne (6-7 päeva nädalas)';
@@ -1409,15 +1372,13 @@ class AppLocalizationsEt extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS-i kaasrakendus';
 
   @override
-  String get settings_wear_os_desc =>
-      'Installige oma Wear OS-i kella Boomi plaat ja komplikatsioon, et heita pilk kaloritele, veele ja sammudele.';
+  String get settings_wear_os_desc => 'Installige oma Wear OS-i kella Boomi plaat ja komplikatsioon, et heita pilk kaloritele, veele ja sammudele.';
 
   @override
   String get settings_widgets_header => 'Interaktiivsed Androidi vidinad';
 
   @override
-  String get settings_widgets_desc =>
-      'Kinnitage oma seadme avaekraanile reaalajas vidinad, et neid kohe värskendada.';
+  String get settings_widgets_desc => 'Kinnitage oma seadme avaekraanile reaalajas vidinad, et neid kohe värskendada.';
 
   @override
   String get settings_about_header => 'Bloomi kohta';
@@ -1429,8 +1390,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get settings_about_build => 'Ehitage 100';
 
   @override
-  String get settings_about_credits =>
-      'Loodud hoolivalt teadliku ja tervisliku eluviisi jaoks.';
+  String get settings_about_credits => 'Loodud hoolivalt teadliku ja tervisliku eluviisi jaoks.';
 
   @override
   String get settings_terms_header => 'Tingimused';
@@ -1442,8 +1402,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get settings_delete_header => 'Kustuta konto ja andmed';
 
   @override
-  String get settings_delete_warning =>
-      'Seda toimingut ei saa tagasi võtta. Kõik teie toidukorrad, treeningud, elutähtsad andmed ja profiil kustutatakse jäädavalt.';
+  String get settings_delete_warning => 'Seda toimingut ei saa tagasi võtta. Kõik teie toidukorrad, treeningud, elutähtsad andmed ja profiil kustutatakse jäädavalt.';
 
   @override
   String get settings_delete_confirm_btn => 'Kustuta jäädavalt';
@@ -1452,8 +1411,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get onboard_welcome_headline => 'Tere tulemast Bloomisse ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Õrn ja tähelepanelik heaolu jälgimine, mis on loodud teie elu järgi.';
+  String get onboard_welcome_tagline => 'Õrn ja tähelepanelik heaolu jälgimine, mis on loodud teie elu järgi.';
 
   @override
   String get onboard_step_about => 'Sinu kohta';
@@ -1477,8 +1435,7 @@ class AppLocalizationsEt extends AppLocalizations {
   String get onboard_step_sensors_perm => 'Sammulugeja andur';
 
   @override
-  String get onboard_notif_perm =>
-      'Tähelepanelikud meeldetuletused ja märguanded';
+  String get onboard_notif_perm => 'Tähelepanelikud meeldetuletused ja märguanded';
 
   @override
   String get onboard_camera_perm => 'Kaamera (vöötkoodi- ja toiduskanner)';
@@ -1493,31 +1450,25 @@ class AppLocalizationsEt extends AppLocalizations {
   String get notif_channel_hydration_name => 'Niisutamise tõukejõud';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Õrnad vee meeldetuletused kogu päeva jooksul';
+  String get notif_channel_hydration_desc => 'Õrnad vee meeldetuletused kogu päeva jooksul';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Toidu ja toitumise meeldetuletused';
+  String get notif_channel_nutrition_name => 'Toidu ja toitumise meeldetuletused';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Hommiku-, lõuna- ja õhtusöögi meeldetuletusmärguanded';
+  String get notif_channel_nutrition_desc => 'Hommiku-, lõuna- ja õhtusöögi meeldetuletusmärguanded';
 
   @override
   String get notif_channel_steps_name => 'Samm verstapostid';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Tähistused igapäevaste sammude eesmärkide saavutamisel';
+  String get notif_channel_steps_desc => 'Tähistused igapäevaste sammude eesmärkide saavutamisel';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Tervise ja elutähtsate näitajate kontroll';
+  String get notif_channel_vitals_name => 'Tervise ja elutähtsate näitajate kontroll';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Kaalu ja magamamineku meeldetuletused';
+  String get notif_channel_vitals_desc => 'Kaalu ja magamamineku meeldetuletused';
 
   @override
   String get notif_action_log_water => '💧 Palk +250ml';

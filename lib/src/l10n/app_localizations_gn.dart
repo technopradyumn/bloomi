@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get home_insights_title => 'Ko\'ãgagua Perspicacias';
 
   @override
-  String get home_quote =>
-      'Umi jeporavo hesãiva michĩva omoheñói umi transformación ipotyva.';
+  String get home_quote => 'Umi jeporavo hesãiva michĩva omoheñói umi transformación ipotyva.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Entrenador rehegua';
@@ -357,16 +355,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get food_total_calories => 'Total Calorías rehegua';
 
   @override
-  String get food_empty_meal =>
-      'Ndaipóri tembi\'u ojeregistráva gueteri ko tembi\'úpe guarã';
+  String get food_empty_meal => 'Ndaipóri tembi\'u ojeregistráva gueteri ko tembi\'úpe guarã';
 
   @override
-  String get food_empty_diary =>
-      'Ndaipóri tembi\'u ojeregistráva ko árape guarã';
+  String get food_empty_diary => 'Ndaipóri tembi\'u ojeregistráva ko árape guarã';
 
   @override
-  String get food_log_first_meal =>
-      'Epoko + rehe reregistra hag̃ua nde primera tembiʼu heʼẽ porãva';
+  String get food_log_first_meal => 'Epoko + rehe reregistra hag̃ua nde primera tembiʼu heʼẽ porãva';
 
   @override
   String get food_quick_add => 'Pya’e Agregar';
@@ -428,8 +423,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get foodSearch_popular => 'Tembi’u Ojeguerohorýva';
 
   @override
-  String get foodSearch_no_results =>
-      'Ndaipóri tembi’u ojoajúva nde jeheka rehe';
+  String get foodSearch_no_results => 'Ndaipóri tembi’u ojoajúva nde jeheka rehe';
 
   @override
   String get barcode_title => 'Escáner de Código de Barras rehegua';
@@ -441,15 +435,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get barcode_not_found => 'Producto ndojejuhúiva base de datos-pe';
 
   @override
-  String get barcode_premium_feature =>
-      'Ojeguereko escaneo código de barras rehegua Bloomi Pro rupive';
+  String get barcode_premium_feature => 'Ojeguereko escaneo código de barras rehegua Bloomi Pro rupive';
 
   @override
   String get camera_title => 'AI Tembi’u Escáner';
 
   @override
-  String get camera_tap_hint =>
-      'Ejagarra peteĩ foto hesakãva nde plato rehegua';
+  String get camera_tap_hint => 'Ejagarra peteĩ foto hesakãva nde plato rehegua';
 
   @override
   String get camera_analysing => 'Oñeanalisávo tembi\'u plato...';
@@ -506,8 +498,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get water_custom_amount => 'Cantidad Personalizada rehegua';
 
   @override
-  String get water_reminder_tip =>
-      'Ojey’u jepi y ára pukukue reguereko hagua energía constante.';
+  String get water_reminder_tip => 'Ojey’u jepi y ára pukukue reguereko hagua energía constante.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -622,8 +613,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get plan_healthy_habits => 'Jepokuaa & Consejos Saludables rehegua';
 
   @override
-  String get plan_coach_advice =>
-      'Bloomi AI Entrenador Recomendaciones rehegua';
+  String get plan_coach_advice => 'Bloomi AI Entrenador Recomendaciones rehegua';
 
   @override
   String get plan_generated_title => 'Horario Diario Personalizado rehegua';
@@ -677,75 +667,64 @@ class AppLocalizationsGn extends AppLocalizations {
   String get appearance_theme => 'Apariencia & Tema rehegua';
 
   @override
-  String get appearance_theme_sub =>
-      'Pytũ, Tesape, Sistema Modo & App Fondo Opciones';
+  String get appearance_theme_sub => 'Pytũ, Tesape, Sistema Modo & App Fondo Opciones';
 
   @override
   String get permissions => 'Permisos & Sistema Jeike rehegua';
 
   @override
-  String get permissions_sub =>
-      'Tesãi Ñembojoaju, Sensores de Paso, GPS, Marandu & Cámara';
+  String get permissions_sub => 'Tesãi Ñembojoaju, Sensores de Paso, GPS, Marandu & Cámara';
 
   @override
   String get reminders_notifications => 'Mandu’arã & Marandu';
 
   @override
-  String get reminders_sub =>
-      'Okaru aravo, y, peso check-in & mandu\'a oke mboyve';
+  String get reminders_sub => 'Okaru aravo, y, peso check-in & mandu\'a oke mboyve';
 
   @override
   String get units_of_measurement => 'Unidades de Medición rehegua';
 
   @override
-  String get units_sub =>
-      'Métrico (kg, cm, ml, km) térã Imperial (lbs, ft/in, fl oz) .';
+  String get units_sub => 'Métrico (kg, cm, ml, km) térã Imperial (lbs, ft/in, fl oz) .';
 
   @override
   String get app_language => 'App Ñe’ẽ';
 
   @override
-  String get language_sub =>
-      'Inglés, हिन्दी (Hindi), Hinglish & 195+ ñe\'ẽ global';
+  String get language_sub => 'Inglés, हिन्दी (Hindi), Hinglish & 195+ ñe\'ẽ global';
 
   @override
   String get home_screen_widgets => 'Widgets Pantalla de Inicio rehegua';
 
   @override
-  String get widgets_sub =>
-      'Widgets Android en vivo: Hub, Pasos, Y, Nutrición & Mascota';
+  String get widgets_sub => 'Widgets Android en vivo: Hub, Pasos, Y, Nutrición & Mascota';
 
   @override
   String get wear_os_watch_app => 'Ojeporu SO Reloj App';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch compañero, azulejos, complicaciones & vitales en vivo';
+  String get wear_os_sub => 'Smartwatch compañero, azulejos, complicaciones & vitales en vivo';
 
   @override
   String get goals_wellness => 'METAS & BIENER PERSPECTIVAS rehegua';
 
   @override
-  String get nutrition_targets =>
-      'Nutrición Objetivos & Macro División rehegua';
+  String get nutrition_targets => 'Nutrición Objetivos & Macro División rehegua';
 
   @override
-  String get nutrition_targets_sub =>
-      'Caloría blanco, proteína, carbohidratos, grasa & y meta';
+  String get nutrition_targets_sub => 'Caloría blanco, proteína, carbohidratos, grasa & y meta';
 
   @override
   String get weekly_recap => 'Recap de Bienestar Semanal rehegua';
 
   @override
-  String get weekly_recap_sub =>
-      '7 ára caloría promedio, macro ratio & ára iporãvéva';
+  String get weekly_recap_sub => '7 ára caloría promedio, macro ratio & ára iporãvéva';
 
   @override
   String get streaks_milestones => 'Rayas & Hitos rehegua';
 
   @override
-  String get streaks_sub =>
-      'Rachas de flores activas, insignias & logros rehegua';
+  String get streaks_sub => 'Rachas de flores activas, insignias & logros rehegua';
 
   @override
   String get connected_devices => 'DISPOSITIVO CONECTODO & ECOSISTEMA';
@@ -754,22 +733,19 @@ class AppLocalizationsGn extends AppLocalizations {
   String get devices_hub => 'Tembiporu & Smartwatch Hub rehegua';
 
   @override
-  String get devices_hub_sub =>
-      'Tesãi Ñembojoaju, Reloj Galaxy, Reloj Pixel, Garmin';
+  String get devices_hub_sub => 'Tesãi Ñembojoaju, Reloj Galaxy, Reloj Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Jere & Aravo rehegua';
 
   @override
-  String get surroundings_sub =>
-      'Calidad del aire (AQI), índice UV & consejos de hidratación climática';
+  String get surroundings_sub => 'Calidad del aire (AQI), índice UV & consejos de hidratación climática';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Suscripción rehegua';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 widget pantalla de inicio & seguimiento vital rehegua';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 widget pantalla de inicio & seguimiento vital rehegua';
 
   @override
   String get about_security => 'SOBRE & SEGURIDAD REHEGUA';
@@ -778,29 +754,25 @@ class AppLocalizationsGn extends AppLocalizations {
   String get about_bloomi => 'Bloomi rehegua';
 
   @override
-  String get about_bloomi_sub =>
-      'Oñemopuꞌa especificaciones, versión, atribuciones';
+  String get about_bloomi_sub => 'Oñemopuꞌa especificaciones, versión, atribuciones';
 
   @override
   String get privacy_policy => 'Polítika Privasida rehegua';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-peteĩha, arquitectura de datos oĩva dispositivo-pe';
+  String get privacy_policy_sub => 'Offline-peteĩha, arquitectura de datos oĩva dispositivo-pe';
 
   @override
   String get terms_conditions => 'Ñe’ẽme’ẽ ha Ñe’ẽme’ẽ';
 
   @override
-  String get terms_conditions_sub =>
-      'Términos de servicio ha umi directriz bienestar rehegua';
+  String get terms_conditions_sub => 'Términos de servicio ha umi directriz bienestar rehegua';
 
   @override
   String get delete_account => 'Ombogue Cuenta & Datos';
 
   @override
-  String get delete_account_sub =>
-      'Embogue irreversiblemente umi dato SQLite local ha umi copia de seguridad arai rehegua';
+  String get delete_account_sub => 'Embogue irreversiblemente umi dato SQLite local ha umi copia de seguridad arai rehegua';
 
   @override
   String get healthy_habits => 'Emopu’ã jepokuaa bienestar suave ha duradero';
@@ -818,8 +790,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get no_matching_languages => 'Ndojejuhúi ñe’ẽ ojoajúva';
 
   @override
-  String get try_searching =>
-      'Eñeha’ã eheka guión nativo térã ortografía inglés rupive';
+  String get try_searching => 'Eñeha’ã eheka guión nativo térã ortografía inglés rupive';
 
   @override
   String get partially_translated => 'Ojetradusi parcialmente';
@@ -848,8 +819,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get surroundings_humidity => 'Humedad rehegua';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Epyta porã hidratado umi condición climática ko’áĝaguápe.';
+  String get surroundings_hydration_advice => 'Epyta porã hidratado umi condición climática ko’áĝaguápe.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -945,8 +915,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get onboard_welcome => 'Peju porãite Bloomi-pe';
 
   @override
-  String get onboard_sub =>
-      'Nde compañero amistoso, offline-primero salud ha nutrición rehegua.';
+  String get onboard_sub => 'Nde compañero amistoso, offline-primero salud ha nutrición rehegua.';
 
   @override
   String get onboard_get_started => 'Eñepyrũ';
@@ -958,8 +927,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get onboard_skip => 'Ojesalta';
 
   @override
-  String get onboard_choose_goal =>
-      'Mba’épa nde meta principal bienestar rehegua?';
+  String get onboard_choose_goal => 'Mba’épa nde meta principal bienestar rehegua?';
 
   @override
   String get onboard_goal_weight_loss => 'Pérdida de Peso Suave rehegua';
@@ -983,16 +951,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get onboard_permissions_title => 'Permisos & Sistema Jeike rehegua';
 
   @override
-  String get onboard_permissions_sub =>
-      'Eme’ẽ jeike umi paso sincronización rehegua, entrenamiento ha mandu’arã.';
+  String get onboard_permissions_sub => 'Eme’ẽ jeike umi paso sincronización rehegua, entrenamiento ha mandu’arã.';
 
   @override
-  String get onboard_plan_ready_title =>
-      '¡Pende Plan Personalizado oĩma Listo!';
+  String get onboard_plan_ready_title => '¡Pende Plan Personalizado oĩma Listo!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Rojapo peteĩ hoja de ruta nutrición ha bienestar suave, personalizado peẽme ĝuarãnte.';
+  String get onboard_plan_ready_sub => 'Rojapo peteĩ hoja de ruta nutrición ha bienestar suave, personalizado peẽme ĝuarãnte.';
 
   @override
   String get onboard_enter_bloomi => 'Oike Bloomi-pe';
@@ -1070,26 +1035,22 @@ class AppLocalizationsGn extends AppLocalizations {
   String get units_metric => 'Métrica (kg, cm, ml) rehegua.';
 
   @override
-  String get units_imperial =>
-      'Imperial (lbs, en, fl oz) Ñe\'ẽpoty ha ñe\'ẽpoty ñemohenda.';
+  String get units_imperial => 'Imperial (lbs, en, fl oz) Ñe\'ẽpoty ha ñe\'ẽpoty ñemohenda.';
 
   @override
   String get home_unable_load => 'Ndaikatúi ojekarga panel de mando';
 
   @override
-  String get home_health_permission_req =>
-      'Oñeikotevẽ Permiso Conectar de Salud rehegua';
+  String get home_health_permission_req => 'Oñeikotevẽ Permiso Conectar de Salud rehegua';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi oikotevẽ Health Connect permiso oipyso hag̃ua umi paso añetegua, korasõ ryrýi ha osincronisa hag̃ua umi widget óga móvil rehegua tiempo real-pe.';
+  String get home_health_permission_desc => 'Bloomi oikotevẽ Health Connect permiso oipyso hag̃ua umi paso añetegua, korasõ ryrýi ha osincronisa hag̃ua umi widget óga móvil rehegua tiempo real-pe.';
 
   @override
   String get home_allow_health => 'Eheja Tesãi Ñembojoaju';
 
   @override
-  String get home_ready_mindful_day =>
-      '¿Reimemapa listo peteĩ ára iñakãme ĝuarã? ✨ rehegua';
+  String get home_ready_mindful_day => '¿Reimemapa listo peteĩ ára iñakãme ĝuarã? ✨ rehegua';
 
   @override
   String get home_quick_add => 'Pya’e Agregar';
@@ -1120,15 +1081,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get home_details => 'Detalle rehegua';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Embopyahu edesblokea hag̃ua umi blanco diario personalizado & plan AI';
+  String get home_upgrade_plan_desc => 'Embopyahu edesblokea hag̃ua umi blanco diario personalizado & plan AI';
 
   @override
   String get home_unlock => 'Desbloqueo 👑 rehegua';
 
   @override
-  String get home_quick_log_hint =>
-      'Pya’e ojehai peteĩ entrada bienestar rehegua';
+  String get home_quick_log_hint => 'Pya’e ojehai peteĩ entrada bienestar rehegua';
 
   @override
   String get food_serving_size => 'Tamaño de Servicio rehegua';
@@ -1158,15 +1117,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get food_recipe_per_serving => 'Por Porción Nutrición rehegua';
 
   @override
-  String get food_recipe_saved_toast =>
-      '¡Tembi’u personalizado oñeñongatu porã!';
+  String get food_recipe_saved_toast => '¡Tembi’u personalizado oñeñongatu porã!';
 
   @override
   String get food_barcode_found => '¡Ojejuhu Producto!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Ndorojuhúi ko código de barras base de datos abierto-pe. Ikatu remoĩ tembi’u ojejapóvaicha.';
+  String get food_barcode_not_found_desc => 'Ndorojuhúi ko código de barras base de datos abierto-pe. Ikatu remoĩ tembi’u ojejapóvaicha.';
 
   @override
   String get food_add_custom_btn => 'Oñemoĩve Tembi’u Personalizado';
@@ -1178,8 +1135,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get food_review_items => 'Ojehecha jey Tembi’u Ojejuhúva';
 
   @override
-  String get food_review_hint =>
-      'Emohenda cantidad térã eipe’a oimeraẽ mba’e ndojehechakuaáiva';
+  String get food_review_hint => 'Emohenda cantidad térã eipe’a oimeraẽ mba’e ndojehechakuaáiva';
 
   @override
   String get food_log_selected => 'Log Tembi’u Ojeporavóva';
@@ -1191,15 +1147,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get food_recent_title => 'Tembi’u Ipyahúva';
 
   @override
-  String get food_no_favourites =>
-      'Ndaipóri gueteri tembi’u ojehayhuvéva. Tap heart oimeraẽ tembi\'u rehe reñongatu haguã ko\'ápe.';
+  String get food_no_favourites => 'Ndaipóri gueteri tembi’u ojehayhuvéva. Tap heart oimeraẽ tembi\'u rehe reñongatu haguã ko\'ápe.';
 
   @override
   String get food_no_recents => 'Ndojejuhúi tembi’u nda’aréi ojeregistráva.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Detalles Nutrición rehegua ára ha ára';
+  String get food_nutrition_details_title => 'Detalles Nutrición rehegua ára ha ára';
 
   @override
   String get food_macro_protein_label => 'Proteína Ñembyai';
@@ -1246,8 +1200,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get water_intake_history => 'Ko árape Y Rekoha';
 
   @override
-  String get water_no_logs_today =>
-      'Ndaipóri y ojeregistráva gueteri ko árape. ¡Ehidrata ha epoko peteĩ botón añadir pya’e rehe!';
+  String get water_no_logs_today => 'Ndaipóri y ojeregistráva gueteri ko árape. ¡Ehidrata ha epoko peteĩ botón añadir pya’e rehe!';
 
   @override
   String get water_adjust_goal => 'Emohenda Meta Diario rehegua';
@@ -1283,8 +1236,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get health_history_trends => 'Tendencias Históricas rehegua';
 
   @override
-  String get health_sync_success =>
-      '¡Oñesincronisa porã umi dato salud rehegua!';
+  String get health_sync_success => '¡Oñesincronisa porã umi dato salud rehegua!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1320,8 +1272,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get health_devices_title => 'Dispositivos & Wearables oñembojoajúva';
 
   @override
-  String get health_devices_desc =>
-      'Emohenda reloj arandu oñembojoajúva, rastreador de fitness ha sensor salud rehegua.';
+  String get health_devices_desc => 'Emohenda reloj arandu oñembojoajúva, rastreador de fitness ha sensor salud rehegua.';
 
   @override
   String get health_workout_editor_title => 'Editar Entrenamiento rehegua';
@@ -1339,8 +1290,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get health_workout_date_label => 'Ára ha Aravo';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'Nde Hoja de Ruta Personalizada rehegua';
+  String get plan_daily_wellness_roadmap => 'Nde Hoja de Ruta Personalizada rehegua';
 
   @override
   String get plan_morning_routine => 'Rutina pyharevegua';
@@ -1407,16 +1357,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get profile_gender_other => 'Ambue / Iporãve ani haguã he\'i';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentario (Sa’i térã ndaipóri ejercicio) .';
+  String get profile_activity_sedentary => 'Sedentario (Sa’i térã ndaipóri ejercicio) .';
 
   @override
-  String get profile_activity_light =>
-      'Ligeramente Activo (1-3 ára/arapokõindy) .';
+  String get profile_activity_light => 'Ligeramente Activo (1-3 ára/arapokõindy) .';
 
   @override
-  String get profile_activity_moderate =>
-      'Moderadamente Activo (3-5 ára/arapokõindy) .';
+  String get profile_activity_moderate => 'Moderadamente Activo (3-5 ára/arapokõindy) .';
 
   @override
   String get profile_activity_very => 'Tuicha Activo (6-7 ára/arapokõindy)';
@@ -1425,15 +1372,13 @@ class AppLocalizationsGn extends AppLocalizations {
   String get settings_wear_os_header => 'Ojeporu SO Compañero App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Emoĩ pe azulejo Bloomi ha complicación nde reloj Wear OS-pe emaña hag̃ua calorías, y ha paso rehe.';
+  String get settings_wear_os_desc => 'Emoĩ pe azulejo Bloomi ha complicación nde reloj Wear OS-pe emaña hag̃ua calorías, y ha paso rehe.';
 
   @override
   String get settings_widgets_header => 'Widgets Android interactivos rehegua';
 
   @override
-  String get settings_widgets_desc =>
-      'Emoĩ umi widget tiempo real-pegua nde tembipuru’i pantalla ypykuépe oñembopyahu pya’e hag̃ua.';
+  String get settings_widgets_desc => 'Emoĩ umi widget tiempo real-pegua nde tembipuru’i pantalla ypykuépe oñembopyahu pya’e hag̃ua.';
 
   @override
   String get settings_about_header => 'Bloomi rehegua';
@@ -1445,8 +1390,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get settings_about_build => 'Omopu’ã 100';
 
   @override
-  String get settings_about_credits =>
-      'Ojejapo ñangareko reheve tekove apytu’ũ, hesãiva rehe.';
+  String get settings_about_credits => 'Ojejapo ñangareko reheve tekove apytu’ũ, hesãiva rehe.';
 
   @override
   String get settings_terms_header => 'Ñe’ẽme’ẽ ha Ñe’ẽme’ẽ';
@@ -1458,8 +1402,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get settings_delete_header => 'Ombogue Cuenta & Datos';
 
   @override
-  String get settings_delete_warning =>
-      'Ko tembiapo ndaikatúi ojedesatina. Opa nde rembi’u, entrenamiento, vital ha perfil oñembogueta permanentemente.';
+  String get settings_delete_warning => 'Ko tembiapo ndaikatúi ojedesatina. Opa nde rembi’u, entrenamiento, vital ha perfil oñembogueta permanentemente.';
 
   @override
   String get settings_delete_confirm_btn => 'Permanentemente Ombogue';
@@ -1468,8 +1411,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get onboard_welcome_headline => 'Peju porãite Bloomi-pe ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Seguimiento bienestar suave, mente reheve ojejapóva nde rekove jerére.';
+  String get onboard_welcome_tagline => 'Seguimiento bienestar suave, mente reheve ojejapóva nde rekove jerére.';
 
   @override
   String get onboard_step_about => 'Nde rehegua';
@@ -1496,8 +1438,7 @@ class AppLocalizationsGn extends AppLocalizations {
   String get onboard_notif_perm => 'Mandu’a & Marandu Apytu’ũ rehegua';
 
   @override
-  String get onboard_camera_perm =>
-      'Cámara (Código de barras ha Tembi\'u Escáner) .';
+  String get onboard_camera_perm => 'Cámara (Código de barras ha Tembi\'u Escáner) .';
 
   @override
   String get onboard_grant_permissions => 'Oñeme’ẽ Permiso-kuéra';
@@ -1512,19 +1453,16 @@ class AppLocalizationsGn extends AppLocalizations {
   String get notif_channel_hydration_desc => 'Y mandu’a suave ára pukukue';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Tembi’u & Nutrición rehegua Mandu’arã';
+  String get notif_channel_nutrition_name => 'Tembi’u & Nutrición rehegua Mandu’arã';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Alerta mandu’a desayuno, almuerzo ha cena rehegua';
+  String get notif_channel_nutrition_desc => 'Alerta mandu’a desayuno, almuerzo ha cena rehegua';
 
   @override
   String get notif_channel_steps_name => 'Paso Hitos rehegua';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Celebraciones oguahëvo umi meta paso diario';
+  String get notif_channel_steps_desc => 'Celebraciones oguahëvo umi meta paso diario';
 
   @override
   String get notif_channel_vitals_name => 'Tesãi & Vitales rehegua Chequeo';

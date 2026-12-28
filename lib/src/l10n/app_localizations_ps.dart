@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get home_insights_title => 'د نن ورځې بصیرت';
 
   @override
-  String get home_quote =>
-      'کوچني صحي انتخابونه د ګل کولو بدلونونه رامینځته کوي.';
+  String get home_quote => 'کوچني صحي انتخابونه د ګل کولو بدلونونه رامینځته کوي.';
 
   @override
   String get home_ai_coach_tip => 'د بلومي AI کوچ';
@@ -357,15 +355,13 @@ class AppLocalizationsPs extends AppLocalizations {
   String get food_total_calories => 'ټول کالوري';
 
   @override
-  String get food_empty_meal =>
-      'تر اوسه د دې خواړو لپاره هیڅ خواړه نه دي ثبت شوي';
+  String get food_empty_meal => 'تر اوسه د دې خواړو لپاره هیڅ خواړه نه دي ثبت شوي';
 
   @override
   String get food_empty_diary => 'د دې ورځې لپاره هیڅ خواړه نه دي ثبت شوي';
 
   @override
-  String get food_log_first_meal =>
-      'د خپل لومړي خوندور خواړه د ننوتلو لپاره + ټایپ کړئ';
+  String get food_log_first_meal => 'د خپل لومړي خوندور خواړه د ننوتلو لپاره + ټایپ کړئ';
 
   @override
   String get food_quick_add => 'چټک اضافه کول';
@@ -392,8 +388,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get food_macro_summary => 'د میکرونیوټرینټ ماتول';
 
   @override
-  String get food_delete_meal_confirm =>
-      'ایا تاسو ډاډه یاست چې دا توکي لرې کول غواړئ؟';
+  String get food_delete_meal_confirm => 'ایا تاسو ډاډه یاست چې دا توکي لرې کول غواړئ؟';
 
   @override
   String get food_item_deleted => 'د خوړو توکي لرې کړل';
@@ -440,8 +435,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get barcode_not_found => 'محصول په ډیټابیس کې ندی موندل شوی';
 
   @override
-  String get barcode_premium_feature =>
-      'د بارکوډ سکین کول د بلومي پرو سره شتون لري';
+  String get barcode_premium_feature => 'د بارکوډ سکین کول د بلومي پرو سره شتون لري';
 
   @override
   String get camera_title => 'د AI خواړه سکینر';
@@ -504,8 +498,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get water_custom_amount => 'د ګمرک مقدار';
 
   @override
-  String get water_reminder_tip =>
-      'د دوامداره انرژي لپاره د ورځې په اوږدو کې په منظم ډول اوبه وڅښئ.';
+  String get water_reminder_tip => 'د دوامداره انرژي لپاره د ورځې په اوږدو کې په منظم ډول اوبه وڅښئ.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -674,50 +667,43 @@ class AppLocalizationsPs extends AppLocalizations {
   String get appearance_theme => 'بڼه او موضوع';
 
   @override
-  String get appearance_theme_sub =>
-      'تیاره، رڼا، د سیسټم حالت او د اپلیکیشن پس منظر اختیارونه';
+  String get appearance_theme_sub => 'تیاره، رڼا، د سیسټم حالت او د اپلیکیشن پس منظر اختیارونه';
 
   @override
   String get permissions => 'اجازه او سیسټم لاسرسی';
 
   @override
-  String get permissions_sub =>
-      'روغتیا نښلول، د ګام سینسر، GPS، خبرتیاوې او کیمره';
+  String get permissions_sub => 'روغتیا نښلول، د ګام سینسر، GPS، خبرتیاوې او کیمره';
 
   @override
   String get reminders_notifications => 'یادونه او خبرتیاوې';
 
   @override
-  String get reminders_sub =>
-      'د خواړو وختونه ، اوبه ، د وزن چیک ان او د خوب وخت یادونه';
+  String get reminders_sub => 'د خواړو وختونه ، اوبه ، د وزن چیک ان او د خوب وخت یادونه';
 
   @override
   String get units_of_measurement => 'د اندازه کولو واحدونه';
 
   @override
-  String get units_sub =>
-      'میټریک (kg، cm، ml، km) یا امپیریل (lbs، ft/in، fl oz)';
+  String get units_sub => 'میټریک (kg، cm، ml، km) یا امپیریل (lbs، ft/in، fl oz)';
 
   @override
   String get app_language => 'د اپلیکیشن ژبه';
 
   @override
-  String get language_sub =>
-      'انګلیسي، هندي (هندي)، هنګري او له ۱۹۵ څخه زیاتې نړیوالې ژبې';
+  String get language_sub => 'انګلیسي، هندي (هندي)، هنګري او له ۱۹۵ څخه زیاتې نړیوالې ژبې';
 
   @override
   String get home_screen_widgets => 'د کور سکرین ویجټونه';
 
   @override
-  String get widgets_sub =>
-      'ژوندۍ Android ویجټونه: مرکز، مرحلې، اوبه، تغذیه او ماسکټ';
+  String get widgets_sub => 'ژوندۍ Android ویجټونه: مرکز، مرحلې، اوبه، تغذیه او ماسکټ';
 
   @override
   String get wear_os_watch_app => 'د OS واچ ایپ واغوندئ';
 
   @override
-  String get wear_os_sub =>
-      'د سمارټ واچ ملګری ، ټایلونه ، پیچلتیاوې او ژوندي حیاتي';
+  String get wear_os_sub => 'د سمارټ واچ ملګری ، ټایلونه ، پیچلتیاوې او ژوندي حیاتي';
 
   @override
   String get goals_wellness => 'موخې او د هوساینې لیدونه';
@@ -726,8 +712,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get nutrition_targets => 'د تغذیې هدفونه او میکرو ویش';
 
   @override
-  String get nutrition_targets_sub =>
-      'د کالوري هدف، پروټین، کاربوهایډریټ، غوړ او د اوبو هدف';
+  String get nutrition_targets_sub => 'د کالوري هدف، پروټین، کاربوهایډریټ، غوړ او د اوبو هدف';
 
   @override
   String get weekly_recap => 'د اونیزې روغتیا بیاکتنه';
@@ -754,15 +739,13 @@ class AppLocalizationsPs extends AppLocalizations {
   String get surroundings_weather => 'چاپیریال او هوا';
 
   @override
-  String get surroundings_sub =>
-      'د هوا کیفیت (AQI)، د UV شاخص او د هوا هایدریشن لارښوونې';
+  String get surroundings_sub => 'د هوا کیفیت (AQI)، د UV شاخص او د هوا هایدریشن لارښوونې';
 
   @override
   String get bloomi_pro => 'د بلومي پرو ګډون';
 
   @override
-  String get bloomi_pro_sub =>
-      'د AI پلان کوچ ، د کور سکرین 5 ویجټونه او حیاتي تعقیب';
+  String get bloomi_pro_sub => 'د AI پلان کوچ ، د کور سکرین 5 ویجټونه او حیاتي تعقیب';
 
   @override
   String get about_security => 'په اړه او امنیت';
@@ -777,8 +760,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get privacy_policy => 'د محرمیت پالیسي';
 
   @override
-  String get privacy_policy_sub =>
-      'آف لائن - لومړی، په وسیله کې د معلوماتو جوړښت';
+  String get privacy_policy_sub => 'آف لائن - لومړی، په وسیله کې د معلوماتو جوړښت';
 
   @override
   String get terms_conditions => 'شرایط او شرایط';
@@ -790,8 +772,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get delete_account => 'حساب او ډاټا حذف کړئ';
 
   @override
-  String get delete_account_sub =>
-      'د ځایی SQLite ډیټا او کلاوډ بیک اپ په نه بدلیدونکي ډول پاک کړئ';
+  String get delete_account_sub => 'د ځایی SQLite ډیټا او کلاوډ بیک اپ په نه بدلیدونکي ډول پاک کړئ';
 
   @override
   String get healthy_habits => 'نرم، تلپاتې روغتیایی عادتونه جوړ کړئ';
@@ -809,8 +790,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get no_matching_languages => 'هیڅ ورته ژبه ونه موندل شوه';
 
   @override
-  String get try_searching =>
-      'د اصلي سکریپټ یا انګلیسي املا لخوا لټون کولو هڅه وکړئ';
+  String get try_searching => 'د اصلي سکریپټ یا انګلیسي املا لخوا لټون کولو هڅه وکړئ';
 
   @override
   String get partially_translated => 'په جزوی توګه ژباړل شوی';
@@ -839,8 +819,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get surroundings_humidity => 'رطوبت';
 
   @override
-  String get surroundings_hydration_advice =>
-      'په اوسني هوا شرایطو کې ښه هایډریټ پاتې شئ.';
+  String get surroundings_hydration_advice => 'په اوسني هوا شرایطو کې ښه هایډریټ پاتې شئ.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -936,8 +915,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get onboard_welcome => 'بلومي ته ښه راغلاست';
 
   @override
-  String get onboard_sub =>
-      'ستاسو دوستانه، آفلاین - لومړی روغتیا او تغذیه ملګری.';
+  String get onboard_sub => 'ستاسو دوستانه، آفلاین - لومړی روغتیا او تغذیه ملګری.';
 
   @override
   String get onboard_get_started => 'پیل کړئ';
@@ -973,15 +951,13 @@ class AppLocalizationsPs extends AppLocalizations {
   String get onboard_permissions_title => 'اجازه او سیسټم لاسرسی';
 
   @override
-  String get onboard_permissions_sub =>
-      'د همغږي مرحلې، ورزش، او یادونې ته لاسرسی ورکړئ.';
+  String get onboard_permissions_sub => 'د همغږي مرحلې، ورزش، او یادونې ته لاسرسی ورکړئ.';
 
   @override
   String get onboard_plan_ready_title => 'ستاسو دودیز پلان چمتو دی!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'موږ یوازې ستاسو لپاره نرم ، شخصي تغذیه او هوساینې سړک نقشه جوړه کړې.';
+  String get onboard_plan_ready_sub => 'موږ یوازې ستاسو لپاره نرم ، شخصي تغذیه او هوساینې سړک نقشه جوړه کړې.';
 
   @override
   String get onboard_enter_bloomi => 'بلومي ته ننوځئ';
@@ -1068,8 +1044,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get home_health_permission_req => 'د روغتیا ارتباط اجازې ته اړتیا ده';
 
   @override
-  String get home_health_permission_desc =>
-      'بلومي په ریښتیني وخت کې د ریښتیني ګامونو ایستلو ، د زړه ضربان او د ګرځنده کور ویجټونو ترکیب کولو لپاره د روغتیا ارتباط اجازې ته اړتیا لري.';
+  String get home_health_permission_desc => 'بلومي په ریښتیني وخت کې د ریښتیني ګامونو ایستلو ، د زړه ضربان او د ګرځنده کور ویجټونو ترکیب کولو لپاره د روغتیا ارتباط اجازې ته اړتیا لري.';
 
   @override
   String get home_allow_health => 'د روغتیا اړیکې ته اجازه ورکړئ';
@@ -1106,8 +1081,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get home_details => 'جزیات';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'د شخصي ورځني اهدافو او AI پلان خلاصولو لپاره لوړ کړئ';
+  String get home_upgrade_plan_desc => 'د شخصي ورځني اهدافو او AI پلان خلاصولو لپاره لوړ کړئ';
 
   @override
   String get home_unlock => 'خلاص کړئ 👑';
@@ -1143,15 +1117,13 @@ class AppLocalizationsPs extends AppLocalizations {
   String get food_recipe_per_serving => 'د فی خدمت تغذیه';
 
   @override
-  String get food_recipe_saved_toast =>
-      'دودیز خواړه په بریالیتوب سره خوندي شول!';
+  String get food_recipe_saved_toast => 'دودیز خواړه په بریالیتوب سره خوندي شول!';
 
   @override
   String get food_barcode_found => 'محصول وموندل شو!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'موږ نشو کولی دا بارکوډ په خلاص ډیټابیس کې پیدا کړو. تاسو کولی شئ دا د دودیز خواړو په توګه اضافه کړئ.';
+  String get food_barcode_not_found_desc => 'موږ نشو کولی دا بارکوډ په خلاص ډیټابیس کې پیدا کړو. تاسو کولی شئ دا د دودیز خواړو په توګه اضافه کړئ.';
 
   @override
   String get food_add_custom_btn => 'دودیز خواړه اضافه کړئ';
@@ -1163,8 +1135,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get food_review_items => 'کشف شوي خواړه بیاکتنه';
 
   @override
-  String get food_review_hint =>
-      'مقدارونه تنظیم کړئ یا کوم ناپیژندل شوي توکي لرې کړئ';
+  String get food_review_hint => 'مقدارونه تنظیم کړئ یا کوم ناپیژندل شوي توکي لرې کړئ';
 
   @override
   String get food_log_selected => 'غوره شوي خواړه ولیکئ';
@@ -1176,12 +1147,10 @@ class AppLocalizationsPs extends AppLocalizations {
   String get food_recent_title => 'وروستي خواړه';
 
   @override
-  String get food_no_favourites =>
-      'تر اوسه د خوښې خواړه نه دي. دلته د خوندي کولو لپاره هر خواړه باندې زړه ټایپ کړئ.';
+  String get food_no_favourites => 'تر اوسه د خوښې خواړه نه دي. دلته د خوندي کولو لپاره هر خواړه باندې زړه ټایپ کړئ.';
 
   @override
-  String get food_no_recents =>
-      'په دې وروستیو کې ننوتل شوي خواړه ونه موندل شول.';
+  String get food_no_recents => 'په دې وروستیو کې ننوتل شوي خواړه ونه موندل شول.';
 
   @override
   String get food_nutrition_details_title => 'د ورځني تغذیې توضیحات';
@@ -1231,8 +1200,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get water_intake_history => 'د نن ورځې د اوبو لوګو';
 
   @override
-  String get water_no_logs_today =>
-      'تر نن ورځې پورې اوبه نه دي راوتلې. هایدریټ او د چټک اضافه کولو تڼۍ ټایپ کړئ!';
+  String get water_no_logs_today => 'تر نن ورځې پورې اوبه نه دي راوتلې. هایدریټ او د چټک اضافه کولو تڼۍ ټایپ کړئ!';
 
   @override
   String get water_adjust_goal => 'ورځنی هدف تنظیم کړئ';
@@ -1304,8 +1272,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get health_devices_title => 'وصل شوي وسایل او د اغوستو وړ توکي';
 
   @override
-  String get health_devices_desc =>
-      'جوړه شوي سمارټ واچونه ، فټنس ټریکرونه او روغتیا سینسرونه اداره کړئ.';
+  String get health_devices_desc => 'جوړه شوي سمارټ واچونه ، فټنس ټریکرونه او روغتیا سینسرونه اداره کړئ.';
 
   @override
   String get health_workout_editor_title => 'د ورزش سمون';
@@ -1396,8 +1363,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get profile_activity_light => 'لږ فعال (1-3 ورځې / اونۍ)';
 
   @override
-  String get profile_activity_moderate =>
-      'په منځنۍ توګه فعال (په اونۍ کې 3-5 ورځې)';
+  String get profile_activity_moderate => 'په منځنۍ توګه فعال (په اونۍ کې 3-5 ورځې)';
 
   @override
   String get profile_activity_very => 'ډیر فعال (په اونۍ کې 6-7 ورځې)';
@@ -1406,15 +1372,13 @@ class AppLocalizationsPs extends AppLocalizations {
   String get settings_wear_os_header => 'د OS ملګری ایپ واغوندئ';
 
   @override
-  String get settings_wear_os_desc =>
-      'په خپل Wear OS واچ کې د بلومي ټایل او پیچلتیا نصب کړئ ترڅو کالوری، اوبو او ګامونو ته نظر ورکړئ.';
+  String get settings_wear_os_desc => 'په خپل Wear OS واچ کې د بلومي ټایل او پیچلتیا نصب کړئ ترڅو کالوری، اوبو او ګامونو ته نظر ورکړئ.';
 
   @override
   String get settings_widgets_header => 'متقابل Android ویجټونه';
 
   @override
-  String get settings_widgets_desc =>
-      'د فوري تازه معلوماتو لپاره ستاسو د وسیلې کور سکرین کې ریښتیني وخت ویجټونه پین کړئ.';
+  String get settings_widgets_desc => 'د فوري تازه معلوماتو لپاره ستاسو د وسیلې کور سکرین کې ریښتیني وخت ویجټونه پین کړئ.';
 
   @override
   String get settings_about_header => 'د بلومي په اړه';
@@ -1426,8 +1390,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get settings_about_build => '100 جوړ کړئ';
 
   @override
-  String get settings_about_credits =>
-      'د هوښیار، سالم ژوند لپاره د پاملرنې سره جوړ شوی.';
+  String get settings_about_credits => 'د هوښیار، سالم ژوند لپاره د پاملرنې سره جوړ شوی.';
 
   @override
   String get settings_terms_header => 'شرایط او شرایط';
@@ -1439,8 +1402,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get settings_delete_header => 'حساب او ډاټا حذف کړئ';
 
   @override
-  String get settings_delete_warning =>
-      'دا کړنه نه شي ختمولی. ستاسو ټول خواړه، ورزش، حیاتي او پروفایل به د تل لپاره حذف شي.';
+  String get settings_delete_warning => 'دا کړنه نه شي ختمولی. ستاسو ټول خواړه، ورزش، حیاتي او پروفایل به د تل لپاره حذف شي.';
 
   @override
   String get settings_delete_confirm_btn => 'د تل لپاره ړنګول';
@@ -1449,8 +1411,7 @@ class AppLocalizationsPs extends AppLocalizations {
   String get onboard_welcome_headline => 'بلومي ته ښه راغلاست ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'ستاسو د ژوند په شاوخوا کې ډیزاین شوی نرم ، هوښیار روغتیا تعقیب.';
+  String get onboard_welcome_tagline => 'ستاسو د ژوند په شاوخوا کې ډیزاین شوی نرم ، هوښیار روغتیا تعقیب.';
 
   @override
   String get onboard_step_about => 'ستاسو په اړه';
@@ -1489,29 +1450,25 @@ class AppLocalizationsPs extends AppLocalizations {
   String get notif_channel_hydration_name => 'د هایدریشن نوډز';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'د ورځې په اوږدو کې د نرمو اوبو یادونه';
+  String get notif_channel_hydration_desc => 'د ورځې په اوږدو کې د نرمو اوبو یادونه';
 
   @override
   String get notif_channel_nutrition_name => 'د خوړو او تغذیې یادونه';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'د سهارنۍ، غرمې ډوډۍ، او د شپې ډوډۍ د یادونې خبرتیاوې';
+  String get notif_channel_nutrition_desc => 'د سهارنۍ، غرمې ډوډۍ، او د شپې ډوډۍ د یادونې خبرتیاوې';
 
   @override
   String get notif_channel_steps_name => 'د مرحلې مرحلې';
 
   @override
-  String get notif_channel_steps_desc =>
-      'جشنونه کله چې د ورځني ګام اهدافو ته ورسیږي';
+  String get notif_channel_steps_desc => 'جشنونه کله چې د ورځني ګام اهدافو ته ورسیږي';
 
   @override
   String get notif_channel_vitals_name => 'روغتیا او حیاتي معاینات';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'وزن او د خوب وخت د باد - ښکته یادونه';
+  String get notif_channel_vitals_desc => 'وزن او د خوب وخت د باد - ښکته یادونه';
 
   @override
   String get notif_action_log_water => '💧 ننوتل + 250ml';

@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get offline => 'ၾၢင်ႁၢင်ႈဢွပ်ႉၾ်လၢႆႊ';
 
   @override
-  String get offline_sub =>
-      'လွင်ႈလႅၵ်ႈလၢႆႈ တေမိူၼ်ၵၼ် မိူဝ်ႈၶိုၼ်းၵွင်ႉသၢၼ်ၵၼ်';
+  String get offline_sub => 'လွင်ႈလႅၵ်ႈလၢႆႈ တေမိူၼ်ၵၼ် မိူဝ်ႈၶိုၼ်းၵွင်ႉသၢၼ်ၵၼ်';
 
   @override
   String get undo => 'ယႃႉပႅတ်ႈ';
@@ -303,8 +301,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get home_insights_title => 'တၢင်းႁူႉဝၼ်းမိူဝ်ႈၼႆႉ';
 
   @override
-  String get home_quote =>
-      'လွင်ႈလိူၵ်ႈဢၼ်မီးၽွၼ်းလီတႃႇပၢႆးယူႇလီ ဢၼ်လဵၵ်ႉလဵၵ်ႉၼၼ်ႉ ႁဵတ်းႁႂ်ႈမီးလွင်ႈလႅၵ်ႈလၢႆႈ ဢၼ်မွၵ်ႇၵွၼ်။';
+  String get home_quote => 'လွင်ႈလိူၵ်ႈဢၼ်မီးၽွၼ်းလီတႃႇပၢႆးယူႇလီ ဢၼ်လဵၵ်ႉလဵၵ်ႉၼၼ်ႉ ႁဵတ်းႁႂ်ႈမီးလွင်ႈလႅၵ်ႈလၢႆႈ ဢၼ်မွၵ်ႇၵွၼ်။';
 
   @override
   String get home_ai_coach_tip => 'ၶူးလၢႆး AI Bloomi';
@@ -361,23 +358,19 @@ class AppLocalizationsShn extends AppLocalizations {
   String get food_empty_meal => 'ဢမ်ႇပႆႇလႆႈမၢႆတွင်း တၢင်းၵိၼ် တႃႇၵိၼ်ၶဝ်ႈၼႆႉ';
 
   @override
-  String get food_empty_diary =>
-      'ဢမ်ႇမီးတၢင်းၵိၼ် ဢၼ်လႆႈမၢႆတွင်းဝႆႉ တႃႇဝၼ်းၼႆႉ';
+  String get food_empty_diary => 'ဢမ်ႇမီးတၢင်းၵိၼ် ဢၼ်လႆႈမၢႆတွင်းဝႆႉ တႃႇဝၼ်းၼႆႉ';
 
   @override
-  String get food_log_first_meal =>
-      'ၼဵၵ်း + တႃႇတေ မၢႆတွင်း တၢင်းၵိၼ် ဢၼ်ႁွမ် ဢွၼ်တၢင်းသုတ်း';
+  String get food_log_first_meal => 'ၼဵၵ်း + တႃႇတေ မၢႆတွင်း တၢင်းၵိၼ် ဢၼ်ႁွမ် ဢွၼ်တၢင်းသုတ်း';
 
   @override
   String get food_quick_add => 'သႂ်ႇဝႆးဝႆး';
 
   @override
-  String get food_search_hint =>
-      'သွၵ်ႈႁႃ တၢင်းၵိၼ်၊ မၢၵ်ႇမႆႉ၊ တႃး၊ ရူဝ်ႇတီႇ...';
+  String get food_search_hint => 'သွၵ်ႈႁႃ တၢင်းၵိၼ်၊ မၢၵ်ႇမႆႉ၊ တႃး၊ ရူဝ်ႇတီႇ...';
 
   @override
-  String get food_custom_recipe =>
-      'တၢင်းၵိၼ်လႄႈ လၢႆးႁဵတ်းတၢင်းၵိၼ် ၸွမ်းၼင်ႇၾိင်ႈထုင်း';
+  String get food_custom_recipe => 'တၢင်းၵိၼ်လႄႈ လၢႆးႁဵတ်းတၢင်းၵိၼ် ၸွမ်းၼင်ႇၾိင်ႈထုင်း';
 
   @override
   String get food_scan_barcode => 'သၵ်ႈၵႅၼ်ႇ Barcode';
@@ -395,8 +388,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get food_macro_summary => 'လွင်ႈယႃႉပႅတ်ႈ ထၢတ်ႈဢႃႇႁႃႇရ ဢၼ်ယႂ်ႇလူင်';
 
   @override
-  String get food_delete_meal_confirm =>
-      'ၶႂ်ႈဢဝ်ဢွၵ်ႇၶူဝ်းၶွင်ဢၼ်ၼႆႉ မၼ်ႈၸႂ်ယူႇႁႃႉ?';
+  String get food_delete_meal_confirm => 'ၶႂ်ႈဢဝ်ဢွၵ်ႇၶူဝ်းၶွင်ဢၼ်ၼႆႉ မၼ်ႈၸႂ်ယူႇႁႃႉ?';
 
   @override
   String get food_item_deleted => 'ၶူဝ်းၶွင်တၢင်းၵိၼ် ဢၼ်ဢဝ်ဢွၵ်ႇ';
@@ -422,8 +414,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get foodSearch_take_photo => 'Snap ၶႅပ်းႁၢင်ႈတၢင်းၵိၼ်';
 
   @override
-  String get foodSearch_custom_food =>
-      'ႁဵတ်းဢွၵ်ႇတၢင်းၵိၼ် ၸွမ်းၼင်ႇၾိင်ႈထုင်း';
+  String get foodSearch_custom_food => 'ႁဵတ်းဢွၵ်ႇတၢင်းၵိၼ် ၸွမ်းၼင်ႇၾိင်ႈထုင်း';
 
   @override
   String get foodSearch_recent_searches => 'ၵၢၼ်သွၵ်ႈႁႃ ဢၼ်ပႆႇႁိုင်သင်ၼႆႉ';
@@ -432,8 +423,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get foodSearch_popular => 'တၢင်းၵိၼ်ဢၼ်ၵူၼ်းသူင်';
 
   @override
-  String get foodSearch_no_results =>
-      'ဢမ်ႇမီးတၢင်းၵိၼ်ဢၼ်ထုၵ်ႇၵၼ်တင်း ဢၼ်ၸဝ်ႈၵဝ်ႇသွၵ်ႈႁႃ';
+  String get foodSearch_no_results => 'ဢမ်ႇမီးတၢင်းၵိၼ်ဢၼ်ထုၵ်ႇၵၼ်တင်း ဢၼ်ၸဝ်ႈၵဝ်ႇသွၵ်ႈႁႃ';
 
   @override
   String get barcode_title => 'ၶိူင်ႈထတ်း Barcode';
@@ -445,15 +435,13 @@ class AppLocalizationsShn extends AppLocalizations {
   String get barcode_not_found => 'ၶူဝ်းၶွင်ဢမ်ႇႁၼ်ၼႂ်းၶေႃႈမုၼ်း';
 
   @override
-  String get barcode_premium_feature =>
-      'ၵၢၼ်ထတ်းတူၺ်း Barcode ၼႆႉ လႆႈၸႂ်ႉတိုဝ်း Bloomi Pro 2019 ယူႇ။';
+  String get barcode_premium_feature => 'ၵၢၼ်ထတ်းတူၺ်း Barcode ၼႆႉ လႆႈၸႂ်ႉတိုဝ်း Bloomi Pro 2019 ယူႇ။';
 
   @override
   String get camera_title => 'ၶိူင်ႈထတ်းတၢင်းၵိၼ် AI';
 
   @override
-  String get camera_tap_hint =>
-      'ထႆႇၶႅပ်းႁၢင်ႈ တၢင်းၵိၼ်ၸဝ်ႈၵဝ်ႇ ႁႂ်ႈၸႅင်ႈလႅင်း';
+  String get camera_tap_hint => 'ထႆႇၶႅပ်းႁၢင်ႈ တၢင်းၵိၼ်ၸဝ်ႈၵဝ်ႇ ႁႂ်ႈၸႅင်ႈလႅင်း';
 
   @override
   String get camera_analysing => 'ထတ်းသၢင် ၽႅၼ်ႇတၢင်းၵိၼ်...';
@@ -471,8 +459,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get camera_confirm_food => 'မၵ်းမၼ်ႈၶူဝ်းၶွင်';
 
   @override
-  String get customFood_title =>
-      'တၢင်းၵိၼ်လႄႈ လၢႆးႁဵတ်းတၢင်းၵိၼ် ၸွမ်းၼင်ႇၾိင်ႈထုင်း';
+  String get customFood_title => 'တၢင်းၵိၼ်လႄႈ လၢႆးႁဵတ်းတၢင်းၵိၼ် ၸွမ်းၼင်ႇၾိင်ႈထုင်း';
 
   @override
   String get customFood_name_hint => 'ၸိုဝ်ႈတၢင်းၵိၼ် ဢမ်ႇၼၼ် ၶူဝ်းၶွင်';
@@ -511,8 +498,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get water_custom_amount => 'ငိုၼ်းဢၼ်ထုၵ်ႇၸႂ်';
 
   @override
-  String get water_reminder_tip =>
-      'ၵိၼ်ၼမ်ႉတႃႇသေႇ တင်းဝၼ်း တႃႇႁႅင်းၸႂ်တေမၼ်ႈၵိုမ်း။';
+  String get water_reminder_tip => 'ၵိၼ်ၼမ်ႉတႃႇသေႇ တင်းဝၼ်း တႃႇႁႅင်းၸႂ်တေမၼ်ႈၵိုမ်း။';
 
   @override
   String water_logged_toast(Object amount) {
@@ -544,8 +530,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get workout_calories_burned => 'ၶႄႇလႃႇလူဝ်ႇရီႇ ဢၼ်မႆႈၵႂႃႇ';
 
   @override
-  String get workout_empty =>
-      'ဢမ်ႇမီးလွင်ႈလဵၼ်ႈႁႅင်း ဢၼ်လႆႈမၢႆတွင်းဝႆႉ မိူဝ်ႈၼႆႉ';
+  String get workout_empty => 'ဢမ်ႇမီးလွင်ႈလဵၼ်ႈႁႅင်း ဢၼ်လႆႈမၢႆတွင်းဝႆႉ မိူဝ်ႈၼႆႉ';
 
   @override
   String get workout_save_success => 'ၵၢၼ်လဵၼ်ႈႁႅင်း သိမ်းဝႆႉ ဢွင်ႇမၢၼ်!';
@@ -682,68 +667,58 @@ class AppLocalizationsShn extends AppLocalizations {
   String get appearance_theme => 'ၽၢင်ႁၢင်ႈ & ႁူဝ်ၶေႃႈ';
 
   @override
-  String get appearance_theme_sub =>
-      'လပ်းသိင်ႇ၊ လႅင်း၊ လွၵ်းလၢႆး System & တၢင်းလိူၵ်ႈၽၢႆႇလင် App';
+  String get appearance_theme_sub => 'လပ်းသိင်ႇ၊ လႅင်း၊ လွၵ်းလၢႆး System & တၢင်းလိူၵ်ႈၽၢႆႇလင် App';
 
   @override
   String get permissions => 'ၶႂၢင်ႉလႄႈ လွင်ႈၶဝ်ႈထိုင် ၼႂ်းပိူင်ၵၢၼ်';
 
   @override
-  String get permissions_sub =>
-      'လွင်ႈၵပ်းသိုပ်ႇပၢႆးယူႇလီ၊ ၶိူင်ႈၸွပ်ႇၶၵ်ႉတွၼ်ႈ၊ GPS၊ လွင်ႈပၼ်ၶၢဝ်ႇလႄႈ ၵွင်ႈထႆႇ';
+  String get permissions_sub => 'လွင်ႈၵပ်းသိုပ်ႇပၢႆးယူႇလီ၊ ၶိူင်ႈၸွပ်ႇၶၵ်ႉတွၼ်ႈ၊ GPS၊ လွင်ႈပၼ်ၶၢဝ်ႇလႄႈ ၵွင်ႈထႆႇ';
 
   @override
   String get reminders_notifications => 'ၶေႃႈၾၢင်ႉလႄႈ ၶေႃႈၸီႉသင်ႇ';
 
   @override
-  String get reminders_sub =>
-      'ၶၢဝ်းယၢမ်းၵိၼ်ၶဝ်ႈ၊ ၼမ်ႉ၊ လွင်ႈထတ်းတူၺ်းၼမ်ႉၼၵ်း & လွင်ႈၾၢင်ႉတိူၼ်မိူဝ်ႈၼွၼ်း';
+  String get reminders_sub => 'ၶၢဝ်းယၢမ်းၵိၼ်ၶဝ်ႈ၊ ၼမ်ႉ၊ လွင်ႈထတ်းတူၺ်းၼမ်ႉၼၵ်း & လွင်ႈၾၢင်ႉတိူၼ်မိူဝ်ႈၼွၼ်း';
 
   @override
   String get units_of_measurement => 'ယူးၼိတ်ႉ ဢၼ်တႅၵ်ႈ';
 
   @override
-  String get units_sub =>
-      'မႅတ်ႉထရိၵ်ႉ (ၵီႇလူဝ်ႇၵရမ်ႇ၊ သႅၼ်ႇတီႇမီႇတႃႇ၊ မီႇလီႇလီႇတႃႇ၊ ၵီႇလူဝ်ႇမီႇတႃႇ) ဢမ်ႇၼၼ် ဢိမ်ႇပီႇယႃႇ (ပွင်ႇ၊ ပေႇ/ၼိဝ်ႉ၊ ၽလွတ်ႉ)';
+  String get units_sub => 'မႅတ်ႉထရိၵ်ႉ (ၵီႇလူဝ်ႇၵရမ်ႇ၊ သႅၼ်ႇတီႇမီႇတႃႇ၊ မီႇလီႇလီႇတႃႇ၊ ၵီႇလူဝ်ႇမီႇတႃႇ) ဢမ်ႇၼၼ် ဢိမ်ႇပီႇယႃႇ (ပွင်ႇ၊ ပေႇ/ၼိဝ်ႉ၊ ၽလွတ်ႉ)';
 
   @override
   String get app_language => 'ၽႃႇသႃႇဢႅပ်း';
 
   @override
-  String get language_sub =>
-      'ဢိင်းၵလဵတ်ႈ၊ हिन्दी (ႁိၼ်ႇတူႇ), ႁိင်ႇၵလိတ်ႉ & 195+ ၽႃႇသႃႇလုမ်ႈၾႃႉ';
+  String get language_sub => 'ဢိင်းၵလဵတ်ႈ၊ हिन्दी (ႁိၼ်ႇတူႇ), ႁိင်ႇၵလိတ်ႉ & 195+ ၽႃႇသႃႇလုမ်ႈၾႃႉ';
 
   @override
   String get home_screen_widgets => 'ၽႅၼ်ႇတူၺ်းၼႃႈႁိူၼ်း';
 
   @override
-  String get widgets_sub =>
-      'ၶိူင်ႈၸႂ်ႉ Android ဢၼ်ၸႂ်ႉတိုဝ်းယူႇ မိူဝ်ႈလဵဝ်: ႁပ်ႉ၊ ၶၵ်ႉတွၼ်ႈ၊ ၼမ်ႉ၊ ဢႁႃႇရႃႇ လႄႈ မႅတ်ႉသၵွတ်ႉ';
+  String get widgets_sub => 'ၶိူင်ႈၸႂ်ႉ Android ဢၼ်ၸႂ်ႉတိုဝ်းယူႇ မိူဝ်ႈလဵဝ်: ႁပ်ႉ၊ ၶၵ်ႉတွၼ်ႈ၊ ၼမ်ႉ၊ ဢႁႃႇရႃႇ လႄႈ မႅတ်ႉသၵွတ်ႉ';
 
   @override
   String get wear_os_watch_app => 'ၼုင်ႈဢႅပ်ႉတူၺ်း OS';
 
   @override
-  String get wear_os_sub =>
-      'ၶၢဝ်းယၢမ်းမိုဝ်းထိုဝ် ဢၼ်ၸွမ်းၵၼ်၊ ၶႅပ်းႁၢင်ႈ၊ လွင်ႈသုၵ်ႉသၵ်ႉ & လွင်ႈလမ်ႇလွင်ႈ ဢၼ်မီးယူႇ';
+  String get wear_os_sub => 'ၶၢဝ်းယၢမ်းမိုဝ်းထိုဝ် ဢၼ်ၸွမ်းၵၼ်၊ ၶႅပ်းႁၢင်ႈ၊ လွင်ႈသုၵ်ႉသၵ်ႉ & လွင်ႈလမ်ႇလွင်ႈ ဢၼ်မီးယူႇ';
 
   @override
   String get goals_wellness => 'ယိူင်းဢၢၼ်း & တၢင်းႁူႉလွင်ႈယူႇလီ';
 
   @override
-  String get nutrition_targets =>
-      'ဢႁႃႇရႃႇ ဢၼ်ယိူင်းဢၢၼ်းဝႆႉ & လွင်ႈၸႅၵ်ႇၽႄ မႅၵ်ႉၵရူဝ်ႇ';
+  String get nutrition_targets => 'ဢႁႃႇရႃႇ ဢၼ်ယိူင်းဢၢၼ်းဝႆႉ & လွင်ႈၸႅၵ်ႇၽႄ မႅၵ်ႉၵရူဝ်ႇ';
 
   @override
-  String get nutrition_targets_sub =>
-      'ပဝ်ႉမၢႆ ၶႄႇလူဝ်ႇရီႇ၊ ထၢတ်ႈပရူဝ်ႇတိၼ်း၊ ၵႃႇပုၼ်ႇ၊ ဢႆႊသ် & ပဝ်ႉမၢႆၼမ်ႉ';
+  String get nutrition_targets_sub => 'ပဝ်ႉမၢႆ ၶႄႇလူဝ်ႇရီႇ၊ ထၢတ်ႈပရူဝ်ႇတိၼ်း၊ ၵႃႇပုၼ်ႇ၊ ဢႆႊသ် & ပဝ်ႉမၢႆၼမ်ႉ';
 
   @override
   String get weekly_recap => 'ၶိုၼ်းထတ်းသၢင် လွင်ႈယူႇလီ ၵူႈဝူင်ႈ';
 
   @override
-  String get weekly_recap_sub =>
-      'ၽတ်ႉၽဵင်ႇ ၶႄႇလူဝ်ႇရီႇ 7 ဝၼ်း၊ တၢင်းၼမ် လႄႈ ဝၼ်းဢၼ်လီသုတ်း';
+  String get weekly_recap_sub => 'ၽတ်ႉၽဵင်ႇ ၶႄႇလူဝ်ႇရီႇ 7 ဝၼ်း၊ တၢင်းၼမ် လႄႈ ဝၼ်းဢၼ်လီသုတ်း';
 
   @override
   String get streaks_milestones => 'သဵၼ်ႈတၢင်း & မၢႆတွင်း';
@@ -752,29 +727,25 @@ class AppLocalizationsShn extends AppLocalizations {
   String get streaks_sub => 'သၢႆမွၵ်ႇဢၼ်တူင်ႉၼိုင်၊ ပၢႆႉ & လွင်ႈဢွင်ႇမၢၼ်';
 
   @override
-  String get connected_devices =>
-      'ၶိူင်ႈၵပ်းသိုပ်ႇ & ပိူင်သၢင်ႈသိုင်ႇဝႅတ်ႉလွမ်ႉ';
+  String get connected_devices => 'ၶိူင်ႈၵပ်းသိုပ်ႇ & ပိူင်သၢင်ႈသိုင်ႇဝႅတ်ႉလွမ်ႉ';
 
   @override
   String get devices_hub => 'ၶိူင်ႈ & ၶၢဝ်းယၢမ်းမိုဝ်းထိုဝ်';
 
   @override
-  String get devices_hub_sub =>
-      'ၵပ်းသိုပ်ႇပၢႆးယူႇလီ ၶၢဝ်းယၢမ်းၵလႅၵ်ႇၸီႇ ၶၢဝ်းယၢမ်းပိၵ်ႉသႄး ၶၢဝ်းယၢမ်းၵႃႇမိၼ်ႇ';
+  String get devices_hub_sub => 'ၵပ်းသိုပ်ႇပၢႆးယူႇလီ ၶၢဝ်းယၢမ်းၵလႅၵ်ႇၸီႇ ၶၢဝ်းယၢမ်းပိၵ်ႉသႄး ၶၢဝ်းယၢမ်းၵႃႇမိၼ်ႇ';
 
   @override
   String get surroundings_weather => 'ႁိမ်းႁွမ်း & ၾိင်ႈၾႃႉရႃႇသီႇ';
 
   @override
-  String get surroundings_sub =>
-      'ၼမ်ႉၵတ်ႉလူမ်း (AQI)၊ UV index လႄႈ ၶေႃႈသင်ႇ လွင်ႈႁႅင်းၼမ်ႉ ၾိင်ႈၾႃႉရႃႇသီႇ';
+  String get surroundings_sub => 'ၼမ်ႉၵတ်ႉလူမ်း (AQI)၊ UV index လႄႈ ၶေႃႈသင်ႇ လွင်ႈႁႅင်းၼမ်ႉ ၾိင်ႈၾႃႉရႃႇသီႇ';
 
   @override
   String get bloomi_pro => 'ပၼ်ႁႅင်း Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'ၶူးလၢႆးၽႅၼ်ၵၢၼ် AI ၊ ၶိူင်ႈၸႂ်ႉတိုဝ်း ၽႅၼ်ႇတူၺ်းၼႃႈႁိူၼ်း 5 ဢၼ် လႄႈ လွင်ႈၸွမ်းလင် လွင်ႈလမ်ႇလွင်ႈ';
+  String get bloomi_pro_sub => 'ၶူးလၢႆးၽႅၼ်ၵၢၼ် AI ၊ ၶိူင်ႈၸႂ်ႉတိုဝ်း ၽႅၼ်ႇတူၺ်းၼႃႈႁိူၼ်း 5 ဢၼ် လႄႈ လွင်ႈၸွမ်းလင် လွင်ႈလမ်ႇလွင်ႈ';
 
   @override
   String get about_security => 'လွင်ႈ & လွင်ႈႁူမ်ႇလူမ်ႈ';
@@ -783,40 +754,34 @@ class AppLocalizationsShn extends AppLocalizations {
   String get about_bloomi => 'ၵဵဝ်ႇလူၺ်ႈ Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'ႁဵတ်းဢွၵ်ႇ ၶေႃႈမၵ်းမၼ်ႈ၊ ဝႅပ်ႇယၢင်ႇ၊ လွင်ႈမၵ်းမၼ်ႈ';
+  String get about_bloomi_sub => 'ႁဵတ်းဢွၵ်ႇ ၶေႃႈမၵ်းမၼ်ႈ၊ ဝႅပ်ႇယၢင်ႇ၊ လွင်ႈမၵ်းမၼ်ႈ';
 
   @override
   String get privacy_policy => 'ပိူင်ၵၢၼ်သုၼ်ႇတူဝ်';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-ဢွၼ်တၢင်းသုတ်း၊ လွင်ႈၶူင်သၢင်ႈၶေႃႈမုၼ်းၼိူဝ်ၶိူင်ႈ';
+  String get privacy_policy_sub => 'Offline-ဢွၼ်တၢင်းသုတ်း၊ လွင်ႈၶူင်သၢင်ႈၶေႃႈမုၼ်းၼိူဝ်ၶိူင်ႈ';
 
   @override
   String get terms_conditions => 'ၶေႃႈမၵ်းမၼ်ႈ';
 
   @override
-  String get terms_conditions_sub =>
-      'ၶေႃႈမၵ်းမၼ်ႈ ၵၢၼ်ၸႂ်ႉတိုဝ်း လႄႈ ၶေႃႈၸီႉသင်ႇ လွင်ႈယူႇလီ';
+  String get terms_conditions_sub => 'ၶေႃႈမၵ်းမၼ်ႈ ၵၢၼ်ၸႂ်ႉတိုဝ်း လႄႈ ၶေႃႈၸီႉသင်ႇ လွင်ႈယူႇလီ';
 
   @override
   String get delete_account => 'မွတ်ႇပႅတ်ႈ ဢၵွင်ႉ & ၶေႃႈမုၼ်း';
 
   @override
-  String get delete_account_sub =>
-      'ဢမ်ႇၸၢင်ႈၶိုၼ်းမွတ်ႇပႅတ်ႈ ၶေႃႈမုၼ်း SQLite ၼႂ်းပိုၼ်ႉတီႈ လႄႈ ၶေႃႈမုၼ်း ၶွမ်ႇပိဝ်ႇတႃႇ';
+  String get delete_account_sub => 'ဢမ်ႇၸၢင်ႈၶိုၼ်းမွတ်ႇပႅတ်ႈ ၶေႃႈမုၼ်း SQLite ၼႂ်းပိုၼ်ႉတီႈ လႄႈ ၶေႃႈမုၼ်း ၶွမ်ႇပိဝ်ႇတႃႇ';
 
   @override
-  String get healthy_habits =>
-      'ၵေႃႇသၢင်ႈ ၾိင်ႈယၢမ်ႈ ဢၼ်ဢူၼ်ႈဢွၼ်ႇ ဢၼ်မၼ်ႈၵိုမ်း';
+  String get healthy_habits => 'ၵေႃႇသၢင်ႈ ၾိင်ႈယၢမ်ႈ ဢၼ်ဢူၼ်ႈဢွၼ်ႇ ဢၼ်မၼ်ႈၵိုမ်း';
 
   @override
   String get all_logs => 'ၶေႃႈမုၼ်းလႄႈ ၶေႃႈမုၼ်း ဢၼ်ၶႃႈၸွမ်းႁႃ';
 
   @override
-  String get search_language =>
-      'သွၵ်ႈႁႃၸွမ်းၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈ ဢမ်ႇၼၼ် လိၵ်ႈမႄႈမိူင်း...';
+  String get search_language => 'သွၵ်ႈႁႃၸွမ်းၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈ ဢမ်ႇၼၼ် လိၵ်ႈမႄႈမိူင်း...';
 
   @override
   String get languages_available => 'ၽႃႇသႃႇဢၼ်ၸႂ်ႉလႆႈ';
@@ -825,8 +790,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get no_matching_languages => 'ဢမ်ႇႁၼ်ၽႃႇသႃႇဢၼ်ထုၵ်ႇၵၼ်';
 
   @override
-  String get try_searching =>
-      'ၸၢမ်းသွၵ်ႈႁႃၸွမ်းတူဝ်လိၵ်ႈမႄႈ ဢမ်ႇၼၼ် တူဝ်လိၵ်ႈဢိင်းၵလဵတ်ႈ';
+  String get try_searching => 'ၸၢမ်းသွၵ်ႈႁႃၸွမ်းတူဝ်လိၵ်ႈမႄႈ ဢမ်ႇၼၼ် တူဝ်လိၵ်ႈဢိင်းၵလဵတ်ႈ';
 
   @override
   String get partially_translated => 'ပိၼ်ႇၽႃႇသႃႇ ပဵၼ်ပွတ်းပဵၼ်တွၼ်ႈ';
@@ -855,8 +819,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get surroundings_humidity => 'လွင်ႈမိုၵ်းယမ်း';
 
   @override
-  String get surroundings_hydration_advice =>
-      'ႁႂ်ႈမီးၼမ်ႉၼၵ်းတူဝ်လီလီ ၼႂ်းၾိင်ႈၾႃႉရႃႇသီႇယၢမ်းလဵဝ်။';
+  String get surroundings_hydration_advice => 'ႁႂ်ႈမီးၼမ်ႉၼၵ်းတူဝ်လီလီ ၼႂ်းၾိင်ႈၾႃႉရႃႇသီႇယၢမ်းလဵဝ်။';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -952,8 +915,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get onboard_welcome => 'ႁူမ်ၸူမ်းႁပ်ႉတွၼ်ႈပီႈၼွင်ႉ Bloomi';
 
   @override
-  String get onboard_sub =>
-      'ၽူႈႁူမ်ႈႁွမ်းပၢႆးယူႇလီလႄႈ ဢႁႃႇရႃႇ ဢၼ်မိုတ်ႈၵိုဝ်းၵၼ် ဢၼ်ဢမ်ႇၸႂ်ႉဢွပ်ႉၾ်လၢႆး ဢွၼ်တၢင်းသုတ်း။';
+  String get onboard_sub => 'ၽူႈႁူမ်ႈႁွမ်းပၢႆးယူႇလီလႄႈ ဢႁႃႇရႃႇ ဢၼ်မိုတ်ႈၵိုဝ်းၵၼ် ဢၼ်ဢမ်ႇၸႂ်ႉဢွပ်ႉၾ်လၢႆး ဢွၼ်တၢင်းသုတ်း။';
 
   @override
   String get onboard_get_started => 'တႄႇႁဵတ်း';
@@ -965,8 +927,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get onboard_skip => 'ၶၢမ်ႈ';
 
   @override
-  String get onboard_choose_goal =>
-      'ယိူင်းဢၢၼ်း လွင်ႈယူႇလီ ပိူင်လူင်မၼ်း ပဵၼ်သင်?';
+  String get onboard_choose_goal => 'ယိူင်းဢၢၼ်း လွင်ႈယူႇလီ ပိူင်လူင်မၼ်း ပဵၼ်သင်?';
 
   @override
   String get onboard_goal_weight_loss => 'ယွမ်းၼမ်ႉၼၵ်းဢူၼ်ႈဢွၼ်ႇ';
@@ -987,20 +948,16 @@ class AppLocalizationsShn extends AppLocalizations {
   String get onboard_lifestyle => 'လွင်ႈႁဵတ်းသၢင်ႈၵူႈဝၼ်းဝၼ်း';
 
   @override
-  String get onboard_permissions_title =>
-      'ၶႂၢင်ႉလႄႈ လွင်ႈၶဝ်ႈထိုင် ၼႂ်းပိူင်ၵၢၼ်';
+  String get onboard_permissions_title => 'ၶႂၢင်ႉလႄႈ လွင်ႈၶဝ်ႈထိုင် ၼႂ်းပိူင်ၵၢၼ်';
 
   @override
-  String get onboard_permissions_sub =>
-      'ပၼ်သုၼ်ႇၶဝ်ႈထိုင် ၶၵ်ႉတွၼ်ႈ ဢၼ်ႁဵတ်းႁႂ်ႈမိူၼ်ၵၼ်၊ ၵၢၼ်လဵၼ်ႈႁႅင်း လႄႈ လွင်ႈၾၢင်ႉတိူၼ်။';
+  String get onboard_permissions_sub => 'ပၼ်သုၼ်ႇၶဝ်ႈထိုင် ၶၵ်ႉတွၼ်ႈ ဢၼ်ႁဵတ်းႁႂ်ႈမိူၼ်ၵၼ်၊ ၵၢၼ်လဵၼ်ႈႁႅင်း လႄႈ လွင်ႈၾၢင်ႉတိူၼ်။';
 
   @override
-  String get onboard_plan_ready_title =>
-      'ၽႅၼ်ၵၢၼ် Custom ၸဝ်ႈၵဝ်ႇ ႁၢင်ႈႁႅၼ်းယဝ်ႉ!';
+  String get onboard_plan_ready_title => 'ၽႅၼ်ၵၢၼ် Custom ၸဝ်ႈၵဝ်ႇ ႁၢင်ႈႁႅၼ်းယဝ်ႉ!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'ႁဝ်းၶႃႈ လႆႈႁဵတ်းဢွၵ်ႇ ၽႅၼ်ၵၢၼ် ဢႁႃႇရႃႇ လႄႈ လွင်ႈယူႇလီ ဢၼ်ဢူၼ်ႈဢွၼ်ႇ လႄႈ ဢၼ်ၶိုၵ်ႉၶႅမ်ႉ တွၼ်ႈတႃႇ ၸဝ်ႈၵဝ်ႇ ၵူၺ်း။';
+  String get onboard_plan_ready_sub => 'ႁဝ်းၶႃႈ လႆႈႁဵတ်းဢွၵ်ႇ ၽႅၼ်ၵၢၼ် ဢႁႃႇရႃႇ လႄႈ လွင်ႈယူႇလီ ဢၼ်ဢူၼ်ႈဢွၼ်ႇ လႄႈ ဢၼ်ၶိုၵ်ႉၶႅမ်ႉ တွၼ်ႈတႃႇ ၸဝ်ႈၵဝ်ႇ ၵူၺ်း။';
 
   @override
   String get onboard_enter_bloomi => 'ၶဝ်ႈမႃးၼႂ်း Bloomi';
@@ -1022,8 +979,7 @@ class AppLocalizationsShn extends AppLocalizations {
   }
 
   @override
-  String get insights_keep_going =>
-      'သိုပ်ႇၶိုၼ်ႈယႂ်ႇမႂ်ႇသုင်ၵႂႃႇ ဢၼ်လီဢၢမ်းၼၼ်ႉလႄႈ!';
+  String get insights_keep_going => 'သိုပ်ႇၶိုၼ်ႈယႂ်ႇမႂ်ႇသုင်ၵႂႃႇ ဢၼ်လီဢၢမ်းၼၼ်ႉလႄႈ!';
 
   @override
   String get widgets_title => 'ၽႅၼ်ႇတူၺ်းၼႃႈႁိူၼ်း';
@@ -1088,8 +1044,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get home_health_permission_req => 'လူဝ်ႇၶႂၢင်ႉၵပ်းသိုပ်ႇပၢႆးယူႇလီ';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi ၼႆႉ လူဝ်ႇလႆႈၶႂၢင်ႉ Health Connect တႃႇတေၸၼ်ဢဝ် ၶၵ်ႉတွၼ်ႈ ဢၼ်တေႉတေႉ၊';
+  String get home_health_permission_desc => 'Bloomi ၼႆႉ လူဝ်ႇလႆႈၶႂၢင်ႉ Health Connect တႃႇတေၸၼ်ဢဝ် ၶၵ်ႉတွၼ်ႈ ဢၼ်တေႉတေႉ၊';
 
   @override
   String get home_allow_health => 'ပၼ်ၶႂၢင်ႉၵပ်းသိုပ်ႇပၢႆးယူႇလီ';
@@ -1126,8 +1081,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get home_details => 'ႁူဝ်ယွႆႈ';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'ယုၵ်ႉမုၼ်း တႃႇပိုတ်ႇပၼ် ပဝ်ႉမၢႆ ၵူႊဝၼ်းဝၼ်း ဢၼ်ၶိုၵ်ႉတွၼ်း လႄႈ ၽႅၼ်ၵၢၼ် AI';
+  String get home_upgrade_plan_desc => 'ယုၵ်ႉမုၼ်း တႃႇပိုတ်ႇပၼ် ပဝ်ႉမၢႆ ၵူႊဝၼ်းဝၼ်း ဢၼ်ၶိုၵ်ႉတွၼ်း လႄႈ ၽႅၼ်ၵၢၼ် AI';
 
   @override
   String get home_unlock => 'ပိုတ်ႇၽုၺ်ႇ 👑';
@@ -1169,8 +1123,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get food_barcode_found => 'ၶူဝ်းၶွင်ႁၼ်ယဝ်ႉ!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'ၼႂ်းၶေႃႈမုၼ်းဢၼ်ပိုတ်ႇဝႆႉၼၼ်ႉ ႁဝ်းၶႃႈဢမ်ႇႁၼ် Barcode ၼႆႉ။ ဢဝ်သႂ်ႇပဵၼ်တၢင်းၵိၼ်ၾိင်ႈထုင်းၵေႃႈလႆႈ။';
+  String get food_barcode_not_found_desc => 'ၼႂ်းၶေႃႈမုၼ်းဢၼ်ပိုတ်ႇဝႆႉၼၼ်ႉ ႁဝ်းၶႃႈဢမ်ႇႁၼ် Barcode ၼႆႉ။ ဢဝ်သႂ်ႇပဵၼ်တၢင်းၵိၼ်ၾိင်ႈထုင်းၵေႃႈလႆႈ။';
 
   @override
   String get food_add_custom_btn => 'ထႅမ်တၢင်းၵိၼ် ၸွမ်းၼင်ႇၾိင်ႈထုင်း';
@@ -1182,8 +1135,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get food_review_items => 'ထတ်းသၢင်တူၺ်း တၢင်းၵိၼ်ဢၼ်ထူပ်းႁၼ်';
 
   @override
-  String get food_review_hint =>
-      'မူၼ်ႉမႄးတၢင်းၼမ် ဢမ်ႇၼၼ် ဢဝ်ဢွၵ်ႇပႅတ်ႈ ၶူဝ်းၶွင်ဢၼ်ဢမ်ႇႁူႉၸၵ်း';
+  String get food_review_hint => 'မူၼ်ႉမႄးတၢင်းၼမ် ဢမ်ႇၼၼ် ဢဝ်ဢွၵ်ႇပႅတ်ႈ ၶူဝ်းၶွင်ဢၼ်ဢမ်ႇႁူႉၸၵ်း';
 
   @override
   String get food_log_selected => 'Log တၢင်းၵိၼ်ဢၼ်လိူၵ်ႈဝႆႉ';
@@ -1195,8 +1147,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get food_recent_title => 'တၢင်းၵိၼ်ဢၼ်ပႆႇႁိုင်သင်';
 
   @override
-  String get food_no_favourites =>
-      'ဢမ်ႇပႆႇမီးတၢင်းၵိၼ်ဢၼ်လႆႈၸႂ်။ တဵၵ်းၸႂ်ၼိူဝ်တၢင်းၵိၼ်ဢၼ်လႂ်သေဢမ်ႇဝႃႈ တႃႇသိမ်းဝႆႉတီႈၼႆႈ။';
+  String get food_no_favourites => 'ဢမ်ႇပႆႇမီးတၢင်းၵိၼ်ဢၼ်လႆႈၸႂ်။ တဵၵ်းၸႂ်ၼိူဝ်တၢင်းၵိၼ်ဢၼ်လႂ်သေဢမ်ႇဝႃႈ တႃႇသိမ်းဝႆႉတီႈၼႆႈ။';
 
   @override
   String get food_no_recents => 'ဢမ်ႇႁၼ်တၢင်းၵိၼ်ဢၼ်ပႆႇႁိုင်သင်။';
@@ -1249,8 +1200,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get water_intake_history => 'လၵ်းၼမ်ႉဝၼ်းမိူဝ်ႈၼႆႉ';
 
   @override
-  String get water_no_logs_today =>
-      'မိူဝ်ႈၼႆႉ ပႆႇမီးၼမ်ႉထူမ်ႈ။ ႁၢႆႇထရႄႇသေ ၼဵၵ်းပၼ် ၼဵၼ်ထႅမ်ဝႆးဝႆး!';
+  String get water_no_logs_today => 'မိူဝ်ႈၼႆႉ ပႆႇမီးၼမ်ႉထူမ်ႈ။ ႁၢႆႇထရႄႇသေ ၼဵၵ်းပၼ် ၼဵၼ်ထႅမ်ဝႆးဝႆး!';
 
   @override
   String get water_adjust_goal => 'မူၼ်ႉမႄးယိူင်းဢၢၼ်းၵူႈဝၼ်း';
@@ -1286,8 +1236,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get health_history_trends => 'သၢႆငၢႆပိုၼ်း';
 
   @override
-  String get health_sync_success =>
-      'ၶေႃႈမုၼ်းပၢႆးယူႇလီ ႁဵတ်းႁႂ်ႈမိူၼ်ၵၼ်လီငၢမ်း!';
+  String get health_sync_success => 'ၶေႃႈမုၼ်းပၢႆးယူႇလီ ႁဵတ်းႁႂ်ႈမိူၼ်ၵၼ်လီငၢမ်း!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1323,8 +1272,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get health_devices_title => 'ၶိူင်ႈၵပ်းသိုပ်ႇလႄႈ ၶိူင်ႈၼုင်ႈ';
 
   @override
-  String get health_devices_desc =>
-      'ၸတ်းၵၢၼ် ၶၢဝ်းယၢမ်းမိုဝ်းထိုဝ် ဢၼ်ၵူပ်ႉၵၼ်ဝႆႉ၊ ၶိူင်ႈၸွပ်ႇ လွင်ႈလဵၼ်ႈႁႅင်း လႄႈ ၶိူင်ႈၸွပ်ႇပၢႆးယူႇလီ။';
+  String get health_devices_desc => 'ၸတ်းၵၢၼ် ၶၢဝ်းယၢမ်းမိုဝ်းထိုဝ် ဢၼ်ၵူပ်ႉၵၼ်ဝႆႉ၊ ၶိူင်ႈၸွပ်ႇ လွင်ႈလဵၼ်ႈႁႅင်း လႄႈ ၶိူင်ႈၸွပ်ႇပၢႆးယူႇလီ။';
 
   @override
   String get health_workout_editor_title => 'မႄးထတ်း ၵၢၼ်လဵၼ်ႈႁႅင်း';
@@ -1336,15 +1284,13 @@ class AppLocalizationsShn extends AppLocalizations {
   String get health_workout_duration_label => 'ၶၢဝ်းယၢမ်း (မိၼိတ်ႉ)';
 
   @override
-  String get health_workout_calories_label =>
-      'ၶႄႇလူဝ်ႇရီႇ ဢၼ်လၢမ်းၶၢတ်ႈဝႆႉ (kcal)';
+  String get health_workout_calories_label => 'ၶႄႇလူဝ်ႇရီႇ ဢၼ်လၢမ်းၶၢတ်ႈဝႆႉ (kcal)';
 
   @override
   String get health_workout_date_label => 'ဝၼ်းႄလႈၶၢဝ်းယၢမ်း';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'ၽႅၼ်ႇလိၼ်သဵၼ်ႈတၢင်း ဢၼ်ၸဝ်ႈၵဝ်ႇၶႂ်ႈလႆႈ';
+  String get plan_daily_wellness_roadmap => 'ၽႅၼ်ႇလိၼ်သဵၼ်ႈတၢင်း ဢၼ်ၸဝ်ႈၵဝ်ႇၶႂ်ႈလႆႈ';
 
   @override
   String get plan_morning_routine => 'ၵၢၼ်ၵူႈဝၼ်း မိူဝ်ႈၽုၵ်ႈ';
@@ -1365,8 +1311,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get plan_targets_title => 'ယိူင်းဢၢၼ်းလႄႈ ယိူင်းမၢႆ လွင်ႈယူႇလီ';
 
   @override
-  String get plan_calorie_budget_label =>
-      'ငိုၼ်းၵွင်ၵၢင် ၶႄႇလူဝ်ႇရီႇ ၼိုင်ႈဝၼ်း';
+  String get plan_calorie_budget_label => 'ငိုၼ်းၵွင်ၵၢင် ၶႄႇလူဝ်ႇရီႇ ၼိုင်ႈဝၼ်း';
 
   @override
   String get plan_water_budget_label => 'ယိူင်းမၢႆၼမ်ႉၵူႈဝၼ်း';
@@ -1412,8 +1357,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get profile_gender_other => 'တၢင်ႇၸိူဝ်း / ၶႂ်ႈႁႂ်ႈဢမ်ႇလၢတ်ႈ';
 
   @override
-  String get profile_activity_sedentary =>
-      'ၼင်ႈ (လဵၼ်ႈႁႅင်းဢိတ်းဢွတ်း ဢမ်ႇၼၼ် ဢမ်ႇလဵၼ်ႈႁႅင်း)';
+  String get profile_activity_sedentary => 'ၼင်ႈ (လဵၼ်ႈႁႅင်းဢိတ်းဢွတ်း ဢမ်ႇၼၼ် ဢမ်ႇလဵၼ်ႈႁႅင်း)';
 
   @override
   String get profile_activity_light => 'တူင်ႉၼိုင်လႅတ်းသႅဝ်း (1-3 ဝၼ်း/ဝူင်ႈ)';
@@ -1428,16 +1372,13 @@ class AppLocalizationsShn extends AppLocalizations {
   String get settings_wear_os_header => 'ၼုင်ႈ OS ဢႅပ်ႉ ၶွမ်ႇပၼီႇ';
 
   @override
-  String get settings_wear_os_desc =>
-      'တၢင်ႇပၼ် Bloomi tile လႄႈ လွင်ႈသုၵ်ႉသၵ်ႉ တီႈၼိူဝ်ၶၢဝ်းယၢမ်း Wear OS ၸဝ်ႈၵဝ်ႇ တႃႇတေတူၺ်း ၶႄႇလႃႇလူဝ်ႇရီႇ၊';
+  String get settings_wear_os_desc => 'တၢင်ႇပၼ် Bloomi tile လႄႈ လွင်ႈသုၵ်ႉသၵ်ႉ တီႈၼိူဝ်ၶၢဝ်းယၢမ်း Wear OS ၸဝ်ႈၵဝ်ႇ တႃႇတေတူၺ်း ၶႄႇလႃႇလူဝ်ႇရီႇ၊';
 
   @override
-  String get settings_widgets_header =>
-      'ၶိူင်ႈၸႂ်ႉတိုဝ်း ဢႅၼ်ႇထရွႆႉ ဢၼ်ႁဵတ်းၵၢၼ်လႆႈ';
+  String get settings_widgets_header => 'ၶိူင်ႈၸႂ်ႉတိုဝ်း ဢႅၼ်ႇထရွႆႉ ဢၼ်ႁဵတ်းၵၢၼ်လႆႈ';
 
   @override
-  String get settings_widgets_desc =>
-      'ပိၼ်ႇဝီႇၸႅတ်ႉ ၶၢဝ်းယၢမ်းတႄႉတႄႉ တီႈၼိူဝ်ၽႅၼ်ႇၼႃႈၶိူင်ႈၸဝ်ႈၵဝ်ႇ တွၼ်ႈတႃႇ လွင်ႈမႂ်ႇသုင်ၵမ်းလဵဝ်။';
+  String get settings_widgets_desc => 'ပိၼ်ႇဝီႇၸႅတ်ႉ ၶၢဝ်းယၢမ်းတႄႉတႄႉ တီႈၼိူဝ်ၽႅၼ်ႇၼႃႈၶိူင်ႈၸဝ်ႈၵဝ်ႇ တွၼ်ႈတႃႇ လွင်ႈမႂ်ႇသုင်ၵမ်းလဵဝ်။';
 
   @override
   String get settings_about_header => 'ၵဵဝ်ႇလူၺ်ႈ Bloomi';
@@ -1449,8 +1390,7 @@ class AppLocalizationsShn extends AppLocalizations {
   String get settings_about_build => 'ၵေႃႇသၢင်ႈ 100 ၊';
 
   @override
-  String get settings_about_credits =>
-      'ႁဵတ်းဢွၵ်ႇမႃး လူၺ်ႈလွင်ႈၾၢင်ႉသတိ တႃႇၸႂ် မီးပၢႆးယူႇလီ။';
+  String get settings_about_credits => 'ႁဵတ်းဢွၵ်ႇမႃး လူၺ်ႈလွင်ႈၾၢင်ႉသတိ တႃႇၸႂ် မီးပၢႆးယူႇလီ။';
 
   @override
   String get settings_terms_header => 'ၶေႃႈမၵ်းမၼ်ႈ လႄႈ ၶေႃႈၸီႉသင်ႇ';
@@ -1462,19 +1402,16 @@ class AppLocalizationsShn extends AppLocalizations {
   String get settings_delete_header => 'မွတ်ႇပႅတ်ႈ ဢၵွင်ႉ & ၶေႃႈမုၼ်း';
 
   @override
-  String get settings_delete_warning =>
-      'လွင်ႈႁဵတ်းသၢင်ႈဢၼ်ၼႆႉ ဢမ်ႇၸၢင်ႈယႃႉပႅတ်ႈလႆႈ။ တၢင်းၵိၼ်တၢင်းယႅမ်ႉ လွင်ႈလဵၼ်ႈႁႅင်း လွင်ႈလမ်ႇလွင်ႈ လႄႈ ပရူဝ်ႇၾႆး ၸိူဝ်းၼႆႉ တေမွတ်ႇပႅတ်ႈ တႃႇသေႇယဝ်ႉ။';
+  String get settings_delete_warning => 'လွင်ႈႁဵတ်းသၢင်ႈဢၼ်ၼႆႉ ဢမ်ႇၸၢင်ႈယႃႉပႅတ်ႈလႆႈ။ တၢင်းၵိၼ်တၢင်းယႅမ်ႉ လွင်ႈလဵၼ်ႈႁႅင်း လွင်ႈလမ်ႇလွင်ႈ လႄႈ ပရူဝ်ႇၾႆး ၸိူဝ်းၼႆႉ တေမွတ်ႇပႅတ်ႈ တႃႇသေႇယဝ်ႉ။';
 
   @override
   String get settings_delete_confirm_btn => 'မွတ်ႇပႅတ်ႈၸူဝ်ႈၶၢဝ်း';
 
   @override
-  String get onboard_welcome_headline =>
-      'ႁူမ်ၸူမ်းႁပ်ႉတွၼ်ႈၽူႈပၼ်ႁႅင်း Bloomi ✨';
+  String get onboard_welcome_headline => 'ႁူမ်ၸူမ်းႁပ်ႉတွၼ်ႈၽူႈပၼ်ႁႅင်း Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'လွင်ႈၸွမ်းလင် လွင်ႈယူႇလီ ဢၼ်ဢူၼ်ႈဢွၼ်ႇ ဢၼ်မီးၸႂ် ဢၼ်ၶူင်သၢင်ႈဢွၵ်ႇမႃး ၸွမ်းၸၢတ်ႈပၢၼ်ၸဝ်ႈၵဝ်ႇ။';
+  String get onboard_welcome_tagline => 'လွင်ႈၸွမ်းလင် လွင်ႈယူႇလီ ဢၼ်ဢူၼ်ႈဢွၼ်ႇ ဢၼ်မီးၸႂ် ဢၼ်ၶူင်သၢင်ႈဢွၵ်ႇမႃး ၸွမ်းၸၢတ်ႈပၢၼ်ၸဝ်ႈၵဝ်ႇ။';
 
   @override
   String get onboard_step_about => 'လွင်ႈသူ';
@@ -1516,27 +1453,22 @@ class AppLocalizationsShn extends AppLocalizations {
   String get notif_channel_hydration_desc => 'ၶေႃႈၾၢင်ႉၼမ်ႉဢူၼ်ႈဢွၼ်ႇ တင်းဝၼ်း';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'ၶေႃႈၾၢင်ႉ လွင်ႈၵိၼ်ၶဝ်ႈလႄႈ ဢႁႃႇရႃႇ';
+  String get notif_channel_nutrition_name => 'ၶေႃႈၾၢင်ႉ လွင်ႈၵိၼ်ၶဝ်ႈလႄႈ ဢႁႃႇရႃႇ';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'ၵိၼ်ၶဝ်ႈၼႂ်၊ ၵိၼ်ၶဝ်ႈဝၼ်း လႄႈ ၵိၼ်ၶဝ်ႈၶမ်ႈ';
+  String get notif_channel_nutrition_desc => 'ၵိၼ်ၶဝ်ႈၼႂ်၊ ၵိၼ်ၶဝ်ႈဝၼ်း လႄႈ ၵိၼ်ၶဝ်ႈၶမ်ႈ';
 
   @override
   String get notif_channel_steps_name => 'ၶၵ်ႉတွၼ်ႈ မၢႆတွင်း';
 
   @override
-  String get notif_channel_steps_desc =>
-      'ပၢင်ပွႆးမိူဝ်ႈထိုင်ယိူင်းမၢႆၶၵ်ႉတွၼ်ႈၵူႈဝၼ်း';
+  String get notif_channel_steps_desc => 'ပၢင်ပွႆးမိူဝ်ႈထိုင်ယိူင်းမၢႆၶၵ်ႉတွၼ်ႈၵူႈဝၼ်း';
 
   @override
-  String get notif_channel_vitals_name =>
-      'ၵူတ်ႇထတ်းပၢႆးယူႇလီလႄႈ လွင်ႈလမ်ႇလွင်ႈ';
+  String get notif_channel_vitals_name => 'ၵူတ်ႇထတ်းပၢႆးယူႇလီလႄႈ လွင်ႈလမ်ႇလွင်ႈ';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'ၼမ်ႉၼၵ်းလႄႈ လွင်ႈၼွၼ်းလူမ်း-လူင်းၾၢင်ႉ';
+  String get notif_channel_vitals_desc => 'ၼမ်ႉၼၵ်းလႄႈ လွင်ႈၼွၼ်းလူမ်း-လူင်းၾၢင်ႉ';
 
   @override
   String get notif_action_log_water => '💧 လၵ်း +250ml';

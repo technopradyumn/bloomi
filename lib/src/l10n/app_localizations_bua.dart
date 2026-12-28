@@ -1532,25 +1532,4 @@ class AppLocalizationsBua extends AppLocalizations {
 
   @override
   String get notif_channel_vitals_desc =>
-      'Жин ба унтахын урда тээхи амаралта тухай һануулга';
-
-  @override
-  String get notif_action_log_water => '💧 Лог +250мл';
-
-  @override
-  String get notif_action_snooze => 'унтаха 15м';
-
-  @override
-  String get notif_action_log_meal => '🥗 Модоной эдеэн';
-
-  @override
-  String get language => 'Language';
-
-  @override
-  String get share => 'Share';
-
-  @override
-  String common_days(Object count) {
-    return '${count}d ago';
-  }
-}
+      'Жин ба унтахын урда тээхи амаралта тухай һан�

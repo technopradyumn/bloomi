@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get home_insights_title => 'Tini ni saimanma';
 
   @override
-  String get home_quote =>
-      'Kwchak kuphur khe chongjakmarok swlaijakma snamnai.';
+  String get home_quote => 'Kwchak kuphur khe chongjakmarok swlaijakma snamnai.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI phwrwngnai';
@@ -357,15 +355,13 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get food_total_calories => 'Joto kalori';
 
   @override
-  String get food_empty_meal =>
-      'O chamungni bagwi tabuk jora mungsa chamung logged wngya';
+  String get food_empty_meal => 'O chamungni bagwi tabuk jora mungsa chamung logged wngya';
 
   @override
   String get food_empty_diary => 'O salni bagwi chamung kwrwi';
 
   @override
-  String get food_log_first_meal =>
-      'Tap + no nini puila chajakma chamung no log khaina bagwi';
+  String get food_log_first_meal => 'Tap + no nini puila chajakma chamung no log khaina bagwi';
 
   @override
   String get food_quick_add => 'Dakti Add';
@@ -392,8 +388,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get food_macro_summary => 'Kwplaisa chamungni manwirokni swbaimung';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Nwng sure de nwng o manwi no swkakna muchung?';
+  String get food_delete_meal_confirm => 'Nwng sure de nwng o manwi no swkakna muchung?';
 
   @override
   String get food_item_deleted => 'Chamung manwi swkakjak kha';
@@ -440,8 +435,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get barcode_not_found => 'Database o manwi manliya';
 
   @override
-  String get barcode_premium_feature =>
-      'Barcode scan khai nai nai kha bloomi pro bai .';
+  String get barcode_premium_feature => 'Barcode scan khai nai nai kha bloomi pro bai .';
 
   @override
   String get camera_title => 'AI chamung swngnai';
@@ -504,8 +498,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get water_custom_amount => 'Khatungmani rang';
 
   @override
-  String get water_reminder_tip =>
-      'Salo twi kwbang khe nungdi, aboni bagwi steady energy tongo.';
+  String get water_reminder_tip => 'Salo twi kwbang khe nungdi, aboni bagwi steady energy tongo.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -593,8 +586,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get health_metric_detail => 'Metric ni koktwma';
 
   @override
-  String get health_connected_sensors =>
-      'Kwthalaijak Khoroksa Khoroksani Sensor';
+  String get health_connected_sensors => 'Kwthalaijak Khoroksa Khoroksani Sensor';
 
   @override
   String get plan_title => 'Salo plan';
@@ -675,50 +667,43 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get appearance_theme => 'Nugwima & kokthai';
 
   @override
-  String get appearance_theme_sub =>
-      'Mwnakma, Pohor, Sistim Mode tei App ni bwskangni chongmungrok';
+  String get appearance_theme_sub => 'Mwnakma, Pohor, Sistim Mode tei App ni bwskangni chongmungrok';
 
   @override
   String get permissions => 'Rangchakmung tei System thangmani';
 
   @override
-  String get permissions_sub =>
-      'Khoroksa Khoroksani Khorang Kwthar, Yaphangni Sensor, GPS, Samung tei Camera';
+  String get permissions_sub => 'Khoroksa Khoroksani Khorang Kwthar, Yaphangni Sensor, GPS, Samung tei Camera';
 
   @override
   String get reminders_notifications => 'Muitu rwmani tei koktwma rwmani';
 
   @override
-  String get reminders_sub =>
-      'Chamung chamani jora, twi, rangchakni check-in tei thunai jora muitu narwkmani';
+  String get reminders_sub => 'Chamung chamani jora, twi, rangchakni check-in tei thunai jora muitu narwkmani';
 
   @override
   String get units_of_measurement => 'Sumani units';
 
   @override
-  String get units_sub =>
-      'Metrik (kg, cm, ml, km) eba imperial (lbs, phut/in, fl oz)';
+  String get units_sub => 'Metrik (kg, cm, ml, km) eba imperial (lbs, phut/in, fl oz)';
 
   @override
   String get app_language => 'App ni kok';
 
   @override
-  String get language_sub =>
-      'English, हिन्दी (Hindi), Hinglish tei 195+ swngcharni kokthairok';
+  String get language_sub => 'English, हिन्दी (Hindi), Hinglish tei 195+ swngcharni kokthairok';
 
   @override
   String get home_screen_widgets => 'Nogo skrini Widget';
 
   @override
-  String get widgets_sub =>
-      'Kwthang Android manwirok: Hub, Yaphang, Twi, Chamung & Mascot';
+  String get widgets_sub => 'Kwthang Android manwirok: Hub, Yaphang, Twi, Chamung & Mascot';
 
   @override
   String get wear_os_watch_app => 'OS nainani bagwi App pholokdi';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch bai baksa, tiles, jwngjalrok tei kwthang tongmungrok';
+  String get wear_os_sub => 'Smartwatch bai baksa, tiles, jwngjalrok tei kwthang tongmungrok';
 
   @override
   String get goals_wellness => 'GOALS & KAHAM KHLAIMANI';
@@ -727,15 +712,13 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get nutrition_targets => 'Chamungni Muchungma & Makro Kaham';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kalori muchungma, protein, karbo, thwng tei twini muchungma';
+  String get nutrition_targets_sub => 'Kalori muchungma, protein, karbo, thwng tei twini muchungma';
 
   @override
   String get weekly_recap => 'Hapta ni kaham tongmung Recap';
 
   @override
-  String get weekly_recap_sub =>
-      '7-salni kalori bisingo, makro ratio & kahamkuk sal';
+  String get weekly_recap_sub => '7-salni kalori bisingo, makro ratio & kahamkuk sal';
 
   @override
   String get streaks_milestones => 'Streaks tei Hayungni Lwngo';
@@ -750,22 +733,19 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get devices_hub => 'Samanrok tei Smartwknai Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Khoroksa Khoroksani Khorang, Galaxy Naina, Pixel Naina, Garmin';
+  String get devices_hub_sub => 'Khoroksa Khoroksani Khorang, Galaxy Naina, Pixel Naina, Garmin';
 
   @override
   String get surroundings_weather => 'Gari & Sal';
 
   @override
-  String get surroundings_sub =>
-      'Nokhani kaham (AQI), UV phunukma tei salni twi rwmani koktwma';
+  String get surroundings_sub => 'Nokhani kaham (AQI), UV phunukma tei salni twi rwmani koktwma';
 
   @override
   String get bloomi_pro => 'Bloomi pro ni rang rikha';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI plan phwrwngnai, 5 nogo skrin ni manwi & nangkukma manwi rok';
+  String get bloomi_pro_sub => 'AI plan phwrwngnai, 5 nogo skrin ni manwi & nangkukma manwi rok';
 
   @override
   String get about_security => 'KOK & KHLAIMUNG';
@@ -786,19 +766,16 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get terms_conditions => 'Kerong tei tongmung';
 
   @override
-  String get terms_conditions_sub =>
-      'Seba khlaimani kerong tei hamya wngmani kerong';
+  String get terms_conditions_sub => 'Seba khlaimani kerong tei hamya wngmani kerong';
 
   @override
   String get delete_account => 'khata tei data swkakdi';
 
   @override
-  String get delete_account_sub =>
-      'Kiphilwi manliya khe SQLite ni data tei chumui ni backup no swkak di';
+  String get delete_account_sub => 'Kiphilwi manliya khe SQLite ni data tei chumui ni backup no swkak di';
 
   @override
-  String get healthy_habits =>
-      'Kwchangma, kwthang tongnani tongmungrok swnamdi';
+  String get healthy_habits => 'Kwchangma, kwthang tongnani tongmungrok swnamdi';
 
   @override
   String get all_logs => 'Ani naitukjak data tei Logs';
@@ -813,8 +790,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get no_matching_languages => 'Kwtal kokthai kwrwi';
 
   @override
-  String get try_searching =>
-      'Dophani swimung eba English swimung bai naitukna chaitokdi';
+  String get try_searching => 'Dophani swimung eba English swimung bai naitukna chaitokdi';
 
   @override
   String get partially_translated => 'Kwchak khe swbaijak';
@@ -843,8 +819,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get surroundings_humidity => 'Kwchangma';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Tabukni jorao hydrated wngwi tongdi.';
+  String get surroundings_hydration_advice => 'Tabukni jorao hydrated wngwi tongdi.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -940,8 +915,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get onboard_welcome => 'Bloomi o hambai';
 
   @override
-  String get onboard_sub =>
-      'Nini hamjaknai, offline-puila sak hamya tei chamung chamani pal.';
+  String get onboard_sub => 'Nini hamjaknai, offline-puila sak hamya tei chamung chamani pal.';
 
   @override
   String get onboard_get_started => 'Chengdi';
@@ -977,15 +951,13 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get onboard_permissions_title => 'Rangchakmung tei System thangmani';
 
   @override
-  String get onboard_permissions_sub =>
-      'Sync ni yakchu, samung tangma, tei muitu narwkma ni bagwi wngwi mano.';
+  String get onboard_permissions_sub => 'Sync ni yakchu, samung tangma, tei muitu narwkma ni bagwi wngwi mano.';
 
   @override
   String get onboard_plan_ready_title => 'Nini Custom Plan Tiyar wngkha!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Chwng norokni bagwi simi se kaisa kwchangma, sakni muchungtwi chamung tei hamya wngmani lama snamkha.';
+  String get onboard_plan_ready_sub => 'Chwng norokni bagwi simi se kaisa kwchangma, sakni muchungtwi chamung tei hamya wngmani lama snamkha.';
 
   @override
   String get onboard_enter_bloomi => 'Bloomi no rwdi';
@@ -1069,12 +1041,10 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get home_unable_load => 'Dashboard load khaiwi manliya';
 
   @override
-  String get home_health_permission_req =>
-      'Khoroksa Khoroksano Kwthalainani Permission Nangnai';
+  String get home_health_permission_req => 'Khoroksa Khoroksano Kwthalainani Permission Nangnai';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi no kubui jora o mobile nogo tongnai manwi rok no sync khai nani bagwi sak hamya ni bagwi rwngthoma nangnai.';
+  String get home_health_permission_desc => 'Bloomi no kubui jora o mobile nogo tongnai manwi rok no sync khai nani bagwi sak hamya ni bagwi rwngthoma nangnai.';
 
   @override
   String get home_allow_health => 'Khoroksa Khoroksano Kwthalainani Rwdi';
@@ -1111,15 +1081,13 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get home_details => 'Kwthar kok';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Sarikni muchungtwi tei AI uansukma phiyokna bagwi upgrade khlai di';
+  String get home_upgrade_plan_desc => 'Sarikni muchungtwi tei AI uansukma phiyokna bagwi upgrade khlai di';
 
   @override
   String get home_unlock => 'Kholokdi 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Kaham khe tongmani kokno dakti khe record khlai di';
+  String get home_quick_log_hint => 'Kaham khe tongmani kokno dakti khe record khlai di';
 
   @override
   String get food_serving_size => 'Seba khlaimani kotorma';
@@ -1149,15 +1117,13 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get food_recipe_per_serving => 'Chamung chamungni bagwi';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Custom chamung kaham khe mwthangjak kha!';
+  String get food_recipe_saved_toast => 'Custom chamung kaham khe mwthangjak kha!';
 
   @override
   String get food_barcode_found => 'Manjak Mankha!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Chwng o barcode no kholokjak database o manwi manliya. Nwng abono custom wngwi add khlaiwi mano.';
+  String get food_barcode_not_found_desc => 'Chwng o barcode no kholokjak database o manwi manliya. Nwng abono custom wngwi add khlaiwi mano.';
 
   @override
   String get food_add_custom_btn => 'Khatungma chamung tubudi';
@@ -1169,8 +1135,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get food_review_items => 'Naiwi mankha chamungrok';
 
   @override
-  String get food_review_hint =>
-      'Kwbangma swlai di eba jesa phano sinijakya manwi no swkak di';
+  String get food_review_hint => 'Kwbangma swlai di eba jesa phano sinijakya manwi no swkak di';
 
   @override
   String get food_log_selected => 'Log khaijak chamungrok';
@@ -1182,8 +1147,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get food_recent_title => 'Khakchangma chamung';
 
   @override
-  String get food_no_favourites =>
-      'Tabuk jorao hamjakma chamungrok kwrwi. Tap khaidi jesa phano chamung no save khwlaina bagwi.';
+  String get food_no_favourites => 'Tabuk jorao hamjakma chamungrok kwrwi. Tap khaidi jesa phano chamung no save khwlaina bagwi.';
 
   @override
   String get food_no_recents => 'Recently log khaijak chamungrok nukjakya.';
@@ -1236,8 +1200,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get water_intake_history => 'Tini ni Twi Logs';
 
   @override
-  String get water_no_logs_today =>
-      'Tini jora twi logging wngya kho. Hydrate khaidi tei rangchakni button no tap khai di!';
+  String get water_no_logs_today => 'Tini jora twi logging wngya kho. Hydrate khaidi tei rangchakni button no tap khai di!';
 
   @override
   String get water_adjust_goal => 'Salo salo goal no swlai di';
@@ -1273,8 +1236,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get health_history_trends => 'Tarikni tongmungrok';
 
   @override
-  String get health_sync_success =>
-      'Khoroksa khoroksani data kaham khe sync wngkha!';
+  String get health_sync_success => 'Khoroksa khoroksani data kaham khe sync wngkha!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1307,12 +1269,10 @@ class AppLocalizationsTrp extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Kwthalaijak manwirok tei kanjaknai manwirok';
+  String get health_devices_title => 'Kwthalaijak manwirok tei kanjaknai manwirok';
 
   @override
-  String get health_devices_desc =>
-      'Joto khe swnamjak smartwatch, sak hamya naituknai rok, tei sak hamya nuknai rok no naikol di.';
+  String get health_devices_desc => 'Joto khe swnamjak smartwatch, sak hamya naituknai rok, tei sak hamya nuknai rok no naikol di.';
 
   @override
   String get health_workout_editor_title => 'Samung swnamdi';
@@ -1400,12 +1360,10 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get profile_activity_sedentary => 'Achukthai (Kwbangma ya eba kwrwi)';
 
   @override
-  String get profile_activity_light =>
-      'Kwchak khe samung tangnai (1-3 sal/sapta)';
+  String get profile_activity_light => 'Kwchak khe samung tangnai (1-3 sal/sapta)';
 
   @override
-  String get profile_activity_moderate =>
-      'Kwchangma khe samung tangnai (3-5 sal/sapta)';
+  String get profile_activity_moderate => 'Kwchangma khe samung tangnai (3-5 sal/sapta)';
 
   @override
   String get profile_activity_very => 'belai kheno khatungma (6-7 sal/sapta)';
@@ -1414,15 +1372,13 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get settings_wear_os_header => 'OS bai baksa App kandi';
 
   @override
-  String get settings_wear_os_desc =>
-      'Kalori, twi, tei yaklaprokno nainani bagwi nini wear OS jora-o Bloomi tile tei jwngjalno swnamdi.';
+  String get settings_wear_os_desc => 'Kalori, twi, tei yaklaprokno nainani bagwi nini wear OS jora-o Bloomi tile tei jwngjalno swnamdi.';
 
   @override
   String get settings_widgets_header => 'Kwthar android ni manwirok';
 
   @override
-  String get settings_widgets_desc =>
-      'Kwtal kwtal wngna bagwi nini manwi ni nok screen o jora-kwrwng ni widget no pin khai di.';
+  String get settings_widgets_desc => 'Kwtal kwtal wngna bagwi nini manwi ni nok screen o jora-kwrwng ni widget no pin khai di.';
 
   @override
   String get settings_about_header => 'Bloomi ni kok';
@@ -1434,8 +1390,7 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get settings_about_build => '100 swnamdi';
 
   @override
-  String get settings_about_credits =>
-      'Buj thumnai, hamya tongmungni bagwi care bai swnamjak.';
+  String get settings_about_credits => 'Buj thumnai, hamya tongmungni bagwi care bai swnamjak.';
 
   @override
   String get settings_terms_header => 'Kerong tei tongmung';
@@ -1447,19 +1402,16 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get settings_delete_header => 'khata tei data swkakdi';
 
   @override
-  String get settings_delete_warning =>
-      'O samung no khlaiwi manliya. Nini bebak chamung, samung tangma, kwthang tongmung, tei profile mwthangwi thangnai.';
+  String get settings_delete_warning => 'O samung no khlaiwi manliya. Nini bebak chamung, samung tangma, kwthang tongmung, tei profile mwthangwi thangnai.';
 
   @override
   String get settings_delete_confirm_btn => 'Kwplaisa khe swkakdi';
 
   @override
-  String get onboard_welcome_headline =>
-      'Bloomi ni thani belai kheno hambai ✨ .';
+  String get onboard_welcome_headline => 'Bloomi ni thani belai kheno hambai ✨ .';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Khakchangma bai, bwkha bai khe kaham khe nainani bagwi nini langmao design khlaijak.';
+  String get onboard_welcome_tagline => 'Khakchangma bai, bwkha bai khe kaham khe nainani bagwi nini langmao design khlaijak.';
 
   @override
   String get onboard_step_about => 'Nini kok';
@@ -1504,23 +1456,19 @@ class AppLocalizationsTrp extends AppLocalizations {
   String get notif_channel_nutrition_name => 'Chamung tei Chamungni Muitu';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Tungchamung, salthangni chámung, tei horni chámung muitu narwkmani';
+  String get notif_channel_nutrition_desc => 'Tungchamung, salthangni chámung, tei horni chámung muitu narwkmani';
 
   @override
   String get notif_channel_steps_name => 'Yaphangni lama';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Salo salni step target sokphuru khulummung';
+  String get notif_channel_steps_desc => 'Salo salni step target sokphuru khulummung';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Khoroksa borokni sak hamya tei kwthang tongmani naikolmung';
+  String get notif_channel_vitals_name => 'Khoroksa borokni sak hamya tei kwthang tongmani naikolmung';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Weight tei thunai jorao nokbar-kwma muitu narwkmani';
+  String get notif_channel_vitals_desc => 'Weight tei thunai jorao nokbar-kwma muitu narwkmani';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

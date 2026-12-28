@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get offline => 'Faiga e leai se initaneti';
 
   @override
-  String get offline_sub =>
-      'O suiga o le a fa\'amaopoopo pe a toe fa\'afeso\'ota\'i';
+  String get offline_sub => 'O suiga o le a fa\'amaopoopo pe a toe fa\'afeso\'ota\'i';
 
   @override
   String get undo => 'Tatala';
@@ -303,8 +301,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get home_insights_title => 'Malamalamaga o Aso nei';
 
   @override
-  String get home_quote =>
-      'O filifiliga laiti fa\'alesoifua maloloina e fa\'atupu ai suiga fuga.';
+  String get home_quote => 'O filifiliga laiti fa\'alesoifua maloloina e fa\'atupu ai suiga fuga.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Faiaoga';
@@ -358,15 +355,13 @@ class AppLocalizationsSm extends AppLocalizations {
   String get food_total_calories => 'Aofa\'i Kalori';
 
   @override
-  String get food_empty_meal =>
-      'E le\'i fa\'amauina ni mea\'ai mo lenei taumafataga';
+  String get food_empty_meal => 'E le\'i fa\'amauina ni mea\'ai mo lenei taumafataga';
 
   @override
   String get food_empty_diary => 'E leai ni mea\'ai na tusia mo lenei aso';
 
   @override
-  String get food_log_first_meal =>
-      'Tap + e fa\'amau ai lau \'aiga suamalie muamua';
+  String get food_log_first_meal => 'Tap + e fa\'amau ai lau \'aiga suamalie muamua';
 
   @override
   String get food_quick_add => 'Fa\'aopoopo vave';
@@ -393,8 +388,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get food_macro_summary => 'Macronutrient malepe';
 
   @override
-  String get food_delete_meal_confirm =>
-      'E te mautinoa e te mana\'o e aveese lenei mea?';
+  String get food_delete_meal_confirm => 'E te mautinoa e te mana\'o e aveese lenei mea?';
 
   @override
   String get food_item_deleted => 'Ua aveese mea taumafa';
@@ -435,15 +429,13 @@ class AppLocalizationsSm extends AppLocalizations {
   String get barcode_title => 'Barcode Scanner';
 
   @override
-  String get barcode_align =>
-      'Fa\'asa\'o le pa\'u i totonu o le fa\'avaa meapueata';
+  String get barcode_align => 'Fa\'asa\'o le pa\'u i totonu o le fa\'avaa meapueata';
 
   @override
   String get barcode_not_found => 'Oloa e le maua ile fa\'amaumauga';
 
   @override
-  String get barcode_premium_feature =>
-      'O lo\'o maua le su\'esu\'ega o Barcode i Bloomi Pro';
+  String get barcode_premium_feature => 'O lo\'o maua le su\'esu\'ega o Barcode i Bloomi Pro';
 
   @override
   String get camera_title => 'AI Su\'e Mea\'ai';
@@ -506,8 +498,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get water_custom_amount => 'Aofaiga Fa\'apitoa';
 
   @override
-  String get water_reminder_tip =>
-      'Inu vai i taimi uma i le aso atoa mo le malosi tumau.';
+  String get water_reminder_tip => 'Inu vai i taimi uma i le aso atoa mo le malosi tumau.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -595,8 +586,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get health_metric_detail => 'Fa\'amatalaga Fa\'atatau';
 
   @override
-  String get health_connected_sensors =>
-      'Feso\'ota\'i Soifua Maloloina Sensors';
+  String get health_connected_sensors => 'Feso\'ota\'i Soifua Maloloina Sensors';
 
   @override
   String get plan_title => 'Fuafuaga i Aso Taitasi';
@@ -677,43 +667,37 @@ class AppLocalizationsSm extends AppLocalizations {
   String get appearance_theme => 'Foliga & Autu';
 
   @override
-  String get appearance_theme_sub =>
-      'Pogisa, Malamalama, Faiga Faiga & Fa\'amatalaga Fa\'amatalaga Fa\'amatalaga';
+  String get appearance_theme_sub => 'Pogisa, Malamalama, Faiga Faiga & Fa\'amatalaga Fa\'amatalaga Fa\'amatalaga';
 
   @override
   String get permissions => 'Fa\'atagaga & Avanoa Fa\'atonu';
 
   @override
-  String get permissions_sub =>
-      'Soifua Maloloina Feso\'ota\'i, Step Sensors, GPS, Fa\'amatalaga & Meapueata';
+  String get permissions_sub => 'Soifua Maloloina Feso\'ota\'i, Step Sensors, GPS, Fa\'amatalaga & Meapueata';
 
   @override
   String get reminders_notifications => 'Faamanatu & Faasilasilaga';
 
   @override
-  String get reminders_sub =>
-      'Taimi o taumafataga, vai, siaki-i totonu o le mamafa & faamanatu taimi moe';
+  String get reminders_sub => 'Taimi o taumafataga, vai, siaki-i totonu o le mamafa & faamanatu taimi moe';
 
   @override
   String get units_of_measurement => 'Unite o Fua';
 
   @override
-  String get units_sub =>
-      'Fua (kg, cm, ml, km) po\'o le Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Fua (kg, cm, ml, km) po\'o le Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Gagana App';
 
   @override
-  String get language_sub =>
-      'Igilisi, हिन्दी (Hindi), Hinglish & 195+ gagana a le lalolagi';
+  String get language_sub => 'Igilisi, हिन्दी (Hindi), Hinglish & 195+ gagana a le lalolagi';
 
   @override
   String get home_screen_widgets => 'Widgets Screen Screen';
 
   @override
-  String get widgets_sub =>
-      'Live widget Android: Hub, Laasaga, Vai, Mea\'ai & Mascot';
+  String get widgets_sub => 'Live widget Android: Hub, Laasaga, Vai, Mea\'ai & Mascot';
 
   @override
   String get wear_os_watch_app => 'Fai OS Matamata App';
@@ -728,15 +712,13 @@ class AppLocalizationsSm extends AppLocalizations {
   String get nutrition_targets => 'Mea\'ai Fa\'atatau & Vaeluaga Mata\'utia';
 
   @override
-  String get nutrition_targets_sub =>
-      'Calorie sini, polotini, carbs, ga\'o & vai sini';
+  String get nutrition_targets_sub => 'Calorie sini, polotini, carbs, ga\'o & vai sini';
 
   @override
   String get weekly_recap => 'Fa\'asologa o Vaiaso Soifua Maloloina';
 
   @override
-  String get weekly_recap_sub =>
-      '7-aso calorie averesi, macro ratio & aso sili ona lelei';
+  String get weekly_recap_sub => '7-aso calorie averesi, macro ratio & aso sili ona lelei';
 
   @override
   String get streaks_milestones => 'Fa\'ailoga & Mata\'utia';
@@ -751,22 +733,19 @@ class AppLocalizationsSm extends AppLocalizations {
   String get devices_hub => 'Meafaigaluega & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Si\'osi\'omaga & Tau';
 
   @override
-  String get surroundings_sub =>
-      'Tulaga lelei o le ea (AQI), fa\'asinomaga o le UV & fa\'amatalaga mo le fa\'amamaina o le tau';
+  String get surroundings_sub => 'Tulaga lelei o le ea (AQI), fa\'asinomaga o le UV & fa\'amatalaga mo le fa\'amamaina o le tau';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Fa\'atauga';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Fuafuaga Faiaʻoga, 5 mataʻitusi mataʻitusi o le fale ma mea taua';
+  String get bloomi_pro_sub => 'AI Fuafuaga Faiaʻoga, 5 mataʻitusi mataʻitusi o le fale ma mea taua';
 
   @override
   String get about_security => 'UIGA & SAULOIGA';
@@ -775,29 +754,25 @@ class AppLocalizationsSm extends AppLocalizations {
   String get about_bloomi => 'E uiga ia Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Fausia faʻamatalaga, faʻasologa, faʻamatalaga';
+  String get about_bloomi_sub => 'Fausia faʻamatalaga, faʻasologa, faʻamatalaga';
 
   @override
   String get privacy_policy => 'Faiga Fa\'alilolilo';
 
   @override
-  String get privacy_policy_sub =>
-      'Fa\'atosina-muamua, ata fa\'amaumauga i luga ole masini';
+  String get privacy_policy_sub => 'Fa\'atosina-muamua, ata fa\'amaumauga i luga ole masini';
 
   @override
   String get terms_conditions => 'Tuutuuga & Tulaga';
 
   @override
-  String get terms_conditions_sub =>
-      'Tulaga o auaunaga ma ta\'iala mo le soifua manuia';
+  String get terms_conditions_sub => 'Tulaga o auaunaga ma ta\'iala mo le soifua manuia';
 
   @override
   String get delete_account => 'Ave\'ese Fa\'amatalaga & Fa\'amatalaga';
 
   @override
-  String get delete_account_sub =>
-      'Aveese fa\'aletonu fa\'amaumauga SQLite fa\'apitonu\'u ma fa\'amaumauga ao';
+  String get delete_account_sub => 'Aveese fa\'aletonu fa\'amaumauga SQLite fa\'apitonu\'u ma fa\'amaumauga ao';
 
   @override
   String get healthy_habits => 'Fausia ni masaniga filemu ma tumau';
@@ -806,8 +781,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get all_logs => 'O\'u Fa\'amaumauga & Fa\'amaumauga ua Su\'eina';
 
   @override
-  String get search_language =>
-      'Su\'esu\'e ile gagana po\'o le fa\'amatalaga moni...';
+  String get search_language => 'Su\'esu\'e ile gagana po\'o le fa\'amatalaga moni...';
 
   @override
   String get languages_available => 'Gagana e Maua';
@@ -816,8 +790,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get no_matching_languages => 'Leai gagana tutusa na maua';
 
   @override
-  String get try_searching =>
-      'Taumafai e su\'esu\'e e ala i tusitusiga fa\'ale-aganu\'u po\'o sipelaga Igilisi';
+  String get try_searching => 'Taumafai e su\'esu\'e e ala i tusitusiga fa\'ale-aganu\'u po\'o sipelaga Igilisi';
 
   @override
   String get partially_translated => 'Faaliliu vaega';
@@ -846,8 +819,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get surroundings_humidity => 'Susū';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Ia fa\'asusu lelei i tulaga o le tau.';
+  String get surroundings_hydration_advice => 'Ia fa\'asusu lelei i tulaga o le tau.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -943,8 +915,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get onboard_welcome => 'Susu mai i Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Lau soa faauo, tuusao-muamua soifua maloloina ma meaai.';
+  String get onboard_sub => 'Lau soa faauo, tuusao-muamua soifua maloloina ma meaai.';
 
   @override
   String get onboard_get_started => 'Amata';
@@ -956,8 +927,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get onboard_skip => 'Fa\'ase\'e';
 
   @override
-  String get onboard_choose_goal =>
-      'O le a lau sini autu ole soifua maloloina?';
+  String get onboard_choose_goal => 'O le a lau sini autu ole soifua maloloina?';
 
   @override
   String get onboard_goal_weight_loss => 'Fa\'amama le mamafa';
@@ -981,15 +951,13 @@ class AppLocalizationsSm extends AppLocalizations {
   String get onboard_permissions_title => 'Fa\'atagaga & Avanoa Fa\'atonu';
 
   @override
-  String get onboard_permissions_sub =>
-      'Fa\'ataga le avanoa i la\'asaga sync, ta\'aloga, ma fa\'amanatu.';
+  String get onboard_permissions_sub => 'Fa\'ataga le avanoa i la\'asaga sync, ta\'aloga, ma fa\'amanatu.';
 
   @override
   String get onboard_plan_ready_title => 'Ua Sauni lau Fuafuaga Fa\'apitoa!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Na matou faia se fa\'afanua mālū, fa\'apitoa mea\'ai ma le soifua manuia mo oe.';
+  String get onboard_plan_ready_sub => 'Na matou faia se fa\'afanua mālū, fa\'apitoa mea\'ai ma le soifua manuia mo oe.';
 
   @override
   String get onboard_enter_bloomi => 'Ulufale Bloomi';
@@ -1073,12 +1041,10 @@ class AppLocalizationsSm extends AppLocalizations {
   String get home_unable_load => 'Le mafai ona utaina le dashboard';
 
   @override
-  String get home_health_permission_req =>
-      'Soifua Maloloina Feso\'ota\'i Fa\'atagaga Manaomia';
+  String get home_health_permission_req => 'Soifua Maloloina Feso\'ota\'i Fa\'atagaga Manaomia';
 
   @override
-  String get home_health_permission_desc =>
-      'E manaʻomia e Bloomi le faʻatagaina o le Health Connect e tosoina ai laʻasaga moni, fatu fatu, ma faʻafetaui masini feaveaʻi fale i le taimi moni.';
+  String get home_health_permission_desc => 'E manaʻomia e Bloomi le faʻatagaina o le Health Connect e tosoina ai laʻasaga moni, fatu fatu, ma faʻafetaui masini feaveaʻi fale i le taimi moni.';
 
   @override
   String get home_allow_health => 'Fa\'ataga Soifua Maloloina Feso\'ota\'i';
@@ -1115,15 +1081,13 @@ class AppLocalizationsSm extends AppLocalizations {
   String get home_details => 'Fa\'amatalaga';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Faʻaleleia e tatala faʻatatau i aso taʻitasi ma fuafuaga AI';
+  String get home_upgrade_plan_desc => 'Faʻaleleia e tatala faʻatatau i aso taʻitasi ma fuafuaga AI';
 
   @override
   String get home_unlock => 'Tatala 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Fa\'amaumau vave se tala fa\'alesoifua maloloina';
+  String get home_quick_log_hint => 'Fa\'amaumau vave se tala fa\'alesoifua maloloina';
 
   @override
   String get food_serving_size => 'Tele o le Auauna';
@@ -1159,8 +1123,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get food_barcode_found => 'Oloa Maua!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Matou te le\'i maua le barcode lea i le fa\'amaumauga tatala. E mafai ona e fa\'aopoopoina e fai ma mea\'ai masani.';
+  String get food_barcode_not_found_desc => 'Matou te le\'i maua le barcode lea i le fa\'amaumauga tatala. E mafai ona e fa\'aopoopoina e fai ma mea\'ai masani.';
 
   @override
   String get food_add_custom_btn => 'Fa\'aopoopo Mea\'ai Fa\'apitoa';
@@ -1172,8 +1135,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get food_review_items => 'Toe iloilo Mea\'ai ua Maua';
 
   @override
-  String get food_review_hint =>
-      'Fetuuna\'i le aofa\'i pe aveese so\'o se mea e le o iloa';
+  String get food_review_hint => 'Fetuuna\'i le aofa\'i pe aveese so\'o se mea e le o iloa';
 
   @override
   String get food_log_selected => 'Ogalaau Mea\'ai Filifilia';
@@ -1185,15 +1147,13 @@ class AppLocalizationsSm extends AppLocalizations {
   String get food_recent_title => 'Mea\'ai lata mai nei';
 
   @override
-  String get food_no_favourites =>
-      'Leai se mea\'ai e fiafia iai. Tap le fatu i so\'o se mea\'ai e teu ai iinei.';
+  String get food_no_favourites => 'Leai se mea\'ai e fiafia iai. Tap le fatu i so\'o se mea\'ai e teu ai iinei.';
 
   @override
   String get food_no_recents => 'Leai se mea\'ai lata mai nei ua maua.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Auiliiliga o Mea\'ai i Aso Ta\'itasi';
+  String get food_nutrition_details_title => 'Auiliiliga o Mea\'ai i Aso Ta\'itasi';
 
   @override
   String get food_macro_protein_label => 'Polotini malepe';
@@ -1240,8 +1200,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get water_intake_history => 'Ogalaau Suavai o aso nei';
 
   @override
-  String get water_no_logs_today =>
-      'E le\'i o\'o i le taimi nei se vai. Fa\'asusu ma ta\'i se faamau fa\'aopoopo vave!';
+  String get water_no_logs_today => 'E le\'i o\'o i le taimi nei se vai. Fa\'asusu ma ta\'i se faamau fa\'aopoopo vave!';
 
   @override
   String get water_adjust_goal => 'Fetuuna\'i Manulauti i Aso Taitasi';
@@ -1253,8 +1212,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get health_vitals_summary => 'Soifua Maloloina i Aso Ta\'itasi';
 
   @override
-  String get health_latest_heart_rate =>
-      'Fa\'ato\'a Fa\'ato\'a Fua Fa\'atatau o le fatu';
+  String get health_latest_heart_rate => 'Fa\'ato\'a Fa\'ato\'a Fua Fa\'atatau o le fatu';
 
   @override
   String get health_latest_bp => 'Toto toto';
@@ -1278,8 +1236,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get health_history_trends => 'Tulaga Fa\'asolopito';
 
   @override
-  String get health_sync_success =>
-      'Fa\'amalieina fa\'amaumauga fa\'alesoifua maloloina!';
+  String get health_sync_success => 'Fa\'amalieina fa\'amaumauga fa\'alesoifua maloloina!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1315,8 +1272,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get health_devices_title => 'Meafaigaluega Feso\'ota\'i & Meafaitau';
 
   @override
-  String get health_devices_desc =>
-      'Pulea va\'aiga atamai fa\'atasi, su\'esu\'ega malosi, ma masini fa\'alesoifua maloloina.';
+  String get health_devices_desc => 'Pulea va\'aiga atamai fa\'atasi, su\'esu\'ega malosi, ma masini fa\'alesoifua maloloina.';
 
   @override
   String get health_workout_editor_title => 'Fa\'asa\'o le Toleniga';
@@ -1401,8 +1357,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get profile_gender_other => 'Isi / Mana\'o e aua le fai atu';
 
   @override
-  String get profile_activity_sedentary =>
-      'Nofo (E itiiti pe leai se faamalositino)';
+  String get profile_activity_sedentary => 'Nofo (E itiiti pe leai se faamalositino)';
 
   @override
   String get profile_activity_light => 'Faigofie (1-3 aso/vaiaso)';
@@ -1417,15 +1372,13 @@ class AppLocalizationsSm extends AppLocalizations {
   String get settings_wear_os_header => 'Fai OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Fa\'apipi\'i le ta\'ele Bloomi ma fa\'alavelave i lau matamata Wear OS e va\'ai i kalori, vai, ma laasaga.';
+  String get settings_wear_os_desc => 'Fa\'apipi\'i le ta\'ele Bloomi ma fa\'alavelave i lau matamata Wear OS e va\'ai i kalori, vai, ma laasaga.';
 
   @override
   String get settings_widgets_header => 'Fesootaiga Android Widgets';
 
   @override
-  String get settings_widgets_desc =>
-      'Fa\'apipi\'i widget taimi-i luga o lau masini lau masini mo fa\'afouga vave.';
+  String get settings_widgets_desc => 'Fa\'apipi\'i widget taimi-i luga o lau masini lau masini mo fa\'afouga vave.';
 
   @override
   String get settings_about_header => 'E uiga ia Bloomi';
@@ -1437,8 +1390,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get settings_about_build => 'Fausia 100';
 
   @override
-  String get settings_about_credits =>
-      'Faia ma le fa\'aeteete mo le ola mafaufau, soifua maloloina.';
+  String get settings_about_credits => 'Faia ma le fa\'aeteete mo le ola mafaufau, soifua maloloina.';
 
   @override
   String get settings_terms_header => 'Tulaga ma Tulaga';
@@ -1450,8 +1402,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get settings_delete_header => 'Ave\'ese Fa\'amatalaga & Fa\'amatalaga';
 
   @override
-  String get settings_delete_warning =>
-      'E le mafai ona faaleaogaina lenei gaioiga. O au mea\'ai uma, toleniga, mea taua, ma fa\'amatalaga o le a tape\'a tumau.';
+  String get settings_delete_warning => 'E le mafai ona faaleaogaina lenei gaioiga. O au mea\'ai uma, toleniga, mea taua, ma fa\'amatalaga o le a tape\'a tumau.';
 
   @override
   String get settings_delete_confirm_btn => 'Aveese Tumau';
@@ -1460,8 +1411,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get onboard_welcome_headline => 'Susu mai i Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Su\'esu\'ega fa\'alelei ma le mafaufau lelei ua fuafuaina i lou olaga.';
+  String get onboard_welcome_tagline => 'Su\'esu\'ega fa\'alelei ma le mafaufau lelei ua fuafuaina i lou olaga.';
 
   @override
   String get onboard_step_about => 'E uiga ia Oe';
@@ -1479,8 +1429,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get onboard_step_plan => 'Sauni!';
 
   @override
-  String get onboard_health_connect_perm =>
-      'Soifua Maloloina Feso\'ota\'i Avanoa';
+  String get onboard_health_connect_perm => 'Soifua Maloloina Feso\'ota\'i Avanoa';
 
   @override
   String get onboard_step_sensors_perm => 'Laasaga Counter Sensor';
@@ -1489,8 +1438,7 @@ class AppLocalizationsSm extends AppLocalizations {
   String get onboard_notif_perm => 'Fa\'amanatu ma Fa\'asilasilaga';
 
   @override
-  String get onboard_camera_perm =>
-      'Meapueata (Fa\'ailoga Fa\'ailoga & Su\'e Mea\'ai)';
+  String get onboard_camera_perm => 'Meapueata (Fa\'ailoga Fa\'ailoga & Su\'e Mea\'ai)';
 
   @override
   String get onboard_grant_permissions => 'Tuuina atu Faatagaga';
@@ -1502,29 +1450,25 @@ class AppLocalizationsSm extends AppLocalizations {
   String get notif_channel_hydration_name => 'Fa\'asuava Nudges';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Faamanatuga vai malie i le aso atoa';
+  String get notif_channel_hydration_desc => 'Faamanatuga vai malie i le aso atoa';
 
   @override
   String get notif_channel_nutrition_name => 'Mea\'ai & Mea\'ai Faamanatu';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Faamanatuga o le taeao, aoauli, ma le afiafi';
+  String get notif_channel_nutrition_desc => 'Faamanatuga o le taeao, aoauli, ma le afiafi';
 
   @override
   String get notif_channel_steps_name => 'Laasaga Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Fa\'amanatuga pe a o\'o atu i fa\'ailoga la\'a i aso ta\'itasi';
+  String get notif_channel_steps_desc => 'Fa\'amanatuga pe a o\'o atu i fa\'ailoga la\'a i aso ta\'itasi';
 
   @override
   String get notif_channel_vitals_name => 'Su\'ega Soifua Maloloina & Mea\'ai';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Faamanatuga mamafa ma le taimi e momoe ai';
+  String get notif_channel_vitals_desc => 'Faamanatuga mamafa ma le taimi e momoe ai';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

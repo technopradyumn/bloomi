@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get offline => 'Mode ya le handle ka inthanete';
 
   @override
-  String get offline_sub =>
-      'Ku cinca ku ta fambisana loko ku hlanganisiwile nakambe';
+  String get offline_sub => 'Ku cinca ku ta fambisana loko ku hlanganisiwile nakambe';
 
   @override
   String get undo => 'Ku tlherisela endzhaku';
@@ -303,8 +301,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get home_insights_title => 'Vutivi bya Namuntlha';
 
   @override
-  String get home_quote =>
-      'Swihlawulekisi leswintsongo swa rihanyo swi tumbuluxa ku cinca loku hlukaka.';
+  String get home_quote => 'Swihlawulekisi leswintsongo swa rihanyo swi tumbuluxa ku cinca loku hlukaka.';
 
   @override
   String get home_ai_coach_tip => 'Muleteri wa Bloomi AI';
@@ -358,16 +355,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get food_total_calories => 'Nhlayo Hinkwayo ya Tikhilojulu';
 
   @override
-  String get food_empty_meal =>
-      'Ku hava swakudya leswi logiweke eka swakudya leswi ku fikela sweswi';
+  String get food_empty_meal => 'Ku hava swakudya leswi logiweke eka swakudya leswi ku fikela sweswi';
 
   @override
-  String get food_empty_diary =>
-      'Ku hava swakudya leswi logiweke swa siku leri';
+  String get food_empty_diary => 'Ku hava swakudya leswi logiweke swa siku leri';
 
   @override
-  String get food_log_first_meal =>
-      'Thepha + ku log swakudya swa wena swo sungula swo nandziha';
+  String get food_log_first_meal => 'Thepha + ku log swakudya swa wena swo sungula swo nandziha';
 
   @override
   String get food_quick_add => 'Quick Add';
@@ -394,8 +388,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get food_macro_summary => 'Ku hambanisiwa ka swakudya leswikulu';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Xana wa tiyiseka leswaku u lava ku susa nchumu lowu?';
+  String get food_delete_meal_confirm => 'Xana wa tiyiseka leswaku u lava ku susa nchumu lowu?';
 
   @override
   String get food_item_deleted => 'Nchumu wa swakudya wu susiwile';
@@ -430,8 +423,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get foodSearch_popular => 'Swibya leswi dumeke';
 
   @override
-  String get foodSearch_no_results =>
-      'Ku hava swakudya leswi fambisanaka ni ku lavisisa ka wena';
+  String get foodSearch_no_results => 'Ku hava swakudya leswi fambisanaka ni ku lavisisa ka wena';
 
   @override
   String get barcode_title => 'Xikeni xa Barcode';
@@ -443,15 +435,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get barcode_not_found => 'Xiendliwa a xi kumeki eka database';
 
   @override
-  String get barcode_premium_feature =>
-      'Ku skena ka tibarcode ku kumeka hi Bloomi Pro';
+  String get barcode_premium_feature => 'Ku skena ka tibarcode ku kumeka hi Bloomi Pro';
 
   @override
   String get camera_title => 'Xikeni xa Swakudya xa AI';
 
   @override
-  String get camera_tap_hint =>
-      'Teka xifaniso lexi nga erivaleni xa swakudya swa wena';
+  String get camera_tap_hint => 'Teka xifaniso lexi nga erivaleni xa swakudya swa wena';
 
   @override
   String get camera_analysing => 'Ku xopaxopa swakudya swa plate...';
@@ -508,8 +498,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get water_custom_amount => 'Mali ya Xihlawuhlawu';
 
   @override
-  String get water_reminder_tip =>
-      'Nwa mati nkarhi na nkarhi siku hinkwaro leswaku u kuma matimba lama tiyeke.';
+  String get water_reminder_tip => 'Nwa mati nkarhi na nkarhi siku hinkwaro leswaku u kuma matimba lama tiyeke.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -544,8 +533,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get workout_empty => 'Ku hava ti workouts leti logged namuntlha';
 
   @override
-  String get workout_save_success =>
-      'Ku titoloveta ku hlayisiwile hi ndlela leyi humelelaka!';
+  String get workout_save_success => 'Ku titoloveta ku hlayisiwile hi ndlela leyi humelelaka!';
 
   @override
   String get workout_type => 'Muxaka wa ku Titoloveta';
@@ -598,8 +586,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get health_metric_detail => 'Vuxokoxoko bya Metric';
 
   @override
-  String get health_connected_sensors =>
-      'Switwi swa Rihanyo leswi Hlanganisiweke';
+  String get health_connected_sensors => 'Switwi swa Rihanyo leswi Hlanganisiweke';
 
   @override
   String get plan_title => 'Pulani ya Siku na Siku';
@@ -629,8 +616,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get plan_coach_advice => 'Switsundzuxo swa Muleteri wa Bloomi AI';
 
   @override
-  String get plan_generated_title =>
-      'Xiyimiso xa Siku na Siku lexi endleriweke Munhu';
+  String get plan_generated_title => 'Xiyimiso xa Siku na Siku lexi endleriweke Munhu';
 
   @override
   String get profile_title => 'Profile';
@@ -663,8 +649,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get profile_stats => 'Switatimende swa Mina swa Vuhlayiseki';
 
   @override
-  String get profile_saved =>
-      'Profile yi pfuxetiwile hi ndlela leyi humelelaka';
+  String get profile_saved => 'Profile yi pfuxetiwile hi ndlela leyi humelelaka';
 
   @override
   String get profile_bmi => 'Xikombiso xa Vukulu bya Miri (BMI) .';
@@ -682,50 +667,43 @@ class AppLocalizationsTs extends AppLocalizations {
   String get appearance_theme => 'Ku languteka & Nhlokomhaka';
 
   @override
-  String get appearance_theme_sub =>
-      'Munyama, Ku Vonakala, Mode ya Sisiteme & Swihlawulekisi swa Ndzandzelelano wa App';
+  String get appearance_theme_sub => 'Munyama, Ku Vonakala, Mode ya Sisiteme & Swihlawulekisi swa Ndzandzelelano wa App';
 
   @override
   String get permissions => 'Mpfumelelo & Mfikelelo wa Sisiteme';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Switwi swa Magoza, GPS, Switiviso & Khamera';
+  String get permissions_sub => 'Health Connect, Switwi swa Magoza, GPS, Switiviso & Khamera';
 
   @override
   String get reminders_notifications => 'Switsundzuxo & Switiviso';
 
   @override
-  String get reminders_sub =>
-      'Minkarhi ya swakudya, mati, ku nghena ka ntiko & switsundzuxo swa nkarhi wo etlela';
+  String get reminders_sub => 'Minkarhi ya swakudya, mati, ku nghena ka ntiko & switsundzuxo swa nkarhi wo etlela';
 
   @override
   String get units_of_measurement => 'Tiyuniti ta ku Pima';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) kumbe Imperial (lbs, ft/in, fl oz) .';
+  String get units_sub => 'Metric (kg, cm, ml, km) kumbe Imperial (lbs, ft/in, fl oz) .';
 
   @override
   String get app_language => 'Ririmi ra App';
 
   @override
-  String get language_sub =>
-      'Xinghezi, हिन्दी (Xihindi), Xinghezi & 195+ tindzimi ta misava hinkwayo';
+  String get language_sub => 'Xinghezi, हिन्दी (Xihindi), Xinghezi & 195+ tindzimi ta misava hinkwayo';
 
   @override
   String get home_screen_widgets => 'Switirhisiwa swa Xikirini xa le Kaya';
 
   @override
-  String get widgets_sub =>
-      'Switirhisiwa swa Android leswi hanyaka: Hub, Magoza, Mati, Swakudya & Mascot';
+  String get widgets_sub => 'Switirhisiwa swa Android leswi hanyaka: Hub, Magoza, Mati, Swakudya & Mascot';
 
   @override
   String get wear_os_watch_app => 'Ambala OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch companion, ti tiles, swiphiqo & swilo swa nkoka leswi hanyaka';
+  String get wear_os_sub => 'Smartwatch companion, ti tiles, swiphiqo & swilo swa nkoka leswi hanyaka';
 
   @override
   String get goals_wellness => 'TIPAKO & VUTLHOKOVETSERI BYA VUHLAYISEKI';
@@ -734,15 +712,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get nutrition_targets => 'Swikongomiso swa Swakudya & Macro Split';
 
   @override
-  String get nutrition_targets_sub =>
-      'Xikongomiso xa tikhalori, tiphrotheyini, tikhabohaydreti, mafurha & pakani ya mati';
+  String get nutrition_targets_sub => 'Xikongomiso xa tikhalori, tiphrotheyini, tikhabohaydreti, mafurha & pakani ya mati';
 
   @override
   String get weekly_recap => 'Recap ya Vuhlayiseki bya Vhiki na Vhiki';
 
   @override
-  String get weekly_recap_sub =>
-      '7-day calorie average, macro ratio & siku lerinene';
+  String get weekly_recap_sub => '7-day calorie average, macro ratio & siku lerinene';
 
   @override
   String get streaks_milestones => 'Streaks & Swiendlakalo swa nkoka';
@@ -757,22 +733,19 @@ class AppLocalizationsTs extends AppLocalizations {
   String get devices_hub => 'Switirhisiwa & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Xihlanganisi xa Rihanyo, Xihlambanyo xa Galaxy, Xihlambanyo xa Pixel, Garmin';
+  String get devices_hub_sub => 'Xihlanganisi xa Rihanyo, Xihlambanyo xa Galaxy, Xihlambanyo xa Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Ndhawu leyi nga ekusuhi & Maxelo';
 
   @override
-  String get surroundings_sub =>
-      'Khwalithi ya moya (AQI), UV index & switsundzuxo swa hydration ya maxelo';
+  String get surroundings_sub => 'Khwalithi ya moya (AQI), UV index & switsundzuxo swa hydration ya maxelo';
 
   @override
   String get bloomi_pro => 'Xikhokhelo xa Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 switirhisiwa swa xikirini xa le kaya & ku landzelerisa swilo swa nkoka';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 switirhisiwa swa xikirini xa le kaya & ku landzelerisa swilo swa nkoka';
 
   @override
   String get about_security => 'MAYELANA & VUHLAYISEKI';
@@ -781,51 +754,43 @@ class AppLocalizationsTs extends AppLocalizations {
   String get about_bloomi => 'Malunghana na Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Ku aka swihlawulekisi, vuhundzuluxeri, swihlawulekisi';
+  String get about_bloomi_sub => 'Ku aka swihlawulekisi, vuhundzuluxeri, swihlawulekisi';
 
   @override
   String get privacy_policy => 'Pholisi ya Vuhlayiseki bya Swihundla';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-ku sungula, eka xitirhisiwa xa data architecture';
+  String get privacy_policy_sub => 'Offline-ku sungula, eka xitirhisiwa xa data architecture';
 
   @override
   String get terms_conditions => 'Mimpimanyeto na Swipimelo';
 
   @override
-  String get terms_conditions_sub =>
-      'Mimpimanyeto ya vukorhokeri na swiletelo swa vuhlayiseki';
+  String get terms_conditions_sub => 'Mimpimanyeto ya vukorhokeri na swiletelo swa vuhlayiseki';
 
   @override
   String get delete_account => 'Susa akhawunti & Data';
 
   @override
-  String get delete_account_sub =>
-      'Hi ndlela leyi nga hundzukiki sula datha ya SQLite ya laha kaya na ti-backup ta le mapapa';
+  String get delete_account_sub => 'Hi ndlela leyi nga hundzukiki sula datha ya SQLite ya laha kaya na ti-backup ta le mapapa';
 
   @override
-  String get healthy_habits =>
-      'Aka mikhuva yo olova, leyi nga heriki ya vuhlayiseki';
+  String get healthy_habits => 'Aka mikhuva yo olova, leyi nga heriki ya vuhlayiseki';
 
   @override
   String get all_logs => 'Data & Tilog ta mina leti Landzeleriweke';
 
   @override
-  String get search_language =>
-      'Ku lavisisa hi ririmi kumbe tsalwa ra rixaka...';
+  String get search_language => 'Ku lavisisa hi ririmi kumbe tsalwa ra rixaka...';
 
   @override
   String get languages_available => 'Tindzimi Leti Nga Kona';
 
   @override
-  String get no_matching_languages =>
-      'Ku hava tindzimi leti fambelanaka leti kumiweke';
+  String get no_matching_languages => 'Ku hava tindzimi leti fambelanaka leti kumiweke';
 
   @override
-  String get try_searching =>
-      'Ringeta ku lavisisa hi matsalelo ya rixaka kumbe mapeletelo ya Xinghezi';
+  String get try_searching => 'Ringeta ku lavisisa hi matsalelo ya rixaka kumbe mapeletelo ya Xinghezi';
 
   @override
   String get partially_translated => 'Xiphemu xin’wana xi hundzuluxeriwe';
@@ -854,8 +819,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get surroundings_humidity => 'Ku kufumela';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Tshama u ri na mati lamanene eka swiyimo swa maxelo swa sweswi.';
+  String get surroundings_hydration_advice => 'Tshama u ri na mati lamanene eka swiyimo swa maxelo swa sweswi.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -900,8 +864,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get notifications => 'Switiviso';
 
   @override
-  String get reminders_breakfast_title =>
-      'Xitsundzuxo xa swakudya swa nimixo 🍳';
+  String get reminders_breakfast_title => 'Xitsundzuxo xa swakudya swa nimixo 🍳';
 
   @override
   String reminders_breakfast_body(Object time) {
@@ -909,8 +872,7 @@ class AppLocalizationsTs extends AppLocalizations {
   }
 
   @override
-  String get reminders_lunch_title =>
-      'Xitsundzuxo xa swakudya swa ninhlikanhi 🥗';
+  String get reminders_lunch_title => 'Xitsundzuxo xa swakudya swa ninhlikanhi 🥗';
 
   @override
   String reminders_lunch_body(Object time) {
@@ -918,8 +880,7 @@ class AppLocalizationsTs extends AppLocalizations {
   }
 
   @override
-  String get reminders_dinner_title =>
-      'Xitsundzuxo xa swakudya swa nimadyambu 🍲';
+  String get reminders_dinner_title => 'Xitsundzuxo xa swakudya swa nimadyambu 🍲';
 
   @override
   String reminders_dinner_body(Object time) {
@@ -954,8 +915,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get onboard_welcome => 'Mi amukeriwile eka Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Munghana wa wena wa xinghana, wa le handle ka inthanete-ku sungula wa rihanyo na swakudya.';
+  String get onboard_sub => 'Munghana wa wena wa xinghana, wa le handle ka inthanete-ku sungula wa rihanyo na swakudya.';
 
   @override
   String get onboard_get_started => 'Sungula';
@@ -967,8 +927,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get onboard_skip => 'Tlula';
 
   @override
-  String get onboard_choose_goal =>
-      'Hi yihi pakani ya wena leyikulu ya vuhlayiseki?';
+  String get onboard_choose_goal => 'Hi yihi pakani ya wena leyikulu ya vuhlayiseki?';
 
   @override
   String get onboard_goal_weight_loss => 'Ku hunguta Miri hi ku olova';
@@ -992,23 +951,19 @@ class AppLocalizationsTs extends AppLocalizations {
   String get onboard_permissions_title => 'Mpfumelelo & Mfikelelo wa Sisiteme';
 
   @override
-  String get onboard_permissions_sub =>
-      'Nyika mfikelelo eka magoza yo fambisana, ku titoloveta, na switsundzuxo.';
+  String get onboard_permissions_sub => 'Nyika mfikelelo eka magoza yo fambisana, ku titoloveta, na switsundzuxo.';
 
   @override
-  String get onboard_plan_ready_title =>
-      'Pulani ya wena ya Custom yi Lunghekile!';
+  String get onboard_plan_ready_title => 'Pulani ya wena ya Custom yi Lunghekile!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Hi endle mepe wa ndlela wo olova, lowu endleriweke wena ntsena wa swakudya na vuhlayiseki.';
+  String get onboard_plan_ready_sub => 'Hi endle mepe wa ndlela wo olova, lowu endleriweke wena ntsena wa swakudya na vuhlayiseki.';
 
   @override
   String get onboard_enter_bloomi => 'Nghena eka Bloomi';
 
   @override
-  String get insights_weekly_report =>
-      'Recap ya Vuhlayiseki bya Vhiki na Vhiki';
+  String get insights_weekly_report => 'Recap ya Vuhlayiseki bya Vhiki na Vhiki';
 
   @override
   String insights_best_day(Object day) {
@@ -1024,8 +979,7 @@ class AppLocalizationsTs extends AppLocalizations {
   }
 
   @override
-  String get insights_keep_going =>
-      'Yana emahlweni u endla nhluvuko lowu hlamarisaka!';
+  String get insights_keep_going => 'Yana emahlweni u endla nhluvuko lowu hlamarisaka!';
 
   @override
   String get widgets_title => 'Switirhisiwa swa Xikirini xa le Kaya';
@@ -1087,19 +1041,16 @@ class AppLocalizationsTs extends AppLocalizations {
   String get home_unable_load => 'A swi koteki ku layicha dashboard';
 
   @override
-  String get home_health_permission_req =>
-      'Mpfumelelo wa Health Connect Wa Laveka';
+  String get home_health_permission_req => 'Mpfumelelo wa Health Connect Wa Laveka';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi yi lava mpfumelelo wa Health Connect ku koka magoza ya xiviri, ku ba ka mbilu, na ku fambisana na switirhisiwa swa le kaya ra tiselfoni hi nkarhi wa xiviri.';
+  String get home_health_permission_desc => 'Bloomi yi lava mpfumelelo wa Health Connect ku koka magoza ya xiviri, ku ba ka mbilu, na ku fambisana na switirhisiwa swa le kaya ra tiselfoni hi nkarhi wa xiviri.';
 
   @override
   String get home_allow_health => 'Pfumelela Ku Hlanganisa Rihanyo';
 
   @override
-  String get home_ready_mindful_day =>
-      'Xana u lunghekele siku leri nga ni mianakanyo? ✨';
+  String get home_ready_mindful_day => 'Xana u lunghekele siku leri nga ni mianakanyo? ✨';
 
   @override
   String get home_quick_add => 'Quick Add';
@@ -1119,8 +1070,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get home_tap_water_tracker => 'Pompi ya Water Tracker 💧';
 
   @override
-  String get home_water_goal_reached =>
-      'Pakani ya siku na siku yi fikeleriwile 🎉';
+  String get home_water_goal_reached => 'Pakani ya siku na siku yi fikeleriwile 🎉';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1131,15 +1081,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get home_details => 'Vuxokoxoko';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Hluvukisa ku pfula swikongomelo swa siku na siku leswi endleriweke munhu hi xiyexe & pulani ya AI';
+  String get home_upgrade_plan_desc => 'Hluvukisa ku pfula swikongomelo swa siku na siku leswi endleriweke munhu hi xiyexe & pulani ya AI';
 
   @override
   String get home_unlock => 'Pfula 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Hi ku hatlisa rhekhoda ku nghena ka vuhlayiseki';
+  String get home_quick_log_hint => 'Hi ku hatlisa rhekhoda ku nghena ka vuhlayiseki';
 
   @override
   String get food_serving_size => 'Vukulu bya ku Phamela';
@@ -1169,15 +1117,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get food_recipe_per_serving => 'Hi Ku Phamela Swakudya';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Swakudya swa ntolovelo swi hlayisiwile hi ndlela leyi humelelaka!';
+  String get food_recipe_saved_toast => 'Swakudya swa ntolovelo swi hlayisiwile hi ndlela leyi humelelaka!';
 
   @override
   String get food_barcode_found => 'Xiendliwa Xi Kumekile!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'A hi swi kotanga ku kuma barkhodi leyi eka database leyi pfulekeke. U nga yi engetela tanihi swakudya swa ntolovelo.';
+  String get food_barcode_not_found_desc => 'A hi swi kotanga ku kuma barkhodi leyi eka database leyi pfulekeke. U nga yi engetela tanihi swakudya swa ntolovelo.';
 
   @override
   String get food_add_custom_btn => 'Engetela Swakudya swa Custom';
@@ -1189,8 +1135,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get food_review_items => 'Kambisisa Swakudya Leswi Kumiweke';
 
   @override
-  String get food_review_hint =>
-      'Lulamisa nhlayo kutani u susa nchumu wihi na wihi lowu nga tiviwiki';
+  String get food_review_hint => 'Lulamisa nhlayo kutani u susa nchumu wihi na wihi lowu nga tiviwiki';
 
   @override
   String get food_log_selected => 'Log Swakudya Leswi Hlawuriweke';
@@ -1202,16 +1147,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get food_recent_title => 'Swakudya Swa Sweswinyana';
 
   @override
-  String get food_no_favourites =>
-      'Ku hava swakudya leswi rhandzekaka ku fikela sweswi. Khoma mbilu eka swakudya swihi na swihi ku hlayisa laha.';
+  String get food_no_favourites => 'Ku hava swakudya leswi rhandzekaka ku fikela sweswi. Khoma mbilu eka swakudya swihi na swihi ku hlayisa laha.';
 
   @override
-  String get food_no_recents =>
-      'Ku hava swakudya leswi tsemiweke sweswinyana leswi kumiweke.';
+  String get food_no_recents => 'Ku hava swakudya leswi tsemiweke sweswinyana leswi kumiweke.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Vuxokoxoko bya Swakudya swa Siku na Siku';
+  String get food_nutrition_details_title => 'Vuxokoxoko bya Swakudya swa Siku na Siku';
 
   @override
   String get food_macro_protein_label => 'Ku Pfuxetiwa Ka Tiproteyini';
@@ -1258,8 +1200,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get water_intake_history => 'Swihlahla swa Mati swa Namuntlha';
 
   @override
-  String get water_no_logs_today =>
-      'Ku hava mati lama tsemiweke ku fikela namuntlha. Hydrate u tlhela u khoma button yo engetela hi ku hatlisa!';
+  String get water_no_logs_today => 'Ku hava mati lama tsemiweke ku fikela namuntlha. Hydrate u tlhela u khoma button yo engetela hi ku hatlisa!';
 
   @override
   String get water_adjust_goal => 'Lulamisa Pakani ya Siku na Siku';
@@ -1268,8 +1209,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get health_connect_banner => 'Ku hlanganisiwa na Health Connect';
 
   @override
-  String get health_vitals_summary =>
-      'Swilo swa nkoka swa Rihanyo ra Siku na Siku';
+  String get health_vitals_summary => 'Swilo swa nkoka swa Rihanyo ra Siku na Siku';
 
   @override
   String get health_latest_heart_rate => 'Ku Ba ka Mbilu ka Sweswinyana';
@@ -1296,8 +1236,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get health_history_trends => 'Mikhuva ya Matimu';
 
   @override
-  String get health_sync_success =>
-      'Data ya rihanyo yi hlanganisiwile hi ndlela leyi humelelaka!';
+  String get health_sync_success => 'Data ya rihanyo yi hlanganisiwile hi ndlela leyi humelelaka!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1330,12 +1269,10 @@ class AppLocalizationsTs extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Switirhisiwa leswi Hlanganisiweke & Swiambalo';
+  String get health_devices_title => 'Switirhisiwa leswi Hlanganisiweke & Swiambalo';
 
   @override
-  String get health_devices_desc =>
-      'Lawula ti-smartwatch leti hlanganisiweke hi ti-pair, swilandzelerisi swa ku ringanela, na switwi swa rihanyo.';
+  String get health_devices_desc => 'Lawula ti-smartwatch leti hlanganisiweke hi ti-pair, swilandzelerisi swa ku ringanela, na switwi swa rihanyo.';
 
   @override
   String get health_workout_editor_title => 'Hlela Ku Titoloveta';
@@ -1347,15 +1284,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get health_workout_duration_label => 'Nkarhi (timinete) .';
 
   @override
-  String get health_workout_calories_label =>
-      'Tikhilojulu leti ringanyetiweke (kcal) .';
+  String get health_workout_calories_label => 'Tikhilojulu leti ringanyetiweke (kcal) .';
 
   @override
   String get health_workout_date_label => 'Siku na Nkarhi';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'Mepe wa Wena wa Ndlela lowu endleriweke Munhu';
+  String get plan_daily_wellness_roadmap => 'Mepe wa Wena wa Ndlela lowu endleriweke Munhu';
 
   @override
   String get plan_morning_routine => 'Xiyimiso Xa Mixo';
@@ -1370,15 +1305,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get plan_coach_badge => 'Muleteri wa Bloomi AI';
 
   @override
-  String get plan_weekly_overview =>
-      'Ku kongomisa eka Vuhlayiseki bya Masiku ya 7';
+  String get plan_weekly_overview => 'Ku kongomisa eka Vuhlayiseki bya Masiku ya 7';
 
   @override
   String get plan_targets_title => 'Swikongomelo & Tipakani ta Vuhlayiseki';
 
   @override
-  String get plan_calorie_budget_label =>
-      'Mpimanyeto wa Tikhalori ta Siku na Siku';
+  String get plan_calorie_budget_label => 'Mpimanyeto wa Tikhalori ta Siku na Siku';
 
   @override
   String get plan_water_budget_label => 'Xikongomiso xa Mati xa Siku na Siku';
@@ -1424,16 +1357,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get profile_gender_other => 'Swin\'wana / Swi tsakela ku nga vuli';
 
   @override
-  String get profile_activity_sedentary =>
-      'Ku tshama ehansi (Ku endla vutiolori switsongo ku ya eka ku nga endli vutiolori) .';
+  String get profile_activity_sedentary => 'Ku tshama ehansi (Ku endla vutiolori switsongo ku ya eka ku nga endli vutiolori) .';
 
   @override
-  String get profile_activity_light =>
-      'Ku tirha hi ku olova (1-3 wa masiku/vhiki) .';
+  String get profile_activity_light => 'Ku tirha hi ku olova (1-3 wa masiku/vhiki) .';
 
   @override
-  String get profile_activity_moderate =>
-      'Ku tirha hi xiringaniso (3-5 wa masiku/vhiki) .';
+  String get profile_activity_moderate => 'Ku tirha hi xiringaniso (3-5 wa masiku/vhiki) .';
 
   @override
   String get profile_activity_very => 'Swi tirha swinene (6-7 wa masiku/vhiki)';
@@ -1442,16 +1372,13 @@ class AppLocalizationsTs extends AppLocalizations {
   String get settings_wear_os_header => 'Ambala OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Nghenisa tile ya Bloomi na xiphiqo eka wachi ya wena ya Wear OS ku languta tikhilojulu, mati, na magoza.';
+  String get settings_wear_os_desc => 'Nghenisa tile ya Bloomi na xiphiqo eka wachi ya wena ya Wear OS ku languta tikhilojulu, mati, na magoza.';
 
   @override
-  String get settings_widgets_header =>
-      'Switirhisiwa swa Android leswi tirhisanaka';
+  String get settings_widgets_header => 'Switirhisiwa swa Android leswi tirhisanaka';
 
   @override
-  String get settings_widgets_desc =>
-      'Pin switirhisiwa swa nkarhi wa xiviri eka xikirini xa le kaya xa xitirhisiwa xa wena leswaku u kuma ku pfuxetiwa ka xihatla.';
+  String get settings_widgets_desc => 'Pin switirhisiwa swa nkarhi wa xiviri eka xikirini xa le kaya xa xitirhisiwa xa wena leswaku u kuma ku pfuxetiwa ka xihatla.';
 
   @override
   String get settings_about_header => 'Malunghana na Bloomi';
@@ -1463,8 +1390,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get settings_about_build => 'Aka 100';
 
   @override
-  String get settings_about_credits =>
-      'Yi endliwe hi vukheta leswaku yi hanya hi mianakanyo, leyi hanyeke kahle.';
+  String get settings_about_credits => 'Yi endliwe hi vukheta leswaku yi hanya hi mianakanyo, leyi hanyeke kahle.';
 
   @override
   String get settings_terms_header => 'Mimpimanyeto na Swipimelo';
@@ -1476,8 +1402,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get settings_delete_header => 'Susa akhawunti & Data';
 
   @override
-  String get settings_delete_warning =>
-      'Xiendlo lexi a xi nge tlheriseriwi endzhaku. Swakudya swa wena hinkwaswo, ku titoloveta, swilo swa nkoka ni xivumbeko xa wena swi ta susiwa hilaha ku nga heriki.';
+  String get settings_delete_warning => 'Xiendlo lexi a xi nge tlheriseriwi endzhaku. Swakudya swa wena hinkwaswo, ku titoloveta, swilo swa nkoka ni xivumbeko xa wena swi ta susiwa hilaha ku nga heriki.';
 
   @override
   String get settings_delete_confirm_btn => 'Susa hi laha ku nga heriki';
@@ -1486,8 +1411,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get onboard_welcome_headline => 'Mi amukeriwile eka Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Ku landzelerisa ka vuhlayiseki byo olova, hi miehleketo loku endleriweke ku rhendzela vutomi bya wena.';
+  String get onboard_welcome_tagline => 'Ku landzelerisa ka vuhlayiseki byo olova, hi miehleketo loku endleriweke ku rhendzela vutomi bya wena.';
 
   @override
   String get onboard_step_about => 'Malunghana na Wena';
@@ -1505,8 +1429,7 @@ class AppLocalizationsTs extends AppLocalizations {
   String get onboard_step_plan => 'Swi lunghekile!';
 
   @override
-  String get onboard_health_connect_perm =>
-      'Mfikelelo wa Vuhlanganisi bya Rihanyo';
+  String get onboard_health_connect_perm => 'Mfikelelo wa Vuhlanganisi bya Rihanyo';
 
   @override
   String get onboard_step_sensors_perm => 'Sensor ya Xibalo xa Goza';
@@ -1527,31 +1450,25 @@ class AppLocalizationsTs extends AppLocalizations {
   String get notif_channel_hydration_name => 'Swikhomela-ndhawu swa Hydration';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Switsundzuxo swa mati yo olova siku hinkwaro';
+  String get notif_channel_hydration_desc => 'Switsundzuxo swa mati yo olova siku hinkwaro';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Switsundzuxo swa Swakudya & Swakudya';
+  String get notif_channel_nutrition_name => 'Switsundzuxo swa Swakudya & Swakudya';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Switsundzuxo swa xitsundzuxo xa swakudya swa nimixo, swa ninhlikanhi ni swa nimadyambu';
+  String get notif_channel_nutrition_desc => 'Switsundzuxo swa xitsundzuxo xa swakudya swa nimixo, swa ninhlikanhi ni swa nimadyambu';
 
   @override
   String get notif_channel_steps_name => 'Swiendlakalo swa nkoka swa magoza';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Minkhuvo loko u fikelela swikongomelo swa magoza ya siku na siku';
+  String get notif_channel_steps_desc => 'Minkhuvo loko u fikelela swikongomelo swa magoza ya siku na siku';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Ku Kamberiwa ka Rihanyo & Swilo swa Nkoka';
+  String get notif_channel_vitals_name => 'Ku Kamberiwa ka Rihanyo & Swilo swa Nkoka';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Switsundzuxo swa ku hunguta ku tika na ku etlela';
+  String get notif_channel_vitals_desc => 'Switsundzuxo swa ku hunguta ku tika na ku etlela';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get offline => 'अफलाइन मोड';
 
   @override
-  String get offline_sub =>
-      'परिवर्तनं एकवारं पुनः संयोजितं कृत्वा समन्वयनं भविष्यति';
+  String get offline_sub => 'परिवर्तनं एकवारं पुनः संयोजितं कृत्वा समन्वयनं भविष्यति';
 
   @override
   String get undo => 'पूर्ववत';
@@ -357,15 +355,13 @@ class AppLocalizationsSa extends AppLocalizations {
   String get food_total_calories => 'कुल कैलोरी';
 
   @override
-  String get food_empty_meal =>
-      'अस्य भोजनस्य कृते अद्यापि कोऽपि आहारः लॉग् न कृतः';
+  String get food_empty_meal => 'अस्य भोजनस्य कृते अद्यापि कोऽपि आहारः लॉग् न कृतः';
 
   @override
   String get food_empty_diary => 'अस्य दिवसस्य कृते भोजनं न लॉग् कृतम्';
 
   @override
-  String get food_log_first_meal =>
-      'प्रथमं स्वादिष्टं भोजनं लॉग् कर्तुं + ट्याप् कुर्वन्तु';
+  String get food_log_first_meal => 'प्रथमं स्वादिष्टं भोजनं लॉग् कर्तुं + ट्याप् कुर्वन्तु';
 
   @override
   String get food_quick_add => 'त्वरित योजयतु';
@@ -392,8 +388,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get food_macro_summary => 'स्थूलपोषकविच्छेदः';
 
   @override
-  String get food_delete_meal_confirm =>
-      'किं भवन्तः निश्चयेन एतत् द्रव्यं हर्तुं इच्छन्ति?';
+  String get food_delete_meal_confirm => 'किं भवन्तः निश्चयेन एतत् द्रव्यं हर्तुं इच्छन्ति?';
 
   @override
   String get food_item_deleted => 'खाद्यपदार्थः निष्कासितः';
@@ -434,15 +429,13 @@ class AppLocalizationsSa extends AppLocalizations {
   String get barcode_title => 'बारकोड स्कैनर';
 
   @override
-  String get barcode_align =>
-      'कॅमेरा-चतुष्कोणस्य अन्तः बारकोड्-संरेखणं कुर्वन्तु';
+  String get barcode_align => 'कॅमेरा-चतुष्कोणस्य अन्तः बारकोड्-संरेखणं कुर्वन्तु';
 
   @override
   String get barcode_not_found => 'उत्पादः दत्तांशकोशे न प्राप्तः';
 
   @override
-  String get barcode_premium_feature =>
-      'Bloomi Pro इत्यनेन बारकोड् स्कैनिङ्ग् उपलभ्यते';
+  String get barcode_premium_feature => 'Bloomi Pro इत्यनेन बारकोड् स्कैनिङ्ग् उपलभ्यते';
 
   @override
   String get camera_title => 'ए आई खाद्य स्कैनर';
@@ -505,8 +498,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get water_custom_amount => 'कस्टम राशि';
 
   @override
-  String get water_reminder_tip =>
-      'स्थिरशक्तिं प्राप्तुं दिनभरि नियमितरूपेण जलं पिबन्तु।';
+  String get water_reminder_tip => 'स्थिरशक्तिं प्राप्तुं दिनभरि नियमितरूपेण जलं पिबन्तु।';
 
   @override
   String water_logged_toast(Object amount) {
@@ -675,43 +667,37 @@ class AppLocalizationsSa extends AppLocalizations {
   String get appearance_theme => 'रूप एवं विषय';
 
   @override
-  String get appearance_theme_sub =>
-      'डार्क, लाइट, सिस्टम मोड & एप् बैकग्राउंड विकल्प';
+  String get appearance_theme_sub => 'डार्क, लाइट, सिस्टम मोड & एप् बैकग्राउंड विकल्प';
 
   @override
   String get permissions => 'अनुमतिः & प्रणाली अभिगमः';
 
   @override
-  String get permissions_sub =>
-      'हेल्थ कनेक्ट, स्टेप सेंसर, जीपीएस, सूचना एवं कैमरा';
+  String get permissions_sub => 'हेल्थ कनेक्ट, स्टेप सेंसर, जीपीएस, सूचना एवं कैमरा';
 
   @override
   String get reminders_notifications => 'स्मरण एवं सूचनाएँ';
 
   @override
-  String get reminders_sub =>
-      'भोजनस्य समयः, जलं, वजनस्य चेक-इनं & शयनावसरे स्मरणं च';
+  String get reminders_sub => 'भोजनस्य समयः, जलं, वजनस्य चेक-इनं & शयनावसरे स्मरणं च';
 
   @override
   String get units_of_measurement => 'मापनस्य एककाः';
 
   @override
-  String get units_sub =>
-      'मीट्रिक (किलो, सेमी, एमएल, कि.मी.) अथवा इम्पेरियल (lbs, ft/in, fl oz)';
+  String get units_sub => 'मीट्रिक (किलो, सेमी, एमएल, कि.मी.) अथवा इम्पेरियल (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'एप् भाषा';
 
   @override
-  String get language_sub =>
-      'English, हिन्दी (हिन्दी), Hinglish & 195+ global languages';
+  String get language_sub => 'English, हिन्दी (हिन्दी), Hinglish & 195+ global languages';
 
   @override
   String get home_screen_widgets => 'गृहपर्दे विजेट्';
 
   @override
-  String get widgets_sub =>
-      'लाइव एण्ड्रॉयड् विजेट्: हब, स्टेप्स, जल, पोषण & शुभंकर';
+  String get widgets_sub => 'लाइव एण्ड्रॉयड् विजेट्: हब, स्टेप्स, जल, पोषण & शुभंकर';
 
   @override
   String get wear_os_watch_app => 'ओएस वॉच एप्लिकेशन पहनें';
@@ -726,15 +712,13 @@ class AppLocalizationsSa extends AppLocalizations {
   String get nutrition_targets => 'पोषण लक्ष्य एवं मैक्रो विभाजन';
 
   @override
-  String get nutrition_targets_sub =>
-      'कैलोरी लक्ष्यं, प्रोटीनम्, कार्ब्स्, वसा & जलं लक्ष्यम्';
+  String get nutrition_targets_sub => 'कैलोरी लक्ष्यं, प्रोटीनम्, कार्ब्स्, वसा & जलं लक्ष्यम्';
 
   @override
   String get weekly_recap => 'साप्ताहिक कल्याण पुनः संक्षेप';
 
   @override
-  String get weekly_recap_sub =>
-      '7-दिवसीय कैलोरी औसत, मैक्रो अनुपात & सर्वोत्तम दिवस';
+  String get weekly_recap_sub => '7-दिवसीय कैलोरी औसत, मैक्रो अनुपात & सर्वोत्तम दिवस';
 
   @override
   String get streaks_milestones => 'लकीर एवं माइलस्टोन';
@@ -749,22 +733,19 @@ class AppLocalizationsSa extends AppLocalizations {
   String get devices_hub => 'उपकरण एवं स्मार्टवॉच हब';
 
   @override
-  String get devices_hub_sub =>
-      'हेल्थ कनेक्ट, गैलेक्सी वॉच, पिक्सेल वॉच, गार्मिन';
+  String get devices_hub_sub => 'हेल्थ कनेक्ट, गैलेक्सी वॉच, पिक्सेल वॉच, गार्मिन';
 
   @override
   String get surroundings_weather => 'परिवेश एवं मौसम';
 
   @override
-  String get surroundings_sub =>
-      'वायु गुणवत्ता (AQI), UV index & मौसम जलीकरण युक्तयः';
+  String get surroundings_sub => 'वायु गुणवत्ता (AQI), UV index & मौसम जलीकरण युक्तयः';
 
   @override
   String get bloomi_pro => 'ब्लूमी प्रो सदस्यता';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 होम स्क्रीन विजेट् & vitals tracking';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 होम स्क्रीन विजेट् & vitals tracking';
 
   @override
   String get about_security => 'ABOUT & SECURITY इति विषये';
@@ -773,8 +754,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get about_bloomi => 'ब्लूमी विषये';
 
   @override
-  String get about_bloomi_sub =>
-      'विनिर्देशाः, संस्करणं, विशेषताः च निर्मायताम्';
+  String get about_bloomi_sub => 'विनिर्देशाः, संस्करणं, विशेषताः च निर्मायताम्';
 
   @override
   String get privacy_policy => 'गोपनीयता नीति';
@@ -792,8 +772,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get delete_account => 'खाता & डाटा विलोपयन्तु';
 
   @override
-  String get delete_account_sub =>
-      'स्थानीय SQLite आँकडा तथा क्लाउड् बैकअप अपरिवर्तनीयरूपेण मेटयन्तु';
+  String get delete_account_sub => 'स्थानीय SQLite आँकडा तथा क्लाउड् बैकअप अपरिवर्तनीयरूपेण मेटयन्तु';
 
   @override
   String get healthy_habits => 'सौम्य, स्थायि कल्याण-अभ्यासाः निर्मायताम्';
@@ -811,8 +790,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get no_matching_languages => 'न मेलमिलाः भाषाः प्राप्ताः';
 
   @override
-  String get try_searching =>
-      'देशीलिपिना अथवा आङ्ग्लवर्तनीद्वारा अन्वेषणं कुर्वन्तु';
+  String get try_searching => 'देशीलिपिना अथवा आङ्ग्लवर्तनीद्वारा अन्वेषणं कुर्वन्तु';
 
   @override
   String get partially_translated => 'आंशिकरूपेण अनुवादितम्';
@@ -841,8 +819,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get surroundings_humidity => 'आर्द्रता';
 
   @override
-  String get surroundings_hydration_advice =>
-      'वर्तमानमौसमस्य परिस्थितौ सुजलयुक्ताः भवन्तु।';
+  String get surroundings_hydration_advice => 'वर्तमानमौसमस्य परिस्थितौ सुजलयुक्ताः भवन्तु।';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -938,8 +915,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get onboard_welcome => 'ब्लूमी इत्यत्र स्वागतम्';
 
   @override
-  String get onboard_sub =>
-      'भवतः मित्रवतः, अफलाइन-प्रथम स्वास्थ्यं पोषणं च सहचरः।';
+  String get onboard_sub => 'भवतः मित्रवतः, अफलाइन-प्रथम स्वास्थ्यं पोषणं च सहचरः।';
 
   @override
   String get onboard_get_started => 'आरभत';
@@ -975,15 +951,13 @@ class AppLocalizationsSa extends AppLocalizations {
   String get onboard_permissions_title => 'अनुमतिः & प्रणाली अभिगमः';
 
   @override
-  String get onboard_permissions_sub =>
-      'समन्वयनपदार्थाः, वर्कआउट्, स्मरणं च प्राप्तुं प्रदातुम्।';
+  String get onboard_permissions_sub => 'समन्वयनपदार्थाः, वर्कआउट्, स्मरणं च प्राप्तुं प्रदातुम्।';
 
   @override
   String get onboard_plan_ready_title => 'भवतः कस्टम् योजना सज्जा अस्ति!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'वयं केवलं भवतः कृते सौम्यम्, व्यक्तिगतं पोषणं, कल्याणं च मार्गचित्रं निर्मितवन्तः।';
+  String get onboard_plan_ready_sub => 'वयं केवलं भवतः कृते सौम्यम्, व्यक्तिगतं पोषणं, कल्याणं च मार्गचित्रं निर्मितवन्तः।';
 
   @override
   String get onboard_enter_bloomi => 'ब्लूमी इति प्रविशतु';
@@ -1070,8 +1044,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get home_health_permission_req => 'स्वास्थ्य कनेक्ट अनुमति आवश्यकी';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi इत्यस्य वास्तविकपदं, हृदयस्पन्दनं, वास्तविकसमये च मोबाईलगृहविजेट्-समन्वयनार्थं Health Connect-अनुमतिः आवश्यकी भवति ।';
+  String get home_health_permission_desc => 'Bloomi इत्यस्य वास्तविकपदं, हृदयस्पन्दनं, वास्तविकसमये च मोबाईलगृहविजेट्-समन्वयनार्थं Health Connect-अनुमतिः आवश्यकी भवति ।';
 
   @override
   String get home_allow_health => 'स्वास्थ्यं कनेक्ट् कर्तुं अनुमतिं ददातु';
@@ -1108,8 +1081,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get home_details => 'विवरणम्';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'व्यक्तिगत दैनिक लक्ष्यं & AI योजना अनलॉक कर्तुं उन्नयनं कुर्वन्तु';
+  String get home_upgrade_plan_desc => 'व्यक्तिगत दैनिक लक्ष्यं & AI योजना अनलॉक कर्तुं उन्नयनं कुर्वन्तु';
 
   @override
   String get home_unlock => 'अनलॉक 👑';
@@ -1151,8 +1123,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get food_barcode_found => 'उत्पादः प्राप्तः!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'वयं मुक्तदत्तांशकोशे एतत् बारकोड् न प्राप्नुमः । भवन्तः तत् रूढिगतभोजनरूपेण योजयितुं शक्नुवन्ति।';
+  String get food_barcode_not_found_desc => 'वयं मुक्तदत्तांशकोशे एतत् बारकोड् न प्राप्नुमः । भवन्तः तत् रूढिगतभोजनरूपेण योजयितुं शक्नुवन्ति।';
 
   @override
   String get food_add_custom_btn => 'Custom Food योजयन्तु';
@@ -1164,8 +1135,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get food_review_items => 'ज्ञात खाद्य पदार्थों की समीक्षा करें';
 
   @override
-  String get food_review_hint =>
-      'परिमाणं समायोजयन्तु अथवा किमपि अज्ञातं वस्तु निष्कासयन्तु';
+  String get food_review_hint => 'परिमाणं समायोजयन्तु अथवा किमपि अज्ञातं वस्तु निष्कासयन्तु';
 
   @override
   String get food_log_selected => 'चयनित खाद्य पदार्थों का लॉग करें';
@@ -1177,12 +1147,10 @@ class AppLocalizationsSa extends AppLocalizations {
   String get food_recent_title => 'अद्यतन खाद्य पदार्थ';
 
   @override
-  String get food_no_favourites =>
-      'अद्यापि प्रियभोजनं नास्ति। अत्र रक्षितुं कस्यापि भोजनस्य उपरि हृदयं टङ्कयन्तु।';
+  String get food_no_favourites => 'अद्यापि प्रियभोजनं नास्ति। अत्र रक्षितुं कस्यापि भोजनस्य उपरि हृदयं टङ्कयन्तु।';
 
   @override
-  String get food_no_recents =>
-      'अद्यतनं लॉग्स् कृतानि आहारपदार्थानि न प्राप्तानि।';
+  String get food_no_recents => 'अद्यतनं लॉग्स् कृतानि आहारपदार्थानि न प्राप्तानि।';
 
   @override
   String get food_nutrition_details_title => 'दैनिक पोषण विवरण';
@@ -1232,8 +1200,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get water_intake_history => 'अद्यतनं जलस्य लॉग्स्';
 
   @override
-  String get water_no_logs_today =>
-      'अद्य अद्यापि जलं न लॉगितम्। हाइड्रेट् कृत्वा द्रुतं योजयितुं बटनं ट्याप् कुर्वन्तु!';
+  String get water_no_logs_today => 'अद्य अद्यापि जलं न लॉगितम्। हाइड्रेट् कृत्वा द्रुतं योजयितुं बटनं ट्याप् कुर्वन्तु!';
 
   @override
   String get water_adjust_goal => 'दैनिक लक्ष्यं समायोजयन्तु';
@@ -1305,8 +1272,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get health_devices_title => 'संबद्ध उपकरण एवं धारणीय';
 
   @override
-  String get health_devices_desc =>
-      'युग्मितस्मार्टघटिकानां, फिटनेस ट्रैकरस्य, स्वास्थ्यसंवेदकानां च प्रबन्धनं कुर्वन्तु ।';
+  String get health_devices_desc => 'युग्मितस्मार्टघटिकानां, फिटनेस ट्रैकरस्य, स्वास्थ्यसंवेदकानां च प्रबन्धनं कुर्वन्तु ।';
 
   @override
   String get health_workout_editor_title => 'सम्पादन कसरत';
@@ -1406,15 +1372,13 @@ class AppLocalizationsSa extends AppLocalizations {
   String get settings_wear_os_header => 'ओएस कम्पैनियन एप्लिकेशन पहनें';
 
   @override
-  String get settings_wear_os_desc =>
-      'कैलोरी, जलं, चरणं च दृष्ट्वा स्वस्य Wear OS घडिके Bloomi टाइल् तथा जटिलता संस्थापयन्तु।';
+  String get settings_wear_os_desc => 'कैलोरी, जलं, चरणं च दृष्ट्वा स्वस्य Wear OS घडिके Bloomi टाइल् तथा जटिलता संस्थापयन्तु।';
 
   @override
   String get settings_widgets_header => 'अन्तरक्रियाशील एण्ड्रॉयड् विजेट्';
 
   @override
-  String get settings_widgets_desc =>
-      'तत्क्षणं अद्यतनीकरणार्थं स्वस्य उपकरणस्य मुखपृष्ठे वास्तविकसमयविजेट्-पिन् कुर्वन्तु ।';
+  String get settings_widgets_desc => 'तत्क्षणं अद्यतनीकरणार्थं स्वस्य उपकरणस्य मुखपृष्ठे वास्तविकसमयविजेट्-पिन् कुर्वन्तु ।';
 
   @override
   String get settings_about_header => 'ब्लूमी विषये';
@@ -1426,8 +1390,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get settings_about_build => 'निर्माणं १००';
 
   @override
-  String get settings_about_credits =>
-      'मनसा, स्वस्थजीवनस्य सावधानीपूर्वकं निर्मितम्।';
+  String get settings_about_credits => 'मनसा, स्वस्थजीवनस्य सावधानीपूर्वकं निर्मितम्।';
 
   @override
   String get settings_terms_header => 'नियमाः शर्ताः च';
@@ -1439,8 +1402,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get settings_delete_header => 'खाता & डाटा विलोपयन्तु';
 
   @override
-  String get settings_delete_warning =>
-      'एतत् कर्म न निवर्तयितुं शक्यते। भवतः सर्वाणि भोजनानि, वर्कआउट्, vitals, प्रोफाइल च स्थायिरूपेण विलोपिताः भविष्यन्ति।';
+  String get settings_delete_warning => 'एतत् कर्म न निवर्तयितुं शक्यते। भवतः सर्वाणि भोजनानि, वर्कआउट्, vitals, प्रोफाइल च स्थायिरूपेण विलोपिताः भविष्यन्ति।';
 
   @override
   String get settings_delete_confirm_btn => 'स्थायी रूप से विलोपन करें';
@@ -1449,8 +1411,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get onboard_welcome_headline => 'ब्लूमी ✨ इत्यत्र स्वागतम्';
 
   @override
-  String get onboard_welcome_tagline =>
-      'भवतः जीवनस्य परितः डिजाइनं कृतं सौम्यम्, मनःसन्तोषं कल्याणनिरीक्षणम्।';
+  String get onboard_welcome_tagline => 'भवतः जीवनस्य परितः डिजाइनं कृतं सौम्यम्, मनःसन्तोषं कल्याणनिरीक्षणम्।';
 
   @override
   String get onboard_step_about => 'भवतः विषये';
@@ -1495,8 +1456,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get notif_channel_nutrition_name => 'भोजन एवं पोषण स्मरण';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'प्रातःभोजनं, मध्याह्नभोजनं, रात्रिभोजनं च स्मरणसचेतनानि';
+  String get notif_channel_nutrition_desc => 'प्रातःभोजनं, मध्याह्नभोजनं, रात्रिभोजनं च स्मरणसचेतनानि';
 
   @override
   String get notif_channel_steps_name => 'सोपान माइलस्टोन';
@@ -1508,8 +1468,7 @@ class AppLocalizationsSa extends AppLocalizations {
   String get notif_channel_vitals_name => 'स्वास्थ्य एवं जीवनी जाँच';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'भारः शयनावसरे च वायु-अवक्षेपण-स्मारकाः';
+  String get notif_channel_vitals_desc => 'भारः शयनावसरे च वायु-अवक्षेपण-स्मारकाः';
 
   @override
   String get notif_action_log_water => '💧 लॉग +250ml';

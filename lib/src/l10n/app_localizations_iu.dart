@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get home_insights_title => 'ᐅᓪᓗᒥ ᖃᐅᔨᔭᐅᔪᑦ';
 
   @override
-  String get home_quote =>
-      'ᒥᑭᑦᑑᑎᑯᓗᐃᑦ ᑎᒥᒧᑦ ᐱᐅᔪᑦ ᓂᕈᐊᒐᒃᓴᐃᑦ ᓴᖅᑭᑦᑎᕙᒃᐳᑦ ᐱᕈᖅᐸᓪᓕᐊᔪᓂᒃ ᐊᓯᔾᔨᕐᓂᐅᔪᓂᒃ.';
+  String get home_quote => 'ᒥᑭᑦᑑᑎᑯᓗᐃᑦ ᑎᒥᒧᑦ ᐱᐅᔪᑦ ᓂᕈᐊᒐᒃᓴᐃᑦ ᓴᖅᑭᑦᑎᕙᒃᐳᑦ ᐱᕈᖅᐸᓪᓕᐊᔪᓂᒃ ᐊᓯᔾᔨᕐᓂᐅᔪᓂᒃ.';
 
   @override
   String get home_ai_coach_tip => 'ᐳᓘᒥ AI ᑲᒪᔨ';
@@ -437,8 +435,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get barcode_not_found => 'ᓂᐅᕕᐊᒃᓴᖅ ᓇᓂᔭᐅᙱᑦᑐᖅ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᖅᑯᖅᑕᐅᓯᒪᔪᓂ';
 
   @override
-  String get barcode_premium_feature =>
-      'ᓇᓗᓇᐃᒃᑯᑕᖅ ᑕᕐᕋᖅᑑᑎ ᐊᑐᐃᓐᓇᐅᔪᖅ Bloomi Pro-ᑯᑦ';
+  String get barcode_premium_feature => 'ᓇᓗᓇᐃᒃᑯᑕᖅ ᑕᕐᕋᖅᑑᑎ ᐊᑐᐃᓐᓇᐅᔪᖅ Bloomi Pro-ᑯᑦ';
 
   @override
   String get camera_title => 'AI ᓂᕿᓄᑦ ᑕᕐᕋᖅᑑᑎ';
@@ -670,50 +667,43 @@ class AppLocalizationsIu extends AppLocalizations {
   String get appearance_theme => 'ᑕᑯᒃᓴᐅᓂᖓ ᐊᒻᒪ ᑕᐃᒎᓯᖓ';
 
   @override
-  String get appearance_theme_sub =>
-      'ᑖᖅᑐᐊᓗᒃ, ᖃᐅᒪᔪᖅ, ᖃᕆᑕᐅᔭᒃᑯᑦ ᖃᓄᐃᓕᖓᓂᖓ ᐊᒻᒪ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᓄᐊᓂ ᓇᓖᕌᕈᑎᒃᓴᑦ';
+  String get appearance_theme_sub => 'ᑖᖅᑐᐊᓗᒃ, ᖃᐅᒪᔪᖅ, ᖃᕆᑕᐅᔭᒃᑯᑦ ᖃᓄᐃᓕᖓᓂᖓ ᐊᒻᒪ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᓄᐊᓂ ᓇᓖᕌᕈᑎᒃᓴᑦ';
 
   @override
   String get permissions => 'ᐱᔪᓐᓇᐅᑎᑦ ᐊᒻᒪ ᖃᕆᑕᐅᔭᕐᒧᑦ ᐊᑐᐃᓐᓇᖃᕐᓂᖅ';
 
   @override
-  String get permissions_sub =>
-      'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᔾᔪᑎᑦ, ᐊᓪᓗᕆᐊᕈᑎᑦ ᖃᐅᔨᓴᕈᑏᑦ, GPS, ᖃᐅᔨᒃᑲᐃᔾᔪᑏᑦ ᐊᒻᒪ ᐊᔾᔨᓕᐅᕈᑎ';
+  String get permissions_sub => 'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᔾᔪᑎᑦ, ᐊᓪᓗᕆᐊᕈᑎᑦ ᖃᐅᔨᓴᕈᑏᑦ, GPS, ᖃᐅᔨᒃᑲᐃᔾᔪᑏᑦ ᐊᒻᒪ ᐊᔾᔨᓕᐅᕈᑎ';
 
   @override
   String get reminders_notifications => 'ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ ᖃᐅᔨᒃᑲᐃᔾᔪᑏᓪᓗ';
 
   @override
-  String get reminders_sub =>
-      'ᓂᕆᓐᓇᐅᓂᖏᑦ, ᐃᒥᖅ, ᐅᖁᒪᐃᓐᓂᖏᑦ ᖃᐅᔨᓴᖅᑕᐅᓂᖏᑦ ᐊᒻᒪ ᓯᓂᓕᕌᖓᕕᑦ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ';
+  String get reminders_sub => 'ᓂᕆᓐᓇᐅᓂᖏᑦ, ᐃᒥᖅ, ᐅᖁᒪᐃᓐᓂᖏᑦ ᖃᐅᔨᓴᖅᑕᐅᓂᖏᑦ ᐊᒻᒪ ᓯᓂᓕᕌᖓᕕᑦ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ';
 
   @override
   String get units_of_measurement => 'ᐆᒃᑐᕋᐅᑎᑦ';
 
   @override
-  String get units_sub =>
-      'ᒥᐊᑐᕆᒃ (ᑭᓗᒍᕌᒻ, ᓯᓐᑎᒥᑕ, ᒥᓕ, ᑭᓛᒥᑐ) ᐅᕝᕙᓘᓐᓃᑦ ᐃᒻᐱᐅᕆᐅᓪ (ᐸᐅᓐᔅ, ᐃᓯᒐᐃᑦ/ᐃᓐᓯ, ᕗᓘᓐᓯ)';
+  String get units_sub => 'ᒥᐊᑐᕆᒃ (ᑭᓗᒍᕌᒻ, ᓯᓐᑎᒥᑕ, ᒥᓕ, ᑭᓛᒥᑐ) ᐅᕝᕙᓘᓐᓃᑦ ᐃᒻᐱᐅᕆᐅᓪ (ᐸᐅᓐᔅ, ᐃᓯᒐᐃᑦ/ᐃᓐᓯ, ᕗᓘᓐᓯ)';
 
   @override
   String get app_language => 'ᖃᕆᑕᐅᔭᒃᑯᑦ ᐅᖃᐅᓯᖅ';
 
   @override
-  String get language_sub =>
-      'ᖃᓪᓗᓈᑎᑐᑦ, हिन्दी (ᕼᐃᓐᑎ), ᕼᐃᓐᓕᔅ & 195+ ᓄᓇᕐᔪᐊᕐᒥ ᐅᖃᐅᓯᐅᔪᑦ';
+  String get language_sub => 'ᖃᓪᓗᓈᑎᑐᑦ, हिन्दी (ᕼᐃᓐᑎ), ᕼᐃᓐᓕᔅ & 195+ ᓄᓇᕐᔪᐊᕐᒥ ᐅᖃᐅᓯᐅᔪᑦ';
 
   @override
   String get home_screen_widgets => 'ᐊᖏᕐᕋᒥ ᑕᑯᒃᓴᐅᔪᖅ ᖃᕆᑕᐅᔭᕋᓛᑦ';
 
   @override
-  String get widgets_sub =>
-      'ᑕᑯᒃᓴᐅᑲᐅᑎᒋᔪᑦ Android ᖃᕆᑕᐅᔭᕋᓛᑦ: ᑐᑦᑕᕐᕕᒃ, ᐊᓪᓗᕆᐊᕈᑎᑦ, ᐃᒪᖅ, ᓂᕿᑦᑎᐊᕙᓕᕆᓂᖅ ᐊᒻᒪ ᓇᓗᓇᐃᒃᑯᑕᖅ';
+  String get widgets_sub => 'ᑕᑯᒃᓴᐅᑲᐅᑎᒋᔪᑦ Android ᖃᕆᑕᐅᔭᕋᓛᑦ: ᑐᑦᑕᕐᕕᒃ, ᐊᓪᓗᕆᐊᕈᑎᑦ, ᐃᒪᖅ, ᓂᕿᑦᑎᐊᕙᓕᕆᓂᖅ ᐊᒻᒪ ᓇᓗᓇᐃᒃᑯᑕᖅ';
 
   @override
   String get wear_os_watch_app => 'ᐊᑐᕐᓗᒍ OS ᑕᑯᓐᓇᒐᒃᓴᖅ';
 
   @override
-  String get wear_os_sub =>
-      'ᖃᕋᓴᐅᔭᒃᑯᑦ ᓯᕿᓐᖑᔭᖅ ᒪᓕᒃᑎ, ᑕᐃᒪᐃᑦᑐᑦ, ᐱᔭᕆᐊᑐᔪᑦ ᐊᒻᒪ ᐆᒪᔪᑦ ᐱᒻᒪᕆᐅᔪᑦ';
+  String get wear_os_sub => 'ᖃᕋᓴᐅᔭᒃᑯᑦ ᓯᕿᓐᖑᔭᖅ ᒪᓕᒃᑎ, ᑕᐃᒪᐃᑦᑐᑦ, ᐱᔭᕆᐊᑐᔪᑦ ᐊᒻᒪ ᐆᒪᔪᑦ ᐱᒻᒪᕆᐅᔪᑦ';
 
   @override
   String get goals_wellness => 'ᑐᕌᒐᒃᓴᑦ ᐊᒻᒪ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᖃᐅᔨᔭᐅᔪᑦ';
@@ -722,15 +712,13 @@ class AppLocalizationsIu extends AppLocalizations {
   String get nutrition_targets => 'ᓂᕿᑦᑎᐊᕙᓕᕆᓂᕐᒧᑦ ᑐᕌᒐᒃᓴᑦ ᐊᒻᒪ ᐊᖏᔪᒥᒃ ᐊᕕᒃᑐᐃᓂᖅ';
 
   @override
-  String get nutrition_targets_sub =>
-      'ᐆᒻᒪᖅᑯᑎᓄᑦ ᑐᕌᒐᒃᓴᖅ, ᓴᓗᒻᒪᖅᓴᐅᑎᑦ, ᖁᐊᖑᔪᑦ, ᐅᖅᓱᐃᑦ ᐊᒻᒪ ᐃᒥᖅ ᑐᕌᒐᒃᓴᖅ';
+  String get nutrition_targets_sub => 'ᐆᒻᒪᖅᑯᑎᓄᑦ ᑐᕌᒐᒃᓴᖅ, ᓴᓗᒻᒪᖅᓴᐅᑎᑦ, ᖁᐊᖑᔪᑦ, ᐅᖅᓱᐃᑦ ᐊᒻᒪ ᐃᒥᖅ ᑐᕌᒐᒃᓴᖅ';
 
   @override
   String get weekly_recap => 'ᐱᓇᓱᐊᕈᓯᑕᒫᑦ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᓇᐃᓈᖅᓯᒪᔪᑦ';
 
   @override
-  String get weekly_recap_sub =>
-      '7-ᓄᑦ ᐅᓪᓗᓄᑦ ᐆᒻᒪᖅᑯᑎᒃᓴᐃᑦ ᕿᑎᐊᓃᑦᑐᑦ, ᐊᖏᔪᒥᒃ ᖃᔅᓯᐅᓂᖏᑦ ᐊᒻᒪ ᐱᐅᓂᖅᐹᖅ ᐅᓪᓗᖅ';
+  String get weekly_recap_sub => '7-ᓄᑦ ᐅᓪᓗᓄᑦ ᐆᒻᒪᖅᑯᑎᒃᓴᐃᑦ ᕿᑎᐊᓃᑦᑐᑦ, ᐊᖏᔪᒥᒃ ᖃᔅᓯᐅᓂᖏᑦ ᐊᒻᒪ ᐱᐅᓂᖅᐹᖅ ᐅᓪᓗᖅ';
 
   @override
   String get streaks_milestones => 'ᓇᓗᓇᐃᒃᑯᑕᐃᑦ ᐊᒻᒪ ᓇᓗᓇᐃᒃᑯᑕᐃᑦ';
@@ -745,22 +733,19 @@ class AppLocalizationsIu extends AppLocalizations {
   String get devices_hub => 'ᖃᕆᑕᐅᔭᐃᑦ ᐊᒻᒪ ᖃᕋᓴᐅᔭᒃᑯᑦ ᓯᕿᓐᖑᔭᐃᑦ ᑐᑦᑕᕐᕕᖓᑦ';
 
   @override
-  String get devices_hub_sub =>
-      'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᔾᔪᑎ, ᒑᓚᒃᓯ ᓯᕿᙳᔭᖅ, ᐲᒃᓯᐅᓪ ᓯᕿᙳᔭᖅ, ᒑᒥᓐ';
+  String get devices_hub_sub => 'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᔾᔪᑎ, ᒑᓚᒃᓯ ᓯᕿᙳᔭᖅ, ᐲᒃᓯᐅᓪ ᓯᕿᙳᔭᖅ, ᒑᒥᓐ';
 
   @override
   String get surroundings_weather => 'ᖃᓂᒋᔮᓂ ᓯᓚᓗ';
 
   @override
-  String get surroundings_sub =>
-      'ᐊᓂᖅᓵᖅᑐᕐᓂᐅᑉ ᐱᐅᓂᖓ (AQI), UV ᓇᓗᓇᐃᒃᑯᑕᖅ ᐊᒻᒪ ᓯᓚᐅᑉ ᖃᓄᐃᓐᓂᖓᓄᑦ ᐃᑲᔫᑎᒃᓴᑦ';
+  String get surroundings_sub => 'ᐊᓂᖅᓵᖅᑐᕐᓂᐅᑉ ᐱᐅᓂᖓ (AQI), UV ᓇᓗᓇᐃᒃᑯᑕᖅ ᐊᒻᒪ ᓯᓚᐅᑉ ᖃᓄᐃᓐᓂᖓᓄᑦ ᐃᑲᔫᑎᒃᓴᑦ';
 
   @override
   String get bloomi_pro => 'ᐳᓘᒥ ᐳᕉᒧᑦ ᐊᑭᓕᖅᓱᐃᓂᖅ';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI ᐸᕐᓇᐅᑎᓄᑦ ᑲᒪᔨ, ᑕᓪᓕᒪᑦ ᐊᖏᕐᕋᒥ ᑕᕐᕋᖅᑑᑎᓄᑦ ᖃᕆᑕᐅᔭᕋᓛᑦ ᐊᒻᒪ ᐱᒻᒪᕆᐅᔪᓂᒃ ᖃᐅᔨᒪᓇᓱᐊᕐᓂᖅ';
+  String get bloomi_pro_sub => 'AI ᐸᕐᓇᐅᑎᓄᑦ ᑲᒪᔨ, ᑕᓪᓕᒪᑦ ᐊᖏᕐᕋᒥ ᑕᕐᕋᖅᑑᑎᓄᑦ ᖃᕆᑕᐅᔭᕋᓛᑦ ᐊᒻᒪ ᐱᒻᒪᕆᐅᔪᓂᒃ ᖃᐅᔨᒪᓇᓱᐊᕐᓂᖅ';
 
   @override
   String get about_security => 'ᒥᒃᓵᓄᑦ ᐊᒻᒪ ᐊᑦᑕᓇᔾᔭᐃᖅᓯᒪᓂᕐᒧᑦ';
@@ -775,8 +760,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get privacy_policy => 'ᑲᓐᖑᓇᖅᑐᓕᕆᓂᕐᒧᑦ ᐊᑐᐊᒐᖅ';
 
   @override
-  String get privacy_policy_sub =>
-      'ᖃᕆᑕᐅᔭᒃᑯᑦ-ᓯᕗᓪᓕᖅᐹᒥ, ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᑭᓯᒋᐊᕈᑎᒃᓴᑦ ᐋᖅᑭᒃᓯᒪᓂᖏᑦ';
+  String get privacy_policy_sub => 'ᖃᕆᑕᐅᔭᒃᑯᑦ-ᓯᕗᓪᓕᖅᐹᒥ, ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᑭᓯᒋᐊᕈᑎᒃᓴᑦ ᐋᖅᑭᒃᓯᒪᓂᖏᑦ';
 
   @override
   String get terms_conditions => 'ᒪᓕᒃᑕᐅᔭᕆᐊᓖᑦ ᒪᓕᒃᑕᐅᔭᕆᐊᓖᓪᓗ';
@@ -788,12 +772,10 @@ class AppLocalizationsIu extends AppLocalizations {
   String get delete_account => 'ᐲᖅᓯᓗᑎᑦ ᐊᑭᓕᒃᓴᒥᒃ ᑐᑭᓯᒋᐊᕈᑎᓂᒡᓗ';
 
   @override
-  String get delete_account_sub =>
-      'ᐅᑎᖅᑎᑕᐅᔪᓐᓇᖏᑦᑐᒃᑯᑦ ᐲᔭᐃᓂᖅ ᓄᓇᓕᖕᓂ SQLite ᑐᑭᓯᒋᐊᕈᑎᒃᓴᓂᒃ ᐊᒻᒪᓗ ᖃᕆᑕᐅᔭᒃᑯᑦ ᓇᓪᓕᐅᒃᑯᒫᓂᒃ';
+  String get delete_account_sub => 'ᐅᑎᖅᑎᑕᐅᔪᓐᓇᖏᑦᑐᒃᑯᑦ ᐲᔭᐃᓂᖅ ᓄᓇᓕᖕᓂ SQLite ᑐᑭᓯᒋᐊᕈᑎᒃᓴᓂᒃ ᐊᒻᒪᓗ ᖃᕆᑕᐅᔭᒃᑯᑦ ᓇᓪᓕᐅᒃᑯᒫᓂᒃ';
 
   @override
-  String get healthy_habits =>
-      'ᓴᓇᓗᑎᑦ ᓴᓗᒪᔪᓂᒃ, ᑕᐃᒪᐃᖏᓐᓇᕐᓂᐊᖅᑐᓂᒃ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᐊᑐᖅᑕᐅᕙᒃᑐᓂᒃ';
+  String get healthy_habits => 'ᓴᓇᓗᑎᑦ ᓴᓗᒪᔪᓂᒃ, ᑕᐃᒪᐃᖏᓐᓇᕐᓂᐊᖅᑐᓂᒃ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᐊᑐᖅᑕᐅᕙᒃᑐᓂᒃ';
 
   @override
   String get all_logs => 'ᒪᓕᒃᑕᐅᔭᕆᐊᓖᑦ ᑐᑭᓯᒋᐊᕈᑎᒃᓴᒃᑲ ᐊᒻᒪ ᑎᑎᕋᖅᓯᒪᔪᑦ';
@@ -808,8 +790,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get no_matching_languages => 'ᓇᓕᒧᒌᒃᑐᓂᒃ ᐅᖃᐅᓯᕐᓂᒃ ᓇᓂᓯᔪᖃᙱᑦᑐᖅ';
 
   @override
-  String get try_searching =>
-      'ᕿᓂᕋᓱᐊᕐᓗᑎᑦ ᐃᓄᒃᑎᑐᑦ ᑎᑎᕋᐅᓯᒃᑯᑦ ᐅᕝᕙᓘᓐᓃᑦ ᖃᓪᓗᓈᑎᑐᑦ ᑎᑎᕋᐅᓯᒃᑯᑦ';
+  String get try_searching => 'ᕿᓂᕋᓱᐊᕐᓗᑎᑦ ᐃᓄᒃᑎᑐᑦ ᑎᑎᕋᐅᓯᒃᑯᑦ ᐅᕝᕙᓘᓐᓃᑦ ᖃᓪᓗᓈᑎᑐᑦ ᑎᑎᕋᐅᓯᒃᑯᑦ';
 
   @override
   String get partially_translated => 'ᐃᓚᖓ ᐃᓄᒃᑎᑑᓕᖅᑎᑕᐅᓯᒪᔪᖅ';
@@ -934,8 +915,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get onboard_welcome => 'ᑐᙵᓱᒋᑦ ᐳᓘᒥᒧᑦ';
 
   @override
-  String get onboard_sub =>
-      'ᑐᙵᓇᖅᑐᖅ, ᖃᕆᑕᐅᔭᒃᑯᑦ ᓯᕗᓪᓕᖅᐹᒥ ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᓂᕿᑦᑎᐊᕙᓕᕆᓂᕐᒧᓪᓗ ᒪᓕᒃᑎᒋᔭᐃᑦ.';
+  String get onboard_sub => 'ᑐᙵᓇᖅᑐᖅ, ᖃᕆᑕᐅᔭᒃᑯᑦ ᓯᕗᓪᓕᖅᐹᒥ ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᓂᕿᑦᑎᐊᕙᓕᕆᓂᕐᒧᓪᓗ ᒪᓕᒃᑎᒋᔭᐃᑦ.';
 
   @override
   String get onboard_get_started => 'ᐱᒋᐊᕈᑎᑦ';
@@ -971,15 +951,13 @@ class AppLocalizationsIu extends AppLocalizations {
   String get onboard_permissions_title => 'ᐱᔪᓐᓇᐅᑎᑦ ᐊᒻᒪ ᖃᕆᑕᐅᔭᕐᒧᑦ ᐊᑐᐃᓐᓇᖃᕐᓂᖅ';
 
   @override
-  String get onboard_permissions_sub =>
-      'ᑐᓂᓯᓗᑎᑦ ᐱᔪᓐᓇᕐᓂᕐᒥᒃ ᑐᑭᓕᐊᖅᑎᑦᑎᓂᕐᒧᑦ ᐊᓪᓗᕆᐊᕈᑎᓂᒃ, ᐱᙳᐊᕐᓂᐅᔪᓂᒃ, ᐊᒻᒪᓗ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑎᓂᒃ.';
+  String get onboard_permissions_sub => 'ᑐᓂᓯᓗᑎᑦ ᐱᔪᓐᓇᕐᓂᕐᒥᒃ ᑐᑭᓕᐊᖅᑎᑦᑎᓂᕐᒧᑦ ᐊᓪᓗᕆᐊᕈᑎᓂᒃ, ᐱᙳᐊᕐᓂᐅᔪᓂᒃ, ᐊᒻᒪᓗ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑎᓂᒃ.';
 
   @override
   String get onboard_plan_ready_title => 'ᐸᕐᓇᐅᑎᒋᔭᐃᑦ ᐊᑐᐃᓐᓇᐅᓕᖅᑐᖅ!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'ᓴᓇᓚᐅᖅᑐᒍᑦ ᓂᕿᑦᑎᐊᕙᓕᕆᓂᕐᒧᑦ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᓪᓗ ᐊᖅᑯᑎᒃᓴᒥᒃ ᐃᓕᒃᓯᓐᓄᑦ ᑐᕌᖓᔪᒥᒃ.';
+  String get onboard_plan_ready_sub => 'ᓴᓇᓚᐅᖅᑐᒍᑦ ᓂᕿᑦᑎᐊᕙᓕᕆᓂᕐᒧᑦ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᓪᓗ ᐊᖅᑯᑎᒃᓴᒥᒃ ᐃᓕᒃᓯᓐᓄᑦ ᑐᕌᖓᔪᒥᒃ.';
 
   @override
   String get onboard_enter_bloomi => 'ᐃᓯᕐᓗᑎᑦ ᐳᓘᒥᒧᑦ';
@@ -1063,12 +1041,10 @@ class AppLocalizationsIu extends AppLocalizations {
   String get home_unable_load => 'ᖃᕆᑕᐅᔭᕐᒨᕈᓐᓇᖏᑦᑐᖅ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑎᑎᕋᕐᕕᒃᓴᖅ';
 
   @override
-  String get home_health_permission_req =>
-      'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᓂᕐᒧᑦ ᐱᔪᓐᓇᐅᑎ ᐱᔭᕆᐊᖃᖅᑐᖅ';
+  String get home_health_permission_req => 'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᓂᕐᒧᑦ ᐱᔪᓐᓇᐅᑎ ᐱᔭᕆᐊᖃᖅᑐᖅ';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi ᐱᔭᕆᐊᖃᖅᐳᖅ Health Connect-ᑯᑦ ᐱᔪᓐᓇᐅᑎᖓᓂᒃ ᑎᒍᓯᔪᓐᓇᖁᓪᓗᒍ ᓱᓕᔪᓂᒃ ᐊᓪᓗᕆᐊᕈᑎᓂᒃ, ᐆᒻᒪᑎᐅᑉ ᓱᑲᖓᓂᒃ, ᐊᒻᒪ ᑐᑭᓕᐊᖅᑎᑦᑎᔪᓐᓇᖁᓪᓗᒍ ᓄᒃᑕᕋᐅᑎᓄᑦ ᐊᖏᕐᕋᕆᔭᐅᔪᓄᑦ ᖃᕆᑕᐅᔭᕋᓛᓂᒃ ᑕᐃᒪᐃᑎᓪᓗᒍ.';
+  String get home_health_permission_desc => 'Bloomi ᐱᔭᕆᐊᖃᖅᐳᖅ Health Connect-ᑯᑦ ᐱᔪᓐᓇᐅᑎᖓᓂᒃ ᑎᒍᓯᔪᓐᓇᖁᓪᓗᒍ ᓱᓕᔪᓂᒃ ᐊᓪᓗᕆᐊᕈᑎᓂᒃ, ᐆᒻᒪᑎᐅᑉ ᓱᑲᖓᓂᒃ, ᐊᒻᒪ ᑐᑭᓕᐊᖅᑎᑦᑎᔪᓐᓇᖁᓪᓗᒍ ᓄᒃᑕᕋᐅᑎᓄᑦ ᐊᖏᕐᕋᕆᔭᐅᔪᓄᑦ ᖃᕆᑕᐅᔭᕋᓛᓂᒃ ᑕᐃᒪᐃᑎᓪᓗᒍ.';
 
   @override
   String get home_allow_health => 'ᐱᔪᓐᓇᖅᑎᓪᓗᒍ ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᔨᒃᑯᑦ ᑲᓱᖅᓯᒪᓂᖏᑦ';
@@ -1105,8 +1081,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get home_details => 'ᓇᓗᓇᐃᔭᖅᓯᒪᔪᑦ';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'ᓄᑖᙳᕆᐊᖅᑎᑦᑎᓂᖅ ᒪᑐᐃᖅᓯᓂᕐᒧᑦ ᓇᖕᒥᓂᖅ ᖃᐅᑕᒫᑦ ᑐᕌᒐᒃᓴᓂᒃ ᐊᒻᒪ AI ᐸᕐᓇᐅᑎᒥᒃ';
+  String get home_upgrade_plan_desc => 'ᓄᑖᙳᕆᐊᖅᑎᑦᑎᓂᖅ ᒪᑐᐃᖅᓯᓂᕐᒧᑦ ᓇᖕᒥᓂᖅ ᖃᐅᑕᒫᑦ ᑐᕌᒐᒃᓴᓂᒃ ᐊᒻᒪ AI ᐸᕐᓇᐅᑎᒥᒃ';
 
   @override
   String get home_unlock => 'ᒪᑐᐃᖅᓯᓂᖅ 👑';
@@ -1148,8 +1123,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get food_barcode_found => 'ᓂᐅᕕᐊᒃᓴᖅ ᓇᓂᔭᐅᔪᖅ!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'ᓇᓂᔪᓐᓇᓚᐅᙱᓇᑦᑎᒍ ᑖᓐᓇ ᓇᓗᓇᐃᒃᑯᑕᖅ ᒪᑐᐃᖓᔪᒥ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᖅᑯᐃᕕᒻᒥ. ᐃᓚᓕᐅᑎᔪᓐᓇᖅᑕᐃᑦ ᓂᕿᐅᓗᓂ.';
+  String get food_barcode_not_found_desc => 'ᓇᓂᔪᓐᓇᓚᐅᙱᓇᑦᑎᒍ ᑖᓐᓇ ᓇᓗᓇᐃᒃᑯᑕᖅ ᒪᑐᐃᖓᔪᒥ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᖅᑯᐃᕕᒻᒥ. ᐃᓚᓕᐅᑎᔪᓐᓇᖅᑕᐃᑦ ᓂᕿᐅᓗᓂ.';
 
   @override
   String get food_add_custom_btn => 'ᐃᓚᓯᓗᑎᑦ ᓇᖕᒥᓂᖅ ᓂᕿᓂᒃ';
@@ -1161,8 +1135,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get food_review_items => 'ᕿᒥᕐᕈᓗᒋᑦ ᖃᐅᔨᔭᐅᓯᒪᔪᑦ ᓂᖀᑦ';
 
   @override
-  String get food_review_hint =>
-      'ᐋᖅᑭᒋᐊᕐᓗᒋᑦ ᐊᒥᓲᓂᖏᑦ ᐅᕝᕙᓘᓐᓃᑦ ᐲᕐᓗᒋᑦ ᓇᓕᐊᑐᐃᓐᓇᖅ ᐃᓕᓴᕆᔭᐅᓯᒪᙱᑦᑐᖅ ᓱᓇᒃᑯᑖᖅ';
+  String get food_review_hint => 'ᐋᖅᑭᒋᐊᕐᓗᒋᑦ ᐊᒥᓲᓂᖏᑦ ᐅᕝᕙᓘᓐᓃᑦ ᐲᕐᓗᒋᑦ ᓇᓕᐊᑐᐃᓐᓇᖅ ᐃᓕᓴᕆᔭᐅᓯᒪᙱᑦᑐᖅ ᓱᓇᒃᑯᑖᖅ';
 
   @override
   String get food_log_selected => 'ᑎᑎᕋᖅᓯᒪᔪᑦ ᓂᕈᐊᖅᑕᐅᓯᒪᔪᑦ ᓂᖀᑦ';
@@ -1174,8 +1147,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get food_recent_title => 'ᒫᓐᓇᕈᓘᓚᐅᖅᑐᖅ ᓂᖀᑦ';
 
   @override
-  String get food_no_favourites =>
-      'ᐱᐅᒋᓂᖅᐹᒃᑲ ᓂᕿᑦ ᓱᓕ. ᓇᕿᓪᓗᒍ ᐆᒻᒪᑎ ᓇᓕᐊᖕᓄᑐᐃᓐᓇᖅ ᓂᕿᒧᑦ ᑕᒫᓂ ᐊᑐᙱᓐᓂᖅᓴᐅᖁᓪᓗᑎᑦ.';
+  String get food_no_favourites => 'ᐱᐅᒋᓂᖅᐹᒃᑲ ᓂᕿᑦ ᓱᓕ. ᓇᕿᓪᓗᒍ ᐆᒻᒪᑎ ᓇᓕᐊᖕᓄᑐᐃᓐᓇᖅ ᓂᕿᒧᑦ ᑕᒫᓂ ᐊᑐᙱᓐᓂᖅᓴᐅᖁᓪᓗᑎᑦ.';
 
   @override
   String get food_no_recents => 'ᒫᓐᓇᕈᓘᓚᐅᖅᑐᖅ ᑎᑎᕋᖅᑕᐅᓯᒪᔪᓂᒃ ᓂᕿᓂᒃ ᓇᓂᓯᔪᖃᓚᐅᙱᑦᑐᖅ.';
@@ -1228,8 +1200,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get water_intake_history => 'ᐅᓪᓗᒥ ᐃᒪᕐᒧᑦ ᑎᑎᕋᖅᓯᒪᔪᑦ';
 
   @override
-  String get water_no_logs_today =>
-      'ᐃᒪᖅ ᓱᓕ ᐅᓪᓗᒥ ᑎᑎᕋᖅᑕᐅᓯᒪᙱᑦᑐᖅ. ᕼᐊᐃᑐᕆᑦ ᐊᒻᒪᓗ ᓇᕿᓪᓗᒍ ᑐᐊᕕᕐᓇᖅᑐᒃᑯᑦ ᐃᓚᓯᓂᖅ ᓇᕿᑦᑕᒐᖅ!';
+  String get water_no_logs_today => 'ᐃᒪᖅ ᓱᓕ ᐅᓪᓗᒥ ᑎᑎᕋᖅᑕᐅᓯᒪᙱᑦᑐᖅ. ᕼᐊᐃᑐᕆᑦ ᐊᒻᒪᓗ ᓇᕿᓪᓗᒍ ᑐᐊᕕᕐᓇᖅᑐᒃᑯᑦ ᐃᓚᓯᓂᖅ ᓇᕿᑦᑕᒐᖅ!';
 
   @override
   String get water_adjust_goal => 'ᐋᖅᑭᒋᐊᕐᓗᒍ ᖃᐅᑕᒫᑦ ᑐᕌᒐᒃᓴᖅ';
@@ -1265,8 +1236,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get health_history_trends => 'ᑭᖑᓂᑦᑎᓐᓂ ᐃᓕᖅᑯᓯᐅᕙᒃᑐᑦ';
 
   @override
-  String get health_sync_success =>
-      'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑐᑭᓯᒋᐊᕈᑎᒃᓴᑦ ᑐᑭᓕᐊᖅᑎᑕᐅᑦᑎᐊᖅᐳᑦ!';
+  String get health_sync_success => 'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑐᑭᓯᒋᐊᕈᑎᒃᓴᑦ ᑐᑭᓕᐊᖅᑎᑕᐅᑦᑎᐊᖅᐳᑦ!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1302,8 +1272,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get health_devices_title => 'ᑲᓱᖅᓯᒪᔪᑦ ᖃᕆᑕᐅᔭᐃᑦ ᐊᑐᖅᑕᐅᔪᓐᓇᖅᑐᓪᓗ';
 
   @override
-  String get health_devices_desc =>
-      'ᐊᐅᓚᑦᑎᓗᑎᑦ ᒪᕐᕉᖕᓂᒃ ᖃᕋᓴᐅᔭᒃᑯᑦ ᓯᕿᓐᖑᔭᕐᓂᒃ, ᐃᖃᐃᓕᓴᕐᓂᕐᒧᑦ ᖃᐅᔨᒪᔾᔪᑎᓂᒃ, ᐊᒻᒪᓗ ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᖃᐅᔨᒪᔾᔪᑎᓂᒃ.';
+  String get health_devices_desc => 'ᐊᐅᓚᑦᑎᓗᑎᑦ ᒪᕐᕉᖕᓂᒃ ᖃᕋᓴᐅᔭᒃᑯᑦ ᓯᕿᓐᖑᔭᕐᓂᒃ, ᐃᖃᐃᓕᓴᕐᓂᕐᒧᑦ ᖃᐅᔨᒪᔾᔪᑎᓂᒃ, ᐊᒻᒪᓗ ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᖃᐅᔨᒪᔾᔪᑎᓂᒃ.';
 
   @override
   String get health_workout_editor_title => 'ᐋᖅᑭᒋᐊᕐᓗᒍ ᐱᓕᒻᒪᒃᓴᕐᓂᖅ';
@@ -1403,15 +1372,13 @@ class AppLocalizationsIu extends AppLocalizations {
   String get settings_wear_os_header => 'ᐊᑐᕐᓗᒍ OS ᑲᒻᐸᓂ ᖃᕆᑕᐅᔭᒃᑯᑦ ᑐᒃᓯᕋᐅᑎ';
 
   @override
-  String get settings_wear_os_desc =>
-      'ᐋᖅᑭᒃᓯᓗᑎᑦ Bloomi ᑕᐃᒪᐃᑦᑐᒥᒃ ᐊᒻᒪᓗ ᓇᓗᓇᐃᒃᑯᑕᕐᒥᒃ Wear OS ᓯᕿᓐᖑᔭᕐᓄᑦ ᑕᑯᓇᒍᓐᓇᖁᓪᓗᑎᑦ ᐆᒻᒪᖅᑯᑎᓂᒃ, ᐃᒪᕐᒥᒃ, ᐊᒻᒪᓗ ᖁᒻᒧᐊᒃᑎᑕᐅᓯᒪᔪᓂᒃ.';
+  String get settings_wear_os_desc => 'ᐋᖅᑭᒃᓯᓗᑎᑦ Bloomi ᑕᐃᒪᐃᑦᑐᒥᒃ ᐊᒻᒪᓗ ᓇᓗᓇᐃᒃᑯᑕᕐᒥᒃ Wear OS ᓯᕿᓐᖑᔭᕐᓄᑦ ᑕᑯᓇᒍᓐᓇᖁᓪᓗᑎᑦ ᐆᒻᒪᖅᑯᑎᓂᒃ, ᐃᒪᕐᒥᒃ, ᐊᒻᒪᓗ ᖁᒻᒧᐊᒃᑎᑕᐅᓯᒪᔪᓂᒃ.';
 
   @override
   String get settings_widgets_header => 'ᖃᕆᑕᐅᔭᕋᓛᑦ Android ᖃᕆᑕᐅᔭᕋᓛᑦ';
 
   @override
-  String get settings_widgets_desc =>
-      'ᓇᕿᓪᓗᒍ ᖃᖓᑦᑕᖅᑎᑕᐅᓯᒪᔪᒃᑯᑦ ᖃᕆᑕᐅᔭᕋᓛᑦ ᖃᕆᑕᐅᔭᕐᓄᑦ ᐊᖏᕐᕋᕆᔭᕐᓄᑦ ᑕᑯᒃᓴᐅᔪᒧᑦ ᓄᑖᙳᕆᐊᖅᑕᐅᑲᐅᑎᒋᔪᓐᓇᖁᓪᓗᒋᑦ.';
+  String get settings_widgets_desc => 'ᓇᕿᓪᓗᒍ ᖃᖓᑦᑕᖅᑎᑕᐅᓯᒪᔪᒃᑯᑦ ᖃᕆᑕᐅᔭᕋᓛᑦ ᖃᕆᑕᐅᔭᕐᓄᑦ ᐊᖏᕐᕋᕆᔭᕐᓄᑦ ᑕᑯᒃᓴᐅᔪᒧᑦ ᓄᑖᙳᕆᐊᖅᑕᐅᑲᐅᑎᒋᔪᓐᓇᖁᓪᓗᒋᑦ.';
 
   @override
   String get settings_about_header => 'ᐳᓘᒥᐅᑉ ᒥᒃᓵᓄᑦ';
@@ -1423,8 +1390,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get settings_about_build => 'ᓴᓇᓗᓂ 100';
 
   @override
-  String get settings_about_credits =>
-      'ᓴᓇᔭᐅᓯᒪᔪᖅ ᑲᒪᒋᔭᐅᑦᑎᐊᕐᓗᓂ ᐃᓱᒪᖃᑦᑎᐊᕐᓂᕐᒧᑦ, ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᐃᓅᓯᖃᕐᓂᕐᒧᑦ.';
+  String get settings_about_credits => 'ᓴᓇᔭᐅᓯᒪᔪᖅ ᑲᒪᒋᔭᐅᑦᑎᐊᕐᓗᓂ ᐃᓱᒪᖃᑦᑎᐊᕐᓂᕐᒧᑦ, ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᐃᓅᓯᖃᕐᓂᕐᒧᑦ.';
 
   @override
   String get settings_terms_header => 'ᒪᓕᒃᑕᐅᔭᕆᐊᓖᑦ ᒪᓕᒃᑕᐅᔭᕆᐊᓖᓪᓗ';
@@ -1436,8 +1402,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get settings_delete_header => 'ᐲᖅᓯᓗᑎᑦ ᐊᑭᓕᒃᓴᒥᒃ ᑐᑭᓯᒋᐊᕈᑎᓂᒡᓗ';
 
   @override
-  String get settings_delete_warning =>
-      'ᑖᓐᓇ ᖃᓄᐃᓕᐅᕈᑕᐅᔪᖅ ᐅᑎᖅᑎᑕᐅᔪᓐᓇᖏᑦᑐᖅ. ᓂᕆᔭᓕᒫᑎᑦ, ᐱᙳᐊᕐᓂᕆᕙᒃᑕᑎᑦ, ᐱᒻᒪᕆᐅᔪᑦ, ᐊᒻᒪᓗ ᓇᓗᓇᐃᒃᑯᑕᑎᑦ ᐲᖅᑕᐅᖏᓐᓇᕐᓂᐊᖅᑐᑦ.';
+  String get settings_delete_warning => 'ᑖᓐᓇ ᖃᓄᐃᓕᐅᕈᑕᐅᔪᖅ ᐅᑎᖅᑎᑕᐅᔪᓐᓇᖏᑦᑐᖅ. ᓂᕆᔭᓕᒫᑎᑦ, ᐱᙳᐊᕐᓂᕆᕙᒃᑕᑎᑦ, ᐱᒻᒪᕆᐅᔪᑦ, ᐊᒻᒪᓗ ᓇᓗᓇᐃᒃᑯᑕᑎᑦ ᐲᖅᑕᐅᖏᓐᓇᕐᓂᐊᖅᑐᑦ.';
 
   @override
   String get settings_delete_confirm_btn => 'ᐲᖅᑕᐅᖏᓐᓇᕐᓂᐊᕐᓗᓂ';
@@ -1446,8 +1411,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get onboard_welcome_headline => 'ᑐᙵᓱᒋᑦ ᐳᓘᒥᒧᑦ ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'ᓴᓗᒪᔪᖅ, ᐃᓱᒪᒃᑯᑦ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᖃᐅᔨᒪᔾᔪᑎ ᐋᖅᑭᒃᑕᐅᓯᒪᔪᖅ ᐃᓅᓯᕐᓄᑦ.';
+  String get onboard_welcome_tagline => 'ᓴᓗᒪᔪᖅ, ᐃᓱᒪᒃᑯᑦ ᖃᓄᐃᙱᑦᑎᐊᕐᓂᕐᒧᑦ ᖃᐅᔨᒪᔾᔪᑎ ᐋᖅᑭᒃᑕᐅᓯᒪᔪᖅ ᐃᓅᓯᕐᓄᑦ.';
 
   @override
   String get onboard_step_about => 'ᐃᕝᕕᑦ ᒥᒃᓵᓄᑦ';
@@ -1465,8 +1429,7 @@ class AppLocalizationsIu extends AppLocalizations {
   String get onboard_step_plan => 'ᐅᐸᓗᖓᐃᖅᓯᒪᓕᖅᐳᓯ!';
 
   @override
-  String get onboard_health_connect_perm =>
-      'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᓂᕐᒧᑦ ᐊᑐᐃᓐᓇᖃᕐᓂᖅ';
+  String get onboard_health_connect_perm => 'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᑲᓱᖅᓯᒪᓂᕐᒧᑦ ᐊᑐᐃᓐᓇᖃᕐᓂᖅ';
 
   @override
   String get onboard_step_sensors_perm => 'ᐊᓪᓗᕆᐊᕈᑎ ᓈᓴᐃᔾᔪᑎ';
@@ -1490,12 +1453,10 @@ class AppLocalizationsIu extends AppLocalizations {
   String get notif_channel_hydration_desc => 'ᐃᒥᕐᒥᒃ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑎᑦ ᐅᓪᓗᓕᒫᖅ';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'ᓂᕆᔭᒃᓴᓄᑦ ᓂᕿᑦᑎᐊᕙᓕᕆᓂᕐᒧᓪᓗ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ';
+  String get notif_channel_nutrition_name => 'ᓂᕆᔭᒃᓴᓄᑦ ᓂᕿᑦᑎᐊᕙᓕᕆᓂᕐᒧᓪᓗ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'ᐅᓪᓛᕈᒻᒥᑕᕐᓂᕐᒧᑦ, ᐅᓪᓗᕈᒻᒥᑕᕐᓂᕐᒧᑦ, ᓂᕆᓐᓇᕐᒧᓪᓗ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑎᑦ ᖃᐅᔨᒃᑲᐃᔾᔪᑏᑦ';
+  String get notif_channel_nutrition_desc => 'ᐅᓪᓛᕈᒻᒥᑕᕐᓂᕐᒧᑦ, ᐅᓪᓗᕈᒻᒥᑕᕐᓂᕐᒧᑦ, ᓂᕆᓐᓇᕐᒧᓪᓗ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑎᑦ ᖃᐅᔨᒃᑲᐃᔾᔪᑏᑦ';
 
   @override
   String get notif_channel_steps_name => 'ᐊᓪᓗᕆᐊᕈᑎᑦ ᓇᓗᓇᐃᒃᑯᑕᐃᑦ';
@@ -1504,12 +1465,10 @@ class AppLocalizationsIu extends AppLocalizations {
   String get notif_channel_steps_desc => 'ᖁᕕᐊᓲᑎᖃᕐᓂᖅ ᑎᑭᐅᑎᔭᕌᖓᑕ ᖃᐅᑕᒫᑦ ᑐᕌᒐᕆᔭᐅᔪᓄᑦ';
 
   @override
-  String get notif_channel_vitals_name =>
-      'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᐱᒻᒪᕆᐅᔪᓄᓪᓗ ᖃᐅᔨᓴᖅᑕᐅᓂᖅ';
+  String get notif_channel_vitals_name => 'ᐋᓐᓂᐊᖃᕐᓇᙱᑦᑐᓕᕆᓂᕐᒧᑦ ᐱᒻᒪᕆᐅᔪᓄᓪᓗ ᖃᐅᔨᓴᖅᑕᐅᓂᖅ';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'ᐅᖁᒪᐃᓐᓂᖅ ᐊᒻᒪ ᓯᓂᓕᕌᖓᕕᑦ ᓄᖅᑲᖓᑲᐃᓐᓇᕐᓂᕐᒧᑦ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ';
+  String get notif_channel_vitals_desc => 'ᐅᖁᒪᐃᓐᓂᖅ ᐊᒻᒪ ᓯᓂᓕᕌᖓᕕᑦ ᓄᖅᑲᖓᑲᐃᓐᓇᕐᓂᕐᒧᑦ ᐃᖅᑲᐃᑎᑦᑎᔾᔪᑏᑦ';
 
   @override
   String get notif_action_log_water => '💧 ᑎᑎᕋᖅᓯᒪᔪᑦ +250ᒥᓕ';

@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get offline => 'Modo Offline nisqa';
 
   @override
-  String get offline_sub =>
-      'Huk kuti musuqmanta tinkisqa kaptin tikraykunaqa tinkinqa';
+  String get offline_sub => 'Huk kuti musuqmanta tinkisqa kaptin tikraykunaqa tinkinqa';
 
   @override
   String get undo => 'Deshacer';
@@ -303,8 +301,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get home_insights_title => 'Kunan punchawpi Insights';
 
   @override
-  String get home_quote =>
-      'Huch’uy qhali akllanakuna t’ikaq t’ikraykunata paqarichimun.';
+  String get home_quote => 'Huch’uy qhali akllanakuna t’ikaq t’ikraykunata paqarichimun.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Entrenador';
@@ -358,23 +355,19 @@ class AppLocalizationsQu extends AppLocalizations {
   String get food_total_calories => 'Total Calorías nisqa';
 
   @override
-  String get food_empty_meal =>
-      'Manaraqmi mikhuykuna kay mikhuypaq registrasqachu';
+  String get food_empty_meal => 'Manaraqmi mikhuykuna kay mikhuypaq registrasqachu';
 
   @override
-  String get food_empty_diary =>
-      'Mana mikhuykuna registradochu kay p’unchawpaq';
+  String get food_empty_diary => 'Mana mikhuykuna registradochu kay p’unchawpaq';
 
   @override
-  String get food_log_first_meal =>
-      '+ ñit’iy ñawpaq sumaq mikhusqaykita registranaykipaq';
+  String get food_log_first_meal => '+ ñit’iy ñawpaq sumaq mikhusqaykita registranaykipaq';
 
   @override
   String get food_quick_add => 'Utqaylla Yanapay';
 
   @override
-  String get food_search_hint =>
-      'Maskay platokunata, frutakunata, dal, roti...';
+  String get food_search_hint => 'Maskay platokunata, frutakunata, dal, roti...';
 
   @override
   String get food_custom_recipe => 'Mikhuy & Receta Personalizada';
@@ -395,8 +388,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get food_macro_summary => 'Macronutriente nisqakunaq t’aqakuynin';
 
   @override
-  String get food_delete_meal_confirm =>
-      '¿Segurochu kanki kay elementota hurquyta munasqaykimanta?';
+  String get food_delete_meal_confirm => '¿Segurochu kanki kay elementota hurquyta munasqaykimanta?';
 
   @override
   String get food_item_deleted => 'Mikhuy imapas hurqusqa';
@@ -437,15 +429,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get barcode_title => 'Escáner de Código de barras nisqa';
 
   @override
-  String get barcode_align =>
-      'Camarapa marcon ukupi código de barras nisqakunata tupachiy';
+  String get barcode_align => 'Camarapa marcon ukupi código de barras nisqakunata tupachiy';
 
   @override
   String get barcode_not_found => 'Ruru mana tarisqa willay tantanapi';
 
   @override
-  String get barcode_premium_feature =>
-      'Bloomi Pro nisqawanmi código de barras nisqa escaneo nisqa kan';
+  String get barcode_premium_feature => 'Bloomi Pro nisqawanmi código de barras nisqa escaneo nisqa kan';
 
   @override
   String get camera_title => 'AI Mikhuy Escáner';
@@ -508,8 +498,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get water_custom_amount => 'Cantidad Personalizada';
 
   @override
-  String get water_reminder_tip =>
-      'Tukuy punchaw sapa kuti yakuta upyana, mana chiriyaspa kallpayuq kanaykipaq.';
+  String get water_reminder_tip => 'Tukuy punchaw sapa kuti yakuta upyana, mana chiriyaspa kallpayuq kanaykipaq.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -541,8 +530,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get workout_calories_burned => 'Calorías Ruphasqa';
 
   @override
-  String get workout_empty =>
-      'Mana entrenamientokuna kunan punchaw registrasqachu';
+  String get workout_empty => 'Mana entrenamientokuna kunan punchaw registrasqachu';
 
   @override
   String get workout_save_success => '¡Entrenamiento allinta qispichisqa!';
@@ -679,50 +667,43 @@ class AppLocalizationsQu extends AppLocalizations {
   String get appearance_theme => 'Apariencia & Tema';
 
   @override
-  String get appearance_theme_sub =>
-      'Tutayaq, K\'anchay, Sistema Modo & App Fondo Akllanakuna';
+  String get appearance_theme_sub => 'Tutayaq, K\'anchay, Sistema Modo & App Fondo Akllanakuna';
 
   @override
   String get permissions => 'Permisokuna & Sistemaman yaykuy';
 
   @override
-  String get permissions_sub =>
-      'Salud Conectar, Sensores de Paso, GPS, Willakuykuna & Cámara';
+  String get permissions_sub => 'Salud Conectar, Sensores de Paso, GPS, Willakuykuna & Cámara';
 
   @override
   String get reminders_notifications => 'Yuyarichiykuna & Willakuykuna';
 
   @override
-  String get reminders_sub =>
-      'Mikhuy pachakuna, yaku, llasaynin check-in & puñuna pacha yuyarichiykuna';
+  String get reminders_sub => 'Mikhuy pachakuna, yaku, llasaynin check-in & puñuna pacha yuyarichiykuna';
 
   @override
   String get units_of_measurement => 'Unidades de Medición nisqa';
 
   @override
-  String get units_sub =>
-      'Métrico (kg, cm, ml, km) utaq Imperial (lbs, ft/in, fl oz) .';
+  String get units_sub => 'Métrico (kg, cm, ml, km) utaq Imperial (lbs, ft/in, fl oz) .';
 
   @override
   String get app_language => 'App Simi';
 
   @override
-  String get language_sub =>
-      'Inglés, हिन्दी (Hindi), Hinglish & 195+ pachantinpi simikuna';
+  String get language_sub => 'Inglés, हिन्दी (Hindi), Hinglish & 195+ pachantinpi simikuna';
 
   @override
   String get home_screen_widgets => 'Pantalla qallariypi Widgets nisqakuna';
 
   @override
-  String get widgets_sub =>
-      'Kawsaq Android widgets: Hub, Pasos, Yaku, Nutrición & Mascota';
+  String get widgets_sub => 'Kawsaq Android widgets: Hub, Pasos, Yaku, Nutrición & Mascota';
 
   @override
   String get wear_os_watch_app => 'OS Watch App nisqawan churakuy';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch compañero, azulejos, complicaciones & kawsaq vitales';
+  String get wear_os_sub => 'Smartwatch compañero, azulejos, complicaciones & kawsaq vitales';
 
   @override
   String get goals_wellness => 'METAS & ALLIN KAWSAYMANTA IMAYNA RUWAYKUNA';
@@ -731,15 +712,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get nutrition_targets => 'Nutrición Objetivos & Macro Rakisqa';
 
   @override
-  String get nutrition_targets_sub =>
-      'Calorías meta, proteína, carbohidratos, wira & yaku meta';
+  String get nutrition_targets_sub => 'Calorías meta, proteína, carbohidratos, wira & yaku meta';
 
   @override
   String get weekly_recap => 'Semanal Bienestar Recap';
 
   @override
-  String get weekly_recap_sub =>
-      '7 p’unchaw calorías promedio, macro ratio & aswan allin p’unchaw';
+  String get weekly_recap_sub => '7 p’unchaw calorías promedio, macro ratio & aswan allin p’unchaw';
 
   @override
   String get streaks_milestones => 'Rayas & Hitos';
@@ -754,22 +733,19 @@ class AppLocalizationsQu extends AppLocalizations {
   String get devices_hub => 'Dispositivos & Smartwatch Hub nisqa';
 
   @override
-  String get devices_hub_sub =>
-      'Salud Conectar, Galaxia Reloj, Pixel Reloj, Garmin';
+  String get devices_hub_sub => 'Salud Conectar, Galaxia Reloj, Pixel Reloj, Garmin';
 
   @override
   String get surroundings_weather => 'Muyuriq & Tiempo';
 
   @override
-  String get surroundings_sub =>
-      'Wayra calidad (AQI), índice UV & pacha hidratación consejos';
+  String get surroundings_sub => 'Wayra calidad (AQI), índice UV & pacha hidratación consejos';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Suscripción nisqa';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 pantalla qallariy widgets & vitales qatiy';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 pantalla qallariy widgets & vitales qatiy';
 
   @override
   String get about_security => 'SOBRE & SEGURIDAD';
@@ -778,33 +754,28 @@ class AppLocalizationsQu extends AppLocalizations {
   String get about_bloomi => 'Bloomimanta';
 
   @override
-  String get about_bloomi_sub =>
-      'Especificaciones, versión, atribuciones nisqakunata ruway';
+  String get about_bloomi_sub => 'Especificaciones, versión, atribuciones nisqakunata ruway';
 
   @override
   String get privacy_policy => 'Sapanchasqa willakuy';
 
   @override
-  String get privacy_policy_sub =>
-      'Mana tinkisqa-ñawpaq, dispositivopi willay arquitectura';
+  String get privacy_policy_sub => 'Mana tinkisqa-ñawpaq, dispositivopi willay arquitectura';
 
   @override
   String get terms_conditions => 'Términos & Condiciones nisqakuna';
 
   @override
-  String get terms_conditions_sub =>
-      'Serviciomanta kamachiykuna chaymanta allin kawsay kamachiykuna';
+  String get terms_conditions_sub => 'Serviciomanta kamachiykuna chaymanta allin kawsay kamachiykuna';
 
   @override
   String get delete_account => 'Cuenta & Datos nisqa qulluy';
 
   @override
-  String get delete_account_sub =>
-      'Mana kutichiy atina llaqta SQLite willayta chaymanta phuyu waqaychasqakunata chinkachiy';
+  String get delete_account_sub => 'Mana kutichiy atina llaqta SQLite willayta chaymanta phuyu waqaychasqakunata chinkachiy';
 
   @override
-  String get healthy_habits =>
-      'Llampu, wiñaypaq allin kawsay costumbrekunata hatarichiy';
+  String get healthy_habits => 'Llampu, wiñaypaq allin kawsay costumbrekunata hatarichiy';
 
   @override
   String get all_logs => 'Mi Datos & Registros Rastreados';
@@ -819,8 +790,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get no_matching_languages => 'Mana tupaq simikuna tarisqachu';
 
   @override
-  String get try_searching =>
-      'Nativo qillqawan utaq inglés qillqawan maskayta kallpanchakuy';
+  String get try_searching => 'Nativo qillqawan utaq inglés qillqawan maskayta kallpanchakuy';
 
   @override
   String get partially_translated => 'Huk chikanpi tikrasqa';
@@ -849,8 +819,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get surroundings_humidity => 'Humedad nisqa';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Kunan pachakunapi allin hidratado kay.';
+  String get surroundings_hydration_advice => 'Kunan pachakunapi allin hidratado kay.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -946,8 +915,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get onboard_welcome => 'Allin hamusqayki Bloomi llaqtaman';
 
   @override
-  String get onboard_sub =>
-      'Amistadniyuq, mana internetpi-ñawpaqta qhali kaymanta chaymanta mikhuymanta compañeroyki.';
+  String get onboard_sub => 'Amistadniyuq, mana internetpi-ñawpaqta qhali kaymanta chaymanta mikhuymanta compañeroyki.';
 
   @override
   String get onboard_get_started => 'Qallariy';
@@ -983,16 +951,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get onboard_permissions_title => 'Permisokuna & Sistemaman yaykuy';
 
   @override
-  String get onboard_permissions_sub =>
-      'Sincronización llamkanakunaman, entrenamientokunaman chaymanta yuyarichiykunaman yaykuyta quy.';
+  String get onboard_permissions_sub => 'Sincronización llamkanakunaman, entrenamientokunaman chaymanta yuyarichiykunaman yaykuyta quy.';
 
   @override
-  String get onboard_plan_ready_title =>
-      '¡Plan Personalizado nisqaykiqa Listoñam kachkan!';
+  String get onboard_plan_ready_title => '¡Plan Personalizado nisqaykiqa Listoñam kachkan!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Qanllapaqmi huk llampu, sapanchasqa nutrición hinaspa allin kawsay hoja de ruta ruwarqayku.';
+  String get onboard_plan_ready_sub => 'Qanllapaqmi huk llampu, sapanchasqa nutrición hinaspa allin kawsay hoja de ruta ruwarqayku.';
 
   @override
   String get onboard_enter_bloomi => 'Bloomi nisqaman haykuy';
@@ -1014,8 +979,7 @@ class AppLocalizationsQu extends AppLocalizations {
   }
 
   @override
-  String get insights_keep_going =>
-      '¡Hinallapuni chay sumaq ñawpaqman puriyta!';
+  String get insights_keep_going => '¡Hinallapuni chay sumaq ñawpaqman puriyta!';
 
   @override
   String get widgets_title => 'Pantalla qallariypi Widgets nisqakuna';
@@ -1080,15 +1044,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get home_health_permission_req => 'Salud Conectar Permiso Necesitakun';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi Health Connect permisota mañan chiqa llamkanakuna, sunqu ritmo, chaymanta kuyuchina wasi widgetkuna chiqa pachapi tinkinapaq.';
+  String get home_health_permission_desc => 'Bloomi Health Connect permisota mañan chiqa llamkanakuna, sunqu ritmo, chaymanta kuyuchina wasi widgetkuna chiqa pachapi tinkinapaq.';
 
   @override
   String get home_allow_health => 'Salud Conectarta saqiy';
 
   @override
-  String get home_ready_mindful_day =>
-      '¿Listochu kashanki yuyayniyoq p’unchaypaq? ✨';
+  String get home_ready_mindful_day => '¿Listochu kashanki yuyayniyoq p’unchaypaq? ✨';
 
   @override
   String get home_quick_add => 'Utqaylla Yanapay';
@@ -1119,15 +1081,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get home_details => 'Detalles';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Yanapakuy sapanchasqa sapa p\'unchaw metakuna & AI plan kichaypaq';
+  String get home_upgrade_plan_desc => 'Yanapakuy sapanchasqa sapa p\'unchaw metakuna & AI plan kichaypaq';
 
   @override
   String get home_unlock => 'Desbloquear 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Utqaylla allin kaymanta qillqasqata qillqay';
+  String get home_quick_log_hint => 'Utqaylla allin kaymanta qillqasqata qillqay';
 
   @override
   String get food_serving_size => 'Tamaño de Servicio';
@@ -1157,15 +1117,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Serving Nutrición nisqamanta';
 
   @override
-  String get food_recipe_saved_toast =>
-      '¡Mikhuy personalizado allinta qispichisqa!';
+  String get food_recipe_saved_toast => '¡Mikhuy personalizado allinta qispichisqa!';
 
   @override
   String get food_barcode_found => 'Producto Tarisqa!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Kay barcode nisqataqa manam kichasqa willañiqintinpi tarirqaykuchu. Chaytaqa yapawaqmi costumbre mikuy hina.';
+  String get food_barcode_not_found_desc => 'Kay barcode nisqataqa manam kichasqa willañiqintinpi tarirqaykuchu. Chaytaqa yapawaqmi costumbre mikuy hina.';
 
   @override
   String get food_add_custom_btn => 'Mikhuna Sapanchasqa Yapay';
@@ -1177,8 +1135,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get food_review_items => 'Riqsisqa Mikhuykunata qhaway';
 
   @override
-  String get food_review_hint =>
-      'Cantidades nisqakunata allichay utaq ima mana riqsisqa kaqtapas hurquy';
+  String get food_review_hint => 'Cantidades nisqakunata allichay utaq ima mana riqsisqa kaqtapas hurquy';
 
   @override
   String get food_log_selected => 'Log Akllasqa Mikhuykuna';
@@ -1190,16 +1147,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get food_recent_title => 'Kunan pacha Mikhuykuna';
 
   @override
-  String get food_no_favourites =>
-      'Manaraqmi munasqa mikhuykuna. Ima mikhuytapas sunquta ñit’iy kaypi waqaychanaykipaq.';
+  String get food_no_favourites => 'Manaraqmi munasqa mikhuykuna. Ima mikhuytapas sunquta ñit’iy kaypi waqaychanaykipaq.';
 
   @override
-  String get food_no_recents =>
-      'Mana chayllaraq registrochasqa mikhuykuna tarisqachu.';
+  String get food_no_recents => 'Mana chayllaraq registrochasqa mikhuykuna tarisqachu.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Sapa punchaw Mikhuymanta Detalles';
+  String get food_nutrition_details_title => 'Sapa punchaw Mikhuymanta Detalles';
 
   @override
   String get food_macro_protein_label => 'Proteína nisqa Pakikuy';
@@ -1246,8 +1200,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get water_intake_history => 'Kunan punchaw Yaku Tronco';
 
   @override
-  String get water_no_logs_today =>
-      'Manaraqmi kunankama yaku registrasqachu. Hidratar hinaspa ñitiy huk botón rápido yapay!';
+  String get water_no_logs_today => 'Manaraqmi kunankama yaku registrasqachu. Hidratar hinaspa ñitiy huk botón rápido yapay!';
 
   @override
   String get water_adjust_goal => 'Sapa punchaw Meta nisqapi allichay';
@@ -1283,8 +1236,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get health_history_trends => 'Tendencias Históricas nisqamanta';
 
   @override
-  String get health_sync_success =>
-      '¡Saludmanta willakuykunaqa allintam sincronizasqa!';
+  String get health_sync_success => '¡Saludmanta willakuykunaqa allintam sincronizasqa!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1317,12 +1269,10 @@ class AppLocalizationsQu extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Dispositivos conectados & Wearables nisqa';
+  String get health_devices_title => 'Dispositivos conectados & Wearables nisqa';
 
   @override
-  String get health_devices_desc =>
-      'Iskay iskaymanta smartwatches, fitness qatiq, chaymanta qhali kaymanta sensores kamachiy.';
+  String get health_devices_desc => 'Iskay iskaymanta smartwatches, fitness qatiq, chaymanta qhali kaymanta sensores kamachiy.';
 
   @override
   String get health_workout_editor_title => 'Llamk\'apuy Llamk\'apuy';
@@ -1340,8 +1290,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get health_workout_date_label => 'Fecha y Hora';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'Hoja de Ruta Personalizada nisqayki';
+  String get plan_daily_wellness_roadmap => 'Hoja de Ruta Personalizada nisqayki';
 
   @override
   String get plan_morning_routine => 'Rutina de la mañana';
@@ -1362,8 +1311,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get plan_targets_title => 'Allin kawsaypaq Objetivos & Metas';
 
   @override
-  String get plan_calorie_budget_label =>
-      'Sapa punchaw Calorías nisqamanta Presupuesto';
+  String get plan_calorie_budget_label => 'Sapa punchaw Calorías nisqamanta Presupuesto';
 
   @override
   String get plan_water_budget_label => 'Sapa punchaw Yaku Meta';
@@ -1409,16 +1357,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get profile_gender_other => 'Huk / Aswan allinmi mana niyta';
 
   @override
-  String get profile_activity_sedentary =>
-      'Tiyaylla (Pisillamanta mana ejercicioyuq) .';
+  String get profile_activity_sedentary => 'Tiyaylla (Pisillamanta mana ejercicioyuq) .';
 
   @override
-  String get profile_activity_light =>
-      'Llampu llamk\'aq (1-3 p\'unchaw/semana) .';
+  String get profile_activity_light => 'Llampu llamk\'aq (1-3 p\'unchaw/semana) .';
 
   @override
-  String get profile_activity_moderate =>
-      'Moderadamente Activo (3-5 p\'unchaw/semana) .';
+  String get profile_activity_moderate => 'Moderadamente Activo (3-5 p\'unchaw/semana) .';
 
   @override
   String get profile_activity_very => 'Ancha Activo (6-7 p\'unchaw/semana) .';
@@ -1427,15 +1372,13 @@ class AppLocalizationsQu extends AppLocalizations {
   String get settings_wear_os_header => 'OS Compañero App nisqawan churakuy';
 
   @override
-  String get settings_wear_os_desc =>
-      'Bloomi azulejo chaymanta complicación Wear OS relojniykipi churay calorías, yaku, chaymanta llamkanakuna qhawaypaq.';
+  String get settings_wear_os_desc => 'Bloomi azulejo chaymanta complicación Wear OS relojniykipi churay calorías, yaku, chaymanta llamkanakuna qhawaypaq.';
 
   @override
   String get settings_widgets_header => 'Android Widgets interactivos nisqa';
 
   @override
-  String get settings_widgets_desc =>
-      'Chiqa pacha widgetkuna dispositivoykipa qallariy pantallapi pinchay chaylla musuqyachiykunapaq.';
+  String get settings_widgets_desc => 'Chiqa pacha widgetkuna dispositivoykipa qallariy pantallapi pinchay chaylla musuqyachiykunapaq.';
 
   @override
   String get settings_about_header => 'Bloomimanta';
@@ -1447,8 +1390,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get settings_about_build => 'Ruway 100';
 
   @override
-  String get settings_about_credits =>
-      'Yuyaywan, qhali kawsayta qhawarispa ruwasqa.';
+  String get settings_about_credits => 'Yuyaywan, qhali kawsayta qhawarispa ruwasqa.';
 
   @override
   String get settings_terms_header => 'Términos y Condiciones nisqakuna';
@@ -1460,8 +1402,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get settings_delete_header => 'Cuenta & Datos nisqa qulluy';
 
   @override
-  String get settings_delete_warning =>
-      'Kay ruwayqa manam kutichiyta atikunmanchu. Llapan mikhuyniykikuna, entrenamientoykikuna, vitalkuna, perfilniyki ima wiñaypaq chinkachisqa kanqa.';
+  String get settings_delete_warning => 'Kay ruwayqa manam kutichiyta atikunmanchu. Llapan mikhuyniykikuna, entrenamientoykikuna, vitalkuna, perfilniyki ima wiñaypaq chinkachisqa kanqa.';
 
   @override
   String get settings_delete_confirm_btn => 'Wiñaypaq Borrar';
@@ -1470,8 +1411,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get onboard_welcome_headline => 'Allin hamusqayki Bloomi ✨ llaqtaman';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Llampu, yuyayniyuq allin kawsay qatiy kawsayniyki muyuriqpi ruwasqa.';
+  String get onboard_welcome_tagline => 'Llampu, yuyayniyuq allin kawsay qatiy kawsayniyki muyuriqpi ruwasqa.';
 
   @override
   String get onboard_step_about => 'Qanmanta';
@@ -1498,8 +1438,7 @@ class AppLocalizationsQu extends AppLocalizations {
   String get onboard_notif_perm => 'Yuyaywan Yuyarichiykuna & Willakuykuna';
 
   @override
-  String get onboard_camera_perm =>
-      'Camara (Código de barras & Mikhuy Escáner) .';
+  String get onboard_camera_perm => 'Camara (Código de barras & Mikhuy Escáner) .';
 
   @override
   String get onboard_grant_permissions => 'Permisokunata qoy';
@@ -1511,30 +1450,25 @@ class AppLocalizationsQu extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hidratación Nudges nisqa';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Tukuy punchaw llampu yaku yuyarichiykuna';
+  String get notif_channel_hydration_desc => 'Tukuy punchaw llampu yaku yuyarichiykuna';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Mikhuy & Mikhuymanta Yuyarichiykuna';
+  String get notif_channel_nutrition_name => 'Mikhuy & Mikhuymanta Yuyarichiykuna';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Desayuno, almuerzo, cena ima yuyarichiy alertas';
+  String get notif_channel_nutrition_desc => 'Desayuno, almuerzo, cena ima yuyarichiy alertas';
 
   @override
   String get notif_channel_steps_name => 'Paso Hitos nisqakuna';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Sapa punchaw llamkay metakunaman chayaspa raymikuna';
+  String get notif_channel_steps_desc => 'Sapa punchaw llamkay metakunaman chayaspa raymikuna';
 
   @override
   String get notif_channel_vitals_name => 'Salud & Vitales nisqamanta Cheques';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Llasaq hinaspa puñuna pacha wayra-uray yuyarichiykuna';
+  String get notif_channel_vitals_desc => 'Llasaq hinaspa puñuna pacha wayra-uray yuyarichiykuna';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

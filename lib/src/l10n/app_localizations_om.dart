@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get offline => 'Haala Toora Alaa';
 
   @override
-  String get offline_sub =>
-      'Jijjiiramni erga irra deebi\'amee walqabsiifamee booda ni walsimsiifama';
+  String get offline_sub => 'Jijjiiramni erga irra deebi\'amee walqabsiifamee booda ni walsimsiifama';
 
   @override
   String get undo => 'Deebisuu';
@@ -303,8 +301,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get home_insights_title => 'Hubannoo Har\'aa';
 
   @override
-  String get home_quote =>
-      'Filannoon fayyaa xixiqqoo jijjiirama daraaraa uumu.';
+  String get home_quote => 'Filannoon fayyaa xixiqqoo jijjiirama daraaraa uumu.';
 
   @override
   String get home_ai_coach_tip => 'Leenjisaa AI Bloomi';
@@ -358,15 +355,13 @@ class AppLocalizationsOm extends AppLocalizations {
   String get food_total_calories => 'Kaalorii Waliigalaa';
 
   @override
-  String get food_empty_meal =>
-      'Nyaata nyaata kanaaf hanga ammaatti galmaa\'e hin jiru';
+  String get food_empty_meal => 'Nyaata nyaata kanaaf hanga ammaatti galmaa\'e hin jiru';
 
   @override
   String get food_empty_diary => 'Nyaanni guyyaa kanaaf galmaa\'e hin jiru';
 
   @override
-  String get food_log_first_meal =>
-      'Nyaata mi\'aawaa jalqabaa galmeessuuf + tuqi';
+  String get food_log_first_meal => 'Nyaata mi\'aawaa jalqabaa galmeessuuf + tuqi';
 
   @override
   String get food_quick_add => 'Dabalaa Saffisaa';
@@ -393,8 +388,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get food_macro_summary => 'Caccabsa Maakroonuutiriyeetii';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Meeshaa kana haquu akka barbaaddu mirkaneeffatteettaa?';
+  String get food_delete_meal_confirm => 'Meeshaa kana haquu akka barbaaddu mirkaneeffatteettaa?';
 
   @override
   String get food_item_deleted => 'Meeshaan nyaataa baafame';
@@ -429,8 +423,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get foodSearch_popular => 'Nyaata Beekamaa';
 
   @override
-  String get foodSearch_no_results =>
-      'Nyaata barbaacha kee wajjin walsimu hin jiru';
+  String get foodSearch_no_results => 'Nyaata barbaacha kee wajjin walsimu hin jiru';
 
   @override
   String get barcode_title => 'Barkoodii Iskaanara';
@@ -442,8 +435,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get barcode_not_found => 'Omishni kuusdeetaa keessatti hin argamne';
 
   @override
-  String get barcode_premium_feature =>
-      'Barcode scanning Bloomi Pro tiin ni danda\'ama';
+  String get barcode_premium_feature => 'Barcode scanning Bloomi Pro tiin ni danda\'ama';
 
   @override
   String get camera_title => 'AI Nyaata Iskaanara';
@@ -470,8 +462,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get customFood_title => 'Nyaata Adda Ta\'e & Recipe';
 
   @override
-  String get customFood_name_hint =>
-      'Maqaa nyaataa ykn wantoota itti fayyadaman';
+  String get customFood_name_hint => 'Maqaa nyaataa ykn wantoota itti fayyadaman';
 
   @override
   String get customFood_calories_hint => 'Kaalorii (kcal) .';
@@ -507,8 +498,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get water_custom_amount => 'Hanga Aadaa';
 
   @override
-  String get water_reminder_tip =>
-      'Humna tasgabbaa’aa argachuuf guyyaa guutuu bishaan yeroo hunda dhuguu.';
+  String get water_reminder_tip => 'Humna tasgabbaa’aa argachuuf guyyaa guutuu bishaan yeroo hunda dhuguu.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -677,50 +667,43 @@ class AppLocalizationsOm extends AppLocalizations {
   String get appearance_theme => 'Mul\'ata & Mata duree';
 
   @override
-  String get appearance_theme_sub =>
-      'Dukkana, Ifa, Haala Sirnaa & Filannoo Duubbee Appii';
+  String get appearance_theme_sub => 'Dukkana, Ifa, Haala Sirnaa & Filannoo Duubbee Appii';
 
   @override
   String get permissions => 'Hayyama & Sirna Argachuu';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Step Sensors, GPS, Beeksisa fi Kaameeraa';
+  String get permissions_sub => 'Health Connect, Step Sensors, GPS, Beeksisa fi Kaameeraa';
 
   @override
   String get reminders_notifications => 'Yaadachiisa & Beeksisa';
 
   @override
-  String get reminders_sub =>
-      'Yeroo nyaataa, bishaan, ulfaatina qaamaa ilaaluu & yaadachiisa yeroo ciisichaa';
+  String get reminders_sub => 'Yeroo nyaataa, bishaan, ulfaatina qaamaa ilaaluu & yaadachiisa yeroo ciisichaa';
 
   @override
   String get units_of_measurement => 'Yuunitii Safartuu';
 
   @override
-  String get units_sub =>
-      'Meetirikii (kg, cm, ml, km) ykn Impeeriyaal (lbs, ft/in, fl oz) .';
+  String get units_sub => 'Meetirikii (kg, cm, ml, km) ykn Impeeriyaal (lbs, ft/in, fl oz) .';
 
   @override
   String get app_language => 'App Afaan';
 
   @override
-  String get language_sub =>
-      'Afaan Ingilizii, हिन्दी (Hindi), Hinglish & 195+ afaanota addunyaa';
+  String get language_sub => 'Afaan Ingilizii, हिन्दी (Hindi), Hinglish & 195+ afaanota addunyaa';
 
   @override
   String get home_screen_widgets => 'Widgets Iskiriinii Manaa';
 
   @override
-  String get widgets_sub =>
-      'Wiijetoota Andirooyidii kallattiin: Hub, Tarkaanfiiwwan, Bishaan, Nyaata & Mascot';
+  String get widgets_sub => 'Wiijetoota Andirooyidii kallattiin: Hub, Tarkaanfiiwwan, Bishaan, Nyaata & Mascot';
 
   @override
   String get wear_os_watch_app => 'App Sa\'aatii OS Uffadhu';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch hiriyyaa, tiles, walxaxiinsa & live vitals';
+  String get wear_os_sub => 'Smartwatch hiriyyaa, tiles, walxaxiinsa & live vitals';
 
   @override
   String get goals_wellness => 'GALOOTA FI HUBANNOO FAYYAA';
@@ -729,15 +712,13 @@ class AppLocalizationsOm extends AppLocalizations {
   String get nutrition_targets => 'Target Nyaataa & Qoqqoodinsa Maakroo';
 
   @override
-  String get nutrition_targets_sub =>
-      'Galma kaalorii, pirootiinii, kaarboohayidireetii, cooma & galma bishaanii';
+  String get nutrition_targets_sub => 'Galma kaalorii, pirootiinii, kaarboohayidireetii, cooma & galma bishaanii';
 
   @override
   String get weekly_recap => 'Torban Torban Irra Deebiin Fayyaa';
 
   @override
-  String get weekly_recap_sub =>
-      'Giddugaleessa kaalorii guyyaa 7, reeshiyoo maakroo & guyyaa hunda caalu';
+  String get weekly_recap_sub => 'Giddugaleessa kaalorii guyyaa 7, reeshiyoo maakroo & guyyaa hunda caalu';
 
   @override
   String get streaks_milestones => 'Streaks & Milkaa\'ina';
@@ -752,22 +733,19 @@ class AppLocalizationsOm extends AppLocalizations {
   String get devices_hub => 'Meeshaalee fi Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Fayyaa Walqunnamtii, Sa\'aatii Gaalaaksii, Sa\'aatii Piikselii, Garmin';
+  String get devices_hub_sub => 'Fayyaa Walqunnamtii, Sa\'aatii Gaalaaksii, Sa\'aatii Piikselii, Garmin';
 
   @override
   String get surroundings_weather => 'Naannoo & Haala Qilleensaa';
 
   @override
-  String get surroundings_sub =>
-      'Qulqullina qilleensaa (AQI), UV index & gorsa haala qilleensaa bishaan itti naquu';
+  String get surroundings_sub => 'Qulqullina qilleensaa (AQI), UV index & gorsa haala qilleensaa bishaan itti naquu';
 
   @override
   String get bloomi_pro => 'Maallaqa Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'Leenjisaa Karoora AI, wiijetoota iskiriinii manaa 5 & hordoffii vitals';
+  String get bloomi_pro_sub => 'Leenjisaa Karoora AI, wiijetoota iskiriinii manaa 5 & hordoffii vitals';
 
   @override
   String get about_security => 'WAA\'EE & NAGEENYA';
@@ -782,22 +760,19 @@ class AppLocalizationsOm extends AppLocalizations {
   String get privacy_policy => 'Imaammata Dhuunfaa';
 
   @override
-  String get privacy_policy_sub =>
-      'Toora ala-jalqaba, ijaarsa deetaa meeshaa irratti';
+  String get privacy_policy_sub => 'Toora ala-jalqaba, ijaarsa deetaa meeshaa irratti';
 
   @override
   String get terms_conditions => 'Haalawwanii fi Dambiiwwan';
 
   @override
-  String get terms_conditions_sub =>
-      'Haala tajaajilaa fi qajeelfama fayyaa gaarii';
+  String get terms_conditions_sub => 'Haala tajaajilaa fi qajeelfama fayyaa gaarii';
 
   @override
   String get delete_account => 'Herrega & Daataa Haquu';
 
   @override
-  String get delete_account_sub =>
-      'Deetaa SQLite naannoo fi duwwaa duumessaa haala hin deebineen haquu';
+  String get delete_account_sub => 'Deetaa SQLite naannoo fi duwwaa duumessaa haala hin deebineen haquu';
 
   @override
   String get healthy_habits => 'Amala fayyaa lallaafaa fi waaraa ijaari';
@@ -815,8 +790,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get no_matching_languages => 'Afaanota walsimsiisan hin argamne';
 
   @override
-  String get try_searching =>
-      'Qubee dhalootaatiin ykn qubee Ingiliffaatiin barbaaduu yaali';
+  String get try_searching => 'Qubee dhalootaatiin ykn qubee Ingiliffaatiin barbaaduu yaali';
 
   @override
   String get partially_translated => 'Gara tokkoon kan hiikame';
@@ -845,8 +819,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get surroundings_humidity => 'Jiidhina';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Haala qilleensaa amma jiru keessatti bishaan akka gaariitti qabaadhaa.';
+  String get surroundings_hydration_advice => 'Haala qilleensaa amma jiru keessatti bishaan akka gaariitti qabaadhaa.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -879,8 +852,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get notifications_empty => 'Beeksisni haaraan hin jiru';
 
   @override
-  String get notifications_mark_read =>
-      'Hundaa akka Dubbifameetti Mallatteessi';
+  String get notifications_mark_read => 'Hundaa akka Dubbifameetti Mallatteessi';
 
   @override
   String get notifications_clear => 'Hundaa Qulqulleessi';
@@ -943,8 +915,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get onboard_welcome => 'Baga gara Bloomi dhuftan';
 
   @override
-  String get onboard_sub =>
-      'Hiriyaa kee michuu, sarara ala-jalqaba fayyaa fi soorataa.';
+  String get onboard_sub => 'Hiriyaa kee michuu, sarara ala-jalqaba fayyaa fi soorataa.';
 
   @override
   String get onboard_get_started => 'Jalqabaa';
@@ -956,12 +927,10 @@ class AppLocalizationsOm extends AppLocalizations {
   String get onboard_skip => 'Darbaa';
 
   @override
-  String get onboard_choose_goal =>
-      'Galmi fayyaa fayyaa keessanii inni guddaan maali?';
+  String get onboard_choose_goal => 'Galmi fayyaa fayyaa keessanii inni guddaan maali?';
 
   @override
-  String get onboard_goal_weight_loss =>
-      'Ulfaatina Ulfaatina Salphaa Hir\'isuu';
+  String get onboard_goal_weight_loss => 'Ulfaatina Ulfaatina Salphaa Hir\'isuu';
 
   @override
   String get onboard_goal_muscle => 'Faayidaa & Cimina Maashaa';
@@ -982,15 +951,13 @@ class AppLocalizationsOm extends AppLocalizations {
   String get onboard_permissions_title => 'Hayyama & Sirna Argachuu';
 
   @override
-  String get onboard_permissions_sub =>
-      'Tarkaanfiiwwan walsimsiisaa, sochii qaamaa fi yaadachiisa argachuuf qaqqabummaa kenni.';
+  String get onboard_permissions_sub => 'Tarkaanfiiwwan walsimsiisaa, sochii qaamaa fi yaadachiisa argachuuf qaqqabummaa kenni.';
 
   @override
   String get onboard_plan_ready_title => 'Karoorri Aadaa Keessan Qophaa\'eera!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Kaartaa soorataa fi fayyaa gaarii lallaafaa, dhuunfaa ta\'e isiniif qofa hojjenne.';
+  String get onboard_plan_ready_sub => 'Kaartaa soorataa fi fayyaa gaarii lallaafaa, dhuunfaa ta\'e isiniif qofa hojjenne.';
 
   @override
   String get onboard_enter_bloomi => 'Bloomi seeni';
@@ -1077,8 +1044,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get home_health_permission_req => 'Hayyama Health Connect Barbaachisa';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi tarkaanfiiwwan dhugaa, dha\'annaa onnee, fi wiijetoota mana sochootuu yeroo qabatamaa keessatti walsimsiisuuf hayyama Health Connect barbaada.';
+  String get home_health_permission_desc => 'Bloomi tarkaanfiiwwan dhugaa, dha\'annaa onnee, fi wiijetoota mana sochootuu yeroo qabatamaa keessatti walsimsiisuuf hayyama Health Connect barbaada.';
 
   @override
   String get home_allow_health => 'Fayyaa Walqunnamsiisuu Hayyamaa';
@@ -1115,8 +1081,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get home_details => 'Bal\'ina isaa';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Targets guyyaa guyyaa dhuunfaa & karoora AI banuuf fooyya\'iinsa';
+  String get home_upgrade_plan_desc => 'Targets guyyaa guyyaa dhuunfaa & karoora AI banuuf fooyya\'iinsa';
 
   @override
   String get home_unlock => 'Qulfii 👑 hiikaa';
@@ -1158,8 +1123,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get food_barcode_found => 'Omisha Argame!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Barkoodii kana kuusdeetaa banaa keessatti argachuu hin dandeenye. Akka nyaata aadaa ta\'etti itti dabaluun ni danda\'ama.';
+  String get food_barcode_not_found_desc => 'Barkoodii kana kuusdeetaa banaa keessatti argachuu hin dandeenye. Akka nyaata aadaa ta\'etti itti dabaluun ni danda\'ama.';
 
   @override
   String get food_add_custom_btn => 'Nyaata Aadaa Dabaluu';
@@ -1171,8 +1135,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get food_review_items => 'Nyaata Argaman Irra Deebi’uu';
 
   @override
-  String get food_review_hint =>
-      'Baay’ina sirreessuu ykn wanta hin beekamne kamiyyuu balleessi';
+  String get food_review_hint => 'Baay’ina sirreessuu ykn wanta hin beekamne kamiyyuu balleessi';
 
   @override
   String get food_log_selected => 'Nyaata Filatamaa Galmee';
@@ -1184,8 +1147,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get food_recent_title => 'Nyaata Dhiheenyaa';
 
   @override
-  String get food_no_favourites =>
-      'Nyaata jaallatamu hanga ammaatti hin jiru. Nyaata kamiyyuu irratti garaa tuquun asitti qusachuu dandeessu.';
+  String get food_no_favourites => 'Nyaata jaallatamu hanga ammaatti hin jiru. Nyaata kamiyyuu irratti garaa tuquun asitti qusachuu dandeessu.';
 
   @override
   String get food_no_recents => 'Nyaata dhiheenya kana galmaa\'e hin argamne.';
@@ -1238,8 +1200,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get water_intake_history => 'Loogii Bishaan Har\'aa';
 
   @override
-  String get water_no_logs_today =>
-      'Har\'as bishaan hin galmeessine. Hydrate gochuun button saffisaan dabaluu tokko tuqi!';
+  String get water_no_logs_today => 'Har\'as bishaan hin galmeessine. Hydrate gochuun button saffisaan dabaluu tokko tuqi!';
 
   @override
   String get water_adjust_goal => 'Galma Guyyaa Guyyaa Sirreessuu';
@@ -1275,8 +1236,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get health_history_trends => 'Adeemsa Seenaa';
 
   @override
-  String get health_sync_success =>
-      'Daataan fayyaa milkaa\'inaan walsimsiifame!';
+  String get health_sync_success => 'Daataan fayyaa milkaa\'inaan walsimsiifame!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1312,8 +1272,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get health_devices_title => 'Meeshaalee Walitti Hidhaman & Wearables';
 
   @override
-  String get health_devices_desc =>
-      'Sa\'aatii ismaartii lama lama ta\'an, hordoftoota fiitness, fi sensaroota fayyaa bulchuu.';
+  String get health_devices_desc => 'Sa\'aatii ismaartii lama lama ta\'an, hordoftoota fiitness, fi sensaroota fayyaa bulchuu.';
 
   @override
   String get health_workout_editor_title => 'Sochii Gulaali';
@@ -1398,15 +1357,13 @@ class AppLocalizationsOm extends AppLocalizations {
   String get profile_gender_other => 'Kan biroo / Jechuu dhiisuu filadhu';
 
   @override
-  String get profile_activity_sedentary =>
-      'Taa’ee (Sochii qaamaa xiqqoo hanga hin qabne) .';
+  String get profile_activity_sedentary => 'Taa’ee (Sochii qaamaa xiqqoo hanga hin qabne) .';
 
   @override
   String get profile_activity_light => 'Sochii Salphaa (guyyaa 1-3/torban) .';
 
   @override
-  String get profile_activity_moderate =>
-      'Sochii giddu galeessaa (guyyaa 3-5/torban) .';
+  String get profile_activity_moderate => 'Sochii giddu galeessaa (guyyaa 3-5/torban) .';
 
   @override
   String get profile_activity_very => 'Baayyee Sochii (guyyaa 6-7/torban) .';
@@ -1415,15 +1372,13 @@ class AppLocalizationsOm extends AppLocalizations {
   String get settings_wear_os_header => 'Uffata OS Hiriyyaa App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Kaalorii, bishaanii fi tarkaanfiiwwan ilaaluuf sa\'aatii Wear OS keessan irratti tile fi walxaxiinsa Bloomi kaa\'aa.';
+  String get settings_wear_os_desc => 'Kaalorii, bishaanii fi tarkaanfiiwwan ilaaluuf sa\'aatii Wear OS keessan irratti tile fi walxaxiinsa Bloomi kaa\'aa.';
 
   @override
   String get settings_widgets_header => 'Wiijetoota Andirooyidii Wal-qunnamtii';
 
   @override
-  String get settings_widgets_desc =>
-      'Fooyya\'iinsa battalaa argachuuf wiijetoota yeroo dhugaa iskiriinii jalqabaa meeshaa keessanii irratti maxxansi.';
+  String get settings_widgets_desc => 'Fooyya\'iinsa battalaa argachuuf wiijetoota yeroo dhugaa iskiriinii jalqabaa meeshaa keessanii irratti maxxansi.';
 
   @override
   String get settings_about_header => 'Waa\'ee Bloomi';
@@ -1435,8 +1390,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get settings_about_build => 'Ijaarsa 100';
 
   @override
-  String get settings_about_credits =>
-      'Jireenya sammuu, fayyaa qabuuf kunuunsaan kan hojjetame.';
+  String get settings_about_credits => 'Jireenya sammuu, fayyaa qabuuf kunuunsaan kan hojjetame.';
 
   @override
   String get settings_terms_header => 'Haalawwanii fi Dambiiwwan';
@@ -1448,8 +1402,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get settings_delete_header => 'Herrega & Daataa Haquu';
 
   @override
-  String get settings_delete_warning =>
-      'Gochi kun duubatti deebi’uu hin danda’u. Nyaanni, sochii qaamaa, vitals, fi profile keessan hundi dhaabbataadhaan ni haqama.';
+  String get settings_delete_warning => 'Gochi kun duubatti deebi’uu hin danda’u. Nyaanni, sochii qaamaa, vitals, fi profile keessan hundi dhaabbataadhaan ni haqama.';
 
   @override
   String get settings_delete_confirm_btn => 'Dhaabbataan Haquu';
@@ -1458,8 +1411,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get onboard_welcome_headline => 'Baga gara Bloomi ✨ dhuftan';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Hordoffii fayyaa lallaafaa, sammuudhaan kan naannoo jireenya keetii qophaa\'e.';
+  String get onboard_welcome_tagline => 'Hordoffii fayyaa lallaafaa, sammuudhaan kan naannoo jireenya keetii qophaa\'e.';
 
   @override
   String get onboard_step_about => 'Waa\'ee Kee';
@@ -1486,8 +1438,7 @@ class AppLocalizationsOm extends AppLocalizations {
   String get onboard_notif_perm => 'Yaadachiisa Sammuu fi Beeksisa';
 
   @override
-  String get onboard_camera_perm =>
-      'Kaameeraa (Baarkoodii fi Iskaanara Nyaataa) .';
+  String get onboard_camera_perm => 'Kaameeraa (Baarkoodii fi Iskaanara Nyaataa) .';
 
   @override
   String get onboard_grant_permissions => 'Hayyama Kennuu';
@@ -1499,29 +1450,25 @@ class AppLocalizationsOm extends AppLocalizations {
   String get notif_channel_hydration_name => 'Nudges Haayidireeshinii';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Guyyaa guutuu yaadachiisa bishaan lallaafaa';
+  String get notif_channel_hydration_desc => 'Guyyaa guutuu yaadachiisa bishaan lallaafaa';
 
   @override
   String get notif_channel_nutrition_name => 'Yaadachiisa Nyaataa fi Nyaata';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Akeekkachiisa yaadachiisa ciree, laaqanaa fi irbaata';
+  String get notif_channel_nutrition_desc => 'Akeekkachiisa yaadachiisa ciree, laaqanaa fi irbaata';
 
   @override
   String get notif_channel_steps_name => 'Tarkaanfii Milkaa\'ina';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Ayyaana yeroo galma tarkaanfii guyyaa guyyaa irra gahu';
+  String get notif_channel_steps_desc => 'Ayyaana yeroo galma tarkaanfii guyyaa guyyaa irra gahu';
 
   @override
   String get notif_channel_vitals_name => 'Sakatta\'iinsa Fayyaa & Vitals';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Ulfaatina qaamaa fi yeroo ciisan yaadachiisa qilleensa gadi bu\'uu';
+  String get notif_channel_vitals_desc => 'Ulfaatina qaamaa fi yeroo ciisan yaadachiisa qilleensa gadi bu\'uu';
 
   @override
   String get notif_action_log_water => '💧 Loogii +250ml';

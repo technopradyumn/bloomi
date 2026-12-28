@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -356,15 +355,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get food_total_calories => 'Celkový počet kalorií';
 
   @override
-  String get food_empty_meal =>
-      'Pro toto jídlo zatím nejsou přihlášena žádná jídla';
+  String get food_empty_meal => 'Pro toto jídlo zatím nejsou přihlášena žádná jídla';
 
   @override
   String get food_empty_diary => 'Pro tento den nejsou přihlášena žádná jídla';
 
   @override
-  String get food_log_first_meal =>
-      'Klepnutím na + zaznamenáte své první chutné jídlo';
+  String get food_log_first_meal => 'Klepnutím na + zaznamenáte své první chutné jídlo';
 
   @override
   String get food_quick_add => 'Rychlé přidání';
@@ -391,8 +388,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get food_macro_summary => 'Rozdělení makroživin';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Opravdu chcete tuto položku odstranit?';
+  String get food_delete_meal_confirm => 'Opravdu chcete tuto položku odstranit?';
 
   @override
   String get food_item_deleted => 'Potravina byla odstraněna';
@@ -427,8 +423,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get foodSearch_popular => 'Populární jídla';
 
   @override
-  String get foodSearch_no_results =>
-      'Vašemu vyhledávání neodpovídají žádné potraviny';
+  String get foodSearch_no_results => 'Vašemu vyhledávání neodpovídají žádné potraviny';
 
   @override
   String get barcode_title => 'Skener čárových kódů';
@@ -440,8 +435,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get barcode_not_found => 'Produkt nenalezen v databázi';
 
   @override
-  String get barcode_premium_feature =>
-      'Skenování čárových kódů je dostupné s Bloomi Pro';
+  String get barcode_premium_feature => 'Skenování čárových kódů je dostupné s Bloomi Pro';
 
   @override
   String get camera_title => 'AI potravinový skener';
@@ -504,8 +498,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get water_custom_amount => 'Vlastní částka';
 
   @override
-  String get water_reminder_tip =>
-      'Pijte vodu pravidelně po celý den pro stálou energii.';
+  String get water_reminder_tip => 'Pijte vodu pravidelně po celý den pro stálou energii.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -674,50 +667,43 @@ class AppLocalizationsCs extends AppLocalizations {
   String get appearance_theme => 'Vzhled a motiv';
 
   @override
-  String get appearance_theme_sub =>
-      'Tmavé, Světlé, Systémový režim a Možnosti pozadí aplikace';
+  String get appearance_theme_sub => 'Tmavé, Světlé, Systémový režim a Možnosti pozadí aplikace';
 
   @override
   String get permissions => 'Oprávnění a přístup k systému';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, senzory kroků, GPS, oznámení a kamera';
+  String get permissions_sub => 'Health Connect, senzory kroků, GPS, oznámení a kamera';
 
   @override
   String get reminders_notifications => 'Připomenutí a oznámení';
 
   @override
-  String get reminders_sub =>
-      'Čas jídla, voda, kontrola hmotnosti a připomenutí před spaním';
+  String get reminders_sub => 'Čas jídla, voda, kontrola hmotnosti a připomenutí před spaním';
 
   @override
   String get units_of_measurement => 'Jednotky měření';
 
   @override
-  String get units_sub =>
-      'Metrické (kg, cm, ml, km) nebo imperiální (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metrické (kg, cm, ml, km) nebo imperiální (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Jazyk aplikace';
 
   @override
-  String get language_sub =>
-      'angličtina, हिन्दी (hindština), hinglish a více než 195 světových jazyků';
+  String get language_sub => 'angličtina, हिन्दी (hindština), hinglish a více než 195 světových jazyků';
 
   @override
   String get home_screen_widgets => 'Widgety domovské obrazovky';
 
   @override
-  String get widgets_sub =>
-      'Živé widgety pro Android: Hub, Kroky, Voda, Výživa a Maskot';
+  String get widgets_sub => 'Živé widgety pro Android: Hub, Kroky, Voda, Výživa a Maskot';
 
   @override
   String get wear_os_watch_app => 'Aplikace Wear OS Watch';
 
   @override
-  String get wear_os_sub =>
-      'Společník pro chytré hodinky, dlaždice, komplikace a živé životy';
+  String get wear_os_sub => 'Společník pro chytré hodinky, dlaždice, komplikace a živé životy';
 
   @override
   String get goals_wellness => 'CÍLE A POHLEDY NA WELLNESS';
@@ -726,15 +712,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get nutrition_targets => 'Výživové cíle a makro rozdělení';
 
   @override
-  String get nutrition_targets_sub =>
-      'Cílová hodnota kalorií, bílkovin, sacharidů, tuku a vody';
+  String get nutrition_targets_sub => 'Cílová hodnota kalorií, bílkovin, sacharidů, tuku a vody';
 
   @override
   String get weekly_recap => 'Týdenní rekapitulace wellness';
 
   @override
-  String get weekly_recap_sub =>
-      '7denní průměr kalorií, makro poměr a nejlepší den';
+  String get weekly_recap_sub => '7denní průměr kalorií, makro poměr a nejlepší den';
 
   @override
   String get streaks_milestones => 'Pruhy a milníky';
@@ -749,22 +733,19 @@ class AppLocalizationsCs extends AppLocalizations {
   String get devices_hub => 'Zařízení a centrum chytrých hodinek';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Okolí & Počasí';
 
   @override
-  String get surroundings_sub =>
-      'Kvalita vzduchu (AQI), UV index a tipy na hydrataci počasí';
+  String get surroundings_sub => 'Kvalita vzduchu (AQI), UV index a tipy na hydrataci počasí';
 
   @override
   String get bloomi_pro => 'Předplatné Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 widgetů na domovské obrazovce a sledování životních funkcí';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 widgetů na domovské obrazovce a sledování životních funkcí';
 
   @override
   String get about_security => 'O A ZABEZPEČENÍ';
@@ -779,8 +760,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get privacy_policy => 'Zásady ochrany osobních údajů';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-first, on-device datová architektura';
+  String get privacy_policy_sub => 'Offline-first, on-device datová architektura';
 
   @override
   String get terms_conditions => 'Smluvní podmínky';
@@ -792,8 +772,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get delete_account => 'Smazat účet a data';
 
   @override
-  String get delete_account_sub =>
-      'Nenávratně vymažte místní data SQLite a cloudové zálohy';
+  String get delete_account_sub => 'Nenávratně vymažte místní data SQLite a cloudové zálohy';
 
   @override
   String get healthy_habits => 'Vybudujte si jemné a trvalé wellness návyky';
@@ -808,12 +787,10 @@ class AppLocalizationsCs extends AppLocalizations {
   String get languages_available => 'Dostupné jazyky';
 
   @override
-  String get no_matching_languages =>
-      'Nebyly nalezeny žádné odpovídající jazyky';
+  String get no_matching_languages => 'Nebyly nalezeny žádné odpovídající jazyky';
 
   @override
-  String get try_searching =>
-      'Zkuste hledat podle nativního písma nebo anglického pravopisu';
+  String get try_searching => 'Zkuste hledat podle nativního písma nebo anglického pravopisu';
 
   @override
   String get partially_translated => 'Částečně přeloženo';
@@ -842,8 +819,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get surroundings_humidity => 'Vlhkost';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Zůstaňte dobře hydratovaní v aktuálních povětrnostních podmínkách.';
+  String get surroundings_hydration_advice => 'Zůstaňte dobře hydratovaní v aktuálních povětrnostních podmínkách.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -939,8 +915,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get onboard_welcome => 'Vítejte v destinaci Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Váš přátelský, offline první společník pro zdraví a výživu.';
+  String get onboard_sub => 'Váš přátelský, offline první společník pro zdraví a výživu.';
 
   @override
   String get onboard_get_started => 'Začněte';
@@ -976,15 +951,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get onboard_permissions_title => 'Oprávnění a přístup k systému';
 
   @override
-  String get onboard_permissions_sub =>
-      'Udělte přístup k synchronizaci kroků, cvičení a připomenutí.';
+  String get onboard_permissions_sub => 'Udělte přístup k synchronizaci kroků, cvičení a připomenutí.';
 
   @override
   String get onboard_plan_ready_title => 'Váš vlastní plán je připraven!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Právě pro vás jsme vytvořili jemný, personalizovaný plán výživy a wellness.';
+  String get onboard_plan_ready_sub => 'Právě pro vás jsme vytvořili jemný, personalizovaný plán výživy a wellness.';
 
   @override
   String get onboard_enter_bloomi => 'Vstupte Bloomi';
@@ -1068,12 +1041,10 @@ class AppLocalizationsCs extends AppLocalizations {
   String get home_unable_load => 'Nelze načíst řídicí panel';
 
   @override
-  String get home_health_permission_req =>
-      'Je vyžadováno oprávnění Health Connect';
+  String get home_health_permission_req => 'Je vyžadováno oprávnění Health Connect';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi vyžaduje oprávnění Health Connect, aby mohla v reálném čase táhnout skutečné kroky, srdeční frekvenci a synchronizovat widgety mobilního domova.';
+  String get home_health_permission_desc => 'Bloomi vyžaduje oprávnění Health Connect, aby mohla v reálném čase táhnout skutečné kroky, srdeční frekvenci a synchronizovat widgety mobilního domova.';
 
   @override
   String get home_allow_health => 'Povolit Health Connect';
@@ -1110,8 +1081,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get home_details => 'Podrobnosti';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Upgradujte a odemkněte personalizované denní cíle a plán AI';
+  String get home_upgrade_plan_desc => 'Upgradujte a odemkněte personalizované denní cíle a plán AI';
 
   @override
   String get home_unlock => 'Odemkněte 👑';
@@ -1153,8 +1123,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get food_barcode_found => 'Produkt nalezen!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Tento čárový kód jsme v otevřené databázi nenašli. Můžete ho přidat jako vlastní jídlo.';
+  String get food_barcode_not_found_desc => 'Tento čárový kód jsme v otevřené databázi nenašli. Můžete ho přidat jako vlastní jídlo.';
 
   @override
   String get food_add_custom_btn => 'Přidat vlastní jídlo';
@@ -1166,8 +1135,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get food_review_items => 'Zkontrolujte zjištěné potraviny';
 
   @override
-  String get food_review_hint =>
-      'Upravte množství nebo odstraňte jakoukoli nerozpoznanou položku';
+  String get food_review_hint => 'Upravte množství nebo odstraňte jakoukoli nerozpoznanou položku';
 
   @override
   String get food_log_selected => 'Zaznamenat vybraná jídla';
@@ -1179,12 +1147,10 @@ class AppLocalizationsCs extends AppLocalizations {
   String get food_recent_title => 'Nejnovější jídla';
 
   @override
-  String get food_no_favourites =>
-      'Zatím žádná oblíbená jídla. Klepnutím na srdce na jakékoli jídlo, které zde chcete uložit.';
+  String get food_no_favourites => 'Zatím žádná oblíbená jídla. Klepnutím na srdce na jakékoli jídlo, které zde chcete uložit.';
 
   @override
-  String get food_no_recents =>
-      'Nebyla nalezena žádná nedávno přihlášená jídla.';
+  String get food_no_recents => 'Nebyla nalezena žádná nedávno přihlášená jídla.';
 
   @override
   String get food_nutrition_details_title => 'Podrobnosti o denní výživě';
@@ -1234,8 +1200,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get water_intake_history => 'Dnešní vodní deníky';
 
   @override
-  String get water_no_logs_today =>
-      'Dnes ještě žádná voda. Hydratujte a klepněte na tlačítko rychlého přidání!';
+  String get water_no_logs_today => 'Dnes ještě žádná voda. Hydratujte a klepněte na tlačítko rychlého přidání!';
 
   @override
   String get water_adjust_goal => 'Upravit denní cíl';
@@ -1271,8 +1236,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get health_history_trends => 'Historické trendy';
 
   @override
-  String get health_sync_success =>
-      'Zdravotní údaje byly úspěšně synchronizovány!';
+  String get health_sync_success => 'Zdravotní údaje byly úspěšně synchronizovány!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1308,8 +1272,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get health_devices_title => 'Připojená zařízení a nositelná zařízení';
 
   @override
-  String get health_devices_desc =>
-      'Spravujte spárované chytré hodinky, fitness trackery a zdravotní senzory.';
+  String get health_devices_desc => 'Spravujte spárované chytré hodinky, fitness trackery a zdravotní senzory.';
 
   @override
   String get health_workout_editor_title => 'Upravit cvičení';
@@ -1409,15 +1372,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get settings_wear_os_header => 'Aplikace Wear OS Companion';
 
   @override
-  String get settings_wear_os_desc =>
-      'Nainstalujte si dlaždici a komplikaci Bloomi do hodinek Wear OS a podívejte se na kalorie, vodu a kroky.';
+  String get settings_wear_os_desc => 'Nainstalujte si dlaždici a komplikaci Bloomi do hodinek Wear OS a podívejte se na kalorie, vodu a kroky.';
 
   @override
   String get settings_widgets_header => 'Interaktivní widgety pro Android';
 
   @override
-  String get settings_widgets_desc =>
-      'Připněte si widgety v reálném čase na domovskou obrazovku zařízení pro okamžité aktualizace.';
+  String get settings_widgets_desc => 'Připněte si widgety v reálném čase na domovskou obrazovku zařízení pro okamžité aktualizace.';
 
   @override
   String get settings_about_header => 'O Bloomi';
@@ -1429,8 +1390,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get settings_about_build => 'Postavte 100';
 
   @override
-  String get settings_about_credits =>
-      'Vyrobeno s péčí pro ohleduplný a zdravý život.';
+  String get settings_about_credits => 'Vyrobeno s péčí pro ohleduplný a zdravý život.';
 
   @override
   String get settings_terms_header => 'Smluvní podmínky';
@@ -1442,8 +1402,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get settings_delete_header => 'Smazat účet a data';
 
   @override
-  String get settings_delete_warning =>
-      'Tuto akci nelze vrátit zpět. Všechna vaše jídla, cvičení, životní funkce a profil budou trvale smazány.';
+  String get settings_delete_warning => 'Tuto akci nelze vrátit zpět. Všechna vaše jídla, cvičení, životní funkce a profil budou trvale smazány.';
 
   @override
   String get settings_delete_confirm_btn => 'Trvale smazat';
@@ -1452,8 +1411,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get onboard_welcome_headline => 'Vítejte v Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Jemné a pozorné sledování zdraví navržené pro váš život.';
+  String get onboard_welcome_tagline => 'Jemné a pozorné sledování zdraví navržené pro váš život.';
 
   @override
   String get onboard_step_about => 'O vás';
@@ -1480,8 +1438,7 @@ class AppLocalizationsCs extends AppLocalizations {
   String get onboard_notif_perm => 'Všímavá připomenutí a upozornění';
 
   @override
-  String get onboard_camera_perm =>
-      'Fotoaparát (čtečka čárových kódů a potravin)';
+  String get onboard_camera_perm => 'Fotoaparát (čtečka čárových kódů a potravin)';
 
   @override
   String get onboard_grant_permissions => 'Udělení oprávnění';
@@ -1493,15 +1450,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydratační pošťuchování';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Jemné připomenutí vody po celý den';
+  String get notif_channel_hydration_desc => 'Jemné připomenutí vody po celý den';
 
   @override
   String get notif_channel_nutrition_name => 'Připomenutí jídla a výživy';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Upozornění na připomenutí snídaně, oběda a večeře';
+  String get notif_channel_nutrition_desc => 'Upozornění na připomenutí snídaně, oběda a večeře';
 
   @override
   String get notif_channel_steps_name => 'Krokové milníky';

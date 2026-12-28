@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get offline => 'Ótengdur háttur';
 
   @override
-  String get offline_sub =>
-      'Breytingar verða samstilltar þegar þær hafa verið tengdar aftur';
+  String get offline_sub => 'Breytingar verða samstilltar þegar þær hafa verið tengdar aftur';
 
   @override
   String get undo => 'Afturkalla';
@@ -303,8 +301,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get home_insights_title => 'Innsýn dagsins';
 
   @override
-  String get home_quote =>
-      'Lítil heilbrigð val skapa blómstrandi umbreytingar.';
+  String get home_quote => 'Lítil heilbrigð val skapa blómstrandi umbreytingar.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI þjálfari';
@@ -364,8 +361,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get food_empty_diary => 'Engar máltíðir skráðar fyrir þennan dag';
 
   @override
-  String get food_log_first_meal =>
-      'Ýttu á + til að skrá fyrstu dýrindis máltíðina þína';
+  String get food_log_first_meal => 'Ýttu á + til að skrá fyrstu dýrindis máltíðina þína';
 
   @override
   String get food_quick_add => 'Fljótleg viðbót';
@@ -392,8 +388,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get food_macro_summary => 'Sundurliðun stórefna';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Ertu viss um að þú viljir fjarlægja þetta atriði?';
+  String get food_delete_meal_confirm => 'Ertu viss um að þú viljir fjarlægja þetta atriði?';
 
   @override
   String get food_item_deleted => 'Matur fjarlægður';
@@ -440,8 +435,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get barcode_not_found => 'Vara fannst ekki í gagnagrunni';
 
   @override
-  String get barcode_premium_feature =>
-      'Strikamerkiskönnun er fáanleg með Bloomi Pro';
+  String get barcode_premium_feature => 'Strikamerkiskönnun er fáanleg með Bloomi Pro';
 
   @override
   String get camera_title => 'AI matarskanni';
@@ -504,8 +498,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get water_custom_amount => 'Sérsniðin upphæð';
 
   @override
-  String get water_reminder_tip =>
-      'Drekktu vatn reglulega yfir daginn fyrir stöðuga orku.';
+  String get water_reminder_tip => 'Drekktu vatn reglulega yfir daginn fyrir stöðuga orku.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -674,50 +667,43 @@ class AppLocalizationsIs extends AppLocalizations {
   String get appearance_theme => 'Útlit og þema';
 
   @override
-  String get appearance_theme_sub =>
-      'Dökk, ljós, kerfisstilling og bakgrunnsvalkostir forrita';
+  String get appearance_theme_sub => 'Dökk, ljós, kerfisstilling og bakgrunnsvalkostir forrita';
 
   @override
   String get permissions => 'Heimildir og kerfisaðgangur';
 
   @override
-  String get permissions_sub =>
-      'Heilsutenging, skrefskynjarar, GPS, tilkynningar og myndavél';
+  String get permissions_sub => 'Heilsutenging, skrefskynjarar, GPS, tilkynningar og myndavél';
 
   @override
   String get reminders_notifications => 'Áminningar og tilkynningar';
 
   @override
-  String get reminders_sub =>
-      'Matartímar, vatn, þyngdarinnritun og áminningar um háttatíma';
+  String get reminders_sub => 'Matartímar, vatn, þyngdarinnritun og áminningar um háttatíma';
 
   @override
   String get units_of_measurement => 'Mælieiningar';
 
   @override
-  String get units_sub =>
-      'Metra (kg, cm, ml, km) eða Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metra (kg, cm, ml, km) eða Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Tungumál apps';
 
   @override
-  String get language_sub =>
-      'enska, हिन्दी (hindí), hinglish & 195+ alþjóðleg tungumál';
+  String get language_sub => 'enska, हिन्दी (hindí), hinglish & 195+ alþjóðleg tungumál';
 
   @override
   String get home_screen_widgets => 'Heimaskjágræjur';
 
   @override
-  String get widgets_sub =>
-      'Lifandi Android búnaður: Hub, Steps, Vatn, næring og lukkudýr';
+  String get widgets_sub => 'Lifandi Android búnaður: Hub, Steps, Vatn, næring og lukkudýr';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Snjallúr félagi, flísar, fylgikvilla og lifandi lífsnauðsynjar';
+  String get wear_os_sub => 'Snjallúr félagi, flísar, fylgikvilla og lifandi lífsnauðsynjar';
 
   @override
   String get goals_wellness => 'MARKMIÐ OG VELLÍÐARINNSYN';
@@ -726,15 +712,13 @@ class AppLocalizationsIs extends AppLocalizations {
   String get nutrition_targets => 'Næringarmarkmið & Macro skipting';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kaloríumarkmið, prótein, kolvetni, fitu og vatnsmarkmið';
+  String get nutrition_targets_sub => 'Kaloríumarkmið, prótein, kolvetni, fitu og vatnsmarkmið';
 
   @override
   String get weekly_recap => 'Vikuleg vellíðan samantekt';
 
   @override
-  String get weekly_recap_sub =>
-      '7 daga kaloríumeðaltal, makróhlutfall og besti dagurinn';
+  String get weekly_recap_sub => '7 daga kaloríumeðaltal, makróhlutfall og besti dagurinn';
 
   @override
   String get streaks_milestones => 'Strákar og tímamót';
@@ -749,22 +733,19 @@ class AppLocalizationsIs extends AppLocalizations {
   String get devices_hub => 'Tæki & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Umhverfi & Veður';
 
   @override
-  String get surroundings_sub =>
-      'Loftgæði (AQI), UV vísitala og ábendingar um vökvun veðurs';
+  String get surroundings_sub => 'Loftgæði (AQI), UV vísitala og ábendingar um vökvun veðurs';
 
   @override
   String get bloomi_pro => 'Bloomi Pro áskrift';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 heimaskjágræjur og mælingar á lífsnauðsynjum';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 heimaskjágræjur og mælingar á lífsnauðsynjum';
 
   @override
   String get about_security => 'UM & ÖRYGGI';
@@ -785,15 +766,13 @@ class AppLocalizationsIs extends AppLocalizations {
   String get terms_conditions => 'Skilmálar og skilyrði';
 
   @override
-  String get terms_conditions_sub =>
-      'Þjónustuskilmálar og leiðbeiningar um vellíðan';
+  String get terms_conditions_sub => 'Þjónustuskilmálar og leiðbeiningar um vellíðan';
 
   @override
   String get delete_account => 'Eyða reikningi og gögnum';
 
   @override
-  String get delete_account_sub =>
-      'Eyða óafturkræft staðbundnum SQLite gögnum og skýjaafritum';
+  String get delete_account_sub => 'Eyða óafturkræft staðbundnum SQLite gögnum og skýjaafritum';
 
   @override
   String get healthy_habits => 'Byggðu upp mildar, varanlegar vellíðunarvenjur';
@@ -811,8 +790,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get no_matching_languages => 'Engin samsvarandi tungumál fundust';
 
   @override
-  String get try_searching =>
-      'Prófaðu að leita eftir móðurmáli eða enskri stafsetningu';
+  String get try_searching => 'Prófaðu að leita eftir móðurmáli eða enskri stafsetningu';
 
   @override
   String get partially_translated => 'Þýtt að hluta';
@@ -841,8 +819,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get surroundings_humidity => 'Raki';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Vertu vel vökvaður við núverandi veðurskilyrði.';
+  String get surroundings_hydration_advice => 'Vertu vel vökvaður við núverandi veðurskilyrði.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -938,8 +915,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get onboard_welcome => 'Velkomin til Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Vingjarnlegur, offline fyrsti heilsu- og næringarfélagi þinn.';
+  String get onboard_sub => 'Vingjarnlegur, offline fyrsti heilsu- og næringarfélagi þinn.';
 
   @override
   String get onboard_get_started => 'Byrjaðu';
@@ -975,15 +951,13 @@ class AppLocalizationsIs extends AppLocalizations {
   String get onboard_permissions_title => 'Heimildir og kerfisaðgangur';
 
   @override
-  String get onboard_permissions_sub =>
-      'Veittu aðgang að samstillingarskrefum, æfingum og áminningum.';
+  String get onboard_permissions_sub => 'Veittu aðgang að samstillingarskrefum, æfingum og áminningum.';
 
   @override
   String get onboard_plan_ready_title => 'Sérsniðin áætlun þín er tilbúin!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Við bjuggum til mildan, persónulegan næringar- og vellíðunarvegakort fyrir þig.';
+  String get onboard_plan_ready_sub => 'Við bjuggum til mildan, persónulegan næringar- og vellíðunarvegakort fyrir þig.';
 
   @override
   String get onboard_enter_bloomi => 'Sláðu inn Bloomi';
@@ -1070,8 +1044,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get home_health_permission_req => 'Heilsutengingarleyfi krafist';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi krefst Health Connect leyfis til að draga raunveruleg skref, hjartslátt og samstilla húsbílagræjur í rauntíma.';
+  String get home_health_permission_desc => 'Bloomi krefst Health Connect leyfis til að draga raunveruleg skref, hjartslátt og samstilla húsbílagræjur í rauntíma.';
 
   @override
   String get home_allow_health => 'Leyfa Health Connect';
@@ -1108,8 +1081,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get home_details => 'Upplýsingar';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Uppfærðu til að opna persónulega daglega markmið og gervigreindaráætlun';
+  String get home_upgrade_plan_desc => 'Uppfærðu til að opna persónulega daglega markmið og gervigreindaráætlun';
 
   @override
   String get home_unlock => 'Opnaðu 👑';
@@ -1145,15 +1117,13 @@ class AppLocalizationsIs extends AppLocalizations {
   String get food_recipe_per_serving => 'Næring á hverjum skammti';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Sérsniðinn matur vistaður með góðum árangri!';
+  String get food_recipe_saved_toast => 'Sérsniðinn matur vistaður með góðum árangri!';
 
   @override
   String get food_barcode_found => 'Vara fundin!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Við fundum ekki þetta strikamerki í opna gagnagrunninum. Þú getur bætt því við sem sérsniðnum mat.';
+  String get food_barcode_not_found_desc => 'Við fundum ekki þetta strikamerki í opna gagnagrunninum. Þú getur bætt því við sem sérsniðnum mat.';
 
   @override
   String get food_add_custom_btn => 'Bættu við sérsniðnum mat';
@@ -1177,8 +1147,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get food_recent_title => 'Nýleg matvæli';
 
   @override
-  String get food_no_favourites =>
-      'Enginn uppáhaldsmatur ennþá. Bankaðu hjarta á hvaða mat sem er til að spara hér.';
+  String get food_no_favourites => 'Enginn uppáhaldsmatur ennþá. Bankaðu hjarta á hvaða mat sem er til að spara hér.';
 
   @override
   String get food_no_recents => 'Engin nýlega skráð matvæli fundust.';
@@ -1231,8 +1200,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get water_intake_history => 'Vatnadagskrár dagsins';
 
   @override
-  String get water_no_logs_today =>
-      'Ekkert vatn skráð enn í dag. Vökvaðu og ýttu á fljótlegan hnapp til að bæta við!';
+  String get water_no_logs_today => 'Ekkert vatn skráð enn í dag. Vökvaðu og ýttu á fljótlegan hnapp til að bæta við!';
 
   @override
   String get water_adjust_goal => 'Stilla daglegt markmið';
@@ -1304,8 +1272,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get health_devices_title => 'Tengd tæki & Wearables';
 
   @override
-  String get health_devices_desc =>
-      'Hafa umsjón með pöruðum snjallúrum, líkamsræktarmælum og heilsuskynjurum.';
+  String get health_devices_desc => 'Hafa umsjón með pöruðum snjallúrum, líkamsræktarmælum og heilsuskynjurum.';
 
   @override
   String get health_workout_editor_title => 'Breyta líkamsþjálfun';
@@ -1390,8 +1357,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get profile_gender_other => 'Annað / Vil helst ekki segja';
 
   @override
-  String get profile_activity_sedentary =>
-      'Kyrrseta (lítil sem engin hreyfing)';
+  String get profile_activity_sedentary => 'Kyrrseta (lítil sem engin hreyfing)';
 
   @override
   String get profile_activity_light => 'Létt virk (1-3 dagar í viku)';
@@ -1406,15 +1372,13 @@ class AppLocalizationsIs extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion app';
 
   @override
-  String get settings_wear_os_desc =>
-      'Settu Bloomi flísarnar og flækjuna á Wear OS úrið þitt til að líta á kaloríur, vatn og skref.';
+  String get settings_wear_os_desc => 'Settu Bloomi flísarnar og flækjuna á Wear OS úrið þitt til að líta á kaloríur, vatn og skref.';
 
   @override
   String get settings_widgets_header => 'Gagnvirkar Android búnaður';
 
   @override
-  String get settings_widgets_desc =>
-      'Festu rauntímagræjur á heimaskjá tækisins fyrir tafarlausar uppfærslur.';
+  String get settings_widgets_desc => 'Festu rauntímagræjur á heimaskjá tækisins fyrir tafarlausar uppfærslur.';
 
   @override
   String get settings_about_header => 'Um Bloomi';
@@ -1426,8 +1390,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get settings_about_build => 'Byggja 100';
 
   @override
-  String get settings_about_credits =>
-      'Hannað af umhyggju fyrir meðvitað, heilbrigt líf.';
+  String get settings_about_credits => 'Hannað af umhyggju fyrir meðvitað, heilbrigt líf.';
 
   @override
   String get settings_terms_header => 'Skilmálar og skilyrði';
@@ -1439,8 +1402,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get settings_delete_header => 'Eyða reikningi og gögnum';
 
   @override
-  String get settings_delete_warning =>
-      'Ekki er hægt að afturkalla þessa aðgerð. Öllum máltíðum þínum, æfingum, lífsnauðsynjum og prófílnum þínum verður varanlega eytt.';
+  String get settings_delete_warning => 'Ekki er hægt að afturkalla þessa aðgerð. Öllum máltíðum þínum, æfingum, lífsnauðsynjum og prófílnum þínum verður varanlega eytt.';
 
   @override
   String get settings_delete_confirm_btn => 'Eyða varanlega';
@@ -1449,8 +1411,7 @@ class AppLocalizationsIs extends AppLocalizations {
   String get onboard_welcome_headline => 'Velkomin í Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Mjúk og meðvituð vellíðunarmæling hönnuð í kringum líf þitt.';
+  String get onboard_welcome_tagline => 'Mjúk og meðvituð vellíðunarmæling hönnuð í kringum líf þitt.';
 
   @override
   String get onboard_step_about => 'Um þig';
@@ -1489,26 +1450,22 @@ class AppLocalizationsIs extends AppLocalizations {
   String get notif_channel_hydration_name => 'Vökvagjöf';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Mildar vatnsáminningar allan daginn';
+  String get notif_channel_hydration_desc => 'Mildar vatnsáminningar allan daginn';
 
   @override
   String get notif_channel_nutrition_name => 'Áminningar um máltíð og næringu';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Áminningar um morgun-, hádegis- og kvöldverð';
+  String get notif_channel_nutrition_desc => 'Áminningar um morgun-, hádegis- og kvöldverð';
 
   @override
   String get notif_channel_steps_name => 'Skref áfangi';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Hátíðahöld þegar daglegum skrefamarkmiðum er náð';
+  String get notif_channel_steps_desc => 'Hátíðahöld þegar daglegum skrefamarkmiðum er náð';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Heilsu- og lífsnauðsynlegar athuganir';
+  String get notif_channel_vitals_name => 'Heilsu- og lífsnauðsynlegar athuganir';
 
   @override
   String get notif_channel_vitals_desc => 'Áminningar um þyngd og svefn';

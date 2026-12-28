@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get offline => 'Offline mód';
 
   @override
-  String get offline_sub =>
-      'A módosítások szinkronizálódnak az újracsatlakozás után';
+  String get offline_sub => 'A módosítások szinkronizálódnak az újracsatlakozás után';
 
   @override
   String get undo => 'Visszavonás';
@@ -303,8 +301,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get home_insights_title => 'Mai betekintések';
 
   @override
-  String get home_quote =>
-      'A kis egészséges választások virágzó átalakulásokat hoznak létre.';
+  String get home_quote => 'A kis egészséges választások virágzó átalakulásokat hoznak létre.';
 
   @override
   String get home_ai_coach_tip => 'Bloom AI edző';
@@ -358,15 +355,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get food_total_calories => 'Total Calories';
 
   @override
-  String get food_empty_meal =>
-      'Ehhez az étkezéshez még nincsenek regisztrálva élelmiszerek';
+  String get food_empty_meal => 'Ehhez az étkezéshez még nincsenek regisztrálva élelmiszerek';
 
   @override
   String get food_empty_diary => 'Erre a napra nincs naplózott étkezés';
 
   @override
-  String get food_log_first_meal =>
-      'Érintse meg a + gombot az első ízletes étkezés naplózásához';
+  String get food_log_first_meal => 'Érintse meg a + gombot az első ízletes étkezés naplózásához';
 
   @override
   String get food_quick_add => 'Gyors hozzáadás';
@@ -440,8 +435,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get barcode_not_found => 'A termék nem található az adatbázisban';
 
   @override
-  String get barcode_premium_feature =>
-      'A vonalkód szkennelés a Bloom Pro segítségével érhető el';
+  String get barcode_premium_feature => 'A vonalkód szkennelés a Bloom Pro segítségével érhető el';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -504,8 +498,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get water_custom_amount => 'Egyéni összeg';
 
   @override
-  String get water_reminder_tip =>
-      'Drink water regularly throughout the day for steady energy.';
+  String get water_reminder_tip => 'Drink water regularly throughout the day for steady energy.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -593,8 +586,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get health_metric_detail => 'Metrika részletei';
 
   @override
-  String get health_connected_sensors =>
-      'Csatlakoztatott egészségügyi érzékelők';
+  String get health_connected_sensors => 'Csatlakoztatott egészségügyi érzékelők';
 
   @override
   String get plan_title => 'Napi terv';
@@ -675,50 +667,43 @@ class AppLocalizationsHu extends AppLocalizations {
   String get appearance_theme => 'Megjelenés és téma';
 
   @override
-  String get appearance_theme_sub =>
-      'Sötét, világos, rendszermód és alkalmazás háttérbeállítások';
+  String get appearance_theme_sub => 'Sötét, világos, rendszermód és alkalmazás háttérbeállítások';
 
   @override
   String get permissions => 'Engedélyek és rendszerhozzáférés';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, lépésérzékelők, GPS, értesítések és kamera';
+  String get permissions_sub => 'Health Connect, lépésérzékelők, GPS, értesítések és kamera';
 
   @override
   String get reminders_notifications => 'Emlékeztetők és értesítések';
 
   @override
-  String get reminders_sub =>
-      'Étkezési idők, víz, súlyellenőrzés és lefekvés emlékeztetők';
+  String get reminders_sub => 'Étkezési idők, víz, súlyellenőrzés és lefekvés emlékeztetők';
 
   @override
   String get units_of_measurement => 'Mértékegységek';
 
   @override
-  String get units_sub =>
-      'Metrikus (kg, cm, ml, km) vagy angolszász (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metrikus (kg, cm, ml, km) vagy angolszász (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Alkalmazás nyelve';
 
   @override
-  String get language_sub =>
-      'angol, हिन्दी (hindi), hinglish és 195+ globális nyelv';
+  String get language_sub => 'angol, हिन्दी (hindi), hinglish és 195+ globális nyelv';
 
   @override
   String get home_screen_widgets => 'Kezdőképernyő widgetek';
 
   @override
-  String get widgets_sub =>
-      'Élő Android widgetek: Hub, Steps, Water, Nutrition & Mascot';
+  String get widgets_sub => 'Élő Android widgetek: Hub, Steps, Water, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Okosóra társ, csempék, komplikációk és élő létfontosságú adatok';
+  String get wear_os_sub => 'Okosóra társ, csempék, komplikációk és élő létfontosságú adatok';
 
   @override
   String get goals_wellness => 'CÉLKITŰZÉSEK ÉS JÓLÉTI BETEKINTÉS';
@@ -727,15 +712,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get nutrition_targets => 'Táplálkozási célok és makromegosztás';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kalóriacél, fehérje, szénhidrát, zsír és víz cél';
+  String get nutrition_targets_sub => 'Kalóriacél, fehérje, szénhidrát, zsír és víz cél';
 
   @override
   String get weekly_recap => 'Heti Wellness Összefoglaló';
 
   @override
-  String get weekly_recap_sub =>
-      '7 napos kalóriaátlag, makroarány és a legjobb nap';
+  String get weekly_recap_sub => '7 napos kalóriaátlag, makroarány és a legjobb nap';
 
   @override
   String get streaks_milestones => 'Csíkok és mérföldkövek';
@@ -750,22 +733,19 @@ class AppLocalizationsHu extends AppLocalizations {
   String get devices_hub => 'Eszközök és Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Környék és időjárás';
 
   @override
-  String get surroundings_sub =>
-      'Levegőminőség (AQI), UV-index és időjárási hidratálási tippek';
+  String get surroundings_sub => 'Levegőminőség (AQI), UV-index és időjárási hidratálási tippek';
 
   @override
   String get bloomi_pro => 'Bloom Pro előfizetés';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 kezdőképernyő widget és életfontosságú nyomon követés';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 kezdőképernyő widget és életfontosságú nyomon követés';
 
   @override
   String get about_security => 'RÓLUNK ÉS BIZTONSÁG';
@@ -774,29 +754,25 @@ class AppLocalizationsHu extends AppLocalizations {
   String get about_bloomi => 'Bloomról';
 
   @override
-  String get about_bloomi_sub =>
-      'Építési specifikációk, verzió, hozzárendelések';
+  String get about_bloomi_sub => 'Építési specifikációk, verzió, hozzárendelések';
 
   @override
   String get privacy_policy => 'Adatvédelmi szabályzat';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-első, az eszközön lévő adatarchitektúra';
+  String get privacy_policy_sub => 'Offline-első, az eszközön lévő adatarchitektúra';
 
   @override
   String get terms_conditions => 'Általános Szerződési Feltételek';
 
   @override
-  String get terms_conditions_sub =>
-      'Szolgáltatási feltételek és wellness irányelvek';
+  String get terms_conditions_sub => 'Szolgáltatási feltételek és wellness irányelvek';
 
   @override
   String get delete_account => 'Fiók és adatok törlése';
 
   @override
-  String get delete_account_sub =>
-      'Visszafordíthatatlanul törli a helyi SQLite-adatokat és a felhőalapú biztonsági másolatokat';
+  String get delete_account_sub => 'Visszafordíthatatlanul törli a helyi SQLite-adatokat és a felhőalapú biztonsági másolatokat';
 
   @override
   String get healthy_habits => 'Gyengéd, tartós wellness szokások kialakítása';
@@ -814,8 +790,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get no_matching_languages => 'Nem található megfelelő nyelv';
 
   @override
-  String get try_searching =>
-      'Próbáljon natív írásmód vagy angol helyesírás alapján keresni';
+  String get try_searching => 'Próbáljon natív írásmód vagy angol helyesírás alapján keresni';
 
   @override
   String get partially_translated => 'Részben lefordítva';
@@ -844,8 +819,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get surroundings_humidity => 'Páratartalom';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Maradjon jól hidratált a jelenlegi időjárási körülmények között.';
+  String get surroundings_hydration_advice => 'Maradjon jól hidratált a jelenlegi időjárási körülmények között.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -941,8 +915,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get onboard_welcome => 'Üdvözöljük Bloomban';
 
   @override
-  String get onboard_sub =>
-      'Barátságos, offline egészséggel és táplálkozással foglalkozó társad.';
+  String get onboard_sub => 'Barátságos, offline egészséggel és táplálkozással foglalkozó társad.';
 
   @override
   String get onboard_get_started => 'Kezdje el';
@@ -978,15 +951,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get onboard_permissions_title => 'Engedélyek és rendszerhozzáférés';
 
   @override
-  String get onboard_permissions_sub =>
-      'Hozzáférést biztosít a szinkronizálási lépésekhez, edzésekhez és emlékeztetőkhöz.';
+  String get onboard_permissions_sub => 'Hozzáférést biztosít a szinkronizálási lépésekhez, edzésekhez és emlékeztetőkhöz.';
 
   @override
   String get onboard_plan_ready_title => 'Egyedi terved készen áll!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Kíméletes, személyre szabott táplálkozási és wellness ütemtervet készítettünk csak az Ön számára.';
+  String get onboard_plan_ready_sub => 'Kíméletes, személyre szabott táplálkozási és wellness ütemtervet készítettünk csak az Ön számára.';
 
   @override
   String get onboard_enter_bloomi => 'Lépj be Boomiba';
@@ -1073,8 +1044,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get home_health_permission_req => 'Health Connect engedély szükséges';
 
   @override
-  String get home_health_permission_desc =>
-      'A Bloomnak Health Connect engedélyre van szüksége a valós lépések, pulzusszám és a mobilház widgetek valós idejű szinkronizálásához.';
+  String get home_health_permission_desc => 'A Bloomnak Health Connect engedélyre van szüksége a valós lépések, pulzusszám és a mobilház widgetek valós idejű szinkronizálásához.';
 
   @override
   String get home_allow_health => 'Health Connect engedélyezése';
@@ -1111,8 +1081,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get home_details => 'Részletek';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Frissítsen a személyre szabott napi célok és az AI-terv feloldásához';
+  String get home_upgrade_plan_desc => 'Frissítsen a személyre szabott napi célok és az AI-terv feloldásához';
 
   @override
   String get home_unlock => 'Feloldás 👑';
@@ -1154,8 +1123,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get food_barcode_found => 'Terméket találtunk!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Nem találtuk ezt a vonalkódot a nyitott adatbázisban. Hozzáadhatja egyedi ételként.';
+  String get food_barcode_not_found_desc => 'Nem találtuk ezt a vonalkódot a nyitott adatbázisban. Hozzáadhatja egyedi ételként.';
 
   @override
   String get food_add_custom_btn => 'Adjon hozzá egyedi ételeket';
@@ -1167,8 +1135,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get food_review_items => 'Tekintse át az észlelt élelmiszereket';
 
   @override
-  String get food_review_hint =>
-      'Módosítsa a mennyiséget, vagy távolítsa el a fel nem ismert tételeket';
+  String get food_review_hint => 'Módosítsa a mennyiséget, vagy távolítsa el a fel nem ismert tételeket';
 
   @override
   String get food_log_selected => 'Log Selected Foods';
@@ -1180,8 +1147,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get food_recent_title => 'Legutóbbi ételek';
 
   @override
-  String get food_no_favourites =>
-      'Még nincsenek kedvenc ételei. Érintse meg szívét bármely ételre, hogy megmentse itt.';
+  String get food_no_favourites => 'Még nincsenek kedvenc ételei. Érintse meg szívét bármely ételre, hogy megmentse itt.';
 
   @override
   String get food_no_recents => 'Nem találhatók nemrég naplózott élelmiszerek.';
@@ -1234,8 +1200,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get water_intake_history => 'Mai víznaplók';
 
   @override
-  String get water_no_logs_today =>
-      'Ma még nincs víz. Hidratáljon, és koppintson a gyors hozzáadás gombra!';
+  String get water_no_logs_today => 'Ma még nincs víz. Hidratáljon, és koppintson a gyors hozzáadás gombra!';
 
   @override
   String get water_adjust_goal => 'Állítsa be a napi célt';
@@ -1271,8 +1236,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get health_history_trends => 'Történelmi trendek';
 
   @override
-  String get health_sync_success =>
-      'Az egészségügyi adatok sikeresen szinkronizálva!';
+  String get health_sync_success => 'Az egészségügyi adatok sikeresen szinkronizálva!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1305,12 +1269,10 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Csatlakoztatott eszközök és hordható eszközök';
+  String get health_devices_title => 'Csatlakoztatott eszközök és hordható eszközök';
 
   @override
-  String get health_devices_desc =>
-      'Kezelje a párosított okosórákat, fitneszkövetőket és egészségérzékelőket.';
+  String get health_devices_desc => 'Kezelje a párosított okosórákat, fitneszkövetőket és egészségérzékelőket.';
 
   @override
   String get health_workout_editor_title => 'Edzés szerkesztése';
@@ -1395,8 +1357,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get profile_gender_other => 'Egyéb / Inkább nem mondom';
 
   @override
-  String get profile_activity_sedentary =>
-      'Ülő (keveset vagy egyáltalán nem mozog)';
+  String get profile_activity_sedentary => 'Ülő (keveset vagy egyáltalán nem mozog)';
 
   @override
   String get profile_activity_light => 'Enyhén aktív (1-3 nap/hét)';
@@ -1411,15 +1372,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Telepítse a Boomi csempét és a szövődményt Wear OS órájára, hogy megnézze a kalóriákat, a vizet és a lépéseket.';
+  String get settings_wear_os_desc => 'Telepítse a Boomi csempét és a szövődményt Wear OS órájára, hogy megnézze a kalóriákat, a vizet és a lépéseket.';
 
   @override
   String get settings_widgets_header => 'Interaktív Android widgetek';
 
   @override
-  String get settings_widgets_desc =>
-      'Rögzítse a valós idejű widgeteket eszköze kezdőképernyőjére az azonnali frissítésekhez.';
+  String get settings_widgets_desc => 'Rögzítse a valós idejű widgeteket eszköze kezdőképernyőjére az azonnali frissítésekhez.';
 
   @override
   String get settings_about_header => 'Bloomról';
@@ -1431,8 +1390,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get settings_about_build => 'Építsd 100-at';
 
   @override
-  String get settings_about_credits =>
-      'Gondosan elkészítve a tudatos, egészséges életmód érdekében.';
+  String get settings_about_credits => 'Gondosan elkészítve a tudatos, egészséges életmód érdekében.';
 
   @override
   String get settings_terms_header => 'Általános Szerződési Feltételek';
@@ -1444,8 +1402,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get settings_delete_header => 'Fiók és adatok törlése';
 
   @override
-  String get settings_delete_warning =>
-      'Ez a művelet nem vonható vissza. Minden étkezésed, edzésed, életfontosságú adataid és profilod véglegesen törlődik.';
+  String get settings_delete_warning => 'Ez a művelet nem vonható vissza. Minden étkezésed, edzésed, életfontosságú adataid és profilod véglegesen törlődik.';
 
   @override
   String get settings_delete_confirm_btn => 'Végleges törlés';
@@ -1454,8 +1411,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get onboard_welcome_headline => 'Üdvözlünk Bloomban ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Gyengéd, figyelmes wellness-követés az Ön életére tervezve.';
+  String get onboard_welcome_tagline => 'Gyengéd, figyelmes wellness-követés az Ön életére tervezve.';
 
   @override
   String get onboard_step_about => 'Rólad';
@@ -1494,16 +1450,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hidratáló hatások';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Gyengéd vízre emlékeztető a nap folyamán';
+  String get notif_channel_hydration_desc => 'Gyengéd vízre emlékeztető a nap folyamán';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Étkezési és táplálkozási emlékeztetők';
+  String get notif_channel_nutrition_name => 'Étkezési és táplálkozási emlékeztetők';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Reggelire, ebédre és vacsorára emlékeztető figyelmeztetések';
+  String get notif_channel_nutrition_desc => 'Reggelire, ebédre és vacsorára emlékeztető figyelmeztetések';
 
   @override
   String get notif_channel_steps_name => 'Lépés Mérföldkövek';
@@ -1512,8 +1465,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get notif_channel_steps_desc => 'Ünnepek a napi lépéscélok elérésekor';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Egészségügyi és életfontosságú ellenőrzések';
+  String get notif_channel_vitals_name => 'Egészségügyi és életfontosságú ellenőrzések';
 
   @override
   String get notif_channel_vitals_desc => 'Súly- és lefekvésidő-emlékeztetők';

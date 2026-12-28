@@ -1528,22 +1528,4 @@ class AppLocalizationsCa extends AppLocalizations {
       'Recordatoris de pes i d\'hora d\'anar a dormir';
 
   @override
-  String get notif_action_log_water => '💧 Registre +250ml';
-
-  @override
-  String get notif_action_snooze => 'Posposa 15 m';
-
-  @override
-  String get notif_action_log_meal => '🥗 Menjar de registre';
-
-  @override
-  String get language => 'Llengua';
-
-  @override
-  String get share => 'Comparteix';
-
-  @override
-  String common_days(Object count) {
-    return 'fa $count dies';
-  }
-}
+  String get n

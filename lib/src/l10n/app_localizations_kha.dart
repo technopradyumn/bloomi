@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get offline => 'Ka rukom khlem lain';
 
   @override
-  String get offline_sub =>
-      'Ki jingkylla kin sync shisien ba la pyniasoh biang';
+  String get offline_sub => 'Ki jingkylla kin sync shisien ba la pyniasoh biang';
 
   @override
   String get undo => 'Pynkylla';
@@ -303,8 +301,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get home_insights_title => 'Ki jingshemphang mynta ka sngi';
 
   @override
-  String get home_quote =>
-      'Ki jingjied kiba rit kiba koit ba khiah ki pynmih ia ki jingkylla kiba phuh.';
+  String get home_quote => 'Ki jingjied kiba rit kiba koit ba khiah ki pynmih ia ki jingkylla kiba phuh.';
 
   @override
   String get home_ai_coach_tip => 'U nonghikai AI';
@@ -316,8 +313,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get home_notifications => 'Ki jingpynbna';
 
   @override
-  String get home_daily_score =>
-      'Ka jingkhein ia ka jingkoit jingkhiah man ka sngi';
+  String get home_daily_score => 'Ka jingkhein ia ka jingkoit jingkhiah man ka sngi';
 
   @override
   String get home_view_all => 'Peit ia baroh';
@@ -359,16 +355,13 @@ class AppLocalizationsKha extends AppLocalizations {
   String get food_total_calories => 'Ka jingbam baroh';
 
   @override
-  String get food_empty_meal =>
-      'Ym pat log ia ki jingbam na ka bynta kane ka jingbam haduh mynta';
+  String get food_empty_meal => 'Ym pat log ia ki jingbam na ka bynta kane ka jingbam haduh mynta';
 
   @override
-  String get food_empty_diary =>
-      'Ym shym la buh jingthoh ia ki jingbam na ka bynta kane ka sngi';
+  String get food_empty_diary => 'Ym shym la buh jingthoh ia ki jingbam na ka bynta kane ka sngi';
 
   @override
-  String get food_log_first_meal =>
-      'Tap + ban log ia ka jingbam ba bang ba nyngkong jong phi .';
+  String get food_log_first_meal => 'Tap + ban log ia ka jingbam ba bang ba nyngkong jong phi .';
 
   @override
   String get food_quick_add => 'Pynrung kloi';
@@ -395,8 +388,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get food_macro_summary => 'Ka jingpynkylla ia ki jingbam ba kongsan';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Hato phi kwah ban pynduh ia kane ka jingthoh?';
+  String get food_delete_meal_confirm => 'Hato phi kwah ban pynduh ia kane ka jingthoh?';
 
   @override
   String get food_item_deleted => 'La weng noh ia ki jingbam';
@@ -431,29 +423,25 @@ class AppLocalizationsKha extends AppLocalizations {
   String get foodSearch_popular => 'Ki jingbam ba pawnam';
 
   @override
-  String get foodSearch_no_results =>
-      'Ym don jingbam kiba iadei bad ka jingwad jong phi';
+  String get foodSearch_no_results => 'Ym don jingbam kiba iadei bad ka jingwad jong phi';
 
   @override
   String get barcode_title => 'U nongpeit ia u barkod';
 
   @override
-  String get barcode_align =>
-      'Pynbeit ia u barcode hapoh ka frame jong ka kamera';
+  String get barcode_align => 'Pynbeit ia u barcode hapoh ka frame jong ka kamera';
 
   @override
   String get barcode_not_found => 'Ym shym la lap ia ka mar ha ka database';
 
   @override
-  String get barcode_premium_feature =>
-      'Ka Barcode scanning ka lah ban ioh da ka Bloomi Pro .';
+  String get barcode_premium_feature => 'Ka Barcode scanning ka lah ban ioh da ka Bloomi Pro .';
 
   @override
   String get camera_title => 'AI u nongpeit jingbam';
 
   @override
-  String get camera_tap_hint =>
-      'Shim ia ka dur kaba shai bha jong ka jingbam jong phi .';
+  String get camera_tap_hint => 'Shim ia ka dur kaba shai bha jong ka jingbam jong phi .';
 
   @override
   String get camera_analysing => 'Ka jingpeit bniah ia ka pliang jingbam...';
@@ -510,8 +498,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get water_custom_amount => 'Ka jingthew ba la buh kyrpang';
 
   @override
-  String get water_reminder_tip =>
-      'Dih um man ka por baroh shisngi na ka bynta ka bor kaba skhem.';
+  String get water_reminder_tip => 'Dih um man ka por baroh shisngi na ka bynta ka bor kaba skhem.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -576,8 +563,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get health_sleep_tracking => 'Ka jingbuddien ia ka jingthiah';
 
   @override
-  String get health_weight_tracking =>
-      'Ka jingkhia bad ka jinglong jong ka met';
+  String get health_weight_tracking => 'Ka jingkhia bad ka jinglong jong ka met';
 
   @override
   String get health_waist_hip => 'Ka jingkhein ia ka tyrpeng sha ka tyrpeng';
@@ -594,22 +580,19 @@ class AppLocalizationsKha extends AppLocalizations {
   }
 
   @override
-  String get health_manual_entry =>
-      'Ka jingpynrung ia ka koit ka khiah da ka kti';
+  String get health_manual_entry => 'Ka jingpynrung ia ka koit ka khiah da ka kti';
 
   @override
   String get health_metric_detail => 'Ki jingtip ba bniah';
 
   @override
-  String get health_connected_sensors =>
-      'Ki Sensor jong ka koit ka khiah ba la pyniasoh';
+  String get health_connected_sensors => 'Ki Sensor jong ka koit ka khiah ba la pyniasoh';
 
   @override
   String get plan_title => 'Ka Plan ba man ka sngi';
 
   @override
-  String get plan_weekly_title =>
-      'Ka Plan jong ka jingkoit jingkhiah man ka taiew';
+  String get plan_weekly_title => 'Ka Plan jong ka jingkoit jingkhiah man ka taiew';
 
   @override
   String get plan_calorie_target => 'Ka thong jong ka kalori';
@@ -627,12 +610,10 @@ class AppLocalizationsKha extends AppLocalizations {
   String get plan_meal_suggestions => 'Ki jingai jingmut shaphang ka jingbam';
 
   @override
-  String get plan_healthy_habits =>
-      'Ki jinglong ba koit ba khiah bad ki jingai jingmut';
+  String get plan_healthy_habits => 'Ki jinglong ba koit ba khiah bad ki jingai jingmut';
 
   @override
-  String get plan_coach_advice =>
-      'Ki jingai jingmut jong u nonghikai jong ka Bloomi AI';
+  String get plan_coach_advice => 'Ki jingai jingmut jong u nonghikai jong ka Bloomi AI';
 
   @override
   String get plan_generated_title => 'Ka por ba la buh kyrpang man ka sngi';
@@ -686,76 +667,64 @@ class AppLocalizationsKha extends AppLocalizations {
   String get appearance_theme => 'Ka dur bad ka phang';
 
   @override
-  String get appearance_theme_sub =>
-      'Ka jingdum, ka jingshai, ka rukom system bad ki jingjied ba shadien jong ka app';
+  String get appearance_theme_sub => 'Ka jingdum, ka jingshai, ka rukom system bad ki jingjied ba shadien jong ka app';
 
   @override
   String get permissions => 'Ki jingbit bad ka jingrung sha ka system';
 
   @override
-  String get permissions_sub =>
-      'Ka jingpyniasoh ia ka koit ka khiah, ki jingpyntip ia ki step, ka GPS, ki jingpynbna bad ka kamera';
+  String get permissions_sub => 'Ka jingpyniasoh ia ka koit ka khiah, ki jingpyntip ia ki step, ka GPS, ki jingpynbna bad ka kamera';
 
   @override
   String get reminders_notifications => 'Ki jingpynkynmaw bad jingpynbna';
 
   @override
-  String get reminders_sub =>
-      'Ki por bam, ka um, ka jingpeit ia ka jingkhia bad ki jingpynkynmaw por thiah';
+  String get reminders_sub => 'Ki por bam, ka um, ka jingpeit ia ka jingkhia bad ki jingpynkynmaw por thiah';
 
   @override
   String get units_of_measurement => 'Ki unit jong ka jingthew';
 
   @override
-  String get units_sub =>
-      'Metrik (kg, cm, ml, km) lane ka jingthew (lbs, phut/inshi, fl oz)';
+  String get units_sub => 'Metrik (kg, cm, ml, km) lane ka jingthew (lbs, phut/inshi, fl oz)';
 
   @override
   String get app_language => 'Ka ktien app';
 
   @override
-  String get language_sub =>
-      'Phareng, हिन्दी (Hindi), Hinglish & 195+ ki ktien pyrthei';
+  String get language_sub => 'Phareng, हिन्दी (Hindi), Hinglish & 195+ ki ktien pyrthei';
 
   @override
   String get home_screen_widgets => 'Ki Widget ha ka skrin ba ïing';
 
   @override
-  String get widgets_sub =>
-      'Ki jingdonkam ba im jong ka Android: Ka pdeng, ki sienjam, ka um, ka jingbam bad ka mascot';
+  String get widgets_sub => 'Ki jingdonkam ba im jong ka Android: Ka pdeng, ki sienjam, ka um, ka jingbam bad ka mascot';
 
   @override
   String get wear_os_watch_app => 'Pyndonkam ia ka OS peit App';
 
   @override
-  String get wear_os_sub =>
-      'U paralok jong ka watch ba stad, ki tile, ki jingeh bad ki jingdonkam ba im';
+  String get wear_os_sub => 'U paralok jong ka watch ba stad, ki tile, ki jingeh bad ki jingdonkam ba im';
 
   @override
   String get goals_wellness => 'KI JINGTHMU & KI JINGPYNBNA SHAPHANG';
 
   @override
-  String get nutrition_targets =>
-      'Ki thong jong ka jingbam bad ka jingphiah ia ka macro';
+  String get nutrition_targets => 'Ki thong jong ka jingbam bad ka jingphiah ia ka macro';
 
   @override
-  String get nutrition_targets_sub =>
-      'Ka thong jong ka jingbam, ka jingbam, ka jingbam, ka shini bad ka um';
+  String get nutrition_targets_sub => 'Ka thong jong ka jingbam, ka jingbam, ka jingbam, ka shini bad ka um';
 
   @override
-  String get weekly_recap =>
-      'Ka jingpynkylla ia ka jingkoit jingkhiah man ka taiew';
+  String get weekly_recap => 'Ka jingpynkylla ia ka jingkoit jingkhiah man ka taiew';
 
   @override
-  String get weekly_recap_sub =>
-      'Ka jingbam pdeng kaba 7 sngi, ka jingkhein kaba heh bad ka sngi kaba bha tam';
+  String get weekly_recap_sub => 'Ka jingbam pdeng kaba 7 sngi, ka jingkhein kaba heh bad ka sngi kaba bha tam';
 
   @override
   String get streaks_milestones => 'Ki lynti bad ki mawjam';
 
   @override
-  String get streaks_sub =>
-      'Ki jingphuh syntiew ba treikam, ki dak bad ki jingjop';
+  String get streaks_sub => 'Ki jingphuh syntiew ba treikam, ki dak bad ki jingjop';
 
   @override
   String get connected_devices => 'KI TIAR BA LA PYNÏASOH & KA JINGPYNBNA';
@@ -764,22 +733,19 @@ class AppLocalizationsKha extends AppLocalizations {
   String get devices_hub => 'Ki tiar bad ka Hub jong ki por ba stad';
 
   @override
-  String get devices_hub_sub =>
-      'Ka Jingpyniasoh ia ka Koit ka Khiah, Peit Galaxy, Peit Pixel, Garmin';
+  String get devices_hub_sub => 'Ka Jingpyniasoh ia ka Koit ka Khiah, Peit Galaxy, Peit Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Ki sawdong sawkun bad ka suinbneng';
 
   @override
-  String get surroundings_sub =>
-      'Ka jingbha jong ka lyer (AQI), ka UV bad ki jingai jingmut halor ka jingpynkhluit ia ka suinbneng';
+  String get surroundings_sub => 'Ka jingbha jong ka lyer (AQI), ka UV bad ki jingai jingmut halor ka jingpynkhluit ia ka suinbneng';
 
   @override
   String get bloomi_pro => 'Ka jingpynrung kyrteng Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'U nonghikai plan jong ka AI, 5 tylli ki tiar ha ka skrin ba ïing bad ka jingbuddien ïa ki jingdonkam ba kongsan';
+  String get bloomi_pro_sub => 'U nonghikai plan jong ka AI, 5 tylli ki tiar ha ka skrin ba ïing bad ka jingbuddien ïa ki jingdonkam ba kongsan';
 
   @override
   String get about_security => 'SHAPHANG & KA JINGSHNGAIÑ';
@@ -788,29 +754,25 @@ class AppLocalizationsKha extends AppLocalizations {
   String get about_bloomi => 'Shaphang ka Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Buil ia ki jingbatai bniah, ka dur, ki jingpynpaw';
+  String get about_bloomi_sub => 'Buil ia ki jingbatai bniah, ka dur, ki jingpynpaw';
 
   @override
   String get privacy_policy => 'Ka Policy jong ka jinglong kyrpang';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-nyngkong, ka jingshna data ha ka tiar';
+  String get privacy_policy_sub => 'Offline-nyngkong, ka jingshna data ha ka tiar';
 
   @override
   String get terms_conditions => 'Ki kyndon bad jingpynbeit';
 
   @override
-  String get terms_conditions_sub =>
-      'Ki kyndon jong ka jingshakri bad ki jingbthah jong ka jingkoit jingkhiah';
+  String get terms_conditions_sub => 'Ki kyndon jong ka jingshakri bad ki jingbthah jong ka jingkoit jingkhiah';
 
   @override
   String get delete_account => 'Pyndam ia ka account bad ki jingtip';
 
   @override
-  String get delete_account_sub =>
-      'Ka jingpyndam noh ia ki jingtip ba kyrpang jong ka SQLite bad ki jingpynkylla ha ka lyer';
+  String get delete_account_sub => 'Ka jingpyndam noh ia ki jingtip ba kyrpang jong ka SQLite bad ki jingpynkylla ha ka lyer';
 
   @override
   String get healthy_habits => 'Tei ia ki jinglong ba jem bad ba neh';
@@ -828,8 +790,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get no_matching_languages => 'Ym shym la lap ia ki ktien kiba iadei';
 
   @override
-  String get try_searching =>
-      'Pyrshang ban wad da ki dak tynrai lane da ka jingspel phareng .';
+  String get try_searching => 'Pyrshang ban wad da ki dak tynrai lane da ka jingspel phareng .';
 
   @override
   String get partially_translated => 'La pynkylla shibynta';
@@ -858,8 +819,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get surroundings_humidity => 'Ka jingkhluit';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Pynlong ia ka um kaba bha ha ki jinglong ka suinbneng kiba mynta.';
+  String get surroundings_hydration_advice => 'Pynlong ia ka um kaba bha ha ki jinglong ka suinbneng kiba mynta.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -904,8 +864,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get notifications => 'Ki jingpynbna';
 
   @override
-  String get reminders_breakfast_title =>
-      'Jingpynkynmaw ia ka jingbam mynstep 🍳';
+  String get reminders_breakfast_title => 'Jingpynkynmaw ia ka jingbam mynstep 🍳';
 
   @override
   String reminders_breakfast_body(Object time) {
@@ -956,8 +915,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get onboard_welcome => 'Pdiang sngewbha ia phi sha ka Bloomi .';
 
   @override
-  String get onboard_sub =>
-      'Ka paralok jong phi kaba iajan, kaba offline-nyngkong eh ha ka koit ka khiah bad ka jingbam.';
+  String get onboard_sub => 'Ka paralok jong phi kaba iajan, kaba offline-nyngkong eh ha ka koit ka khiah bad ka jingbam.';
 
   @override
   String get onboard_get_started => 'Sdang';
@@ -969,16 +927,13 @@ class AppLocalizationsKha extends AppLocalizations {
   String get onboard_skip => 'Skip';
 
   @override
-  String get onboard_choose_goal =>
-      'Kaei ka thong ba kongsan jong ka jingkoit jingkhiah jong phi?';
+  String get onboard_choose_goal => 'Kaei ka thong ba kongsan jong ka jingkoit jingkhiah jong phi?';
 
   @override
-  String get onboard_goal_weight_loss =>
-      'Ka jingpynhiar ia ka jingkhia kaba jem';
+  String get onboard_goal_weight_loss => 'Ka jingpynhiar ia ka jingkhia kaba jem';
 
   @override
-  String get onboard_goal_muscle =>
-      'Ka jingkiew bad jingkhlain jong ki shyieng';
+  String get onboard_goal_muscle => 'Ka jingkiew bad jingkhlain jong ki shyieng';
 
   @override
   String get onboard_goal_energy => 'Ka bor bad jingim ba man ka sngi';
@@ -993,27 +948,22 @@ class AppLocalizationsKha extends AppLocalizations {
   String get onboard_lifestyle => 'Ka rukom leh man ka sngi';
 
   @override
-  String get onboard_permissions_title =>
-      'Ki jingbit bad ka jingrung sha ka system';
+  String get onboard_permissions_title => 'Ki jingbit bad ka jingrung sha ka system';
 
   @override
-  String get onboard_permissions_sub =>
-      'Ai lad ban sync ia ki step, ki jingtrei, bad ki jingpynkynmaw.';
+  String get onboard_permissions_sub => 'Ai lad ban sync ia ki step, ki jingtrei, bad ki jingpynkynmaw.';
 
   @override
-  String get onboard_plan_ready_title =>
-      'Ka Plan ba kyrpang jong phi ka la long kaba la pynkhreh!';
+  String get onboard_plan_ready_title => 'Ka Plan ba kyrpang jong phi ka la long kaba la pynkhreh!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Ngi la shna ia ka lynti iaid jong ka jingbam bad ka jingkoit jingkhiah kaba jem, kaba la pynbeit kyrpang tang na ka bynta jong phi.';
+  String get onboard_plan_ready_sub => 'Ngi la shna ia ka lynti iaid jong ka jingbam bad ka jingkoit jingkhiah kaba jem, kaba la pynbeit kyrpang tang na ka bynta jong phi.';
 
   @override
   String get onboard_enter_bloomi => 'Pynrung ia ka Bloomi';
 
   @override
-  String get insights_weekly_report =>
-      'Ka jingpynkylla ia ka jingkoit jingkhiah man ka taiew';
+  String get insights_weekly_report => 'Ka jingpynkylla ia ka jingkoit jingkhiah man ka taiew';
 
   @override
   String insights_best_day(Object day) {
@@ -1029,8 +979,7 @@ class AppLocalizationsKha extends AppLocalizations {
   }
 
   @override
-  String get insights_keep_going =>
-      'To nang iai bteng ia ka jingkiew kaba phylla!';
+  String get insights_keep_going => 'To nang iai bteng ia ka jingkiew kaba phylla!';
 
   @override
   String get widgets_title => 'Ki Widget ha ka skrin ba ïing';
@@ -1092,19 +1041,16 @@ class AppLocalizationsKha extends AppLocalizations {
   String get home_unable_load => 'Ym lah ban load ia ka dashboard';
 
   @override
-  String get home_health_permission_req =>
-      'Donkam ia ka jingbit ban pyniasoh ia ka koit ka khiah';
+  String get home_health_permission_req => 'Donkam ia ka jingbit ban pyniasoh ia ka koit ka khiah';
 
   @override
-  String get home_health_permission_desc =>
-      'Ka Bloomi ka donkam ia ka jingbit jong ka Health Connect ban tan ia ki step ba shisha, ka jingkhih jong ka dohnud, bad ban pyniadei ia ki tiar jong ka iing ha ka por ba shisha.';
+  String get home_health_permission_desc => 'Ka Bloomi ka donkam ia ka jingbit jong ka Health Connect ban tan ia ki step ba shisha, ka jingkhih jong ka dohnud, bad ban pyniadei ia ki tiar jong ka iing ha ka por ba shisha.';
 
   @override
   String get home_allow_health => 'Ailad ia ka koit ka khiah';
 
   @override
-  String get home_ready_mindful_day =>
-      'La pynkhreh na ka bynta ka sngi kaba pyrkhat? ✨';
+  String get home_ready_mindful_day => 'La pynkhreh na ka bynta ka sngi kaba pyrkhat? ✨';
 
   @override
   String get home_quick_add => 'Pynrung kloi';
@@ -1124,8 +1070,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get home_tap_water_tracker => 'Tap na ka bynta ka jingbuddien um 💧';
 
   @override
-  String get home_water_goal_reached =>
-      'Ka thong ba man ka sngi ka la poi 🎉 .';
+  String get home_water_goal_reached => 'Ka thong ba man ka sngi ka la poi 🎉 .';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1136,15 +1081,13 @@ class AppLocalizationsKha extends AppLocalizations {
   String get home_details => 'Ki jingtip ba bniah';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Pynbha ban plie ia ki thong ba kyrpang man ka sngi & ka plan AI';
+  String get home_upgrade_plan_desc => 'Pynbha ban plie ia ki thong ba kyrpang man ka sngi & ka plan AI';
 
   @override
   String get home_unlock => 'Plie 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Pynrung kyrteng kloi ia ka jingkoit jingkhiah .';
+  String get home_quick_log_hint => 'Pynrung kyrteng kloi ia ka jingkoit jingkhiah .';
 
   @override
   String get food_serving_size => 'Ka jingheh jong ka jingshakri';
@@ -1171,19 +1114,16 @@ class AppLocalizationsKha extends AppLocalizations {
   String get food_recipe_total => 'Ka jingbam baroh';
 
   @override
-  String get food_recipe_per_serving =>
-      'Ka jingbam na ka bynta kawei ka jingbam';
+  String get food_recipe_per_serving => 'Ka jingbam na ka bynta kawei ka jingbam';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Ka jingbam custom la pynim da kaba jop!';
+  String get food_recipe_saved_toast => 'Ka jingbam custom la pynim da kaba jop!';
 
   @override
   String get food_barcode_found => 'La lap ia ka mar!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Ngim lah ban shem ia kane ka barcode ha ka jaka buh jingtip ba plie. Phi lah ban pyndap ia ka kum ka jingbam tynrai.';
+  String get food_barcode_not_found_desc => 'Ngim lah ban shem ia kane ka barcode ha ka jaka buh jingtip ba plie. Phi lah ban pyndap ia ka kum ka jingbam tynrai.';
 
   @override
   String get food_add_custom_btn => 'Pyndap ia ki jingbam ba la shna kyrpang';
@@ -1195,8 +1135,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get food_review_items => 'Peit bniah ia ki jingbam ba la lap';
 
   @override
-  String get food_review_hint =>
-      'Pynbeit ia ki jingbun lane weng ia kino kino ki tiar ki bym ithuh .';
+  String get food_review_hint => 'Pynbeit ia ki jingbun lane weng ia kino kino ki tiar ki bym ithuh .';
 
   @override
   String get food_log_selected => 'Log ki jingbam ba la jied';
@@ -1208,16 +1147,13 @@ class AppLocalizationsKha extends AppLocalizations {
   String get food_recent_title => 'Ki jingbam ba dang shen';
 
   @override
-  String get food_no_favourites =>
-      'Ki jingbam ba sngewtynnad haduh mynta. Tap dohnud ia kano kano ka jingbam ban pynim hangne.';
+  String get food_no_favourites => 'Ki jingbam ba sngewtynnad haduh mynta. Tap dohnud ia kano kano ka jingbam ban pynim hangne.';
 
   @override
-  String get food_no_recents =>
-      'Ym shym la lap ia ki jingbam ba la log dang shen.';
+  String get food_no_recents => 'Ym shym la lap ia ki jingbam ba la log dang shen.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Ki jingtip ba bniah shaphang ka jingbam man ka sngi';
+  String get food_nutrition_details_title => 'Ki jingtip ba bniah shaphang ka jingbam man ka sngi';
 
   @override
   String get food_macro_protein_label => 'Ka jingpynkylla ia ki protein';
@@ -1264,8 +1200,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get water_intake_history => 'Ki Logs jong ka um mynta ka sngi';
 
   @override
-  String get water_no_logs_today =>
-      'Ym pat don um haduh mynta ka sngi. Pynkhreh bad tap ia u button ba pyndap kloi!';
+  String get water_no_logs_today => 'Ym pat don um haduh mynta ka sngi. Pynkhreh bad tap ia u button ba pyndap kloi!';
 
   @override
   String get water_adjust_goal => 'Pynbeit ia ka thong ba man ka sngi';
@@ -1274,12 +1209,10 @@ class AppLocalizationsKha extends AppLocalizations {
   String get health_connect_banner => 'Ka jingpyniasoh bad ka Koit ka Khiah';
 
   @override
-  String get health_vitals_summary =>
-      'Ki jingdonkam ha ka koit ka khiah man ka sngi';
+  String get health_vitals_summary => 'Ki jingdonkam ha ka koit ka khiah man ka sngi';
 
   @override
-  String get health_latest_heart_rate =>
-      'Ka jingkhih jong ka dohnud kaba thymmai';
+  String get health_latest_heart_rate => 'Ka jingkhih jong ka dohnud kaba thymmai';
 
   @override
   String get health_latest_bp => 'Ka jingkhluit snam';
@@ -1303,8 +1236,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get health_history_trends => 'Ki jinglong ha ka histori';
 
   @override
-  String get health_sync_success =>
-      'Ki data jong ka koit ka khiah la sync da kaba jop!';
+  String get health_sync_success => 'Ki data jong ka koit ka khiah la sync da kaba jop!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1337,12 +1269,10 @@ class AppLocalizationsKha extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Ki tiar ba la pyniasoh bad ki tiar ba lah ban phong';
+  String get health_devices_title => 'Ki tiar ba la pyniasoh bad ki tiar ba lah ban phong';
 
   @override
-  String get health_devices_desc =>
-      'Pyniaid ia ki watch ba smat ba la pyniasoh lang, ki nongbuddien ia ka jingkoit jingkhiah, bad ki nongtip ia ka koit ka khiah.';
+  String get health_devices_desc => 'Pyniaid ia ki watch ba smat ba la pyniasoh lang, ki nongbuddien ia ka jingkoit jingkhiah, bad ki nongtip ia ka koit ka khiah.';
 
   @override
   String get health_workout_editor_title => 'Pynbeit ia ka jingtrei';
@@ -1354,15 +1284,13 @@ class AppLocalizationsKha extends AppLocalizations {
   String get health_workout_duration_label => 'Ka por (minit)';
 
   @override
-  String get health_workout_calories_label =>
-      'Ka jingkhein jingdiah ia ka jingbam (kcal)';
+  String get health_workout_calories_label => 'Ka jingkhein jingdiah ia ka jingbam (kcal)';
 
   @override
   String get health_workout_date_label => 'Ka tarik bad ka por';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'Ka lynti iaid ba la pynbeit kyrpang';
+  String get plan_daily_wellness_roadmap => 'Ka lynti iaid ba la pynbeit kyrpang';
 
   @override
   String get plan_morning_routine => 'Ka rukom leh mynstep';
@@ -1377,12 +1305,10 @@ class AppLocalizationsKha extends AppLocalizations {
   String get plan_coach_badge => 'U nonghikai AI';
 
   @override
-  String get plan_weekly_overview =>
-      'Ka jingpyrkhat ia ka jingkoit jingkhiah kaba 7-sngi';
+  String get plan_weekly_overview => 'Ka jingpyrkhat ia ka jingkoit jingkhiah kaba 7-sngi';
 
   @override
-  String get plan_targets_title =>
-      'Ki thong bad thong jong ka jingkoit jingkhiah';
+  String get plan_targets_title => 'Ki thong bad thong jong ka jingkoit jingkhiah';
 
   @override
   String get plan_calorie_budget_label => 'Ka jingmang pisa man ka sngi';
@@ -1431,35 +1357,28 @@ class AppLocalizationsKha extends AppLocalizations {
   String get profile_gender_other => 'Kiwei pat / Kham kwah ban ong .';
 
   @override
-  String get profile_activity_sedentary =>
-      'Ka jingshongthait (Khyndiat ne ym don jinglehkai)';
+  String get profile_activity_sedentary => 'Ka jingshongthait (Khyndiat ne ym don jinglehkai)';
 
   @override
-  String get profile_activity_light =>
-      'Ka jingtreikam kaba jem (1-3 sngi/taiew)';
+  String get profile_activity_light => 'Ka jingtreikam kaba jem (1-3 sngi/taiew)';
 
   @override
-  String get profile_activity_moderate =>
-      'Ka jingtreikam kaba pdeng (3-5 sngi/taiew)';
+  String get profile_activity_moderate => 'Ka jingtreikam kaba pdeng (3-5 sngi/taiew)';
 
   @override
-  String get profile_activity_very =>
-      'Ka long kaba treikam bha (6-7 sngi/taiew)';
+  String get profile_activity_very => 'Ka long kaba treikam bha (6-7 sngi/taiew)';
 
   @override
-  String get settings_wear_os_header =>
-      'Pyndonkam ia ka App paralok jong ka OS';
+  String get settings_wear_os_header => 'Pyndonkam ia ka App paralok jong ka OS';
 
   @override
-  String get settings_wear_os_desc =>
-      'Pyndait ia ka tile Bloomi bad ka jingeh ha ka watch Wear OS jong phi ban peit bniah ia ki jingbam, ka um, bad ki step.';
+  String get settings_wear_os_desc => 'Pyndait ia ka tile Bloomi bad ka jingeh ha ka watch Wear OS jong phi ban peit bniah ia ki jingbam, ka um, bad ki step.';
 
   @override
   String get settings_widgets_header => 'Ki tiar Android ba iatreilang';
 
   @override
-  String get settings_widgets_desc =>
-      'Pynbeit ia ki widget ha ka por ba shisha ha ka skrin ba sdang jong ka tiar jong phi na ka bynta ki jingpynkylla mardor.';
+  String get settings_widgets_desc => 'Pynbeit ia ki widget ha ka por ba shisha ha ka skrin ba sdang jong ka tiar jong phi na ka bynta ki jingpynkylla mardor.';
 
   @override
   String get settings_about_header => 'Shaphang ka Bloomi';
@@ -1471,8 +1390,7 @@ class AppLocalizationsKha extends AppLocalizations {
   String get settings_about_build => 'Ka jingtei 100';
 
   @override
-  String get settings_about_credits =>
-      'La shna da kaba sumar bha na ka bynta ka jingim kaba don jingmut, kaba koit ba khiah.';
+  String get settings_about_credits => 'La shna da kaba sumar bha na ka bynta ka jingim kaba don jingmut, kaba koit ba khiah.';
 
   @override
   String get settings_terms_header => 'Ki kyndon bad jingpynbeit';
@@ -1484,19 +1402,16 @@ class AppLocalizationsKha extends AppLocalizations {
   String get settings_delete_header => 'Pyndam ia ka account bad ki jingtip';
 
   @override
-  String get settings_delete_warning =>
-      'Ia kane ka jingleh ym lah ban pynkylla. Baroh ki jingbam, ki jingtrei, ki jingdonkam ba kongsan, bad ka profile jong phi yn sa pynduh noh shi syndon.';
+  String get settings_delete_warning => 'Ia kane ka jingleh ym lah ban pynkylla. Baroh ki jingbam, ki jingtrei, ki jingdonkam ba kongsan, bad ka profile jong phi yn sa pynduh noh shi syndon.';
 
   @override
   String get settings_delete_confirm_btn => 'Pynduh noh junom';
 
   @override
-  String get onboard_welcome_headline =>
-      'Pdiang sngewbha ia phi sha Bloomi ✨ .';
+  String get onboard_welcome_headline => 'Pdiang sngewbha ia phi sha Bloomi ✨ .';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Ka jingbuddien ia ka jingkoit jingkhiah kaba jem bad kaba don jingmut kaba la shna sawdong ka jingim jong phi.';
+  String get onboard_welcome_tagline => 'Ka jingbuddien ia ka jingkoit jingkhiah kaba jem bad kaba don jingmut kaba la shna sawdong ka jingim jong phi.';
 
   @override
   String get onboard_step_about => 'Shaphang jong phi';
@@ -1514,19 +1429,16 @@ class AppLocalizationsKha extends AppLocalizations {
   String get onboard_step_plan => 'La pynkhreh!';
 
   @override
-  String get onboard_health_connect_perm =>
-      'Ka jingpyniasoh ia ka koit ka khiah';
+  String get onboard_health_connect_perm => 'Ka jingpyniasoh ia ka koit ka khiah';
 
   @override
   String get onboard_step_sensors_perm => 'U nongkhein step';
 
   @override
-  String get onboard_notif_perm =>
-      'Ki jingpynkynmaw bad jingpynbna kiba don jingmut';
+  String get onboard_notif_perm => 'Ki jingpynkynmaw bad jingpynbna kiba don jingmut';
 
   @override
-  String get onboard_camera_perm =>
-      'Ka kamera (ka nongpeit ia u barkod bad ka jingbam)';
+  String get onboard_camera_perm => 'Ka kamera (ka nongpeit ia u barkod bad ka jingbam)';
 
   @override
   String get onboard_grant_permissions => 'Ai jingbit';
@@ -1538,31 +1450,25 @@ class AppLocalizationsKha extends AppLocalizations {
   String get notif_channel_hydration_name => 'Ki jingpynhiar um';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Ki jingpynkynmaw um ba jem ha baroh kawei ka sngi';
+  String get notif_channel_hydration_desc => 'Ki jingpynkynmaw um ba jem ha baroh kawei ka sngi';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Ki jingpynkynmaw shaphang ka jingbam bad ka jingbam';
+  String get notif_channel_nutrition_name => 'Ki jingpynkynmaw shaphang ka jingbam bad ka jingbam';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Jingpynkynmaw ia ka jingbam mynstep, mynmiet, bad mynmiet';
+  String get notif_channel_nutrition_desc => 'Jingpynkynmaw ia ka jingbam mynstep, mynmiet, bad mynmiet';
 
   @override
   String get notif_channel_steps_name => 'Ki mawjam';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Ki jingrakhe haba poi sha ki thong ba man ka sngi';
+  String get notif_channel_steps_desc => 'Ki jingrakhe haba poi sha ki thong ba man ka sngi';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Ki jingpeit bniah ia ka koit ka khiah bad ki jingdonkam';
+  String get notif_channel_vitals_name => 'Ki jingpeit bniah ia ka koit ka khiah bad ki jingdonkam';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Ki jingpynkynmaw ia ka jingkhia bad ka por thiah';
+  String get notif_channel_vitals_desc => 'Ki jingpynkynmaw ia ka jingkhia bad ka por thiah';
 
   @override
   String get notif_action_log_water => '💧 U dieng +250ml';

@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get offline => 'Offline Modus';
 
   @override
-  String get offline_sub =>
-      'Ännerunge ginn synchroniséiert wann se erëm verbonne sinn';
+  String get offline_sub => 'Ännerunge ginn synchroniséiert wann se erëm verbonne sinn';
 
   @override
   String get undo => 'Undoen';
@@ -303,8 +301,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get home_insights_title => 'Haut d\'Insights';
 
   @override
-  String get home_quote =>
-      'Kleng gesond Choixen kreéieren bléien Transformatiounen.';
+  String get home_quote => 'Kleng gesond Choixen kreéieren bléien Transformatiounen.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -358,15 +355,13 @@ class AppLocalizationsLb extends AppLocalizations {
   String get food_total_calories => 'Total Kalorien';
 
   @override
-  String get food_empty_meal =>
-      'Kee Liewensmëttel fir dëst Iessen aloggen nach';
+  String get food_empty_meal => 'Kee Liewensmëttel fir dëst Iessen aloggen nach';
 
   @override
   String get food_empty_diary => 'Keng Iessen protokolléiert fir dësen Dag';
 
   @override
-  String get food_log_first_meal =>
-      'Tippen op + fir Äert éischt lecker Iessen ze protokolléieren';
+  String get food_log_first_meal => 'Tippen op + fir Äert éischt lecker Iessen ze protokolléieren';
 
   @override
   String get food_quick_add => 'Quick Add';
@@ -393,8 +388,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get food_macro_summary => 'Macronutrient Ënnerdeelung';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Sidd Dir sécher datt Dir dëst Element ewechhuele wëllt?';
+  String get food_delete_meal_confirm => 'Sidd Dir sécher datt Dir dëst Element ewechhuele wëllt?';
 
   @override
   String get food_item_deleted => 'Iessen Element geläscht';
@@ -441,8 +435,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get barcode_not_found => 'Produkt net an der Datebank fonnt';
 
   @override
-  String get barcode_premium_feature =>
-      'Barcode Scannen ass verfügbar mat Bloomi Pro';
+  String get barcode_premium_feature => 'Barcode Scannen ass verfügbar mat Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -505,8 +498,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get water_custom_amount => 'Benotzerdefinéiert Betrag';
 
   @override
-  String get water_reminder_tip =>
-      'Drénkt Waasser regelméisseg de ganzen Dag fir konstant Energie.';
+  String get water_reminder_tip => 'Drénkt Waasser regelméisseg de ganzen Dag fir konstant Energie.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -675,50 +667,43 @@ class AppLocalizationsLb extends AppLocalizations {
   String get appearance_theme => 'Ausgesinn & Thema';
 
   @override
-  String get appearance_theme_sub =>
-      'Däischter, Liicht, Systemmodus & App Hannergrondoptiounen';
+  String get appearance_theme_sub => 'Däischter, Liicht, Systemmodus & App Hannergrondoptiounen';
 
   @override
   String get permissions => 'Permissiounen & System Zougang';
 
   @override
-  String get permissions_sub =>
-      'Gesondheet Connect, Schrëtt Sensoren, GPS, Notifikatiounen & Kamera';
+  String get permissions_sub => 'Gesondheet Connect, Schrëtt Sensoren, GPS, Notifikatiounen & Kamera';
 
   @override
   String get reminders_notifications => 'Erënnerungen & Notifikatiounen';
 
   @override
-  String get reminders_sub =>
-      'Iessen Zäiten, Waasser, Gewiicht Check-in & Schlofzäit Erënnerungen';
+  String get reminders_sub => 'Iessen Zäiten, Waasser, Gewiicht Check-in & Schlofzäit Erënnerungen';
 
   @override
   String get units_of_measurement => 'Moosseenheeten';
 
   @override
-  String get units_sub =>
-      'Metresch (kg, cm, ml, km) oder Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metresch (kg, cm, ml, km) oder Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'App Sprooch';
 
   @override
-  String get language_sub =>
-      'Englesch, हिन्दी (Hindi), Hinglish & 195+ global Sproochen';
+  String get language_sub => 'Englesch, हिन्दी (Hindi), Hinglish & 195+ global Sproochen';
 
   @override
   String get home_screen_widgets => 'Home Screen Widgets';
 
   @override
-  String get widgets_sub =>
-      'Live Android Widgets: Hub, Schrëtt, Waasser, Ernährung & Maskottchen';
+  String get widgets_sub => 'Live Android Widgets: Hub, Schrëtt, Waasser, Ernährung & Maskottchen';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch Begleeder, Fliesen, Komplikatiounen & Live Vitals';
+  String get wear_os_sub => 'Smartwatch Begleeder, Fliesen, Komplikatiounen & Live Vitals';
 
   @override
   String get goals_wellness => 'Ziler & WELLNESS INSIGHTS';
@@ -727,15 +712,13 @@ class AppLocalizationsLb extends AppLocalizations {
   String get nutrition_targets => 'Ernährungsziler & Macro Split';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kalorie Zil, Protein, Kuelenhydrater, Fett a Waasser Zil';
+  String get nutrition_targets_sub => 'Kalorie Zil, Protein, Kuelenhydrater, Fett a Waasser Zil';
 
   @override
   String get weekly_recap => 'Wochemaart Wellness Recap';
 
   @override
-  String get weekly_recap_sub =>
-      '7-Dag Kalorie Moyenne, Makro Verhältnis & beschten Dag';
+  String get weekly_recap_sub => '7-Dag Kalorie Moyenne, Makro Verhältnis & beschten Dag';
 
   @override
   String get streaks_milestones => 'Sträifen & Meilesteen';
@@ -750,22 +733,19 @@ class AppLocalizationsLb extends AppLocalizations {
   String get devices_hub => 'Apparater & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Ëmgéigend & Wieder';
 
   @override
-  String get surroundings_sub =>
-      'Loftqualitéit (AQI), UV Index & Wieder Hydratatioun Tipps';
+  String get surroundings_sub => 'Loftqualitéit (AQI), UV Index & Wieder Hydratatioun Tipps';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Abonnement';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 Heembildschierm Widgets & Vital Tracking';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 Heembildschierm Widgets & Vital Tracking';
 
   @override
   String get about_security => 'IWWERT & SECURITY';
@@ -774,8 +754,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get about_bloomi => 'Iwwer Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Build Spezifikatioune, Versioun, Attributiounen';
+  String get about_bloomi_sub => 'Build Spezifikatioune, Versioun, Attributiounen';
 
   @override
   String get privacy_policy => 'Privatsphär Politik';
@@ -787,15 +766,13 @@ class AppLocalizationsLb extends AppLocalizations {
   String get terms_conditions => 'Konditioune';
 
   @override
-  String get terms_conditions_sub =>
-      'Konditioune vum Service a Wellness Richtlinnen';
+  String get terms_conditions_sub => 'Konditioune vum Service a Wellness Richtlinnen';
 
   @override
   String get delete_account => 'Läschen Kont & Daten';
 
   @override
-  String get delete_account_sub =>
-      'Irreversibel läschen lokal SQLite Daten a Cloud Backups';
+  String get delete_account_sub => 'Irreversibel läschen lokal SQLite Daten a Cloud Backups';
 
   @override
   String get healthy_habits => 'Baut sanft, dauerhaft Wellnessgewunnechten';
@@ -813,8 +790,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get no_matching_languages => 'Keng passende Sprooche fonnt';
 
   @override
-  String get try_searching =>
-      'Probéiert no engem gebiertege Skript oder Englesch Schreifweis ze sichen';
+  String get try_searching => 'Probéiert no engem gebiertege Skript oder Englesch Schreifweis ze sichen';
 
   @override
   String get partially_translated => 'Deelweis iwwersat';
@@ -843,8 +819,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get surroundings_humidity => 'Fiichtegkeet';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Bleift gutt hydratiséiert an aktuellen Wiederkonditiounen.';
+  String get surroundings_hydration_advice => 'Bleift gutt hydratiséiert an aktuellen Wiederkonditiounen.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -940,8 +915,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get onboard_welcome => 'Wëllkomm zu Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Äre frëndlechen, offline-éischte Gesondheets- an Ernärungsbegleeder.';
+  String get onboard_sub => 'Äre frëndlechen, offline-éischte Gesondheets- an Ernärungsbegleeder.';
 
   @override
   String get onboard_get_started => 'Fänkt un';
@@ -977,16 +951,13 @@ class AppLocalizationsLb extends AppLocalizations {
   String get onboard_permissions_title => 'Permissiounen & System Zougang';
 
   @override
-  String get onboard_permissions_sub =>
-      'Gitt Zougang zu synchroniséiert Schrëtt, Workouts an Erënnerungen.';
+  String get onboard_permissions_sub => 'Gitt Zougang zu synchroniséiert Schrëtt, Workouts an Erënnerungen.';
 
   @override
-  String get onboard_plan_ready_title =>
-      'Äre personaliséierte Plang ass prett!';
+  String get onboard_plan_ready_title => 'Äre personaliséierte Plang ass prett!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Mir hunn eng sanft, personaliséiert Ernährung a Wellness Fahrplang just fir Iech gemaach.';
+  String get onboard_plan_ready_sub => 'Mir hunn eng sanft, personaliséiert Ernährung a Wellness Fahrplang just fir Iech gemaach.';
 
   @override
   String get onboard_enter_bloomi => 'Gitt Bloomi';
@@ -1070,12 +1041,10 @@ class AppLocalizationsLb extends AppLocalizations {
   String get home_unable_load => 'Kann den Dashboard net lueden';
 
   @override
-  String get home_health_permission_req =>
-      'Gesondheet Connect Erlaabnis erfuerderlech';
+  String get home_health_permission_req => 'Gesondheet Connect Erlaabnis erfuerderlech';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi erfuerdert d\'Gesondheet Connect Erlaabnis fir richteg Schrëtt, Häerzfrequenz ze zéien an Handy Widgets an Echtzäit ze synchroniséieren.';
+  String get home_health_permission_desc => 'Bloomi erfuerdert d\'Gesondheet Connect Erlaabnis fir richteg Schrëtt, Häerzfrequenz ze zéien an Handy Widgets an Echtzäit ze synchroniséieren.';
 
   @override
   String get home_allow_health => 'Erlaabt Gesondheet Connect';
@@ -1112,8 +1081,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get home_details => 'Detailer';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Upgrade fir personaliséiert alldeeglech Ziler & AI Plang ze spären';
+  String get home_upgrade_plan_desc => 'Upgrade fir personaliséiert alldeeglech Ziler & AI Plang ze spären';
 
   @override
   String get home_unlock => 'Spär 👑';
@@ -1149,15 +1117,13 @@ class AppLocalizationsLb extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Portioun Ernährung';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Benotzerdefinéiert Liewensmëttel erfollegräich gerett!';
+  String get food_recipe_saved_toast => 'Benotzerdefinéiert Liewensmëttel erfollegräich gerett!';
 
   @override
   String get food_barcode_found => 'Produit fonnt!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Mir konnten dëse Barcode net an der oppener Datebank fannen. Dir kënnt et als personaliséiert Iessen derbäi.';
+  String get food_barcode_not_found_desc => 'Mir konnten dëse Barcode net an der oppener Datebank fannen. Dir kënnt et als personaliséiert Iessen derbäi.';
 
   @override
   String get food_add_custom_btn => 'Füügt Custom Food';
@@ -1169,8 +1135,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get food_review_items => 'Iwwerpréift entdeckt Liewensmëttel';
 
   @override
-  String get food_review_hint =>
-      'Ajustéieren Quantitéiten oder ewechzehuelen all unerkannt Element';
+  String get food_review_hint => 'Ajustéieren Quantitéiten oder ewechzehuelen all unerkannt Element';
 
   @override
   String get food_log_selected => 'Log ausgewielte Liewensmëttel';
@@ -1182,12 +1147,10 @@ class AppLocalizationsLb extends AppLocalizations {
   String get food_recent_title => 'Rezent Liewensmëttel';
 
   @override
-  String get food_no_favourites =>
-      'Kee Liiblings Iessen nach. Tippen Häerz op all Iessen fir hei ze spueren.';
+  String get food_no_favourites => 'Kee Liiblings Iessen nach. Tippen Häerz op all Iessen fir hei ze spueren.';
 
   @override
-  String get food_no_recents =>
-      'Keng kierzlech protokolléiert Liewensmëttel fonnt.';
+  String get food_no_recents => 'Keng kierzlech protokolléiert Liewensmëttel fonnt.';
 
   @override
   String get food_nutrition_details_title => 'Deeglech Ernährung Detailer';
@@ -1237,8 +1200,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get water_intake_history => 'Waasser Logbicher vun haut';
 
   @override
-  String get water_no_logs_today =>
-      'Haut nach kee Waasser protokolléiert. Hydratéiert a tippt op e schnelle Add Button!';
+  String get water_no_logs_today => 'Haut nach kee Waasser protokolléiert. Hydratéiert a tippt op e schnelle Add Button!';
 
   @override
   String get water_adjust_goal => 'Ajustéieren Daily Goal';
@@ -1274,8 +1236,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get health_history_trends => 'Historesch Trends';
 
   @override
-  String get health_sync_success =>
-      'Gesondheetsdaten erfollegräich synchroniséiert!';
+  String get health_sync_success => 'Gesondheetsdaten erfollegräich synchroniséiert!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1311,8 +1272,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get health_devices_title => 'Verbonne Geräter & Wearables';
 
   @override
-  String get health_devices_desc =>
-      'Verwalte gepaart Smartwatches, Fitness Tracker a Gesondheetssensoren.';
+  String get health_devices_desc => 'Verwalte gepaart Smartwatches, Fitness Tracker a Gesondheetssensoren.';
 
   @override
   String get health_workout_editor_title => 'Workout änneren';
@@ -1403,8 +1363,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get profile_activity_light => 'Liicht aktiv (1-3 Deeg / Woch)';
 
   @override
-  String get profile_activity_moderate =>
-      'Mëttelméisseg aktiv (3-5 Deeg / Woch)';
+  String get profile_activity_moderate => 'Mëttelméisseg aktiv (3-5 Deeg / Woch)';
 
   @override
   String get profile_activity_very => 'Ganz aktiv (6-7 Deeg / Woch)';
@@ -1413,15 +1372,13 @@ class AppLocalizationsLb extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Installéiert de Bloomi Fliesen a Komplikatioun op Ärem Wear OS Auer fir Kalorien, Waasser a Schrëtt ze kucken.';
+  String get settings_wear_os_desc => 'Installéiert de Bloomi Fliesen a Komplikatioun op Ärem Wear OS Auer fir Kalorien, Waasser a Schrëtt ze kucken.';
 
   @override
   String get settings_widgets_header => 'Interaktiven Android Widgets';
 
   @override
-  String get settings_widgets_desc =>
-      'Pin Echtzäit Widgets op Ärem Apparat Heembildschierm fir direkt Updates.';
+  String get settings_widgets_desc => 'Pin Echtzäit Widgets op Ärem Apparat Heembildschierm fir direkt Updates.';
 
   @override
   String get settings_about_header => 'Iwwer Bloomi';
@@ -1433,8 +1390,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get settings_about_build => 'Bauen 100';
 
   @override
-  String get settings_about_credits =>
-      'Geschafft mat Suergfalt fir opgepasst, gesond Liewen.';
+  String get settings_about_credits => 'Geschafft mat Suergfalt fir opgepasst, gesond Liewen.';
 
   @override
   String get settings_terms_header => 'Konditioune';
@@ -1446,8 +1402,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get settings_delete_header => 'Läschen Kont & Daten';
 
   @override
-  String get settings_delete_warning =>
-      'Dës Aktioun kann net réckgängeg gemaach ginn. All Är Iessen, Workouts, Vitalen a Profil ginn permanent geläscht.';
+  String get settings_delete_warning => 'Dës Aktioun kann net réckgängeg gemaach ginn. All Är Iessen, Workouts, Vitalen a Profil ginn permanent geläscht.';
 
   @override
   String get settings_delete_confirm_btn => 'Permanent Läschen';
@@ -1456,8 +1411,7 @@ class AppLocalizationsLb extends AppLocalizations {
   String get onboard_welcome_headline => 'Wëllkomm op Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Gentle, opgepasst Wellness Tracking entworf ronderëm Äert Liewen.';
+  String get onboard_welcome_tagline => 'Gentle, opgepasst Wellness Tracking entworf ronderëm Äert Liewen.';
 
   @override
   String get onboard_step_about => 'Iwwer Iech';
@@ -1496,29 +1450,25 @@ class AppLocalizationsLb extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydratatioun Nudges';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Doft Waasser Erënnerungen de ganzen Dag';
+  String get notif_channel_hydration_desc => 'Doft Waasser Erënnerungen de ganzen Dag';
 
   @override
   String get notif_channel_nutrition_name => 'Iessen & Ernährung Erënnerungen';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Frühstück, Mëttegiessen an Owesiessen Erënnerung Alarm';
+  String get notif_channel_nutrition_desc => 'Frühstück, Mëttegiessen an Owesiessen Erënnerung Alarm';
 
   @override
   String get notif_channel_steps_name => 'Schrëtt Meilesteen';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Feiere beim Erreechen vun deegleche Schrëttziler';
+  String get notif_channel_steps_desc => 'Feiere beim Erreechen vun deegleche Schrëttziler';
 
   @override
   String get notif_channel_vitals_name => 'Gesondheet & Vital Kontrollen';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Gewiicht a Schlofzäit Winddown Erënnerungen';
+  String get notif_channel_vitals_desc => 'Gewiicht a Schlofzäit Winddown Erënnerungen';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

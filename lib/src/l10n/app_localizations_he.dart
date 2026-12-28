@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -362,8 +361,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get food_empty_diary => 'לא נרשמו ארוחות ליום זה';
 
   @override
-  String get food_log_first_meal =>
-      'הקש על + כדי לרשום את הארוחה הטעימה הראשונה שלך';
+  String get food_log_first_meal => 'הקש על + כדי לרשום את הארוחה הטעימה הראשונה שלך';
 
   @override
   String get food_quick_add => 'הוסף מהיר';
@@ -500,8 +498,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get water_custom_amount => 'כמות מותאמת אישית';
 
   @override
-  String get water_reminder_tip =>
-      'שתו מים באופן קבוע לאורך היום לאנרגיה יציבה.';
+  String get water_reminder_tip => 'שתו מים באופן קבוע לאורך היום לאנרגיה יציבה.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -676,36 +673,31 @@ class AppLocalizationsHe extends AppLocalizations {
   String get permissions => 'הרשאות וגישה למערכת';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, חיישני צעדים, GPS, התראות ומצלמה';
+  String get permissions_sub => 'Health Connect, חיישני צעדים, GPS, התראות ומצלמה';
 
   @override
   String get reminders_notifications => 'תזכורות והתראות';
 
   @override
-  String get reminders_sub =>
-      'זמני ארוחות, מים, צ\'ק-אין במשקל ותזכורות לפני השינה';
+  String get reminders_sub => 'זמני ארוחות, מים, צ\'ק-אין במשקל ותזכורות לפני השינה';
 
   @override
   String get units_of_measurement => 'יחידות מדידה';
 
   @override
-  String get units_sub =>
-      'מטרי (ק\"ג, ס\"מ, מ\"ל, ק\"מ) או אימפריאלי (lbs, ft/in, fl oz)';
+  String get units_sub => 'מטרי (ק\"ג, ס\"מ, מ\"ל, ק\"מ) או אימפריאלי (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'שפת האפליקציה';
 
   @override
-  String get language_sub =>
-      'אנגלית, हिन्दी (הינדי), הינגלית ו-195+ שפות גלובליות';
+  String get language_sub => 'אנגלית, हिन्दी (הינדי), הינגלית ו-195+ שפות גלובליות';
 
   @override
   String get home_screen_widgets => 'ווידג\'טים של מסך הבית';
 
   @override
-  String get widgets_sub =>
-      'ווידג\'טים של אנדרואיד חיים: רכזת, צעדים, מים, תזונה וקמע';
+  String get widgets_sub => 'ווידג\'טים של אנדרואיד חיים: רכזת, צעדים, מים, תזונה וקמע';
 
   @override
   String get wear_os_watch_app => 'אפליקציית Wear OS Watch';
@@ -726,8 +718,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get weekly_recap => 'סיכום בריאות שבועי';
 
   @override
-  String get weekly_recap_sub =>
-      'ממוצע קלוריות ל-7 ימים, יחס מאקרו והיום הטוב ביותר';
+  String get weekly_recap_sub => 'ממוצע קלוריות ל-7 ימים, יחס מאקרו והיום הטוב ביותר';
 
   @override
   String get streaks_milestones => 'פסים ואבני דרך';
@@ -742,22 +733,19 @@ class AppLocalizationsHe extends AppLocalizations {
   String get devices_hub => 'רכזת מכשירים ושעון חכם';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'סביבה ומזג אוויר';
 
   @override
-  String get surroundings_sub =>
-      'איכות אוויר (AQI), אינדקס UV וטיפים לחות במזג האוויר';
+  String get surroundings_sub => 'איכות אוויר (AQI), אינדקס UV וטיפים לחות במזג האוויר';
 
   @override
   String get bloomi_pro => 'מנוי Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'מאמן תוכנית בינה מלאכותית, 5 ווידג\'טים של מסך הבית ומעקב אחר חיוניות';
+  String get bloomi_pro_sub => 'מאמן תוכנית בינה מלאכותית, 5 ווידג\'טים של מסך הבית ומעקב אחר חיוניות';
 
   @override
   String get about_security => 'אודות ואבטחה';
@@ -784,8 +772,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get delete_account => 'מחק חשבון ונתונים';
 
   @override
-  String get delete_account_sub =>
-      'מחק באופן בלתי הפיך נתוני SQLite מקומיים וגיבויים בענן';
+  String get delete_account_sub => 'מחק באופן בלתי הפיך נתוני SQLite מקומיים וגיבויים בענן';
 
   @override
   String get healthy_habits => 'בנה הרגלי בריאות עדינים ומתמשכים';
@@ -832,8 +819,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get surroundings_humidity => 'לחות';
 
   @override
-  String get surroundings_hydration_advice =>
-      'הישארו לחות טובה בתנאי מזג האוויר הנוכחיים.';
+  String get surroundings_hydration_advice => 'הישארו לחות טובה בתנאי מזג האוויר הנוכחיים.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -929,8 +915,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get onboard_welcome => 'ברוכים הבאים לבלומי';
 
   @override
-  String get onboard_sub =>
-      'בן לוויה הידידותי והלא מקוון הראשון שלך לבריאות ותזונה.';
+  String get onboard_sub => 'בן לוויה הידידותי והלא מקוון הראשון שלך לבריאות ותזונה.';
 
   @override
   String get onboard_get_started => 'התחל';
@@ -966,15 +951,13 @@ class AppLocalizationsHe extends AppLocalizations {
   String get onboard_permissions_title => 'הרשאות וגישה למערכת';
 
   @override
-  String get onboard_permissions_sub =>
-      'הענק גישה לסנכרון שלבים, אימונים ותזכורות.';
+  String get onboard_permissions_sub => 'הענק גישה לסנכרון שלבים, אימונים ותזכורות.';
 
   @override
   String get onboard_plan_ready_title => 'התוכנית המותאמת אישית שלך מוכנה!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'יצרנו מפת דרכים לתזונה ובריאות עדינה ואישית במיוחד בשבילך.';
+  String get onboard_plan_ready_sub => 'יצרנו מפת דרכים לתזונה ובריאות עדינה ואישית במיוחד בשבילך.';
 
   @override
   String get onboard_enter_bloomi => 'כנסו לבלומי';
@@ -1061,8 +1044,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get home_health_permission_req => 'נדרשת אישור Health Connect';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi דורשת הרשאת Health Connect כדי למשוך צעדים אמיתיים, דופק ולסנכרן ווידג\'טים של בית נייד בזמן אמת.';
+  String get home_health_permission_desc => 'Bloomi דורשת הרשאת Health Connect כדי למשוך צעדים אמיתיים, דופק ולסנכרן ווידג\'טים של בית נייד בזמן אמת.';
 
   @override
   String get home_allow_health => 'אפשר Health Connect';
@@ -1099,8 +1081,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get home_details => 'פרטים';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'שדרג כדי לפתוח יעדים יומיומיים מותאמים אישית ותוכנית AI';
+  String get home_upgrade_plan_desc => 'שדרג כדי לפתוח יעדים יומיומיים מותאמים אישית ותוכנית AI';
 
   @override
   String get home_unlock => 'פתח את הנעילה 👑';
@@ -1142,8 +1123,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get food_barcode_found => 'מוצר נמצא!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'לא הצלחנו למצוא ברקוד זה במסד הנתונים הפתוח. אתה יכול להוסיף אותו כאוכל מותאם אישית.';
+  String get food_barcode_not_found_desc => 'לא הצלחנו למצוא ברקוד זה במסד הנתונים הפתוח. אתה יכול להוסיף אותו כאוכל מותאם אישית.';
 
   @override
   String get food_add_custom_btn => 'הוסף אוכל מותאם אישית';
@@ -1167,8 +1147,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get food_recent_title => 'מזונות אחרונים';
 
   @override
-  String get food_no_favourites =>
-      'עדיין אין מאכלים מועדפים. הקש בלב על כל מזון כדי לשמור כאן.';
+  String get food_no_favourites => 'עדיין אין מאכלים מועדפים. הקש בלב על כל מזון כדי לשמור כאן.';
 
   @override
   String get food_no_recents => 'לא נמצאו מזונות שנרשמו לאחרונה.';
@@ -1221,8 +1200,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get water_intake_history => 'יומני המים של היום';
 
   @override
-  String get water_no_logs_today =>
-      'עדיין לא נרשמו מים היום. לחות והקש על כפתור הוספה מהירה!';
+  String get water_no_logs_today => 'עדיין לא נרשמו מים היום. לחות והקש על כפתור הוספה מהירה!';
 
   @override
   String get water_adjust_goal => 'התאם את היעד היומי';
@@ -1294,8 +1272,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get health_devices_title => 'מכשירים מחוברים וחפצים לבישים';
 
   @override
-  String get health_devices_desc =>
-      'נהל שעונים חכמים מותאמים, מעקבי כושר וחיישני בריאות.';
+  String get health_devices_desc => 'נהל שעונים חכמים מותאמים, מעקבי כושר וחיישני בריאות.';
 
   @override
   String get health_workout_editor_title => 'ערוך אימון';
@@ -1395,15 +1372,13 @@ class AppLocalizationsHe extends AppLocalizations {
   String get settings_wear_os_header => 'אפליקציית Wear OS Companion';
 
   @override
-  String get settings_wear_os_desc =>
-      'התקן את האריח והסיבוך של Bloomi בשעון Wear OS שלך כדי להציץ בקלוריות, מים ומדרגות.';
+  String get settings_wear_os_desc => 'התקן את האריח והסיבוך של Bloomi בשעון Wear OS שלך כדי להציץ בקלוריות, מים ומדרגות.';
 
   @override
   String get settings_widgets_header => 'ווידג\'טים אינטראקטיביים לאנדרואיד';
 
   @override
-  String get settings_widgets_desc =>
-      'הצמד ווידג\'טים בזמן אמת במסך הבית של המכשיר שלך לקבלת עדכונים מיידיים.';
+  String get settings_widgets_desc => 'הצמד ווידג\'טים בזמן אמת במסך הבית של המכשיר שלך לקבלת עדכונים מיידיים.';
 
   @override
   String get settings_about_header => 'על בלומי';
@@ -1427,8 +1402,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get settings_delete_header => 'מחק חשבון ונתונים';
 
   @override
-  String get settings_delete_warning =>
-      'לא ניתן לבטל פעולה זו. כל הארוחות, האימונים, החיוניות והפרופיל שלך יימחקו לצמיתות.';
+  String get settings_delete_warning => 'לא ניתן לבטל פעולה זו. כל הארוחות, האימונים, החיוניות והפרופיל שלך יימחקו לצמיתות.';
 
   @override
   String get settings_delete_confirm_btn => 'מחק לצמיתות';
@@ -1437,8 +1411,7 @@ class AppLocalizationsHe extends AppLocalizations {
   String get onboard_welcome_headline => 'ברוכים הבאים לבלומי ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'מעקב בריאות עדין ומודע שעוצב סביב חייך.';
+  String get onboard_welcome_tagline => 'מעקב בריאות עדין ומודע שעוצב סביב חייך.';
 
   @override
   String get onboard_step_about => 'אודותיך';
@@ -1477,22 +1450,19 @@ class AppLocalizationsHe extends AppLocalizations {
   String get notif_channel_hydration_name => 'תנודות הידרציה';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'תזכורות עדינות למים לאורך כל היום';
+  String get notif_channel_hydration_desc => 'תזכורות עדינות למים לאורך כל היום';
 
   @override
   String get notif_channel_nutrition_name => 'תזכורות לארוחות ותזונה';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'התראות תזכורת לארוחות בוקר, צהריים וערב';
+  String get notif_channel_nutrition_desc => 'התראות תזכורת לארוחות בוקר, צהריים וערב';
 
   @override
   String get notif_channel_steps_name => 'אבני דרך שלב';
 
   @override
-  String get notif_channel_steps_desc =>
-      'חגיגות בעת הגעה ליעדי צעדים יומיומיים';
+  String get notif_channel_steps_desc => 'חגיגות בעת הגעה ליעדי צעדים יומיומיים';
 
   @override
   String get notif_channel_vitals_name => 'בדיקות בריאות וחיוניות';

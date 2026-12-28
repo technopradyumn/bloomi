@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get home_insights_title => 'Consejos de Hoy';
 
   @override
-  String get home_quote =>
-      'Las pequeñas decisiones saludables crean grandes transformaciones.';
+  String get home_quote => 'Las pequeñas decisiones saludables crean grandes transformaciones.';
 
   @override
   String get home_ai_coach_tip => 'Entrenador AI Bloomi';
@@ -357,15 +355,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get food_total_calories => 'Calorías Totales';
 
   @override
-  String get food_empty_meal =>
-      'Aún no se han registrado alimentos para esta comida';
+  String get food_empty_meal => 'Aún no se han registrado alimentos para esta comida';
 
   @override
   String get food_empty_diary => 'No se registraron comidas para este día.';
 
   @override
-  String get food_log_first_meal =>
-      'Toca + para registrar tu primera comida deliciosa';
+  String get food_log_first_meal => 'Toca + para registrar tu primera comida deliciosa';
 
   @override
   String get food_quick_add => 'Agregar rápido';
@@ -392,8 +388,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get food_macro_summary => 'Desglose de macronutrientes';
 
   @override
-  String get food_delete_meal_confirm =>
-      '¿Está seguro de que desea eliminar este elemento?';
+  String get food_delete_meal_confirm => '¿Está seguro de que desea eliminar este elemento?';
 
   @override
   String get food_item_deleted => 'Alimento eliminado';
@@ -428,22 +423,19 @@ class AppLocalizationsEs extends AppLocalizations {
   String get foodSearch_popular => 'Platos Populares';
 
   @override
-  String get foodSearch_no_results =>
-      'No hay alimentos que coincidan con tu búsqueda';
+  String get foodSearch_no_results => 'No hay alimentos que coincidan con tu búsqueda';
 
   @override
   String get barcode_title => 'Escáner de código de barras';
 
   @override
-  String get barcode_align =>
-      'Alinear el código de barras dentro del marco de la cámara';
+  String get barcode_align => 'Alinear el código de barras dentro del marco de la cámara';
 
   @override
   String get barcode_not_found => 'Producto no encontrado en la base de datos';
 
   @override
-  String get barcode_premium_feature =>
-      'El escaneo de códigos de barras está disponible con Bloomi Pro';
+  String get barcode_premium_feature => 'El escaneo de códigos de barras está disponible con Bloomi Pro';
 
   @override
   String get camera_title => 'Escáner de alimentos con IA';
@@ -506,8 +498,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get water_custom_amount => 'Cantidad personalizada';
 
   @override
-  String get water_reminder_tip =>
-      'Beba agua con regularidad durante el día para obtener energía constante.';
+  String get water_reminder_tip => 'Beba agua con regularidad durante el día para obtener energía constante.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -578,8 +569,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get health_waist_hip => 'Relación cintura-cadera';
 
   @override
-  String get health_devices_hub =>
-      'Centro de dispositivos y relojes inteligentes';
+  String get health_devices_hub => 'Centro de dispositivos y relojes inteligentes';
 
   @override
   String get health_sync_now => 'Sincronizar datos de salud';
@@ -623,8 +613,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get plan_healthy_habits => 'Hábitos y consejos saludables';
 
   @override
-  String get plan_coach_advice =>
-      'Recomendaciones del entrenador de IA de Bloomi';
+  String get plan_coach_advice => 'Recomendaciones del entrenador de IA de Bloomi';
 
   @override
   String get plan_generated_title => 'Horario diario personalizado';
@@ -678,50 +667,43 @@ class AppLocalizationsEs extends AppLocalizations {
   String get appearance_theme => 'Apariencia y Tema';
 
   @override
-  String get appearance_theme_sub =>
-      'Opciones de fondo oscuro, claro, modo sistema y aplicación';
+  String get appearance_theme_sub => 'Opciones de fondo oscuro, claro, modo sistema y aplicación';
 
   @override
   String get permissions => 'Permisos y acceso al sistema';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, sensores de pasos, GPS, notificaciones y cámara';
+  String get permissions_sub => 'Health Connect, sensores de pasos, GPS, notificaciones y cámara';
 
   @override
   String get reminders_notifications => 'Recordatorios y Notificaciones';
 
   @override
-  String get reminders_sub =>
-      'Horarios de comida, agua, control de peso y recordatorios de hora de acostarse';
+  String get reminders_sub => 'Horarios de comida, agua, control de peso y recordatorios de hora de acostarse';
 
   @override
   String get units_of_measurement => 'Unidades de Medida';
 
   @override
-  String get units_sub =>
-      'Métrico (kg, cm, ml, km) o imperial (libras, pies/pulgadas, onzas líquidas)';
+  String get units_sub => 'Métrico (kg, cm, ml, km) o imperial (libras, pies/pulgadas, onzas líquidas)';
 
   @override
   String get app_language => 'Idioma de la Aplicación';
 
   @override
-  String get language_sub =>
-      'Inglés, हिन्दी (hindi), hinglish y más de 195 idiomas globales';
+  String get language_sub => 'Inglés, हिन्दी (hindi), hinglish y más de 195 idiomas globales';
 
   @override
   String get home_screen_widgets => 'Widgets de pantalla de inicio';
 
   @override
-  String get widgets_sub =>
-      'Widgets de Android en vivo: Hub, Pasos, Agua, Nutrición y Mascota';
+  String get widgets_sub => 'Widgets de Android en vivo: Hub, Pasos, Agua, Nutrición y Mascota';
 
   @override
   String get wear_os_watch_app => 'Use la aplicación OS Watch';
 
   @override
-  String get wear_os_sub =>
-      'Compañero de reloj inteligente, mosaicos, complicaciones y signos vitales en vivo';
+  String get wear_os_sub => 'Compañero de reloj inteligente, mosaicos, complicaciones y signos vitales en vivo';
 
   @override
   String get goals_wellness => 'METAS Y PERSPECTIVAS DE BIENESTAR';
@@ -730,15 +712,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get nutrition_targets => 'Objetivos de nutrición y división macro';
 
   @override
-  String get nutrition_targets_sub =>
-      'Objetivo de calorías, proteínas, carbohidratos, grasas y agua';
+  String get nutrition_targets_sub => 'Objetivo de calorías, proteínas, carbohidratos, grasas y agua';
 
   @override
   String get weekly_recap => 'Resumen semanal de bienestar';
 
   @override
-  String get weekly_recap_sub =>
-      'Promedio de calorías de 7 días, proporción macro y mejor día';
+  String get weekly_recap_sub => 'Promedio de calorías de 7 días, proporción macro y mejor día';
 
   @override
   String get streaks_milestones => 'Rachas e hitos';
@@ -753,22 +733,19 @@ class AppLocalizationsEs extends AppLocalizations {
   String get devices_hub => 'Centro de dispositivos y relojes inteligentes';
 
   @override
-  String get devices_hub_sub =>
-      'Conexión de salud, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Conexión de salud, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Entorno y clima';
 
   @override
-  String get surroundings_sub =>
-      'Calidad del aire (ICA), índice UV y consejos de hidratación climática';
+  String get surroundings_sub => 'Calidad del aire (ICA), índice UV y consejos de hidratación climática';
 
   @override
   String get bloomi_pro => 'Suscripción Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 widgets de pantalla de inicio y seguimiento de signos vitales';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 widgets de pantalla de inicio y seguimiento de signos vitales';
 
   @override
   String get about_security => 'ACERCA DE Y SEGURIDAD';
@@ -777,33 +754,28 @@ class AppLocalizationsEs extends AppLocalizations {
   String get about_bloomi => 'Acerca de Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Especificaciones de compilación, versión, atribuciones.';
+  String get about_bloomi_sub => 'Especificaciones de compilación, versión, atribuciones.';
 
   @override
   String get privacy_policy => 'Política de privacidad';
 
   @override
-  String get privacy_policy_sub =>
-      'Arquitectura de datos en el dispositivo, primero sin conexión';
+  String get privacy_policy_sub => 'Arquitectura de datos en el dispositivo, primero sin conexión';
 
   @override
   String get terms_conditions => 'Términos y condiciones';
 
   @override
-  String get terms_conditions_sub =>
-      'Términos de servicio y pautas de bienestar';
+  String get terms_conditions_sub => 'Términos de servicio y pautas de bienestar';
 
   @override
   String get delete_account => 'Eliminar cuenta y datos';
 
   @override
-  String get delete_account_sub =>
-      'Borre irreversiblemente los datos SQLite locales y las copias de seguridad en la nube';
+  String get delete_account_sub => 'Borre irreversiblemente los datos SQLite locales y las copias de seguridad en la nube';
 
   @override
-  String get healthy_habits =>
-      'Desarrolle hábitos de bienestar suaves y duraderos';
+  String get healthy_habits => 'Desarrolle hábitos de bienestar suaves y duraderos';
 
   @override
   String get all_logs => 'Mis datos y registros rastreados';
@@ -818,8 +790,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get no_matching_languages => 'No se encontraron idiomas coincidentes';
 
   @override
-  String get try_searching =>
-      'Intente buscar por escritura nativa u ortografía en inglés.';
+  String get try_searching => 'Intente buscar por escritura nativa u ortografía en inglés.';
 
   @override
   String get partially_translated => 'Parcialmente traducido';
@@ -848,8 +819,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get surroundings_humidity => 'Humedad';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Manténgase bien hidratado en las condiciones climáticas actuales.';
+  String get surroundings_hydration_advice => 'Manténgase bien hidratado en las condiciones climáticas actuales.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -945,8 +915,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboard_welcome => 'Bienvenido a Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Su amigable compañero de salud y nutrición fuera de línea.';
+  String get onboard_sub => 'Su amigable compañero de salud y nutrición fuera de línea.';
 
   @override
   String get onboard_get_started => 'Empezar';
@@ -958,8 +927,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboard_skip => 'Saltar';
 
   @override
-  String get onboard_choose_goal =>
-      '¿Cuál es su principal objetivo de bienestar?';
+  String get onboard_choose_goal => '¿Cuál es su principal objetivo de bienestar?';
 
   @override
   String get onboard_goal_weight_loss => 'Pérdida de peso suave';
@@ -983,15 +951,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboard_permissions_title => 'Permisos y acceso al sistema';
 
   @override
-  String get onboard_permissions_sub =>
-      'Otorga acceso para sincronizar pasos, entrenamientos y recordatorios.';
+  String get onboard_permissions_sub => 'Otorga acceso para sincronizar pasos, entrenamientos y recordatorios.';
 
   @override
   String get onboard_plan_ready_title => '¡Tu plan personalizado está listo!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Hemos elaborado una hoja de ruta de bienestar y nutrición suave y personalizada solo para usted.';
+  String get onboard_plan_ready_sub => 'Hemos elaborado una hoja de ruta de bienestar y nutrición suave y personalizada solo para usted.';
 
   @override
   String get onboard_enter_bloomi => 'Entra Bloomi';
@@ -1075,12 +1041,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get home_unable_load => 'No se puede cargar el panel';
 
   @override
-  String get home_health_permission_req =>
-      'Se requiere permiso de conexión de salud';
+  String get home_health_permission_req => 'Se requiere permiso de conexión de salud';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi requiere permiso de Health Connect para realizar pasos reales, frecuencia cardíaca y sincronizar widgets de casas móviles en tiempo real.';
+  String get home_health_permission_desc => 'Bloomi requiere permiso de Health Connect para realizar pasos reales, frecuencia cardíaca y sincronizar widgets de casas móviles en tiempo real.';
 
   @override
   String get home_allow_health => 'Permitir conexión de salud';
@@ -1117,15 +1081,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get home_details => 'Detalles';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Actualice para desbloquear objetivos diarios personalizados y plan de IA';
+  String get home_upgrade_plan_desc => 'Actualice para desbloquear objetivos diarios personalizados y plan de IA';
 
   @override
   String get home_unlock => 'Desbloquear 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Grabe rápidamente una entrada de bienestar';
+  String get home_quick_log_hint => 'Grabe rápidamente una entrada de bienestar';
 
   @override
   String get food_serving_size => 'Tamaño de la porción';
@@ -1155,15 +1117,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get food_recipe_per_serving => 'Nutrición por porción';
 
   @override
-  String get food_recipe_saved_toast =>
-      '¡Comida personalizada guardada con éxito!';
+  String get food_recipe_saved_toast => '¡Comida personalizada guardada con éxito!';
 
   @override
   String get food_barcode_found => '¡Producto encontrado!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'No pudimos encontrar este código de barras en la base de datos abierta. Puedes agregarlo como comida personalizada.';
+  String get food_barcode_not_found_desc => 'No pudimos encontrar este código de barras en la base de datos abierta. Puedes agregarlo como comida personalizada.';
 
   @override
   String get food_add_custom_btn => 'Agregar comida personalizada';
@@ -1175,8 +1135,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get food_review_items => 'Revisar los alimentos detectados';
 
   @override
-  String get food_review_hint =>
-      'Ajustar cantidades o eliminar cualquier artículo no reconocido';
+  String get food_review_hint => 'Ajustar cantidades o eliminar cualquier artículo no reconocido';
 
   @override
   String get food_log_selected => 'Registrar alimentos seleccionados';
@@ -1188,12 +1147,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get food_recent_title => 'Alimentos recientes';
 
   @override
-  String get food_no_favourites =>
-      'Aún no hay comidas favoritas. Toque el corazón en cualquier alimento para guardar aquí.';
+  String get food_no_favourites => 'Aún no hay comidas favoritas. Toque el corazón en cualquier alimento para guardar aquí.';
 
   @override
-  String get food_no_recents =>
-      'No se encontraron alimentos registrados recientemente.';
+  String get food_no_recents => 'No se encontraron alimentos registrados recientemente.';
 
   @override
   String get food_nutrition_details_title => 'Detalles de nutrición diaria';
@@ -1243,8 +1200,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get water_intake_history => 'Los registros de agua de hoy';
 
   @override
-  String get water_no_logs_today =>
-      'Hoy todavía no hay agua registrada. ¡Hidrátate y toca un botón de adición rápida!';
+  String get water_no_logs_today => 'Hoy todavía no hay agua registrada. ¡Hidrátate y toca un botón de adición rápida!';
 
   @override
   String get water_adjust_goal => 'Ajustar objetivo diario';
@@ -1280,8 +1236,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get health_history_trends => 'Tendencias históricas';
 
   @override
-  String get health_sync_success =>
-      '¡Los datos de salud se sincronizaron correctamente!';
+  String get health_sync_success => '¡Los datos de salud se sincronizaron correctamente!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1317,8 +1272,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get health_devices_title => 'Dispositivos conectados y wearables';
 
   @override
-  String get health_devices_desc =>
-      'Administre relojes inteligentes, rastreadores de actividad física y sensores de salud vinculados.';
+  String get health_devices_desc => 'Administre relojes inteligentes, rastreadores de actividad física y sensores de salud vinculados.';
 
   @override
   String get health_workout_editor_title => 'Editar entrenamiento';
@@ -1375,8 +1329,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get profile_body_stats => 'Medidas corporales';
 
   @override
-  String get profile_app_preferences =>
-      'Preferencias y configuración de la aplicación';
+  String get profile_app_preferences => 'Preferencias y configuración de la aplicación';
 
   @override
   String get profile_edit_name_hint => 'tu nombre';
@@ -1404,33 +1357,28 @@ class AppLocalizationsEs extends AppLocalizations {
   String get profile_gender_other => 'Otro / Prefiero no decirlo';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentario (poco o ningún ejercicio)';
+  String get profile_activity_sedentary => 'Sedentario (poco o ningún ejercicio)';
 
   @override
   String get profile_activity_light => 'Ligeramente activo (1-3 días/semana)';
 
   @override
-  String get profile_activity_moderate =>
-      'Moderadamente activo (3-5 días/semana)';
+  String get profile_activity_moderate => 'Moderadamente activo (3-5 días/semana)';
 
   @override
   String get profile_activity_very => 'Muy activo (6-7 días/semana)';
 
   @override
-  String get settings_wear_os_header =>
-      'Use la aplicación complementaria del sistema operativo';
+  String get settings_wear_os_header => 'Use la aplicación complementaria del sistema operativo';
 
   @override
-  String get settings_wear_os_desc =>
-      'Instala el mosaico Bloomi y la complicación en tu reloj Wear OS para ver las calorías, el agua y los pasos.';
+  String get settings_wear_os_desc => 'Instala el mosaico Bloomi y la complicación en tu reloj Wear OS para ver las calorías, el agua y los pasos.';
 
   @override
   String get settings_widgets_header => 'Widgets interactivos de Android';
 
   @override
-  String get settings_widgets_desc =>
-      'Fije widgets en tiempo real en la pantalla de inicio de su dispositivo para obtener actualizaciones instantáneas.';
+  String get settings_widgets_desc => 'Fije widgets en tiempo real en la pantalla de inicio de su dispositivo para obtener actualizaciones instantáneas.';
 
   @override
   String get settings_about_header => 'Acerca de Bloomi';
@@ -1442,8 +1390,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get settings_about_build => 'Construye 100';
 
   @override
-  String get settings_about_credits =>
-      'Elaborado con cuidado para una vida consciente y saludable.';
+  String get settings_about_credits => 'Elaborado con cuidado para una vida consciente y saludable.';
 
   @override
   String get settings_terms_header => 'Términos y condiciones';
@@ -1455,8 +1402,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get settings_delete_header => 'Eliminar cuenta y datos';
 
   @override
-  String get settings_delete_warning =>
-      'Esta acción no se puede deshacer. Todas sus comidas, entrenamientos, signos vitales y perfil se eliminarán permanentemente.';
+  String get settings_delete_warning => 'Esta acción no se puede deshacer. Todas sus comidas, entrenamientos, signos vitales y perfil se eliminarán permanentemente.';
 
   @override
   String get settings_delete_confirm_btn => 'Eliminar permanentemente';
@@ -1465,8 +1411,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboard_welcome_headline => 'Bienvenidos a Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Seguimiento de bienestar suave y consciente diseñado en torno a su vida.';
+  String get onboard_welcome_tagline => 'Seguimiento de bienestar suave y consciente diseñado en torno a su vida.';
 
   @override
   String get onboard_step_about => 'Acerca de ti';
@@ -1493,8 +1438,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboard_notif_perm => 'Recordatorios y notificaciones conscientes';
 
   @override
-  String get onboard_camera_perm =>
-      'Cámara (código de barras y escáner de alimentos)';
+  String get onboard_camera_perm => 'Cámara (código de barras y escáner de alimentos)';
 
   @override
   String get onboard_grant_permissions => 'Conceder permisos';
@@ -1506,30 +1450,25 @@ class AppLocalizationsEs extends AppLocalizations {
   String get notif_channel_hydration_name => 'Empujes de hidratación';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Suaves recordatorios de agua durante todo el día.';
+  String get notif_channel_hydration_desc => 'Suaves recordatorios de agua durante todo el día.';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Recordatorios de comidas y nutrición';
+  String get notif_channel_nutrition_name => 'Recordatorios de comidas y nutrición';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Alertas de recordatorio de desayuno, almuerzo y cena.';
+  String get notif_channel_nutrition_desc => 'Alertas de recordatorio de desayuno, almuerzo y cena.';
 
   @override
   String get notif_channel_steps_name => 'Hitos de paso';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Celebraciones al alcanzar los objetivos de pasos diarios';
+  String get notif_channel_steps_desc => 'Celebraciones al alcanzar los objetivos de pasos diarios';
 
   @override
   String get notif_channel_vitals_name => 'Controles de salud y signos vitales';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Recordatorios de peso y hora de acostarse';
+  String get notif_channel_vitals_desc => 'Recordatorios de peso y hora de acostarse';
 
   @override
   String get notif_action_log_water => '💧 Registro +250ml';

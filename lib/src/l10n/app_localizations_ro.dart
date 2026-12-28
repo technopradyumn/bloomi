@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get home_insights_title => 'Perspectivele de azi';
 
   @override
-  String get home_quote =>
-      'Micile alegeri sănătoase creează transformări înfloritoare.';
+  String get home_quote => 'Micile alegeri sănătoase creează transformări înfloritoare.';
 
   @override
   String get home_ai_coach_tip => 'Antrenor Bloomi AI';
@@ -357,22 +355,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get food_total_calories => 'Calorii totale';
 
   @override
-  String get food_empty_meal =>
-      'Nu există alimente înregistrate încă pentru această masă';
+  String get food_empty_meal => 'Nu există alimente înregistrate încă pentru această masă';
 
   @override
   String get food_empty_diary => 'Nicio masă înregistrată pentru această zi';
 
   @override
-  String get food_log_first_meal =>
-      'Atingeți + pentru a vă înregistra prima masă delicioasă';
+  String get food_log_first_meal => 'Atingeți + pentru a vă înregistra prima masă delicioasă';
 
   @override
   String get food_quick_add => 'Adăugare rapidă';
 
   @override
-  String get food_search_hint =>
-      'Căutați feluri de mâncare, fructe, dal, roti...';
+  String get food_search_hint => 'Căutați feluri de mâncare, fructe, dal, roti...';
 
   @override
   String get food_custom_recipe => 'Mâncare și rețetă personalizate';
@@ -393,8 +388,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get food_macro_summary => 'Defalcarea macronutrienților';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Sigur doriți să eliminați acest articol?';
+  String get food_delete_meal_confirm => 'Sigur doriți să eliminați acest articol?';
 
   @override
   String get food_item_deleted => 'Produs alimentar eliminat';
@@ -429,22 +423,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get foodSearch_popular => 'Mâncăruri populare';
 
   @override
-  String get foodSearch_no_results =>
-      'Nu există alimente care să corespundă căutării dvs';
+  String get foodSearch_no_results => 'Nu există alimente care să corespundă căutării dvs';
 
   @override
   String get barcode_title => 'Scanner de coduri de bare';
 
   @override
-  String get barcode_align =>
-      'Aliniați codul de bare în interiorul cadrului camerei';
+  String get barcode_align => 'Aliniați codul de bare în interiorul cadrului camerei';
 
   @override
   String get barcode_not_found => 'Produsul nu a fost găsit în baza de date';
 
   @override
-  String get barcode_premium_feature =>
-      'Scanarea codurilor de bare este disponibilă cu Bloomi Pro';
+  String get barcode_premium_feature => 'Scanarea codurilor de bare este disponibilă cu Bloomi Pro';
 
   @override
   String get camera_title => 'Scanner AI pentru alimente';
@@ -471,8 +462,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get customFood_title => 'Mâncare și rețetă personalizate';
 
   @override
-  String get customFood_name_hint =>
-      'Numele preparatului sau al ingredientului';
+  String get customFood_name_hint => 'Numele preparatului sau al ingredientului';
 
   @override
   String get customFood_calories_hint => 'Calorii (kcal)';
@@ -508,8 +498,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get water_custom_amount => 'Sumă personalizată';
 
   @override
-  String get water_reminder_tip =>
-      'Bea apă în mod regulat pe tot parcursul zilei pentru energie constantă.';
+  String get water_reminder_tip => 'Bea apă în mod regulat pe tot parcursul zilei pentru energie constantă.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -678,50 +667,43 @@ class AppLocalizationsRo extends AppLocalizations {
   String get appearance_theme => 'Aspect și temă';
 
   @override
-  String get appearance_theme_sub =>
-      'Opțiuni de fundal întuneric, deschis, modul sistem și aplicație';
+  String get appearance_theme_sub => 'Opțiuni de fundal întuneric, deschis, modul sistem și aplicație';
 
   @override
   String get permissions => 'Permisiuni și acces la sistem';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, senzori de pas, GPS, notificări și cameră';
+  String get permissions_sub => 'Health Connect, senzori de pas, GPS, notificări și cameră';
 
   @override
   String get reminders_notifications => 'Mementouri și notificări';
 
   @override
-  String get reminders_sub =>
-      'Orele de masă, apă, verificarea greutății și mementouri pentru ora de culcare';
+  String get reminders_sub => 'Orele de masă, apă, verificarea greutății și mementouri pentru ora de culcare';
 
   @override
   String get units_of_measurement => 'Unități de măsură';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) sau imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, cm, ml, km) sau imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Limba aplicației';
 
   @override
-  String get language_sub =>
-      'Engleză, हिन्दी (Hindi), Hinglish și peste 195 de limbi globale';
+  String get language_sub => 'Engleză, हिन्दी (Hindi), Hinglish și peste 195 de limbi globale';
 
   @override
   String get home_screen_widgets => 'Widgeturi pe ecranul de pornire';
 
   @override
-  String get widgets_sub =>
-      'Widgeturi live Android: hub, pași, apă, nutriție și mascotă';
+  String get widgets_sub => 'Widgeturi live Android: hub, pași, apă, nutriție și mascotă';
 
   @override
   String get wear_os_watch_app => 'Aplicația Wear OS Watch';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch însoțitor, plăci, complicații și elemente vitale vii';
+  String get wear_os_sub => 'Smartwatch însoțitor, plăci, complicații și elemente vitale vii';
 
   @override
   String get goals_wellness => 'OBIECTIVE ȘI PERSPECTIVE DE SĂNĂTATE';
@@ -730,15 +712,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get nutrition_targets => 'Ținte nutriționale și Macro Split';
 
   @override
-  String get nutrition_targets_sub =>
-      'țintă de calorii, proteine, carbohidrați, grăsimi și apă';
+  String get nutrition_targets_sub => 'țintă de calorii, proteine, carbohidrați, grăsimi și apă';
 
   @override
   String get weekly_recap => 'Recapitulare săptămânală de sănătate';
 
   @override
-  String get weekly_recap_sub =>
-      'Medie calorică pe 7 zile, raport macro și cea mai bună zi';
+  String get weekly_recap_sub => 'Medie calorică pe 7 zile, raport macro și cea mai bună zi';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones';
@@ -753,22 +733,19 @@ class AppLocalizationsRo extends AppLocalizations {
   String get devices_hub => 'Dispozitive și Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Împrejurimi și vreme';
 
   @override
-  String get surroundings_sub =>
-      'Calitatea aerului (AQI), indicele UV și sfaturi pentru hidratarea vremii';
+  String get surroundings_sub => 'Calitatea aerului (AQI), indicele UV și sfaturi pentru hidratarea vremii';
 
   @override
   String get bloomi_pro => 'Abonament Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 widget-uri pe ecranul de pornire și urmărire a elementelor vitale';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 widget-uri pe ecranul de pornire și urmărire a elementelor vitale';
 
   @override
   String get about_security => 'DESPRE & SECURITATE';
@@ -777,8 +754,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get about_bloomi => 'Despre Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Specificații de construcție, versiune, atribuții';
+  String get about_bloomi_sub => 'Specificații de construcție, versiune, atribuții';
 
   @override
   String get privacy_policy => 'Politica de confidențialitate';
@@ -796,12 +772,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get delete_account => 'Ștergeți contul și datele';
 
   @override
-  String get delete_account_sub =>
-      'Ștergeți ireversibil datele SQLite locale și backup-urile din cloud';
+  String get delete_account_sub => 'Ștergeți ireversibil datele SQLite locale și backup-urile din cloud';
 
   @override
-  String get healthy_habits =>
-      'Construiește obiceiuri blânde și de durată de sănătate';
+  String get healthy_habits => 'Construiește obiceiuri blânde și de durată de sănătate';
 
   @override
   String get all_logs => 'Datele și jurnalele mele urmărite';
@@ -816,8 +790,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get no_matching_languages => 'Nu s-au găsit limbi care se potrivesc';
 
   @override
-  String get try_searching =>
-      'Încercați să căutați după scrierea nativă sau ortografia engleză';
+  String get try_searching => 'Încercați să căutați după scrierea nativă sau ortografia engleză';
 
   @override
   String get partially_translated => 'Parțial tradus';
@@ -846,8 +819,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get surroundings_humidity => 'Umiditate';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Rămâneți bine hidratat în condițiile meteo actuale.';
+  String get surroundings_hydration_advice => 'Rămâneți bine hidratat în condițiile meteo actuale.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -943,8 +915,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get onboard_welcome => 'Bun venit la Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Partenerul tău prietenos, offline pentru sănătate și nutriție.';
+  String get onboard_sub => 'Partenerul tău prietenos, offline pentru sănătate și nutriție.';
 
   @override
   String get onboard_get_started => 'Începeți';
@@ -956,8 +927,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get onboard_skip => 'Sari peste';
 
   @override
-  String get onboard_choose_goal =>
-      'Care este obiectivul tău principal de sănătate?';
+  String get onboard_choose_goal => 'Care este obiectivul tău principal de sănătate?';
 
   @override
   String get onboard_goal_weight_loss => 'Pierdere uşoară în greutate';
@@ -981,15 +951,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get onboard_permissions_title => 'Permisiuni și acces la sistem';
 
   @override
-  String get onboard_permissions_sub =>
-      'Acordați acces la pașii de sincronizare, antrenamente și mementouri.';
+  String get onboard_permissions_sub => 'Acordați acces la pașii de sincronizare, antrenamente și mementouri.';
 
   @override
   String get onboard_plan_ready_title => 'Planul dvs. personalizat este gata!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Am creat o foaie de parcurs blândă, personalizată pentru nutriție și sănătate, doar pentru tine.';
+  String get onboard_plan_ready_sub => 'Am creat o foaie de parcurs blândă, personalizată pentru nutriție și sănătate, doar pentru tine.';
 
   @override
   String get onboard_enter_bloomi => 'Intră Bloomi';
@@ -1073,12 +1041,10 @@ class AppLocalizationsRo extends AppLocalizations {
   String get home_unable_load => 'Nu se poate încărca tabloul de bord';
 
   @override
-  String get home_health_permission_req =>
-      'Este necesară permisiunea Health Connect';
+  String get home_health_permission_req => 'Este necesară permisiunea Health Connect';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi necesită permisiunea Health Connect pentru a efectua pași reali, frecvența cardiacă și sincronizarea widget-urilor pentru casele mobile în timp real.';
+  String get home_health_permission_desc => 'Bloomi necesită permisiunea Health Connect pentru a efectua pași reali, frecvența cardiacă și sincronizarea widget-urilor pentru casele mobile în timp real.';
 
   @override
   String get home_allow_health => 'Permite Health Connect';
@@ -1115,8 +1081,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get home_details => 'Detalii';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Faceți upgrade pentru a debloca ținte zilnice personalizate și plan AI';
+  String get home_upgrade_plan_desc => 'Faceți upgrade pentru a debloca ținte zilnice personalizate și plan AI';
 
   @override
   String get home_unlock => 'Deblocați 👑';
@@ -1152,15 +1117,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get food_recipe_per_serving => 'Nutriție per porție';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Mâncare personalizată salvată cu succes!';
+  String get food_recipe_saved_toast => 'Mâncare personalizată salvată cu succes!';
 
   @override
   String get food_barcode_found => 'Produs găsit!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Nu am putut găsi acest cod de bare în baza de date deschisă. Îl poți adăuga ca aliment personalizat.';
+  String get food_barcode_not_found_desc => 'Nu am putut găsi acest cod de bare în baza de date deschisă. Îl poți adăuga ca aliment personalizat.';
 
   @override
   String get food_add_custom_btn => 'Adăugați mâncare personalizată';
@@ -1172,8 +1135,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get food_review_items => 'Examinați alimentele detectate';
 
   @override
-  String get food_review_hint =>
-      'Ajustați cantitățile sau eliminați orice articol nerecunoscut';
+  String get food_review_hint => 'Ajustați cantitățile sau eliminați orice articol nerecunoscut';
 
   @override
   String get food_log_selected => 'Înregistrați alimentele selectate';
@@ -1185,8 +1147,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get food_recent_title => 'Alimente recente';
 
   @override
-  String get food_no_favourites =>
-      'Nu există alimente preferate încă. Apăsați inima pe orice mâncare pentru a salva aici.';
+  String get food_no_favourites => 'Nu există alimente preferate încă. Apăsați inima pe orice mâncare pentru a salva aici.';
 
   @override
   String get food_no_recents => 'Nu s-au găsit alimente înregistrate recent.';
@@ -1239,8 +1200,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get water_intake_history => 'Jurnalele de apă de astăzi';
 
   @override
-  String get water_no_logs_today =>
-      'Nu s-a înregistrat încă apă azi. Hidratează-te și atinge un buton de adăugare rapidă!';
+  String get water_no_logs_today => 'Nu s-a înregistrat încă apă azi. Hidratează-te și atinge un buton de adăugare rapidă!';
 
   @override
   String get water_adjust_goal => 'Ajustați obiectivul zilnic';
@@ -1276,8 +1236,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get health_history_trends => 'Tendințe istorice';
 
   @override
-  String get health_sync_success =>
-      'Datele de sănătate au fost sincronizate cu succes!';
+  String get health_sync_success => 'Datele de sănătate au fost sincronizate cu succes!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1310,12 +1269,10 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Dispozitive și dispozitive purtabile conectate';
+  String get health_devices_title => 'Dispozitive și dispozitive purtabile conectate';
 
   @override
-  String get health_devices_desc =>
-      'Gestionați ceasurile inteligente asociate, trackerele de fitness și senzorii de sănătate.';
+  String get health_devices_desc => 'Gestionați ceasurile inteligente asociate, trackerele de fitness și senzorii de sănătate.';
 
   @override
   String get health_workout_editor_title => 'Editați antrenamentul';
@@ -1400,8 +1357,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get profile_gender_other => 'Altele / Prefer să nu spun';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentar (Puțin sau deloc exercițiu)';
+  String get profile_activity_sedentary => 'Sedentar (Puțin sau deloc exercițiu)';
 
   @override
   String get profile_activity_light => 'Usor activ (1-3 zile/saptamana)';
@@ -1416,15 +1372,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settings_wear_os_header => 'Aplicația Wear OS Companion';
 
   @override
-  String get settings_wear_os_desc =>
-      'Instalează țiglă Bloomi și complicația pe ceasul tău Wear OS pentru a arunca o privire asupra caloriilor, apei și pașilor.';
+  String get settings_wear_os_desc => 'Instalează țiglă Bloomi și complicația pe ceasul tău Wear OS pentru a arunca o privire asupra caloriilor, apei și pașilor.';
 
   @override
   String get settings_widgets_header => 'Widgeturi interactive Android';
 
   @override
-  String get settings_widgets_desc =>
-      'Fixați widgeturi în timp real pe ecranul de pornire al dispozitivului pentru actualizări instantanee.';
+  String get settings_widgets_desc => 'Fixați widgeturi în timp real pe ecranul de pornire al dispozitivului pentru actualizări instantanee.';
 
   @override
   String get settings_about_header => 'Despre Bloomi';
@@ -1436,8 +1390,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settings_about_build => 'Construiește 100';
 
   @override
-  String get settings_about_credits =>
-      'Creat cu grijă pentru o viață sănătoasă și atentă.';
+  String get settings_about_credits => 'Creat cu grijă pentru o viață sănătoasă și atentă.';
 
   @override
   String get settings_terms_header => 'Termeni și condiții';
@@ -1449,8 +1402,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settings_delete_header => 'Ștergeți contul și datele';
 
   @override
-  String get settings_delete_warning =>
-      'Această acțiune nu poate fi anulată. Toate mesele, antrenamentele, elementele vitale și profilul dvs. vor fi șterse definitiv.';
+  String get settings_delete_warning => 'Această acțiune nu poate fi anulată. Toate mesele, antrenamentele, elementele vitale și profilul dvs. vor fi șterse definitiv.';
 
   @override
   String get settings_delete_confirm_btn => 'Ștergeți definitiv';
@@ -1459,8 +1411,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get onboard_welcome_headline => 'Bun venit la Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Urmărire blândă și atentă a stării de bine concepute în jurul vieții tale.';
+  String get onboard_welcome_tagline => 'Urmărire blândă și atentă a stării de bine concepute în jurul vieții tale.';
 
   @override
   String get onboard_step_about => 'Despre tine';
@@ -1487,8 +1438,7 @@ class AppLocalizationsRo extends AppLocalizations {
   String get onboard_notif_perm => 'Mementouri și notificări atent';
 
   @override
-  String get onboard_camera_perm =>
-      'Cameră (cod de bare și scaner pentru alimente)';
+  String get onboard_camera_perm => 'Cameră (cod de bare și scaner pentru alimente)';
 
   @override
   String get onboard_grant_permissions => 'Acordați permisiuni';
@@ -1500,31 +1450,25 @@ class AppLocalizationsRo extends AppLocalizations {
   String get notif_channel_hydration_name => 'Îmbunătățiri de hidratare';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Mementouri blânde de apă pe tot parcursul zilei';
+  String get notif_channel_hydration_desc => 'Mementouri blânde de apă pe tot parcursul zilei';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Mementouri pentru mese și nutriție';
+  String get notif_channel_nutrition_name => 'Mementouri pentru mese și nutriție';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Alerte de memento pentru micul dejun, prânz și cină';
+  String get notif_channel_nutrition_desc => 'Alerte de memento pentru micul dejun, prânz și cină';
 
   @override
   String get notif_channel_steps_name => 'Etape de reper';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Sărbători atunci când atingeți obiectivele de pas zilnice';
+  String get notif_channel_steps_desc => 'Sărbători atunci când atingeți obiectivele de pas zilnice';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Verificări de sănătate și vitalitate';
+  String get notif_channel_vitals_name => 'Verificări de sănătate și vitalitate';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Mementouri privind greutatea și ora de culcare';
+  String get notif_channel_vitals_desc => 'Mementouri privind greutatea și ora de culcare';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

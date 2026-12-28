@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get home_insights_title => 'Ding Panakit ngeni';
 
   @override
-  String get home_quote =>
-      'Deng malating masanting a pilinan gagawang masanting a pamagbayu.';
+  String get home_quote => 'Deng malating masanting a pilinan gagawang masanting a pamagbayu.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -357,16 +355,13 @@ class AppLocalizationsPam extends AppLocalizations {
   String get food_total_calories => 'Kabuuang Calories';
 
   @override
-  String get food_empty_meal =>
-      'Ala pang pamangan a maka-log para kening pamangan ayni';
+  String get food_empty_meal => 'Ala pang pamangan a maka-log para kening pamangan ayni';
 
   @override
-  String get food_empty_diary =>
-      'Ala pang meals a me-log para keng aldong ayni';
+  String get food_empty_diary => 'Ala pang meals a me-log para keng aldong ayni';
 
   @override
-  String get food_log_first_meal =>
-      'Pindutan me ing + para i-log ing mumunang manyaman a pamangan';
+  String get food_log_first_meal => 'Pindutan me ing + para i-log ing mumunang manyaman a pamangan';
 
   @override
   String get food_quick_add => 'Mabilis a Dagdag';
@@ -393,8 +388,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get food_macro_summary => 'Pagkasira ng Macronutrient';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Siguradu ka bang buri meng ilako ining bage?';
+  String get food_delete_meal_confirm => 'Siguradu ka bang buri meng ilako ining bage?';
 
   @override
   String get food_item_deleted => 'Ing pamangan mewala ya';
@@ -429,29 +423,25 @@ class AppLocalizationsPam extends AppLocalizations {
   String get foodSearch_popular => 'Sikat a Ulam';
 
   @override
-  String get foodSearch_no_results =>
-      'alang pamangan a makatuglung keng kekang panintunan';
+  String get foodSearch_no_results => 'alang pamangan a makatuglung keng kekang panintunan';
 
   @override
   String get barcode_title => 'Barcode Scanner';
 
   @override
-  String get barcode_align =>
-      'I-align ing barcode kilub ning frame ning camera';
+  String get barcode_align => 'I-align ing barcode kilub ning frame ning camera';
 
   @override
   String get barcode_not_found => 'E ya mayakit ing produktu keng database';
 
   @override
-  String get barcode_premium_feature =>
-      'Ing pamag-scan keng barcode malyari ya keng Bloomi Pro';
+  String get barcode_premium_feature => 'Ing pamag-scan keng barcode malyari ya keng Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
 
   @override
-  String get camera_tap_hint =>
-      'Kuanan meng malino ing litrato ning kekang ulam';
+  String get camera_tap_hint => 'Kuanan meng malino ing litrato ning kekang ulam';
 
   @override
   String get camera_analysing => 'pamagsuri keng pinggan ning pamangan...';
@@ -508,8 +498,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get water_custom_amount => 'Custom na Halaga';
 
   @override
-  String get water_reminder_tip =>
-      'Minum kang danum parati keng mabilug a aldo para keng matatag a sikanan.';
+  String get water_reminder_tip => 'Minum kang danum parati keng mabilug a aldo para keng matatag a sikanan.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -627,8 +616,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get plan_coach_advice => 'Mga Rekomendasyon ng Bloomi AI Coach';
 
   @override
-  String get plan_generated_title =>
-      'Personalized na Pang-araw-araw na Iskedyul';
+  String get plan_generated_title => 'Personalized na Pang-araw-araw na Iskedyul';
 
   @override
   String get profile_title => 'Profile';
@@ -679,50 +667,43 @@ class AppLocalizationsPam extends AppLocalizations {
   String get appearance_theme => 'Itsura & Tema';
 
   @override
-  String get appearance_theme_sub =>
-      'Madalumdum, Sala, System Mode & App Background Options';
+  String get appearance_theme_sub => 'Madalumdum, Sala, System Mode & App Background Options';
 
   @override
   String get permissions => 'Paintulut & Pamanlub king Sistema';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Mga Step Sensor, GPS, Mga Notification at Camera';
+  String get permissions_sub => 'Health Connect, Mga Step Sensor, GPS, Mga Notification at Camera';
 
   @override
   String get reminders_notifications => 'Paganaka & Pabalu';
 
   @override
-  String get reminders_sub =>
-      'oras ning pamangan, danum, pamag-check-in timbang ampo pamanalala keng oras ning pamatudtud';
+  String get reminders_sub => 'oras ning pamangan, danum, pamag-check-in timbang ampo pamanalala keng oras ning pamatudtud';
 
   @override
   String get units_of_measurement => 'Unit ning Sukat';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) o Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, cm, ml, km) o Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Wika ng App';
 
   @override
-  String get language_sub =>
-      'English, हिन्दी (Hindi), Hinglish at 195+ pandaigdigang wika';
+  String get language_sub => 'English, हिन्दी (Hindi), Hinglish at 195+ pandaigdigang wika';
 
   @override
   String get home_screen_widgets => 'Mga Widget ng Home Screen';
 
   @override
-  String get widgets_sub =>
-      'Live na Android widgets: Hub, Steps, Water, Nutrition at Mascot';
+  String get widgets_sub => 'Live na Android widgets: Hub, Steps, Water, Nutrition at Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Kasama sa Smartwatch, mga tile, komplikasyon, at live na vitals';
+  String get wear_os_sub => 'Kasama sa Smartwatch, mga tile, komplikasyon, at live na vitals';
 
   @override
   String get goals_wellness => 'MGA LAYUNIN AT KAWALAN NG MGA INSIGHT';
@@ -731,22 +712,19 @@ class AppLocalizationsPam extends AppLocalizations {
   String get nutrition_targets => 'Mga Target sa Nutrisyon at Macro Split';
 
   @override
-  String get nutrition_targets_sub =>
-      'Calorie target, protina, carbs, taba & danum goal';
+  String get nutrition_targets_sub => 'Calorie target, protina, carbs, taba & danum goal';
 
   @override
   String get weekly_recap => 'Lingguhang Wellness Recap';
 
   @override
-  String get weekly_recap_sub =>
-      '7-day calorie average, macro ratio & pekamasanting a aldo';
+  String get weekly_recap_sub => '7-day calorie average, macro ratio & pekamasanting a aldo';
 
   @override
   String get streaks_milestones => 'Mga Streak at Milestone';
 
   @override
-  String get streaks_sub =>
-      'Mga aktibong blossom streak, badge, at achievement';
+  String get streaks_sub => 'Mga aktibong blossom streak, badge, at achievement';
 
   @override
   String get connected_devices => 'CONECTED DEVICES & ECOSYSTEM';
@@ -755,22 +733,19 @@ class AppLocalizationsPam extends AppLocalizations {
   String get devices_hub => 'Mga Device at Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Paligid & Panaun';
 
   @override
-  String get surroundings_sub =>
-      'Kalidad ning angin (AQI), UV index & weather hydration tips';
+  String get surroundings_sub => 'Kalidad ning angin (AQI), UV index & weather hydration tips';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Subscription';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 widget sa home screen at pagsubaybay sa vitals';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 widget sa home screen at pagsubaybay sa vitals';
 
   @override
   String get about_security => 'TUNGKUL & SEGURIDAD';
@@ -785,26 +760,22 @@ class AppLocalizationsPam extends AppLocalizations {
   String get privacy_policy => 'Patakaran king Privacy';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-una, on-device na arkitektura ng data';
+  String get privacy_policy_sub => 'Offline-una, on-device na arkitektura ng data';
 
   @override
   String get terms_conditions => 'Mga Tuntunin at Kundisyon';
 
   @override
-  String get terms_conditions_sub =>
-      'Kautusan ning serbisyu at tuntunan king kalusugan';
+  String get terms_conditions_sub => 'Kautusan ning serbisyu at tuntunan king kalusugan';
 
   @override
   String get delete_account => 'buraran ing account ampo ing data';
 
   @override
-  String get delete_account_sub =>
-      'E malyaring ibalik ing lokal a SQLite data ampo ing cloud backups';
+  String get delete_account_sub => 'E malyaring ibalik ing lokal a SQLite data ampo ing cloud backups';
 
   @override
-  String get healthy_habits =>
-      'Gawa kang banayad, matagal a gawi king kalusugan';
+  String get healthy_habits => 'Gawa kang banayad, matagal a gawi king kalusugan';
 
   @override
   String get all_logs => 'Ing kanakung Tracked Data & Logs';
@@ -819,8 +790,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get no_matching_languages => 'Ala lang ikit a katugma a amanu';
 
   @override
-  String get try_searching =>
-      'Subukan mung manintun kapamilatan ning katutubung sulat o pamagbaybay king Ingles';
+  String get try_searching => 'Subukan mung manintun kapamilatan ning katutubung sulat o pamagbaybay king Ingles';
 
   @override
   String get partially_translated => 'Bahagyang isinalin';
@@ -849,8 +819,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get surroundings_humidity => 'Halumigmig';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Manatili kang hydrated keng kasalukuyan a panaun.';
+  String get surroundings_hydration_advice => 'Manatili kang hydrated keng kasalukuyan a panaun.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -946,8 +915,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get onboard_welcome => 'Mayap a abak keng Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Ing kekang friendly, offline-first a kalusugan ampo nutrisyon a kayabe.';
+  String get onboard_sub => 'Ing kekang friendly, offline-first a kalusugan ampo nutrisyon a kayabe.';
 
   @override
   String get onboard_get_started => 'Magumpisa na';
@@ -959,8 +927,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get onboard_skip => 'Laktawan';
 
   @override
-  String get onboard_choose_goal =>
-      'Nanu ing kekang mumunang goal keng kalusugan?';
+  String get onboard_choose_goal => 'Nanu ing kekang mumunang goal keng kalusugan?';
 
   @override
   String get onboard_goal_weight_loss => 'malumanay a pamagbawas timbang';
@@ -984,15 +951,13 @@ class AppLocalizationsPam extends AppLocalizations {
   String get onboard_permissions_title => 'Paintulut & Pamanlub king Sistema';
 
   @override
-  String get onboard_permissions_sub =>
-      'dinan meng access ing sync steps, workouts, ampo reminders.';
+  String get onboard_permissions_sub => 'dinan meng access ing sync steps, workouts, ampo reminders.';
 
   @override
   String get onboard_plan_ready_title => 'Sadya na ing kekang Custom Plan!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'ginawa kaming malumanay, personalized a nutrition ampo wellness roadmap para keka.';
+  String get onboard_plan_ready_sub => 'ginawa kaming malumanay, personalized a nutrition ampo wellness roadmap para keka.';
 
   @override
   String get onboard_enter_bloomi => 'Lumub kang Bloomi';
@@ -1076,19 +1041,16 @@ class AppLocalizationsPam extends AppLocalizations {
   String get home_unable_load => 'E malyaring i-load ing dashboard';
 
   @override
-  String get home_health_permission_req =>
-      'Kailangan ing Health Connect Permission';
+  String get home_health_permission_req => 'Kailangan ing Health Connect Permission';
 
   @override
-  String get home_health_permission_desc =>
-      'Ing Bloomi mangailangan yang Health Connect permission para makagawa yang real steps, heart rate, ampo maka-sync kareng mobile home widgets keng real time.';
+  String get home_health_permission_desc => 'Ing Bloomi mangailangan yang Health Connect permission para makagawa yang real steps, heart rate, ampo maka-sync kareng mobile home widgets keng real time.';
 
   @override
   String get home_allow_health => 'Paintulutan ing Health Connect';
 
   @override
-  String get home_ready_mindful_day =>
-      'makasadya na ka para keng aldo a makaisip? ✨';
+  String get home_ready_mindful_day => 'makasadya na ka para keng aldo a makaisip? ✨';
 
   @override
   String get home_quick_add => 'Mabilis a Dagdag';
@@ -1119,15 +1081,13 @@ class AppLocalizationsPam extends AppLocalizations {
   String get home_details => 'Detalye';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Mag-upgrade para maka-unlock kareng personalized daily targets ampo AI plan';
+  String get home_upgrade_plan_desc => 'Mag-upgrade para maka-unlock kareng personalized daily targets ampo AI plan';
 
   @override
   String get home_unlock => 'Ibuklat me 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Mabilis kang magrecord keng wellness entry';
+  String get home_quick_log_hint => 'Mabilis kang magrecord keng wellness entry';
 
   @override
   String get food_serving_size => 'Dagul ning Pamagsilbi';
@@ -1157,15 +1117,13 @@ class AppLocalizationsPam extends AppLocalizations {
   String get food_recipe_per_serving => 'Balang Serbing Nutrisyon';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Ing custom a pamangan me-save yang matagumpe!';
+  String get food_recipe_saved_toast => 'Ing custom a pamangan me-save yang matagumpe!';
 
   @override
   String get food_barcode_found => 'Mekit ya ing produktu!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'E mi akit ining barcode keng makabuklat a database. Malyari meng idagdag bilang custom a pamangan.';
+  String get food_barcode_not_found_desc => 'E mi akit ining barcode keng makabuklat a database. Malyari meng idagdag bilang custom a pamangan.';
 
   @override
   String get food_add_custom_btn => 'Dagdagan me ing custom a pamangan';
@@ -1177,8 +1135,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get food_review_items => 'Suriin ang Mga Natukoy na Pagkain';
 
   @override
-  String get food_review_hint =>
-      'I-adjust ing dagul o ilako ing nanu mang bage a e akilala';
+  String get food_review_hint => 'I-adjust ing dagul o ilako ing nanu mang bage a e akilala';
 
   @override
   String get food_log_selected => 'I-log la reng piniling pamangan';
@@ -1190,15 +1147,13 @@ class AppLocalizationsPam extends AppLocalizations {
   String get food_recent_title => 'Bayung Pamangan';
 
   @override
-  String get food_no_favourites =>
-      'Ala pang paboritung pamangan. Tap pusu ing nanu mang pamangan para makatipid keni.';
+  String get food_no_favourites => 'Ala pang paboritung pamangan. Tap pusu ing nanu mang pamangan para makatipid keni.';
 
   @override
   String get food_no_recents => 'Ala lang ikit a bayung me-log a pamangan.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Detalye ning Aldo-aldong Nutrisyon';
+  String get food_nutrition_details_title => 'Detalye ning Aldo-aldong Nutrisyon';
 
   @override
   String get food_macro_protein_label => 'Pagkasira ng Protina';
@@ -1245,8 +1200,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get water_intake_history => 'Water Logs ngeni';
 
   @override
-  String get water_no_logs_today =>
-      'Ala pang danum a me-log ngeni. Mag-hydrate ka at pindutan me ing quick add button!';
+  String get water_no_logs_today => 'Ala pang danum a me-log ngeni. Mag-hydrate ka at pindutan me ing quick add button!';
 
   @override
   String get water_adjust_goal => 'I-adjust ing daily goal';
@@ -1282,8 +1236,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get health_history_trends => 'Makasaysayan a Uso';
 
   @override
-  String get health_sync_success =>
-      'Ing data ning kalusugan me-sync yang matagumpe!';
+  String get health_sync_success => 'Ing data ning kalusugan me-sync yang matagumpe!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1319,8 +1272,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get health_devices_title => 'Mga Nakakonektang Device at Nasusuot';
 
   @override
-  String get health_devices_desc =>
-      'Pamahalaan la reng pares a smartwatches, fitness trackers, ampo reng health sensors.';
+  String get health_devices_desc => 'Pamahalaan la reng pares a smartwatches, fitness trackers, ampo reng health sensors.';
 
   @override
   String get health_workout_editor_title => 'I-edit ing pamag-ehersisyu';
@@ -1405,15 +1357,13 @@ class AppLocalizationsPam extends AppLocalizations {
   String get profile_gender_other => 'Aliwa / Mas buri kung e sabyan';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentary (Ditak o alang ehersisyu)';
+  String get profile_activity_sedentary => 'Sedentary (Ditak o alang ehersisyu)';
 
   @override
   String get profile_activity_light => 'Bahagyang Aktibo (1-3 araw/linggo)';
 
   @override
-  String get profile_activity_moderate =>
-      'Katamtaman a aktibo (3-5 aldo/duminggu)';
+  String get profile_activity_moderate => 'Katamtaman a aktibo (3-5 aldo/duminggu)';
 
   @override
   String get profile_activity_very => 'sobrang aktibo (6-7 aldo/duminggu)';
@@ -1422,15 +1372,13 @@ class AppLocalizationsPam extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'I-install me ing Bloomi tile ampo ing complication keng kekang Wear OS watch para akit me ing calories, danum, ampo reng steps.';
+  String get settings_wear_os_desc => 'I-install me ing Bloomi tile ampo ing complication keng kekang Wear OS watch para akit me ing calories, danum, ampo reng steps.';
 
   @override
   String get settings_widgets_header => 'Mga Interactive na Android Widget';
 
   @override
-  String get settings_widgets_desc =>
-      'I-pin la reng real-time widgets keng kekang device home screen para agad lang updates.';
+  String get settings_widgets_desc => 'I-pin la reng real-time widgets keng kekang device home screen para agad lang updates.';
 
   @override
   String get settings_about_header => 'tungkul kang Bloomi';
@@ -1442,8 +1390,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get settings_about_build => 'gawa kang 100';
 
   @override
-  String get settings_about_credits =>
-      'Gawa keng malasakit para keng maingat, malusog a pamibiebie.';
+  String get settings_about_credits => 'Gawa keng malasakit para keng maingat, malusog a pamibiebie.';
 
   @override
   String get settings_terms_header => 'Mga Tuntunin at Kundisyon';
@@ -1455,8 +1402,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get settings_delete_header => 'buraran ing account ampo ing data';
 
   @override
-  String get settings_delete_warning =>
-      'E malyaring ibalik ing aksyon a ini. Deng sablang pamangan, pamag-ehersisyu, vitals, ampo profile permanenti lang mabura.';
+  String get settings_delete_warning => 'E malyaring ibalik ing aksyon a ini. Deng sablang pamangan, pamag-ehersisyu, vitals, ampo profile permanenti lang mabura.';
 
   @override
   String get settings_delete_confirm_btn => 'Permanenti nang Bura';
@@ -1465,8 +1411,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get onboard_welcome_headline => 'Mayap a abak keng Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Maluat, makaisip a pamagsubaybay king kalusugan a dinisenyu king paligid ning bie mu.';
+  String get onboard_welcome_tagline => 'Maluat, makaisip a pamagsubaybay king kalusugan a dinisenyu king paligid ning bie mu.';
 
   @override
   String get onboard_step_about => 'Tungkul Keka';
@@ -1490,8 +1435,7 @@ class AppLocalizationsPam extends AppLocalizations {
   String get onboard_step_sensors_perm => 'Step Counter Sensor';
 
   @override
-  String get onboard_notif_perm =>
-      'Mga Maalalahanin na Paalala at Notification';
+  String get onboard_notif_perm => 'Mga Maalalahanin na Paalala at Notification';
 
   @override
   String get onboard_camera_perm => 'Camera (Barcode at Food Scanner)';
@@ -1506,31 +1450,25 @@ class AppLocalizationsPam extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydration Nudges';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Malambut a paganaka keng danum keng mabilug a aldo';
+  String get notif_channel_hydration_desc => 'Malambut a paganaka keng danum keng mabilug a aldo';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Paganaka keng Pamangan & Nutrisyon';
+  String get notif_channel_nutrition_name => 'Paganaka keng Pamangan & Nutrisyon';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'almusal, tanghalian, ampo apunan a paganaka';
+  String get notif_channel_nutrition_desc => 'almusal, tanghalian, ampo apunan a paganaka';
 
   @override
   String get notif_channel_steps_name => 'Hakbang Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Pagmasusian nung miras la kareng target a aldo-aldo';
+  String get notif_channel_steps_desc => 'Pagmasusian nung miras la kareng target a aldo-aldo';
 
   @override
-  String get notif_channel_vitals_name =>
-      'Mga Pagsusuri sa Kalusugan at Vitals';
+  String get notif_channel_vitals_name => 'Mga Pagsusuri sa Kalusugan at Vitals';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Paganaka keng timbang ampo oras ning pamatudtud';
+  String get notif_channel_vitals_desc => 'Paganaka keng timbang ampo oras ning pamatudtud';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

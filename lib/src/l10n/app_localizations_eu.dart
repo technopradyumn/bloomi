@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get offline => 'Lineaz kanpoko modua';
 
   @override
-  String get offline_sub =>
-      'Aldaketak berriro konektatzen direnean sinkronizatuko dira';
+  String get offline_sub => 'Aldaketak berriro konektatzen direnean sinkronizatuko dira';
 
   @override
   String get undo => 'Desegin';
@@ -303,8 +301,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get home_insights_title => 'Gaurko ikuspegiak';
 
   @override
-  String get home_quote =>
-      'Aukera osasuntsu txikiek eraldaketa loratuak sortzen dituzte.';
+  String get home_quote => 'Aukera osasuntsu txikiek eraldaketa loratuak sortzen dituzte.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI entrenatzailea';
@@ -358,16 +355,13 @@ class AppLocalizationsEu extends AppLocalizations {
   String get food_total_calories => 'Guztira kaloria';
 
   @override
-  String get food_empty_meal =>
-      'Oraindik ez dago janaririk otordu honetarako erregistratu';
+  String get food_empty_meal => 'Oraindik ez dago janaririk otordu honetarako erregistratu';
 
   @override
-  String get food_empty_diary =>
-      'Ez dago otordurik erregistratu egun honetarako';
+  String get food_empty_diary => 'Ez dago otordurik erregistratu egun honetarako';
 
   @override
-  String get food_log_first_meal =>
-      'Sakatu + zure lehen otordu goxoa erregistratzeko';
+  String get food_log_first_meal => 'Sakatu + zure lehen otordu goxoa erregistratzeko';
 
   @override
   String get food_quick_add => 'Gehitu azkarra';
@@ -429,22 +423,19 @@ class AppLocalizationsEu extends AppLocalizations {
   String get foodSearch_popular => 'Jaki Herrikoiak';
 
   @override
-  String get foodSearch_no_results =>
-      'Ez dago zure bilaketarekin bat datorren elikagairik';
+  String get foodSearch_no_results => 'Ez dago zure bilaketarekin bat datorren elikagairik';
 
   @override
   String get barcode_title => 'Barra-kodeen eskanerra';
 
   @override
-  String get barcode_align =>
-      'Lerrokatu barra-kodea kameraren markoaren barruan';
+  String get barcode_align => 'Lerrokatu barra-kodea kameraren markoaren barruan';
 
   @override
   String get barcode_not_found => 'Produktua ez da datu basean aurkitu';
 
   @override
-  String get barcode_premium_feature =>
-      'Barra-kodeen eskaneatzea Bloomi Pro-rekin eskuragarri dago';
+  String get barcode_premium_feature => 'Barra-kodeen eskaneatzea Bloomi Pro-rekin eskuragarri dago';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -507,8 +498,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get water_custom_amount => 'Zenbateko pertsonalizatua';
 
   @override
-  String get water_reminder_tip =>
-      'Edan ura aldizka egunean zehar, energia egonkorra lortzeko.';
+  String get water_reminder_tip => 'Edan ura aldizka egunean zehar, energia egonkorra lortzeko.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -677,50 +667,43 @@ class AppLocalizationsEu extends AppLocalizations {
   String get appearance_theme => 'Itxura eta gaia';
 
   @override
-  String get appearance_theme_sub =>
-      'Iluna, Argia, Sistema modua eta Aplikazioaren atzeko planoko aukerak';
+  String get appearance_theme_sub => 'Iluna, Argia, Sistema modua eta Aplikazioaren atzeko planoko aukerak';
 
   @override
   String get permissions => 'Baimenak eta Sistemarako sarbidea';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Step sentsoreak, GPSa, jakinarazpenak eta kamera';
+  String get permissions_sub => 'Health Connect, Step sentsoreak, GPSa, jakinarazpenak eta kamera';
 
   @override
   String get reminders_notifications => 'Abisuak eta jakinarazpenak';
 
   @override
-  String get reminders_sub =>
-      'Otorduen orduak, ura, pisua egiaztatzeko eta oheratzeko abisuak';
+  String get reminders_sub => 'Otorduen orduak, ura, pisua egiaztatzeko eta oheratzeko abisuak';
 
   @override
   String get units_of_measurement => 'Neurketa-unitateak';
 
   @override
-  String get units_sub =>
-      'Metrikoa (kg, cm, ml, km) edo inperiala (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metrikoa (kg, cm, ml, km) edo inperiala (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Aplikazioaren hizkuntza';
 
   @override
-  String get language_sub =>
-      'Ingelesa, हिन्दी (Hindi), Hinglish eta 195+ hizkuntza global';
+  String get language_sub => 'Ingelesa, हिन्दी (Hindi), Hinglish eta 195+ hizkuntza global';
 
   @override
   String get home_screen_widgets => 'Hasierako pantailako widgetak';
 
   @override
-  String get widgets_sub =>
-      'Zuzeneko Android widget-ak: Hub, Steps, Water, Nutrition & Mascot';
+  String get widgets_sub => 'Zuzeneko Android widget-ak: Hub, Steps, Water, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch aplikazioa';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch laguna, fitxak, konplikazioak eta bizi-biziak';
+  String get wear_os_sub => 'Smartwatch laguna, fitxak, konplikazioak eta bizi-biziak';
 
   @override
   String get goals_wellness => 'HELBURUAK ETA ONGIZATEAREN IKUSPEGIA';
@@ -729,15 +712,13 @@ class AppLocalizationsEu extends AppLocalizations {
   String get nutrition_targets => 'Elikadura helburuak eta makro zatiketa';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kaloria helburua, proteina, karbohidratoak, gantz eta ura helburua';
+  String get nutrition_targets_sub => 'Kaloria helburua, proteina, karbohidratoak, gantz eta ura helburua';
 
   @override
   String get weekly_recap => 'Asteroko ongizatearen laburpena';
 
   @override
-  String get weekly_recap_sub =>
-      '7 eguneko kaloria batez bestekoa, makro ratioa eta egun onena';
+  String get weekly_recap_sub => '7 eguneko kaloria batez bestekoa, makro ratioa eta egun onena';
 
   @override
   String get streaks_milestones => 'Marra eta mugarriak';
@@ -752,22 +733,19 @@ class AppLocalizationsEu extends AppLocalizations {
   String get devices_hub => 'Gailuak eta Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Ingurua eta eguraldia';
 
   @override
-  String get surroundings_sub =>
-      'Airearen kalitatea (AQI), UV indizea eta eguraldia hidratatzeko aholkuak';
+  String get surroundings_sub => 'Airearen kalitatea (AQI), UV indizea eta eguraldia hidratatzeko aholkuak';
 
   @override
   String get bloomi_pro => 'Bloomi Pro harpidetza';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Planaren entrenatzailea, hasierako pantailako 5 widget eta bitalen jarraipena';
+  String get bloomi_pro_sub => 'AI Planaren entrenatzailea, hasierako pantailako 5 widget eta bitalen jarraipena';
 
   @override
   String get about_security => 'ETA SEGURTASUNARI BURUZ';
@@ -782,22 +760,19 @@ class AppLocalizationsEu extends AppLocalizations {
   String get privacy_policy => 'Pribatutasun politika';
 
   @override
-  String get privacy_policy_sub =>
-      'Lineaz kanpoko lehenik, gailuko datu-arkitektura';
+  String get privacy_policy_sub => 'Lineaz kanpoko lehenik, gailuko datu-arkitektura';
 
   @override
   String get terms_conditions => 'Baldintzak eta baldintzak';
 
   @override
-  String get terms_conditions_sub =>
-      'Zerbitzu-baldintzak eta ongizate-jarraibideak';
+  String get terms_conditions_sub => 'Zerbitzu-baldintzak eta ongizate-jarraibideak';
 
   @override
   String get delete_account => 'Ezabatu kontua eta datuak';
 
   @override
-  String get delete_account_sub =>
-      'Ezabatu itzulezinean tokiko SQLite datuak eta hodeiko babeskopiak';
+  String get delete_account_sub => 'Ezabatu itzulezinean tokiko SQLite datuak eta hodeiko babeskopiak';
 
   @override
   String get healthy_habits => 'Eraiki ongizate-ohitura leunak eta iraunkorrak';
@@ -806,8 +781,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get all_logs => 'Nire jarraipenaren datuak eta erregistroak';
 
   @override
-  String get search_language =>
-      'Bilatu hizkuntzaren edo jatorrizko idazkeraren arabera...';
+  String get search_language => 'Bilatu hizkuntzaren edo jatorrizko idazkeraren arabera...';
 
   @override
   String get languages_available => 'Eskuragarri dauden hizkuntzak';
@@ -816,8 +790,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get no_matching_languages => 'Ez da bat datorren hizkuntzarik aurkitu';
 
   @override
-  String get try_searching =>
-      'Saiatu jatorrizko idazkeraren edo ingelesaren ortografiaren arabera bilatzen';
+  String get try_searching => 'Saiatu jatorrizko idazkeraren edo ingelesaren ortografiaren arabera bilatzen';
 
   @override
   String get partially_translated => 'Partzialki itzulita';
@@ -846,8 +819,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get surroundings_humidity => 'Hezetasuna';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Ondo hidratatuta egon egungo eguraldi baldintzetan.';
+  String get surroundings_hydration_advice => 'Ondo hidratatuta egon egungo eguraldi baldintzetan.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -943,8 +915,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get onboard_welcome => 'Ongi etorri Bloomi-ra';
 
   @override
-  String get onboard_sub =>
-      'Zure lagunarteko, lineaz kanpoko lehen osasun eta elikadura lagun.';
+  String get onboard_sub => 'Zure lagunarteko, lineaz kanpoko lehen osasun eta elikadura lagun.';
 
   @override
   String get onboard_get_started => 'Hasi';
@@ -980,16 +951,13 @@ class AppLocalizationsEu extends AppLocalizations {
   String get onboard_permissions_title => 'Baimenak eta Sistemarako sarbidea';
 
   @override
-  String get onboard_permissions_sub =>
-      'Eman urratsak, entrenamenduak eta abisuak sinkronizatzeko sarbidea.';
+  String get onboard_permissions_sub => 'Eman urratsak, entrenamenduak eta abisuak sinkronizatzeko sarbidea.';
 
   @override
-  String get onboard_plan_ready_title =>
-      'Zure Plan pertsonalizatua prest dago!';
+  String get onboard_plan_ready_title => 'Zure Plan pertsonalizatua prest dago!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Elikadura eta ongizaterako ibilbide leuna eta pertsonalizatua egin dugu zuretzat.';
+  String get onboard_plan_ready_sub => 'Elikadura eta ongizaterako ibilbide leuna eta pertsonalizatua egin dugu zuretzat.';
 
   @override
   String get onboard_enter_bloomi => 'Sartu Bloomi';
@@ -1076,8 +1044,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get home_health_permission_req => 'Health Connect baimena behar da';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomik Health Connect baimena behar du urrats errealak, bihotz-maiztasuna eta etxeko mugikorreko widget-ak denbora errealean sinkronizatzeko.';
+  String get home_health_permission_desc => 'Bloomik Health Connect baimena behar du urrats errealak, bihotz-maiztasuna eta etxeko mugikorreko widget-ak denbora errealean sinkronizatzeko.';
 
   @override
   String get home_allow_health => 'Baimendu Health Connect';
@@ -1114,8 +1081,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get home_details => 'Xehetasunak';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Eguneratu eguneroko helburuak eta AI plan pertsonalizatuak desblokeatzeko';
+  String get home_upgrade_plan_desc => 'Eguneratu eguneroko helburuak eta AI plan pertsonalizatuak desblokeatzeko';
 
   @override
   String get home_unlock => 'Desblokeatu 👑';
@@ -1151,15 +1117,13 @@ class AppLocalizationsEu extends AppLocalizations {
   String get food_recipe_per_serving => 'Zerbitzari bakoitzeko Elikadura';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Janari pertsonalizatuak ongi gorde dira!';
+  String get food_recipe_saved_toast => 'Janari pertsonalizatuak ongi gorde dira!';
 
   @override
   String get food_barcode_found => 'Aurkitutako produktua!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Ezin izan dugu barra-kode hau aurkitu datu-base irekian. Janari pertsonalizatu gisa gehi dezakezu.';
+  String get food_barcode_not_found_desc => 'Ezin izan dugu barra-kode hau aurkitu datu-base irekian. Janari pertsonalizatu gisa gehi dezakezu.';
 
   @override
   String get food_add_custom_btn => 'Gehitu janari pertsonalizatua';
@@ -1171,8 +1135,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get food_review_items => 'Berrikusi hautemandako elikagaiak';
 
   @override
-  String get food_review_hint =>
-      'Egokitu kantitateak edo kendu ezagutzen ez den elementua';
+  String get food_review_hint => 'Egokitu kantitateak edo kendu ezagutzen ez den elementua';
 
   @override
   String get food_log_selected => 'Erregistratu hautatutako elikagaiak';
@@ -1184,12 +1147,10 @@ class AppLocalizationsEu extends AppLocalizations {
   String get food_recent_title => 'Azken Elikagaiak';
 
   @override
-  String get food_no_favourites =>
-      'Oraindik ez dago janari gogokorik. Sakatu bihotza edozein janari hemen gordetzeko.';
+  String get food_no_favourites => 'Oraindik ez dago janari gogokorik. Sakatu bihotza edozein janari hemen gordetzeko.';
 
   @override
-  String get food_no_recents =>
-      'Ez da aurkitu berriki erregistratutako elikagairik.';
+  String get food_no_recents => 'Ez da aurkitu berriki erregistratutako elikagairik.';
 
   @override
   String get food_nutrition_details_title => 'Eguneko Elikadura Xehetasunak';
@@ -1239,8 +1200,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get water_intake_history => 'Gaurko Ur Erregistroak';
 
   @override
-  String get water_no_logs_today =>
-      'Gaur oraindik ez da urik sartu. Hidratatu eta sakatu gehitzeko botoi azkar bat!';
+  String get water_no_logs_today => 'Gaur oraindik ez da urik sartu. Hidratatu eta sakatu gehitzeko botoi azkar bat!';
 
   @override
   String get water_adjust_goal => 'Egokitu Eguneko Helburua';
@@ -1312,8 +1272,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get health_devices_title => 'Konektatutako gailuak eta eramangarriak';
 
   @override
-  String get health_devices_desc =>
-      'Kudeatu parekatuta dauden erloju adimentsuak, fitness jarraitzaileak eta osasun sentsoreak.';
+  String get health_devices_desc => 'Kudeatu parekatuta dauden erloju adimentsuak, fitness jarraitzaileak eta osasun sentsoreak.';
 
   @override
   String get health_workout_editor_title => 'Editatu entrenamendua';
@@ -1331,8 +1290,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get health_workout_date_label => 'Data eta Ordua';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'Zure ibilbide-orri pertsonalizatua';
+  String get plan_daily_wellness_roadmap => 'Zure ibilbide-orri pertsonalizatua';
 
   @override
   String get plan_morning_routine => 'Goizeko Errutina';
@@ -1414,15 +1372,13 @@ class AppLocalizationsEu extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion aplikazioa';
 
   @override
-  String get settings_wear_os_desc =>
-      'Instalatu Bloomi fitxa eta konplikazioa zure Wear OS erlojuan kaloria, ura eta urratsak ikusteko.';
+  String get settings_wear_os_desc => 'Instalatu Bloomi fitxa eta konplikazioa zure Wear OS erlojuan kaloria, ura eta urratsak ikusteko.';
 
   @override
   String get settings_widgets_header => 'Android widget interaktiboak';
 
   @override
-  String get settings_widgets_desc =>
-      'Ainguratu denbora errealeko widget-ak gailuaren hasierako pantailan berehala eguneratzeko.';
+  String get settings_widgets_desc => 'Ainguratu denbora errealeko widget-ak gailuaren hasierako pantailan berehala eguneratzeko.';
 
   @override
   String get settings_about_header => 'Bloomi buruz';
@@ -1434,8 +1390,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get settings_about_build => 'Eraiki 100';
 
   @override
-  String get settings_about_credits =>
-      'Kontu handiz egina, bizimodu osasuntsua izateko.';
+  String get settings_about_credits => 'Kontu handiz egina, bizimodu osasuntsua izateko.';
 
   @override
   String get settings_terms_header => 'Baldintzak';
@@ -1447,8 +1402,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get settings_delete_header => 'Ezabatu kontua eta datuak';
 
   @override
-  String get settings_delete_warning =>
-      'Ekintza hau ezin da desegin. Zure otordu, entrenamendu, vital eta profil guztiak betiko ezabatuko dira.';
+  String get settings_delete_warning => 'Ekintza hau ezin da desegin. Zure otordu, entrenamendu, vital eta profil guztiak betiko ezabatuko dira.';
 
   @override
   String get settings_delete_confirm_btn => 'Ezabatu betiko';
@@ -1457,8 +1411,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get onboard_welcome_headline => 'Ongi etorri Bloomi-ra ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Zure bizitzaren inguruan diseinatutako ongizatearen jarraipena leuna eta arduratsua.';
+  String get onboard_welcome_tagline => 'Zure bizitzaren inguruan diseinatutako ongizatearen jarraipena leuna eta arduratsua.';
 
   @override
   String get onboard_step_about => 'Zuri buruz';
@@ -1485,8 +1438,7 @@ class AppLocalizationsEu extends AppLocalizations {
   String get onboard_notif_perm => 'Kontuan izan abisuak eta jakinarazpenak';
 
   @override
-  String get onboard_camera_perm =>
-      'Kamera (barra-kodeak eta elikagaien eskanerra)';
+  String get onboard_camera_perm => 'Kamera (barra-kodeak eta elikagaien eskanerra)';
 
   @override
   String get onboard_grant_permissions => 'Eman Baimenak';
@@ -1498,29 +1450,25 @@ class AppLocalizationsEu extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hidratazioaren bultzadak';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Uraren abisu leunak egunean zehar';
+  String get notif_channel_hydration_desc => 'Uraren abisu leunak egunean zehar';
 
   @override
   String get notif_channel_nutrition_name => 'Otorduak eta elikadura abisuak';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Gosari, bazkari eta afarien abisuaren abisuak';
+  String get notif_channel_nutrition_desc => 'Gosari, bazkari eta afarien abisuaren abisuak';
 
   @override
   String get notif_channel_steps_name => 'Urratsaren Mugarriak';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Ospakizunak eguneroko urratseko helburuak lortzeko garaian';
+  String get notif_channel_steps_desc => 'Ospakizunak eguneroko urratseko helburuak lortzeko garaian';
 
   @override
   String get notif_channel_vitals_name => 'Osasun eta Vital Kontrolak';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Pisua eta oheratu orduko haizearen abisuak';
+  String get notif_channel_vitals_desc => 'Pisua eta oheratu orduko haizearen abisuak';
 
   @override
   String get notif_action_log_water => '💧 Erregistratu +250ml';

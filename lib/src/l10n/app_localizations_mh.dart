@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get home_insights_title => 'Meļeļe ko an Rainin';
 
   @override
-  String get home_quote =>
-      'Kālet ko reddik im emman rej kōmman oktak ko rejimwe.';
+  String get home_quote => 'Kālet ko reddik im emman rej kōmman oktak ko rejimwe.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -437,8 +435,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get barcode_not_found => 'Men eo ejjab walok ilo database eo';
 
   @override
-  String get barcode_premium_feature =>
-      'Barcode scanning ej bed ilo Bloomi Pro';
+  String get barcode_premium_feature => 'Barcode scanning ej bed ilo Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -501,8 +498,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get water_custom_amount => 'Joñan eo ekkar';
 
   @override
-  String get water_reminder_tip =>
-      'Idaak den aolep ien ilo raan eo ñan am kajoor.';
+  String get water_reminder_tip => 'Idaak den aolep ien ilo raan eo ñan am kajoor.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -620,8 +616,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get plan_coach_advice => 'Mga Rekomendasyon ng Bloomi AI Coach';
 
   @override
-  String get plan_generated_title =>
-      'Schedule in raan otemjej eo emōj kōmmane ñan juon make';
+  String get plan_generated_title => 'Schedule in raan otemjej eo emōj kōmmane ñan juon make';
 
   @override
   String get profile_title => 'Profile';
@@ -672,50 +667,43 @@ class AppLocalizationsMh extends AppLocalizations {
   String get appearance_theme => 'Wāween im Unin';
 
   @override
-  String get appearance_theme_sub =>
-      'Marok, Meram, System Mode & App Background Options';
+  String get appearance_theme_sub => 'Marok, Meram, System Mode & App Background Options';
 
   @override
   String get permissions => 'Mālim ko & Deloñ ilo System';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Mga Step Sensor, GPS, Mga Notification at Camera';
+  String get permissions_sub => 'Health Connect, Mga Step Sensor, GPS, Mga Notification at Camera';
 
   @override
   String get reminders_notifications => 'Kakememej ko im kōjjelā ko';
 
   @override
-  String get reminders_sub =>
-      'Iien mõñā, den, lale joñan depakpak im kakememej ko kin ien kiki';
+  String get reminders_sub => 'Iien mõñā, den, lale joñan depakpak im kakememej ko kin ien kiki';
 
   @override
   String get units_of_measurement => 'Unit in joñan';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) ak Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, cm, ml, km) ak Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Kajin App';
 
   @override
-  String get language_sub =>
-      'Kajin English, हिन्दी (Hindi), Hinglish & 195+ kajin ko ibelakin lal';
+  String get language_sub => 'Kajin English, हिन्दी (Hindi), Hinglish & 195+ kajin ko ibelakin lal';
 
   @override
   String get home_screen_widgets => 'Mga Widget ng Home Screen';
 
   @override
-  String get widgets_sub =>
-      'Live na Android widgets: Hub, Steps, Water, Nutrition at Mascot';
+  String get widgets_sub => 'Live na Android widgets: Hub, Steps, Water, Nutrition at Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Kasama sa Smartwatch, mga tile, komplikasyon, at live na vitals';
+  String get wear_os_sub => 'Kasama sa Smartwatch, mga tile, komplikasyon, at live na vitals';
 
   @override
   String get goals_wellness => 'GOAL KO & WELLNESS INSIGHTS';
@@ -724,15 +712,13 @@ class AppLocalizationsMh extends AppLocalizations {
   String get nutrition_targets => 'Mga Target sa Nutrisyon at Macro Split';
 
   @override
-  String get nutrition_targets_sub =>
-      'Mejenkajjik in calorie, protein, carbs, bōtōktōk im den';
+  String get nutrition_targets_sub => 'Mejenkajjik in calorie, protein, carbs, bōtōktōk im den';
 
   @override
   String get weekly_recap => 'Lingguhang Wellness Recap';
 
   @override
-  String get weekly_recap_sub =>
-      '7-raan in calorie average, macro ratio & raan eo emman tata';
+  String get weekly_recap_sub => '7-raan in calorie average, macro ratio & raan eo emman tata';
 
   @override
   String get streaks_milestones => 'Mga Streak at Milestone';
@@ -747,22 +733,19 @@ class AppLocalizationsMh extends AppLocalizations {
   String get devices_hub => 'Mga Device at Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Jikin ko iturin im mejatoto';
 
   @override
-  String get surroundings_sub =>
-      'Emman in mejatoto (AQI), UV index & weather hydration tips';
+  String get surroundings_sub => 'Emman in mejatoto (AQI), UV index & weather hydration tips';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Subscription';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 widget sa home screen at pagsubaybay sa vitals';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 widget sa home screen at pagsubaybay sa vitals';
 
   @override
   String get about_security => 'TUNGKOL & SEGURIDAD';
@@ -777,22 +760,19 @@ class AppLocalizationsMh extends AppLocalizations {
   String get privacy_policy => 'Kien in Kōjparok Mejenkajjik';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-una, on-device na arkitektura ng data';
+  String get privacy_policy_sub => 'Offline-una, on-device na arkitektura ng data';
 
   @override
   String get terms_conditions => 'Kien ko im Jekjek ko';
 
   @override
-  String get terms_conditions_sub =>
-      'Kien ko an jerbal im kakien ko kin ejmour';
+  String get terms_conditions_sub => 'Kien ko an jerbal im kakien ko kin ejmour';
 
   @override
   String get delete_account => 'Jolok Account & Data';
 
   @override
-  String get delete_account_sub =>
-      'Jolok melele ko jen SQLite im backup ko ilo cloud';
+  String get delete_account_sub => 'Jolok melele ko jen SQLite im backup ko ilo cloud';
 
   @override
   String get healthy_habits => 'Kalōk mwil ko rejimwe, im rej bed wot';
@@ -810,8 +790,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get no_matching_languages => 'Ejelok kajin ko rej einlok wōt juon';
 
   @override
-  String get try_searching =>
-      'Kajjioñ pukōt ilo jeje ko an ri-Ṃajeḷ ak jeje in kajin Iñlij';
+  String get try_searching => 'Kajjioñ pukōt ilo jeje ko an ri-Ṃajeḷ ak jeje in kajin Iñlij';
 
   @override
   String get partially_translated => 'Eṃōj ukōte jidik wōt';
@@ -840,8 +819,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get surroundings_humidity => 'Bwil im molo';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Kōmman bwe en emman am idaak dren ilo ien in.';
+  String get surroundings_hydration_advice => 'Kōmman bwe en emman am idaak dren ilo ien in.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -937,8 +915,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get onboard_welcome => 'Jouj im itok ñan Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Ri mōttam eo ej jouj, ejjab jerbal ilo online ejmour im mōñā.';
+  String get onboard_sub => 'Ri mōttam eo ej jouj, ejjab jerbal ilo online ejmour im mōñā.';
 
   @override
   String get onboard_get_started => 'Jinoe';
@@ -974,15 +951,13 @@ class AppLocalizationsMh extends AppLocalizations {
   String get onboard_permissions_title => 'Mālim ko & Deloñ ilo System';
 
   @override
-  String get onboard_permissions_sub =>
-      'Lelok maroñ ñan sync step ko, jerbal ko, im kakememej ko.';
+  String get onboard_permissions_sub => 'Lelok maroñ ñan sync step ko, jerbal ko, im kakememej ko.';
 
   @override
   String get onboard_plan_ready_title => 'Karōk eo am ej pojak!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Kōm kar kōmmane juon ial in mōñā im ejmour eo emman ñan kwe make.';
+  String get onboard_plan_ready_sub => 'Kōm kar kōmmane juon ial in mōñā im ejmour eo emman ñan kwe make.';
 
   @override
   String get onboard_enter_bloomi => 'Deloñ ilo Bloomi';
@@ -1004,8 +979,7 @@ class AppLocalizationsMh extends AppLocalizations {
   }
 
   @override
-  String get insights_keep_going =>
-      'Wōnm̧aanļo̧k wōt kōn wōnm̧aanļo̧k eo em̧m̧an!';
+  String get insights_keep_going => 'Wōnm̧aanļo̧k wōt kōn wōnm̧aanļo̧k eo em̧m̧an!';
 
   @override
   String get widgets_title => 'Mga Widget ng Home Screen';
@@ -1070,8 +1044,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get home_health_permission_req => 'Ej aikuj mālim ñan Health Connect';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi ej aikuj Health Connect mālim ñan an maroñ in kōmman step ko remol, joñan an bōro mōkaj, im sync mobile home widget ko ilo ien eo emol.';
+  String get home_health_permission_desc => 'Bloomi ej aikuj Health Connect mālim ñan an maroñ in kōmman step ko remol, joñan an bōro mōkaj, im sync mobile home widget ko ilo ien eo emol.';
 
   @override
   String get home_allow_health => 'Kōtlok bwe Health Connect';
@@ -1097,8 +1070,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get home_tap_water_tracker => 'Tap ñan Water Tracker 💧';
 
   @override
-  String get home_water_goal_reached =>
-      'Kar tōpar mejenkajjik eo an raan otemjej 🎉';
+  String get home_water_goal_reached => 'Kar tōpar mejenkajjik eo an raan otemjej 🎉';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1109,15 +1081,13 @@ class AppLocalizationsMh extends AppLocalizations {
   String get home_details => 'Melele ko';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Kōkōmanmanlok ñan kōtlok target ko an juon make im karōk in AI';
+  String get home_upgrade_plan_desc => 'Kōkōmanmanlok ñan kōtlok target ko an juon make im karōk in AI';
 
   @override
   String get home_unlock => 'Kōtlok 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Kōmman bwe en mõkaj am rekoote juon melele kin ejmour';
+  String get home_quick_log_hint => 'Kōmman bwe en mõkaj am rekoote juon melele kin ejmour';
 
   @override
   String get food_serving_size => 'joñan mōñā';
@@ -1147,15 +1117,13 @@ class AppLocalizationsMh extends AppLocalizations {
   String get food_recipe_per_serving => 'Bawat Paghahatid ng Nutrisyon';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Mōñā ko kar kōmmani kar kōjparoki ilo emman!';
+  String get food_recipe_saved_toast => 'Mōñā ko kar kōmmani kar kōjparoki ilo emman!';
 
   @override
   String get food_barcode_found => 'Men eo emoj loe!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Jejjab maroñ loe barcode in ilo database eo ekar bellok. Kwomaroñ kobaiktok einwot juon mōñā eo emōj kōmmane.';
+  String get food_barcode_not_found_desc => 'Jejjab maroñ loe barcode in ilo database eo ekar bellok. Kwomaroñ kobaiktok einwot juon mōñā eo emōj kōmmane.';
 
   @override
   String get food_add_custom_btn => 'Kobaik mõñā ko rekāāl';
@@ -1167,8 +1135,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get food_review_items => 'Lale mōñā ko emoj loe';
 
   @override
-  String get food_review_hint =>
-      'Kōmman joñan ak jolok jabdrewot men ko rejjab kile';
+  String get food_review_hint => 'Kōmman joñan ak jolok jabdrewot men ko rejjab kile';
 
   @override
   String get food_log_selected => 'Log Mōñā ko Kar Kālet';
@@ -1180,15 +1147,13 @@ class AppLocalizationsMh extends AppLocalizations {
   String get food_recent_title => 'Mōñā ko Rekãl';
 
   @override
-  String get food_no_favourites =>
-      'Ejelok mõñā ko ij iakwe. Lale jabdrewot mōñā ñan kōjparok ijin.';
+  String get food_no_favourites => 'Ejelok mõñā ko ij iakwe. Lale jabdrewot mōñā ñan kōjparok ijin.';
 
   @override
   String get food_no_recents => 'Ejelok mōñā ko kar loe.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Meļeļe ko kin mōñā ko ilo raan otemjej';
+  String get food_nutrition_details_title => 'Meļeļe ko kin mōñā ko ilo raan otemjej';
 
   @override
   String get food_macro_protein_label => 'Pagkasira ng Protina';
@@ -1235,8 +1200,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get water_intake_history => 'Water Log ko rainin';
 
   @override
-  String get water_no_logs_today =>
-      'Ejelok den ilo rainin. Kōmat im jibwe juon bōtōktōk in kobaik!';
+  String get water_no_logs_today => 'Ejelok den ilo rainin. Kōmat im jibwe juon bōtōktōk in kobaik!';
 
   @override
   String get water_adjust_goal => 'Kōmmane Mejenkajjik eo an Ran otemjej';
@@ -1305,12 +1269,10 @@ class AppLocalizationsMh extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Kein jerbal ko rej kobalok im kein jerbal ko';
+  String get health_devices_title => 'Kein jerbal ko rej kobalok im kein jerbal ko';
 
   @override
-  String get health_devices_desc =>
-      'Lale smartwatch ko, fitness tracker ko, im health sensor ko.';
+  String get health_devices_desc => 'Lale smartwatch ko, fitness tracker ko, im health sensor ko.';
 
   @override
   String get health_workout_editor_title => 'I-edit ang Workout';
@@ -1346,8 +1308,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get plan_weekly_overview => '7-Araw na Wellness Focus';
 
   @override
-  String get plan_targets_title =>
-      'Mejenkajjik ko im Mejenkajjik ko ñan Ejmour';
+  String get plan_targets_title => 'Mejenkajjik ko im Mejenkajjik ko ñan Ejmour';
 
   @override
   String get plan_calorie_budget_label => 'joñan calorie ko ilo raan otemjej';
@@ -1368,8 +1329,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get profile_body_stats => 'joñan enbwin';
 
   @override
-  String get profile_app_preferences =>
-      'Men ko kwoj kōnaan im kōmman ko an App eo';
+  String get profile_app_preferences => 'Men ko kwoj kōnaan im kōmman ko an App eo';
 
   @override
   String get profile_edit_name_hint => 'Etam';
@@ -1397,8 +1357,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get profile_gender_other => 'Bar jet / Ejjab kōnan ba';
 
   @override
-  String get profile_activity_sedentary =>
-      'Jijet wōt (Edik ak ejelok ekjerjaij)';
+  String get profile_activity_sedentary => 'Jijet wōt (Edik ak ejelok ekjerjaij)';
 
   @override
   String get profile_activity_light => 'Ejjab lukkun jerbal (1-3 raan/wiik)';
@@ -1413,16 +1372,13 @@ class AppLocalizationsMh extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Likūt Bloomi tile eo im complication eo ioon Wear OS watch eo am̧ n̄an lale calorie ko, dān, im step ko.';
+  String get settings_wear_os_desc => 'Likūt Bloomi tile eo im complication eo ioon Wear OS watch eo am̧ n̄an lale calorie ko, dān, im step ko.';
 
   @override
-  String get settings_widgets_header =>
-      'Android Widget ko rej jerbal ibben don';
+  String get settings_widgets_header => 'Android Widget ko rej jerbal ibben don';
 
   @override
-  String get settings_widgets_desc =>
-      'Pin widget ko ilo ien eo emool ilo home screen eo am ñan update ko ilo ien eo wot.';
+  String get settings_widgets_desc => 'Pin widget ko ilo ien eo emool ilo home screen eo am ñan update ko ilo ien eo wot.';
 
   @override
   String get settings_about_header => 'Kin Bloomi';
@@ -1434,8 +1390,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get settings_about_build => 'Kalōk 100';
 
   @override
-  String get settings_about_credits =>
-      'Kar kōmmane ilo kea ñan mour eo emman im ejmour.';
+  String get settings_about_credits => 'Kar kōmmane ilo kea ñan mour eo emman im ejmour.';
 
   @override
   String get settings_terms_header => 'Kien ko im Jekjek ko';
@@ -1447,8 +1402,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get settings_delete_header => 'Jolok Account & Data';
 
   @override
-  String get settings_delete_warning =>
-      'Jerbal in ejjab maroñ in bar jeblak. Aolep mōñā ko am, ikkure ko, men ko raorōk, im profile eo am renaj jako ñan indeeo.';
+  String get settings_delete_warning => 'Jerbal in ejjab maroñ in bar jeblak. Aolep mōñā ko am, ikkure ko, men ko raorōk, im profile eo am renaj jako ñan indeeo.';
 
   @override
   String get settings_delete_confirm_btn => 'jolok ñan indio';
@@ -1457,8 +1411,7 @@ class AppLocalizationsMh extends AppLocalizations {
   String get onboard_welcome_headline => 'Jouj im itok ñan Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Emmōn, im lale ejmour eo kar kōmmane ilo mour eo am.';
+  String get onboard_welcome_tagline => 'Emmōn, im lale ejmour eo kar kōmmane ilo mour eo am.';
 
   @override
   String get onboard_step_about => 'Kin Kwe';
@@ -1497,12 +1450,10 @@ class AppLocalizationsMh extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydration Nudges';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Kakememej ko kin den ilo aolepen raan eo';
+  String get notif_channel_hydration_desc => 'Kakememej ko kin den ilo aolepen raan eo';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Mōñā im Kakememej ko kin Mōñā ko Rejmour';
+  String get notif_channel_nutrition_name => 'Mōñā im Kakememej ko kin Mōñā ko Rejmour';
 
   @override
   String get notif_channel_nutrition_desc => 'Mōñā in jibboñ, raelep, im jota';
@@ -1511,15 +1462,13 @@ class AppLocalizationsMh extends AppLocalizations {
   String get notif_channel_steps_name => 'Hakbang Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Kōjeraam̧m̧an ko n̄e rej tōpar kōttōpar ko raan otemjej';
+  String get notif_channel_steps_desc => 'Kōjeraam̧m̧an ko n̄e rej tōpar kōttōpar ko raan otemjej';
 
   @override
   String get notif_channel_vitals_name => 'Ājmour im Vitals Checks';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Kakememej ko kin joñan eddo im ien kiki';
+  String get notif_channel_vitals_desc => 'Kakememej ko kin joñan eddo im ien kiki';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

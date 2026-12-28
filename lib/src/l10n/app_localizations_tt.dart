@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -368,8 +367,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get food_quick_add => 'Тиз өстәү';
 
   @override
-  String get food_search_hint =>
-      'Савыт-саба, җиләк-җимеш, даль, роти эзләгез ...';
+  String get food_search_hint => 'Савыт-саба, җиләк-җимеш, даль, роти эзләгез ...';
 
   @override
   String get food_custom_recipe => 'Махсус ризык һәм рецепт';
@@ -437,8 +435,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get barcode_not_found => 'Продукт базада табылмады';
 
   @override
-  String get barcode_premium_feature =>
-      'Штрих-код сканерлау Bloomi Pro ярдәмендә бар';
+  String get barcode_premium_feature => 'Штрих-код сканерлау Bloomi Pro ярдәмендә бар';
 
   @override
   String get camera_title => 'ЯИ азык сканеры';
@@ -501,8 +498,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get water_custom_amount => 'Махсус сумма';
 
   @override
-  String get water_reminder_tip =>
-      'Тотрыклы энергия өчен көн дәвамында су эчегез.';
+  String get water_reminder_tip => 'Тотрыклы энергия өчен көн дәвамында су эчегез.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -671,50 +667,43 @@ class AppLocalizationsTt extends AppLocalizations {
   String get appearance_theme => 'Күренеш һәм тема';
 
   @override
-  String get appearance_theme_sub =>
-      'Караңгы, яктылык, система режимы һәм кушымталарның фон вариантлары';
+  String get appearance_theme_sub => 'Караңгы, яктылык, система режимы һәм кушымталарның фон вариантлары';
 
   @override
   String get permissions => 'Рөхсәтләр һәм системага керү';
 
   @override
-  String get permissions_sub =>
-      'Сәламәтлекне тоташтыру, адым сенсорлары, GPS, хәбәрләр һәм камера';
+  String get permissions_sub => 'Сәламәтлекне тоташтыру, адым сенсорлары, GPS, хәбәрләр һәм камера';
 
   @override
   String get reminders_notifications => 'Искә төшерүләр һәм хәбәрләр';
 
   @override
-  String get reminders_sub =>
-      'Аш вакыты, су, авырлыкны тикшерү һәм йокы вакытын искә төшерү';
+  String get reminders_sub => 'Аш вакыты, су, авырлыкны тикшерү һәм йокы вакытын искә төшерү';
 
   @override
   String get units_of_measurement => 'Asлчәү берәмлекләре';
 
   @override
-  String get units_sub =>
-      'Метрика (кг, см, мл, км) яки Империял (фунт, ft / in, fl oz)';
+  String get units_sub => 'Метрика (кг, см, мл, км) яки Империял (фунт, ft / in, fl oz)';
 
   @override
   String get app_language => 'Кушымта теле';
 
   @override
-  String get language_sub =>
-      'Инглиз, हिन्दी (Hindiинди), Хинглиш & 195+ глобаль телләр';
+  String get language_sub => 'Инглиз, हिन्दी (Hindiинди), Хинглиш & 195+ глобаль телләр';
 
   @override
   String get home_screen_widgets => 'Төп экран виджетлары';
 
   @override
-  String get widgets_sub =>
-      'Тере Android виджетлары: Хаб, адымнар, су, туклану һәм талисман';
+  String get widgets_sub => 'Тере Android виджетлары: Хаб, адымнар, су, туклану һәм талисман';
 
   @override
   String get wear_os_watch_app => 'OS карау кушымтасын киегез';
 
   @override
-  String get wear_os_sub =>
-      'Смартватт юлдашы, плиткалар, кыенлыклар һәм тере виталлар';
+  String get wear_os_sub => 'Смартватт юлдашы, плиткалар, кыенлыклар һәм тере виталлар';
 
   @override
   String get goals_wellness => 'Максатлар һәм яхшылык';
@@ -723,15 +712,13 @@ class AppLocalizationsTt extends AppLocalizations {
   String get nutrition_targets => 'Туклану максатлары & Макро Сплит';
 
   @override
-  String get nutrition_targets_sub =>
-      'Калория максаты, протеин, карбон, май һәм су максаты';
+  String get nutrition_targets_sub => 'Калория максаты, протеин, карбон, май һәм су максаты';
 
   @override
   String get weekly_recap => 'Атналык сәламәтлекне кабатлау';
 
   @override
-  String get weekly_recap_sub =>
-      '7 көнлек калория, макро коэффициенты һәм иң яхшы көн';
+  String get weekly_recap_sub => '7 көнлек калория, макро коэффициенты һәм иң яхшы көн';
 
   @override
   String get streaks_milestones => 'Урамнар һәм вакыйгалар';
@@ -746,22 +733,19 @@ class AppLocalizationsTt extends AppLocalizations {
   String get devices_hub => 'Devайланмалар һәм Smartwatch Хаб';
 
   @override
-  String get devices_hub_sub =>
-      'Сәламәтлекне тоташтыру, Галактика сәгате, Пиксель сәгате, Гармун';
+  String get devices_hub_sub => 'Сәламәтлекне тоташтыру, Галактика сәгате, Пиксель сәгате, Гармун';
 
   @override
   String get surroundings_weather => 'Тирә-юнь һәм һава торышы';
 
   @override
-  String get surroundings_sub =>
-      'Airава сыйфаты (AQI), UV индексы һәм һава торышын гидратлаштыру киңәшләре';
+  String get surroundings_sub => 'Airава сыйфаты (AQI), UV индексы һәм һава торышын гидратлаштыру киңәшләре';
 
   @override
   String get bloomi_pro => 'Bloomi Pro язылу';
 
   @override
-  String get bloomi_pro_sub =>
-      'ЯИ планы тренеры, 5 төп экран виджеты һәм виталларны күзәтү';
+  String get bloomi_pro_sub => 'ЯИ планы тренеры, 5 төп экран виджеты һәм виталларны күзәтү';
 
   @override
   String get about_security => 'Куркынычсызлык турында';
@@ -776,26 +760,22 @@ class AppLocalizationsTt extends AppLocalizations {
   String get privacy_policy => 'Хосусыйлык политикасы';
 
   @override
-  String get privacy_policy_sub =>
-      'Оффлайн-беренче, җайланмадагы мәгълүмат архитектурасы';
+  String get privacy_policy_sub => 'Оффлайн-беренче, җайланмадагы мәгълүмат архитектурасы';
 
   @override
   String get terms_conditions => 'Шартлар';
 
   @override
-  String get terms_conditions_sub =>
-      'Хезмәт шартлары һәм сәламәтлек өчен күрсәтмәләр';
+  String get terms_conditions_sub => 'Хезмәт шартлары һәм сәламәтлек өчен күрсәтмәләр';
 
   @override
   String get delete_account => 'Хисапны һәм мәгълүматны бетерү';
 
   @override
-  String get delete_account_sub =>
-      'Localирле SQLite мәгълүматларын һәм болыт резервларын кире кайтарып бетерегез';
+  String get delete_account_sub => 'Localирле SQLite мәгълүматларын һәм болыт резервларын кире кайтарып бетерегез';
 
   @override
-  String get healthy_habits =>
-      'Йомшак, дәвамлы сәламәтлек гадәтләрен булдырыгыз';
+  String get healthy_habits => 'Йомшак, дәвамлы сәламәтлек гадәтләрен булдырыгыз';
 
   @override
   String get all_logs => 'Минем күзәтелгән мәгълүматлар һәм бүрәнәләр';
@@ -807,12 +787,10 @@ class AppLocalizationsTt extends AppLocalizations {
   String get languages_available => 'Телләр бар';
 
   @override
-  String get no_matching_languages =>
-      'Бер-берсенә туры килгән телләр табылмады';
+  String get no_matching_languages => 'Бер-берсенә туры килгән телләр табылмады';
 
   @override
-  String get try_searching =>
-      'Туган сценарий яки инглиз орфографиясе буенча эзләгез';
+  String get try_searching => 'Туган сценарий яки инглиз орфографиясе буенча эзләгез';
 
   @override
   String get partially_translated => 'Өлешчә тәрҗемә ителгән';
@@ -841,8 +819,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get surroundings_humidity => 'Дым';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Хәзерге һава шартларында яхшы гидратлы булыгыз.';
+  String get surroundings_hydration_advice => 'Хәзерге һава шартларында яхшы гидратлы булыгыз.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -938,8 +915,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get onboard_welcome => 'Блумига рәхим итегез';
 
   @override
-  String get onboard_sub =>
-      'Сезнең дустанә, оффлайн-беренче сәламәтлек һәм туклану юлдашыгыз.';
+  String get onboard_sub => 'Сезнең дустанә, оффлайн-беренче сәламәтлек һәм туклану юлдашыгыз.';
 
   @override
   String get onboard_get_started => 'Башлау';
@@ -975,15 +951,13 @@ class AppLocalizationsTt extends AppLocalizations {
   String get onboard_permissions_title => 'Рөхсәтләр һәм системага керү';
 
   @override
-  String get onboard_permissions_sub =>
-      'Синхрон адымнарга, күнегүләргә, искәртмәләргә рөхсәт бирегез.';
+  String get onboard_permissions_sub => 'Синхрон адымнарга, күнегүләргә, искәртмәләргә рөхсәт бирегез.';
 
   @override
   String get onboard_plan_ready_title => 'Сезнең махсус план әзер!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Без сезнең өчен йомшак, персональ туклану һәм сәламәтлек юл картасын ясадык.';
+  String get onboard_plan_ready_sub => 'Без сезнең өчен йомшак, персональ туклану һәм сәламәтлек юл картасын ясадык.';
 
   @override
   String get onboard_enter_bloomi => 'Блумига керегез';
@@ -1067,12 +1041,10 @@ class AppLocalizationsTt extends AppLocalizations {
   String get home_unable_load => 'Тактага йөкләнә алмый';
 
   @override
-  String get home_health_permission_req =>
-      'Сәламәтлекне тоташтыру рөхсәте кирәк';
+  String get home_health_permission_req => 'Сәламәтлекне тоташтыру рөхсәте кирәк';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi реаль адымнарны, йөрәк тибешен һәм мобиль өй виджетларын синхронлаштыру өчен Health Connect рөхсәтен таләп итә.';
+  String get home_health_permission_desc => 'Bloomi реаль адымнарны, йөрәк тибешен һәм мобиль өй виджетларын синхронлаштыру өчен Health Connect рөхсәтен таләп итә.';
 
   @override
   String get home_allow_health => 'Сәламәтлеккә тоташырга рөхсәт итегез';
@@ -1109,8 +1081,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get home_details => 'Детальләр';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Персональләштерелгән көндәлек максатларны һәм ЯИ планын ачу өчен яңарту';
+  String get home_upgrade_plan_desc => 'Персональләштерелгән көндәлек максатларны һәм ЯИ планын ачу өчен яңарту';
 
   @override
   String get home_unlock => 'Блокны ачу';
@@ -1152,8 +1123,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get food_barcode_found => 'Продукция табылды!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Без бу штрих-кодны ачык мәгълүмат базасында таба алмадык. Сез аны гадәти ризык итеп өсти аласыз.';
+  String get food_barcode_not_found_desc => 'Без бу штрих-кодны ачык мәгълүмат базасында таба алмадык. Сез аны гадәти ризык итеп өсти аласыз.';
 
   @override
   String get food_add_custom_btn => 'Заказлы ризык өстәргә';
@@ -1165,8 +1135,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get food_review_items => 'Ачыкланган ризыкларны карау';
 
   @override
-  String get food_review_hint =>
-      'Саннарны көйләгез яки танылмаган әйберне бетерегез';
+  String get food_review_hint => 'Саннарны көйләгез яки танылмаган әйберне бетерегез';
 
   @override
   String get food_log_selected => 'Сайланган ризыкларны бүрәнә';
@@ -1178,15 +1147,13 @@ class AppLocalizationsTt extends AppLocalizations {
   String get food_recent_title => 'Соңгы ризыклар';
 
   @override
-  String get food_no_favourites =>
-      'Яраткан ризыклар юк. Монда саклау өчен теләсә нинди ризыкка йөрәк тидерегез.';
+  String get food_no_favourites => 'Яраткан ризыклар юк. Монда саклау өчен теләсә нинди ризыкка йөрәк тидерегез.';
 
   @override
   String get food_no_recents => 'Күптән түгел теркәлгән ризыклар табылмады.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Көндәлек туклану турында мәгълүмат';
+  String get food_nutrition_details_title => 'Көндәлек туклану турында мәгълүмат';
 
   @override
   String get food_macro_protein_label => 'Аксымнар бүленеше';
@@ -1233,8 +1200,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get water_intake_history => 'Бүгенге су бүрәнәләре';
 
   @override
-  String get water_no_logs_today =>
-      'Бүгенге көндә су кермәгән. Гидратлагыз һәм тиз өстәү төймәсенә басыгыз!';
+  String get water_no_logs_today => 'Бүгенге көндә су кермәгән. Гидратлагыз һәм тиз өстәү төймәсенә басыгыз!';
 
   @override
   String get water_adjust_goal => 'Көндәлек максатны көйләгез';
@@ -1270,8 +1236,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get health_history_trends => 'Тарихи тенденцияләр';
 
   @override
-  String get health_sync_success =>
-      'Сәламәтлек мәгълүматлары уңышлы синхронлашты!';
+  String get health_sync_success => 'Сәламәтлек мәгълүматлары уңышлы синхронлашты!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1307,8 +1272,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get health_devices_title => 'Бәйләнгән җайланмалар һәм кием әйберләре';
 
   @override
-  String get health_devices_desc =>
-      'Парлы акыллы сәгатьләр, фитнес-трекерлар, сәламәтлек сенсорлары белән идарә итү.';
+  String get health_devices_desc => 'Парлы акыллы сәгатьләр, фитнес-трекерлар, сәламәтлек сенсорлары белән идарә итү.';
 
   @override
   String get health_workout_editor_title => 'Күнегүне үзгәртү';
@@ -1408,15 +1372,13 @@ class AppLocalizationsTt extends AppLocalizations {
   String get settings_wear_os_header => 'ОС иптәш кушымтасын киегез';
 
   @override
-  String get settings_wear_os_desc =>
-      'Калория, су һәм адымнарны карау өчен Bloomi плиткасын һәм катлаулыгыгызны Wear OS сәгатенә урнаштырыгыз.';
+  String get settings_wear_os_desc => 'Калория, су һәм адымнарны карау өчен Bloomi плиткасын һәм катлаулыгыгызны Wear OS сәгатенә урнаштырыгыз.';
 
   @override
   String get settings_widgets_header => 'Интерактив Android Виджетлары';
 
   @override
-  String get settings_widgets_desc =>
-      'Реаль вакыттагы виджетларны тиз арада яңарту өчен җайланманың төп экранына урнаштырыгыз.';
+  String get settings_widgets_desc => 'Реаль вакыттагы виджетларны тиз арада яңарту өчен җайланманың төп экранына урнаштырыгыз.';
 
   @override
   String get settings_about_header => 'Блуми турында';
@@ -1428,8 +1390,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get settings_about_build => '100 төзегез';
 
   @override
-  String get settings_about_credits =>
-      'Акыллы, сәламәт яшәү өчен кайгыртучанлык белән эшләнгән.';
+  String get settings_about_credits => 'Акыллы, сәламәт яшәү өчен кайгыртучанлык белән эшләнгән.';
 
   @override
   String get settings_terms_header => 'Шартлар';
@@ -1441,8 +1402,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get settings_delete_header => 'Хисапны һәм мәгълүматны бетерү';
 
   @override
-  String get settings_delete_warning =>
-      'Бу гамәлне кире кайтарып булмый. Сезнең барлык ашамлыклар, күнегүләр, виталлар, профиль мәңгегә бетереләчәк.';
+  String get settings_delete_warning => 'Бу гамәлне кире кайтарып булмый. Сезнең барлык ашамлыклар, күнегүләр, виталлар, профиль мәңгегә бетереләчәк.';
 
   @override
   String get settings_delete_confirm_btn => 'Даими бетерү';
@@ -1451,8 +1411,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get onboard_welcome_headline => 'Блумига рәхим итегез';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Сезнең тормышыгызда эшләнгән йомшак, акыллы сәламәтлекне күзәтү.';
+  String get onboard_welcome_tagline => 'Сезнең тормышыгызда эшләнгән йомшак, акыллы сәламәтлекне күзәтү.';
 
   @override
   String get onboard_step_about => 'Синең турында';
@@ -1494,12 +1453,10 @@ class AppLocalizationsTt extends AppLocalizations {
   String get notif_channel_hydration_desc => 'Көне буе йомшак су искәртмәләре';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Ашау һәм туклану турында искәртмәләр';
+  String get notif_channel_nutrition_name => 'Ашау һәм туклану турында искәртмәләр';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Иртәнге аш, төшке аш, кичке ашны искә төшерү';
+  String get notif_channel_nutrition_desc => 'Иртәнге аш, төшке аш, кичке ашны искә төшерү';
 
   @override
   String get notif_channel_steps_name => 'Адым этаплары';
@@ -1511,8 +1468,7 @@ class AppLocalizationsTt extends AppLocalizations {
   String get notif_channel_vitals_name => 'Сәламәтлек һәм мөһим тикшерүләр';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Авырлык һәм йокы вакытындагы җил искә төшерүләре';
+  String get notif_channel_vitals_desc => 'Авырлык һәм йокы вакытындагы җил искә төшерүләре';
 
   @override
   String get notif_action_log_water => '💧 Керү + 250мл';

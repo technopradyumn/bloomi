@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get offline => 'Ҳолати офлайн';
 
   @override
-  String get offline_sub =>
-      'Тағиротҳо пас аз пайвастшавӣ ҳамоҳанг карда мешаванд';
+  String get offline_sub => 'Тағиротҳо пас аз пайвастшавӣ ҳамоҳанг карда мешаванд';
 
   @override
   String get undo => 'Бекор кардан';
@@ -303,8 +301,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get home_insights_title => 'Андешаҳои имрӯза';
 
   @override
-  String get home_quote =>
-      'Интихоби хурди солим дигаргуниҳои шукуфтаро ба вуҷуд меорад.';
+  String get home_quote => 'Интихоби хурди солим дигаргуниҳои шукуфтаро ба вуҷуд меорад.';
 
   @override
   String get home_ai_coach_tip => 'Мураббии Блуми AI';
@@ -358,16 +355,13 @@ class AppLocalizationsTg extends AppLocalizations {
   String get food_total_calories => 'Калорияҳои умумӣ';
 
   @override
-  String get food_empty_meal =>
-      'Барои ин таом то ҳол ягон хӯрок сабт нашудааст';
+  String get food_empty_meal => 'Барои ин таом то ҳол ягон хӯрок сабт нашудааст';
 
   @override
-  String get food_empty_diary =>
-      'Дар ин рӯз ягон хӯрок ба қайд гирифта нашудааст';
+  String get food_empty_diary => 'Дар ин рӯз ягон хӯрок ба қайд гирифта нашудааст';
 
   @override
-  String get food_log_first_meal =>
-      '+ клик кунед, то аввалин хӯроки лазизатонро сабт кунед';
+  String get food_log_first_meal => '+ клик кунед, то аввалин хӯроки лазизатонро сабт кунед';
 
   @override
   String get food_quick_add => 'Иловаи зуд';
@@ -394,8 +388,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get food_macro_summary => 'Тақсимоти макронутриентҳо';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Шумо мутмаин ҳастед, ки мехоҳед ин ашёро нест кунед?';
+  String get food_delete_meal_confirm => 'Шумо мутмаин ҳастед, ки мехоҳед ин ашёро нест кунед?';
 
   @override
   String get food_item_deleted => 'Маҳсулоти хӯрокворӣ хориҷ карда шуд';
@@ -436,15 +429,13 @@ class AppLocalizationsTg extends AppLocalizations {
   String get barcode_title => 'Сканер штрих-код';
 
   @override
-  String get barcode_align =>
-      'Штрих-кодро дар дохили чаҳорчӯбаи камера мувофиқ кунед';
+  String get barcode_align => 'Штрих-кодро дар дохили чаҳорчӯбаи камера мувофиқ кунед';
 
   @override
   String get barcode_not_found => 'Маҳсулот дар базаи маълумот ёфт нашуд';
 
   @override
-  String get barcode_premium_feature =>
-      'Сканкунии штрих-код бо Bloomi Pro дастрас аст';
+  String get barcode_premium_feature => 'Сканкунии штрих-код бо Bloomi Pro дастрас аст';
 
   @override
   String get camera_title => 'Сканери ғизои AI';
@@ -507,8 +498,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get water_custom_amount => 'Маблағи фармоишӣ';
 
   @override
-  String get water_reminder_tip =>
-      'Барои энергияи устувор дар давоми рӯз мунтазам об нӯшед.';
+  String get water_reminder_tip => 'Барои энергияи устувор дар давоми рӯз мунтазам об нӯшед.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -677,50 +667,43 @@ class AppLocalizationsTg extends AppLocalizations {
   String get appearance_theme => 'Намуди зоҳирӣ ва мавзӯъ';
 
   @override
-  String get appearance_theme_sub =>
-      'Торикӣ, равшанӣ, режими система ва имконоти пасзаминаи барнома';
+  String get appearance_theme_sub => 'Торикӣ, равшанӣ, режими система ва имконоти пасзаминаи барнома';
 
   @override
   String get permissions => 'Иҷозатҳо ва дастрасии система';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, сенсорҳои қадам, GPS, огоҳиҳо ва камера';
+  String get permissions_sub => 'Health Connect, сенсорҳои қадам, GPS, огоҳиҳо ва камера';
 
   @override
   String get reminders_notifications => 'Ёдраскуниҳо ва огоҳиҳо';
 
   @override
-  String get reminders_sub =>
-      'Вақти хӯрок, об, санҷиши вазн ва ёдраскуниҳои вақти хоб';
+  String get reminders_sub => 'Вақти хӯрок, об, санҷиши вазн ва ёдраскуниҳои вақти хоб';
 
   @override
   String get units_of_measurement => 'Воҳидҳои андозагирӣ';
 
   @override
-  String get units_sub =>
-      'Метрикӣ (кг, см, мл, км) ё Империалӣ (фунт, фут/ин, фл унс)';
+  String get units_sub => 'Метрикӣ (кг, см, мл, км) ё Империалӣ (фунт, фут/ин, фл унс)';
 
   @override
   String get app_language => 'Забони барнома';
 
   @override
-  String get language_sub =>
-      'Англисӣ, हिन्दी (Ҳиндӣ), Хинглӣ ва 195+ забонҳои ҷаҳонӣ';
+  String get language_sub => 'Англисӣ, हिन्दी (Ҳиндӣ), Хинглӣ ва 195+ забонҳои ҷаҳонӣ';
 
   @override
   String get home_screen_widgets => 'Виҷетҳои экрани хонагӣ';
 
   @override
-  String get widgets_sub =>
-      'Виҷетҳои зиндаи Android: Hub, Steps, Water, Nutrition & Mascot';
+  String get widgets_sub => 'Виҷетҳои зиндаи Android: Hub, Steps, Water, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Ҳамсафари соатҳои интеллектуалӣ, плиткаҳо, мушкилиҳо ва ҳаётҳои зинда';
+  String get wear_os_sub => 'Ҳамсафари соатҳои интеллектуалӣ, плиткаҳо, мушкилиҳо ва ҳаётҳои зинда';
 
   @override
   String get goals_wellness => 'Мақсадҳо ва фаҳмиши солимӣ';
@@ -729,15 +712,13 @@ class AppLocalizationsTg extends AppLocalizations {
   String get nutrition_targets => 'Ҳадафҳои ғизо ва тақсимоти макро';
 
   @override
-  String get nutrition_targets_sub =>
-      'Ҳадафи калория, сафеда, карбогидратҳо, равған ва об';
+  String get nutrition_targets_sub => 'Ҳадафи калория, сафеда, карбогидратҳо, равған ва об';
 
   @override
   String get weekly_recap => 'Хулосаи ҳарҳафтаинаи саломатӣ';
 
   @override
-  String get weekly_recap_sub =>
-      'Миёнаи калорияи 7 рӯз, таносуби макро ва беҳтарин рӯз';
+  String get weekly_recap_sub => 'Миёнаи калорияи 7 рӯз, таносуби макро ва беҳтарин рӯз';
 
   @override
   String get streaks_milestones => 'Сатрҳо ва марҳилаҳо';
@@ -752,22 +733,19 @@ class AppLocalizationsTg extends AppLocalizations {
   String get devices_hub => 'Дастгоҳҳо ва маркази Smartwatch';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Watch Galaxy, Watch Pixel, Garmin';
+  String get devices_hub_sub => 'Health Connect, Watch Galaxy, Watch Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Атроф ва обу ҳаво';
 
   @override
-  String get surroundings_sub =>
-      'Сифати ҳаво (AQI), индекси ултрабунафш ва маслиҳатҳои обу ҳаво';
+  String get surroundings_sub => 'Сифати ҳаво (AQI), индекси ултрабунафш ва маслиҳатҳои обу ҳаво';
 
   @override
   String get bloomi_pro => 'Обунаи Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 виджетҳои экрани хонагӣ ва пайгирии ҳаёт';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 виджетҳои экрани хонагӣ ва пайгирии ҳаёт';
 
   @override
   String get about_security => 'ДАР БОРАИ & АМНИЯТ';
@@ -782,22 +760,19 @@ class AppLocalizationsTg extends AppLocalizations {
   String get privacy_policy => 'Сиёсати махфият';
 
   @override
-  String get privacy_policy_sub =>
-      'Офлайн-аввал, меъмории маълумот дар дастгоҳ';
+  String get privacy_policy_sub => 'Офлайн-аввал, меъмории маълумот дар дастгоҳ';
 
   @override
   String get terms_conditions => 'Шартҳо ва шартҳо';
 
   @override
-  String get terms_conditions_sub =>
-      'Шартҳои хизматрасонӣ ва дастурҳои саломатӣ';
+  String get terms_conditions_sub => 'Шартҳои хизматрасонӣ ва дастурҳои саломатӣ';
 
   @override
   String get delete_account => 'Ҳисоб ва маълумотро нест кунед';
 
   @override
-  String get delete_account_sub =>
-      'Маълумоти маҳаллии SQLite ва нусхаҳои эҳтиётии абрро бебозгашт нест кунед';
+  String get delete_account_sub => 'Маълумоти маҳаллии SQLite ва нусхаҳои эҳтиётии абрро бебозгашт нест кунед';
 
   @override
   String get healthy_habits => 'Одатҳои солим ва бардавомро эҷод кунед';
@@ -815,8 +790,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get no_matching_languages => 'Ягон забонҳои мувофиқ ёфт нашуд';
 
   @override
-  String get try_searching =>
-      'Кӯшиш кунед, ки аз рӯи скрипти модарӣ ё имлои англисӣ ҷустуҷӯ кунед';
+  String get try_searching => 'Кӯшиш кунед, ки аз рӯи скрипти модарӣ ё имлои англисӣ ҷустуҷӯ кунед';
 
   @override
   String get partially_translated => 'Қисман тарҷума шудааст';
@@ -845,8 +819,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get surroundings_humidity => 'Намӣ';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Дар шароити обу ҳавои кунунӣ обро хуб нигоҳ доред.';
+  String get surroundings_hydration_advice => 'Дар шароити обу ҳавои кунунӣ обро хуб нигоҳ доред.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -942,8 +915,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get onboard_welcome => 'Хуш омадед ба Блум';
 
   @override
-  String get onboard_sub =>
-      'Ҳамсафари дӯстона, офлайнӣ дар соҳаи тандурустӣ ва ғизои шумо.';
+  String get onboard_sub => 'Ҳамсафари дӯстона, офлайнӣ дар соҳаи тандурустӣ ва ғизои шумо.';
 
   @override
   String get onboard_get_started => 'Оғоз кунед';
@@ -979,15 +951,13 @@ class AppLocalizationsTg extends AppLocalizations {
   String get onboard_permissions_title => 'Иҷозатҳо ва дастрасии система';
 
   @override
-  String get onboard_permissions_sub =>
-      'Ба қадамҳои ҳамоҳангсозӣ, машқҳо ва ёдраскуниҳо дастрасӣ диҳед.';
+  String get onboard_permissions_sub => 'Ба қадамҳои ҳамоҳангсозӣ, машқҳо ва ёдраскуниҳо дастрасӣ диҳед.';
 
   @override
   String get onboard_plan_ready_title => 'Нақшаи фармоишии шумо омода аст!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Мо танҳо барои шумо як харитаи роҳи нарм ва фардии ғизо ва некӯаҳволиро таҳия кардем.';
+  String get onboard_plan_ready_sub => 'Мо танҳо барои шумо як харитаи роҳи нарм ва фардии ғизо ва некӯаҳволиро таҳия кардем.';
 
   @override
   String get onboard_enter_bloomi => 'Блумро ворид кунед';
@@ -1074,8 +1044,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get home_health_permission_req => 'Иҷозати Health Connect лозим аст';
 
   @override
-  String get home_health_permission_desc =>
-      'Блуми иҷозати Health Connect талаб мекунад, то қадамҳои воқеӣ, суръати дил ва ҳамоҳангсозии виджетҳои мобилии хонагӣ дар вақти воқеӣ.';
+  String get home_health_permission_desc => 'Блуми иҷозати Health Connect талаб мекунад, то қадамҳои воқеӣ, суръати дил ва ҳамоҳангсозии виджетҳои мобилии хонагӣ дар вақти воқеӣ.';
 
   @override
   String get home_allow_health => 'Ба саломатӣ пайваст шавед';
@@ -1112,8 +1081,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get home_details => 'Тафсилот';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Барои кушодани ҳадафҳои фардии ҳаррӯза ва нақшаи AI навсозӣ кунед';
+  String get home_upgrade_plan_desc => 'Барои кушодани ҳадафҳои фардии ҳаррӯза ва нақшаи AI навсозӣ кунед';
 
   @override
   String get home_unlock => 'Кушодан 👑';
@@ -1149,15 +1117,13 @@ class AppLocalizationsTg extends AppLocalizations {
   String get food_recipe_per_serving => 'Барои хӯрдани ғизо';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Хӯроки фармоишӣ бомуваффақият захира карда шуд!';
+  String get food_recipe_saved_toast => 'Хӯроки фармоишӣ бомуваффақият захира карда шуд!';
 
   @override
   String get food_barcode_found => 'Маҳсулот пайдо шуд!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Мо ин штрих-кодро дар базаи кушода пайдо карда натавонистем. Шумо метавонед онро ҳамчун ғизои фармоишӣ илова кунед.';
+  String get food_barcode_not_found_desc => 'Мо ин штрих-кодро дар базаи кушода пайдо карда натавонистем. Шумо метавонед онро ҳамчун ғизои фармоишӣ илова кунед.';
 
   @override
   String get food_add_custom_btn => 'Илова кардани ғизои фармоишӣ';
@@ -1169,8 +1135,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get food_review_items => 'Хӯрокҳои ошкоршударо баррасӣ кунед';
 
   @override
-  String get food_review_hint =>
-      'Миқдорҳоро танзим кунед ё ягон ашёи шинохтанашударо хориҷ кунед';
+  String get food_review_hint => 'Миқдорҳоро танзим кунед ё ягон ашёи шинохтанашударо хориҷ кунед';
 
   @override
   String get food_log_selected => 'Хӯрокҳои интихобшударо сабт кунед';
@@ -1182,8 +1147,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get food_recent_title => 'Хӯрокҳои охирин';
 
   @override
-  String get food_no_favourites =>
-      'Ҳанӯз хӯрокҳои дӯстдошта надоранд. Барои захира кардан дар ин ҷо ба дилхоҳ хӯрок клик кунед.';
+  String get food_no_favourites => 'Ҳанӯз хӯрокҳои дӯстдошта надоранд. Барои захира кардан дар ин ҷо ба дилхоҳ хӯрок клик кунед.';
 
   @override
   String get food_no_recents => 'Ягон хӯроки ба наздикӣ сабтшуда ёфт нашуд.';
@@ -1236,8 +1200,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get water_intake_history => 'Гузоришҳои обҳои имрӯза';
 
   @override
-  String get water_no_logs_today =>
-      'Имрӯз об наомадааст. Обдор кунед ва тугмаи иловаи зудро клик кунед!';
+  String get water_no_logs_today => 'Имрӯз об наомадааст. Обдор кунед ва тугмаи иловаи зудро клик кунед!';
 
   @override
   String get water_adjust_goal => 'Ҳадафи ҳаррӯзаро танзим кунед';
@@ -1273,8 +1236,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get health_history_trends => 'Тамоюлҳои таърихӣ';
 
   @override
-  String get health_sync_success =>
-      'Маълумоти саломатӣ бомуваффақият ҳамоҳанг карда шуд!';
+  String get health_sync_success => 'Маълумоти саломатӣ бомуваффақият ҳамоҳанг карда шуд!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1307,12 +1269,10 @@ class AppLocalizationsTg extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Дастгоҳҳои васлшаванда ва асбобҳои пӯшида';
+  String get health_devices_title => 'Дастгоҳҳои васлшаванда ва асбобҳои пӯшида';
 
   @override
-  String get health_devices_desc =>
-      'Соатҳои интеллектуалии ҷуфтшуда, трекерҳои фитнес ва сенсорҳои саломатиро идора кунед.';
+  String get health_devices_desc => 'Соатҳои интеллектуалии ҷуфтшуда, трекерҳои фитнес ва сенсорҳои саломатиро идора кунед.';
 
   @override
   String get health_workout_editor_title => 'Таҳрири машқ';
@@ -1403,8 +1363,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get profile_activity_light => 'Сабук фаъол (1-3 рӯз дар як ҳафта)';
 
   @override
-  String get profile_activity_moderate =>
-      'Мӯътадил фаъол (3-5 рӯз дар як ҳафта)';
+  String get profile_activity_moderate => 'Мӯътадил фаъол (3-5 рӯз дар як ҳафта)';
 
   @override
   String get profile_activity_very => 'Хеле фаъол (6-7 рӯз дар як ҳафта)';
@@ -1413,15 +1372,13 @@ class AppLocalizationsTg extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Плиткаи Bloomi ва мураккабиро дар соати Wear OS насб кунед, то ба калорияҳо, об ва қадамҳо назар андозед.';
+  String get settings_wear_os_desc => 'Плиткаи Bloomi ва мураккабиро дар соати Wear OS насб кунед, то ба калорияҳо, об ва қадамҳо назар андозед.';
 
   @override
   String get settings_widgets_header => 'Виҷетҳои интерактивии Android';
 
   @override
-  String get settings_widgets_desc =>
-      'Барои навсозиҳои фаврӣ виджетҳои вақти воқеиро дар экрани асосии дастгоҳи худ часпонед.';
+  String get settings_widgets_desc => 'Барои навсозиҳои фаврӣ виджетҳои вақти воқеиро дар экрани асосии дастгоҳи худ часпонед.';
 
   @override
   String get settings_about_header => 'Дар бораи Блум';
@@ -1433,8 +1390,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get settings_about_build => 'Сохтани 100';
 
   @override
-  String get settings_about_credits =>
-      'Бо ғамхорӣ барои зиндагии солим ва солим таҳия шудааст.';
+  String get settings_about_credits => 'Бо ғамхорӣ барои зиндагии солим ва солим таҳия шудааст.';
 
   @override
   String get settings_terms_header => 'Шартҳо ва шартҳо';
@@ -1446,8 +1402,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get settings_delete_header => 'Ҳисоб ва маълумотро нест кунед';
 
   @override
-  String get settings_delete_warning =>
-      'Ин амалро бекор кардан мумкин нест. Ҳама хӯрокҳо, машқҳо, виталҳо ва профили шумо ба таври доимӣ нест карда мешаванд.';
+  String get settings_delete_warning => 'Ин амалро бекор кардан мумкин нест. Ҳама хӯрокҳо, машқҳо, виталҳо ва профили шумо ба таври доимӣ нест карда мешаванд.';
 
   @override
   String get settings_delete_confirm_btn => 'Ба таври доимӣ нест кунед';
@@ -1456,8 +1411,7 @@ class AppLocalizationsTg extends AppLocalizations {
   String get onboard_welcome_headline => 'Хуш омадед ба Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Пайгирии нармӣ ва оқилонаи солимии шумо, ки дар атрофи ҳаёти шумо тарҳрезӣ шудааст.';
+  String get onboard_welcome_tagline => 'Пайгирии нармӣ ва оқилонаи солимии шумо, ки дар атрофи ҳаёти шумо тарҳрезӣ шудааст.';
 
   @override
   String get onboard_step_about => 'Дар бораи шумо';
@@ -1496,23 +1450,19 @@ class AppLocalizationsTg extends AppLocalizations {
   String get notif_channel_hydration_name => 'Намудҳои гидратсия';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Ёдраскуниҳои оби мулоим дар давоми рӯз';
+  String get notif_channel_hydration_desc => 'Ёдраскуниҳои оби мулоим дар давоми рӯз';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Ёдраскуниҳо дар бораи хӯрок ва ғизо';
+  String get notif_channel_nutrition_name => 'Ёдраскуниҳо дар бораи хӯрок ва ғизо';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Огоҳӣ оид ба ёдраскуниҳои субҳона, хӯроки нисфирӯзӣ ва шом';
+  String get notif_channel_nutrition_desc => 'Огоҳӣ оид ба ёдраскуниҳои субҳона, хӯроки нисфирӯзӣ ва шом';
 
   @override
   String get notif_channel_steps_name => 'Марҳилаҳои қадам';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Ҷашнҳо ҳангоми расидан ба ҳадафҳои ҳаррӯза';
+  String get notif_channel_steps_desc => 'Ҷашнҳо ҳангоми расидан ба ҳадафҳои ҳаррӯза';
 
   @override
   String get notif_channel_vitals_name => 'Санҷиши саломатӣ ва ҳаёт';

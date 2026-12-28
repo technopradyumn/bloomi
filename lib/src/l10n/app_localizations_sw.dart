@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get offline => 'Hali ya Nje ya Mtandao';
 
   @override
-  String get offline_sub =>
-      'Mabadiliko yatasawazishwa mara tu yatakapounganishwa tena';
+  String get offline_sub => 'Mabadiliko yatasawazishwa mara tu yatakapounganishwa tena';
 
   @override
   String get undo => 'Tendua';
@@ -303,8 +301,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get home_insights_title => 'Maarifa ya Leo';
 
   @override
-  String get home_quote =>
-      'Chaguzi ndogo zenye afya huunda mabadiliko yanayochanua.';
+  String get home_quote => 'Chaguzi ndogo zenye afya huunda mabadiliko yanayochanua.';
 
   @override
   String get home_ai_coach_tip => 'Kocha wa Bloomi AI';
@@ -358,15 +355,13 @@ class AppLocalizationsSw extends AppLocalizations {
   String get food_total_calories => 'Jumla ya Kalori';
 
   @override
-  String get food_empty_meal =>
-      'Bado hakuna vyakula vilivyowekwa kwenye mlo huu';
+  String get food_empty_meal => 'Bado hakuna vyakula vilivyowekwa kwenye mlo huu';
 
   @override
   String get food_empty_diary => 'Hakuna milo iliyoingia kwa siku hii';
 
   @override
-  String get food_log_first_meal =>
-      'Gonga + ili uandikishe mlo wako wa kwanza wa kitamu';
+  String get food_log_first_meal => 'Gonga + ili uandikishe mlo wako wa kwanza wa kitamu';
 
   @override
   String get food_quick_add => 'Ongeza Haraka';
@@ -393,8 +388,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get food_macro_summary => 'Uchanganuzi wa Macronutrient';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Je, una uhakika unataka kuondoa kipengee hiki?';
+  String get food_delete_meal_confirm => 'Je, una uhakika unataka kuondoa kipengee hiki?';
 
   @override
   String get food_item_deleted => 'Bidhaa ya chakula imeondolewa';
@@ -429,8 +423,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get foodSearch_popular => 'Sahani maarufu';
 
   @override
-  String get foodSearch_no_results =>
-      'Hakuna vyakula vinavyolingana na utafutaji wako';
+  String get foodSearch_no_results => 'Hakuna vyakula vinavyolingana na utafutaji wako';
 
   @override
   String get barcode_title => 'Kichanganuzi cha msimbo wa pau';
@@ -442,8 +435,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get barcode_not_found => 'Bidhaa haipatikani kwenye hifadhidata';
 
   @override
-  String get barcode_premium_feature =>
-      'Uchanganuzi wa msimbo pau unapatikana kwa Bloomi Pro';
+  String get barcode_premium_feature => 'Uchanganuzi wa msimbo pau unapatikana kwa Bloomi Pro';
 
   @override
   String get camera_title => 'Kichanganuzi cha Chakula cha AI';
@@ -506,8 +498,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get water_custom_amount => 'Kiasi Maalum';
 
   @override
-  String get water_reminder_tip =>
-      'Kunywa maji mara kwa mara siku nzima kwa nishati thabiti.';
+  String get water_reminder_tip => 'Kunywa maji mara kwa mara siku nzima kwa nishati thabiti.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -676,50 +667,43 @@ class AppLocalizationsSw extends AppLocalizations {
   String get appearance_theme => 'Muonekano & Mandhari';
 
   @override
-  String get appearance_theme_sub =>
-      'Nyeusi, Nyepesi, Hali ya Mfumo na Chaguo za Mandharinyuma ya Programu';
+  String get appearance_theme_sub => 'Nyeusi, Nyepesi, Hali ya Mfumo na Chaguo za Mandharinyuma ya Programu';
 
   @override
   String get permissions => 'Ruhusa na Ufikiaji wa Mfumo';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Sensorer za Hatua, GPS, Arifa na Kamera';
+  String get permissions_sub => 'Health Connect, Sensorer za Hatua, GPS, Arifa na Kamera';
 
   @override
   String get reminders_notifications => 'Vikumbusho na Arifa';
 
   @override
-  String get reminders_sub =>
-      'Saa za kula, maji, kuingia kwa uzito na vikumbusho vya wakati wa kulala';
+  String get reminders_sub => 'Saa za kula, maji, kuingia kwa uzito na vikumbusho vya wakati wa kulala';
 
   @override
   String get units_of_measurement => 'Vitengo vya Vipimo';
 
   @override
-  String get units_sub =>
-      'Kipimo (kg, cm, ml, km) au Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Kipimo (kg, cm, ml, km) au Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Lugha ya Programu';
 
   @override
-  String get language_sub =>
-      'Kiingereza, हिन्दी (Kihindi), Hinglish & 195+ lugha za kimataifa';
+  String get language_sub => 'Kiingereza, हिन्दी (Kihindi), Hinglish & 195+ lugha za kimataifa';
 
   @override
   String get home_screen_widgets => 'Wijeti za Skrini ya Nyumbani';
 
   @override
-  String get widgets_sub =>
-      'Wijeti za Android za moja kwa moja: Hub, Hatua, Maji, Lishe na Mascot';
+  String get widgets_sub => 'Wijeti za Android za moja kwa moja: Hub, Hatua, Maji, Lishe na Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch mwandani, vigae, matatizo & live vitals';
+  String get wear_os_sub => 'Smartwatch mwandani, vigae, matatizo & live vitals';
 
   @override
   String get goals_wellness => 'MALENGO NA MAARIFA YA USTAAFU';
@@ -728,15 +712,13 @@ class AppLocalizationsSw extends AppLocalizations {
   String get nutrition_targets => 'Malengo ya Lishe & Mgawanyiko Mkuu';
 
   @override
-  String get nutrition_targets_sub =>
-      'Lengo la kalori, protini, wanga, mafuta na maji';
+  String get nutrition_targets_sub => 'Lengo la kalori, protini, wanga, mafuta na maji';
 
   @override
   String get weekly_recap => 'Muhtasari wa Ustawi wa Kila Wiki';
 
   @override
-  String get weekly_recap_sub =>
-      'Wastani wa kalori wa siku 7, uwiano wa jumla na siku bora zaidi';
+  String get weekly_recap_sub => 'Wastani wa kalori wa siku 7, uwiano wa jumla na siku bora zaidi';
 
   @override
   String get streaks_milestones => 'Michirizi & Milestones';
@@ -751,22 +733,19 @@ class AppLocalizationsSw extends AppLocalizations {
   String get devices_hub => 'Vifaa na Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Mazingira na Hali ya hewa';
 
   @override
-  String get surroundings_sub =>
-      'Ubora wa hewa (AQI), index ya UV na vidokezo vya hali ya hewa ya unyevu';
+  String get surroundings_sub => 'Ubora wa hewa (AQI), index ya UV na vidokezo vya hali ya hewa ya unyevu';
 
   @override
   String get bloomi_pro => 'Usajili wa Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'Kocha wa Mpango wa AI, wijeti 5 za skrini ya nyumbani na ufuatiliaji muhimu';
+  String get bloomi_pro_sub => 'Kocha wa Mpango wa AI, wijeti 5 za skrini ya nyumbani na ufuatiliaji muhimu';
 
   @override
   String get about_security => 'KUHUSU & USALAMA';
@@ -781,8 +760,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get privacy_policy => 'Sera ya Faragha';
 
   @override
-  String get privacy_policy_sub =>
-      'Usanifu wa data ya nje ya mtandao-kwanza kwenye kifaa';
+  String get privacy_policy_sub => 'Usanifu wa data ya nje ya mtandao-kwanza kwenye kifaa';
 
   @override
   String get terms_conditions => 'Sheria na Masharti';
@@ -794,8 +772,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get delete_account => 'Futa Akaunti na Data';
 
   @override
-  String get delete_account_sub =>
-      'Futa kwa njia isiyoweza kutenduliwa data ya ndani ya SQLite na chelezo za wingu';
+  String get delete_account_sub => 'Futa kwa njia isiyoweza kutenduliwa data ya ndani ya SQLite na chelezo za wingu';
 
   @override
   String get healthy_habits => 'Jenga tabia za upole na za kudumu za ustawi';
@@ -810,12 +787,10 @@ class AppLocalizationsSw extends AppLocalizations {
   String get languages_available => 'Lugha Zinazopatikana';
 
   @override
-  String get no_matching_languages =>
-      'Hakuna lugha zinazolingana zilizopatikana';
+  String get no_matching_languages => 'Hakuna lugha zinazolingana zilizopatikana';
 
   @override
-  String get try_searching =>
-      'Jaribu kutafuta kwa hati asili au tahajia ya Kiingereza';
+  String get try_searching => 'Jaribu kutafuta kwa hati asili au tahajia ya Kiingereza';
 
   @override
   String get partially_translated => 'Imetafsiriwa kwa kiasi';
@@ -844,8 +819,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get surroundings_humidity => 'Unyevu';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Kaa na maji mengi katika hali ya hewa ya sasa.';
+  String get surroundings_hydration_advice => 'Kaa na maji mengi katika hali ya hewa ya sasa.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -941,8 +915,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get onboard_welcome => 'Karibu Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Rafiki yako, mshirika wako wa kwanza wa afya na lishe nje ya mtandao.';
+  String get onboard_sub => 'Rafiki yako, mshirika wako wa kwanza wa afya na lishe nje ya mtandao.';
 
   @override
   String get onboard_get_started => 'Anza';
@@ -978,15 +951,13 @@ class AppLocalizationsSw extends AppLocalizations {
   String get onboard_permissions_title => 'Ruhusa na Ufikiaji wa Mfumo';
 
   @override
-  String get onboard_permissions_sub =>
-      'Ruhusu ufikiaji wa hatua za kusawazisha, mazoezi na vikumbusho.';
+  String get onboard_permissions_sub => 'Ruhusu ufikiaji wa hatua za kusawazisha, mazoezi na vikumbusho.';
 
   @override
   String get onboard_plan_ready_title => 'Mpango Wako Maalum uko Tayari!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Tumekuundia ramani bora ya lishe na afya bora kwa ajili yako.';
+  String get onboard_plan_ready_sub => 'Tumekuundia ramani bora ya lishe na afya bora kwa ajili yako.';
 
   @override
   String get onboard_enter_bloomi => 'Ingiza Bloomi';
@@ -1070,12 +1041,10 @@ class AppLocalizationsSw extends AppLocalizations {
   String get home_unable_load => 'Imeshindwa kupakia dashibodi';
 
   @override
-  String get home_health_permission_req =>
-      'Ruhusa ya Kuunganisha Afya Inahitajika';
+  String get home_health_permission_req => 'Ruhusa ya Kuunganisha Afya Inahitajika';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi inahitaji ruhusa ya Health Connect ili kuvuta hatua halisi, mapigo ya moyo na kusawazisha wijeti za simu za mkononi katika muda halisi.';
+  String get home_health_permission_desc => 'Bloomi inahitaji ruhusa ya Health Connect ili kuvuta hatua halisi, mapigo ya moyo na kusawazisha wijeti za simu za mkononi katika muda halisi.';
 
   @override
   String get home_allow_health => 'Ruhusu Afya Unganisha';
@@ -1112,8 +1081,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get home_details => 'Maelezo';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Boresha ili ufungue malengo ya kila siku yaliyobinafsishwa na mpango wa AI';
+  String get home_upgrade_plan_desc => 'Boresha ili ufungue malengo ya kila siku yaliyobinafsishwa na mpango wa AI';
 
   @override
   String get home_unlock => 'Fungua 👑';
@@ -1155,8 +1123,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get food_barcode_found => 'Bidhaa Imepatikana!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Hatukuweza kupata msimbopau huu kwenye hifadhidata iliyo wazi. Unaweza kuiongeza kama chakula maalum.';
+  String get food_barcode_not_found_desc => 'Hatukuweza kupata msimbopau huu kwenye hifadhidata iliyo wazi. Unaweza kuiongeza kama chakula maalum.';
 
   @override
   String get food_add_custom_btn => 'Ongeza Chakula Maalum';
@@ -1168,8 +1135,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get food_review_items => 'Kagua Vyakula Vilivyogunduliwa';
 
   @override
-  String get food_review_hint =>
-      'Rekebisha idadi au uondoe bidhaa yoyote isiyotambulika';
+  String get food_review_hint => 'Rekebisha idadi au uondoe bidhaa yoyote isiyotambulika';
 
   @override
   String get food_log_selected => 'Ingia Vyakula Vilivyochaguliwa';
@@ -1181,12 +1147,10 @@ class AppLocalizationsSw extends AppLocalizations {
   String get food_recent_title => 'Vyakula vya Hivi Karibuni';
 
   @override
-  String get food_no_favourites =>
-      'Bado hakuna vyakula unavyovipenda. Gusa moyo kwenye chakula chochote ili uhifadhi hapa.';
+  String get food_no_favourites => 'Bado hakuna vyakula unavyovipenda. Gusa moyo kwenye chakula chochote ili uhifadhi hapa.';
 
   @override
-  String get food_no_recents =>
-      'Hakuna vyakula vilivyowekwa kwenye kumbukumbu hivi majuzi.';
+  String get food_no_recents => 'Hakuna vyakula vilivyowekwa kwenye kumbukumbu hivi majuzi.';
 
   @override
   String get food_nutrition_details_title => 'Maelezo ya Lishe ya Kila Siku';
@@ -1236,8 +1200,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get water_intake_history => 'Magogo ya Maji ya Leo';
 
   @override
-  String get water_no_logs_today =>
-      'Bado hakuna maji yaliyojaa leo. Hydrate na uguse kitufe cha kuongeza haraka!';
+  String get water_no_logs_today => 'Bado hakuna maji yaliyojaa leo. Hydrate na uguse kitufe cha kuongeza haraka!';
 
   @override
   String get water_adjust_goal => 'Rekebisha Lengo la Kila Siku';
@@ -1309,8 +1272,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get health_devices_title => 'Vifaa Vilivyounganishwa na Vivazi';
 
   @override
-  String get health_devices_desc =>
-      'Dhibiti saa mahiri zilizooanishwa, vifuatiliaji vya siha na vitambuzi vya afya.';
+  String get health_devices_desc => 'Dhibiti saa mahiri zilizooanishwa, vifuatiliaji vya siha na vitambuzi vya afya.';
 
   @override
   String get health_workout_editor_title => 'Badilisha Mazoezi';
@@ -1395,8 +1357,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get profile_gender_other => 'Nyingine / Ninapendelea kutosema';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentary (Kidogo au hakuna mazoezi)';
+  String get profile_activity_sedentary => 'Sedentary (Kidogo au hakuna mazoezi)';
 
   @override
   String get profile_activity_light => 'Inatumika Nyepesi (siku 1-3 / wiki)';
@@ -1411,15 +1372,13 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settings_wear_os_header => 'Kuvaa OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Sakinisha kigae cha Bloomi na matatizo kwenye saa yako ya Wear OS ili kutazama kalori, maji na hatua.';
+  String get settings_wear_os_desc => 'Sakinisha kigae cha Bloomi na matatizo kwenye saa yako ya Wear OS ili kutazama kalori, maji na hatua.';
 
   @override
   String get settings_widgets_header => 'Wijeti Zinazoingiliana za Android';
 
   @override
-  String get settings_widgets_desc =>
-      'Bandika wijeti za wakati halisi kwenye skrini ya nyumbani ya kifaa chako kwa sasisho za papo hapo.';
+  String get settings_widgets_desc => 'Bandika wijeti za wakati halisi kwenye skrini ya nyumbani ya kifaa chako kwa sasisho za papo hapo.';
 
   @override
   String get settings_about_header => 'Kuhusu Bloomi';
@@ -1431,8 +1390,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settings_about_build => 'Kujenga 100';
 
   @override
-  String get settings_about_credits =>
-      'Imeundwa kwa uangalifu kwa maisha ya akili, yenye afya.';
+  String get settings_about_credits => 'Imeundwa kwa uangalifu kwa maisha ya akili, yenye afya.';
 
   @override
   String get settings_terms_header => 'Vigezo na Masharti';
@@ -1444,8 +1402,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get settings_delete_header => 'Futa Akaunti na Data';
 
   @override
-  String get settings_delete_warning =>
-      'Kitendo hiki hakiwezi kutenduliwa. Milo yako yote, mazoezi, muhimu na wasifu wako utafutwa kabisa.';
+  String get settings_delete_warning => 'Kitendo hiki hakiwezi kutenduliwa. Milo yako yote, mazoezi, muhimu na wasifu wako utafutwa kabisa.';
 
   @override
   String get settings_delete_confirm_btn => 'Futa kabisa';
@@ -1454,8 +1411,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get onboard_welcome_headline => 'Karibu kwenye Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Ufuatiliaji mpole na makini wa afya ulioundwa maishani mwako.';
+  String get onboard_welcome_tagline => 'Ufuatiliaji mpole na makini wa afya ulioundwa maishani mwako.';
 
   @override
   String get onboard_step_about => 'Kuhusu Wewe';
@@ -1482,8 +1438,7 @@ class AppLocalizationsSw extends AppLocalizations {
   String get onboard_notif_perm => 'Vikumbusho na Arifa Muhimu';
 
   @override
-  String get onboard_camera_perm =>
-      'Kamera (Barcode & Kichanganuzi cha Chakula)';
+  String get onboard_camera_perm => 'Kamera (Barcode & Kichanganuzi cha Chakula)';
 
   @override
   String get onboard_grant_permissions => 'Ruhusa za Ruzuku';
@@ -1495,29 +1450,25 @@ class AppLocalizationsSw extends AppLocalizations {
   String get notif_channel_hydration_name => 'Vidokezo vya Hydration';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Vikumbusho vya maji mpole siku nzima';
+  String get notif_channel_hydration_desc => 'Vikumbusho vya maji mpole siku nzima';
 
   @override
   String get notif_channel_nutrition_name => 'Vikumbusho vya Mlo na Lishe';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Arifa za ukumbusho wa kifungua kinywa, chakula cha mchana na chakula cha jioni';
+  String get notif_channel_nutrition_desc => 'Arifa za ukumbusho wa kifungua kinywa, chakula cha mchana na chakula cha jioni';
 
   @override
   String get notif_channel_steps_name => 'Hatua Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Sherehe wakati wa kufikia malengo ya hatua ya kila siku';
+  String get notif_channel_steps_desc => 'Sherehe wakati wa kufikia malengo ya hatua ya kila siku';
 
   @override
   String get notif_channel_vitals_name => 'Ukaguzi wa Afya na Vitas';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Vikumbusho vya kupunguza uzito na wakati wa kulala';
+  String get notif_channel_vitals_desc => 'Vikumbusho vya kupunguza uzito na wakati wa kulala';
 
   @override
   String get notif_action_log_water => '💧 Kigogo +250ml';

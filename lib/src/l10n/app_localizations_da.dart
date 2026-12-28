@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get offline => 'Offline tilstand';
 
   @override
-  String get offline_sub =>
-      'Ændringer synkroniseres, når de er tilsluttet igen';
+  String get offline_sub => 'Ændringer synkroniseres, når de er tilsluttet igen';
 
   @override
   String get undo => 'Fortryd';
@@ -303,8 +301,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get home_insights_title => 'Dagens indsigt';
 
   @override
-  String get home_quote =>
-      'Små sunde valg skaber blomstrende transformationer.';
+  String get home_quote => 'Små sunde valg skaber blomstrende transformationer.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI træner';
@@ -364,8 +361,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get food_empty_diary => 'Ingen måltider logget for denne dag';
 
   @override
-  String get food_log_first_meal =>
-      'Tryk på + for at logge dit første lækre måltid';
+  String get food_log_first_meal => 'Tryk på + for at logge dit første lækre måltid';
 
   @override
   String get food_quick_add => 'Hurtig tilføjelse';
@@ -392,8 +388,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get food_macro_summary => 'Makronæringsstofnedbrydning';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Er du sikker på, at du vil fjerne dette element?';
+  String get food_delete_meal_confirm => 'Er du sikker på, at du vil fjerne dette element?';
 
   @override
   String get food_item_deleted => 'Fødevare fjernet';
@@ -440,8 +435,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get barcode_not_found => 'Produkt ikke fundet i databasen';
 
   @override
-  String get barcode_premium_feature =>
-      'Stregkodescanning er tilgængelig med Bloomi Pro';
+  String get barcode_premium_feature => 'Stregkodescanning er tilgængelig med Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -504,8 +498,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get water_custom_amount => 'Brugerdefineret beløb';
 
   @override
-  String get water_reminder_tip =>
-      'Drik vand regelmæssigt i løbet af dagen for stabil energi.';
+  String get water_reminder_tip => 'Drik vand regelmæssigt i løbet af dagen for stabil energi.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -674,50 +667,43 @@ class AppLocalizationsDa extends AppLocalizations {
   String get appearance_theme => 'Udseende og tema';
 
   @override
-  String get appearance_theme_sub =>
-      'Indstillinger for mørk, lys, systemtilstand og appbaggrund';
+  String get appearance_theme_sub => 'Indstillinger for mørk, lys, systemtilstand og appbaggrund';
 
   @override
   String get permissions => 'Tilladelser og systemadgang';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Trinsensorer, GPS, meddelelser og kamera';
+  String get permissions_sub => 'Health Connect, Trinsensorer, GPS, meddelelser og kamera';
 
   @override
   String get reminders_notifications => 'Påmindelser og meddelelser';
 
   @override
-  String get reminders_sub =>
-      'Måltidstider, vand, vægtcheck-in og sengetidspåmindelser';
+  String get reminders_sub => 'Måltidstider, vand, vægtcheck-in og sengetidspåmindelser';
 
   @override
   String get units_of_measurement => 'Måleenheder';
 
   @override
-  String get units_sub =>
-      'Metrisk (kg, cm, ml, km) eller Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metrisk (kg, cm, ml, km) eller Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'App sprog';
 
   @override
-  String get language_sub =>
-      'Engelsk, हिन्दी (Hindi), Hinglish & 195+ globale sprog';
+  String get language_sub => 'Engelsk, हिन्दी (Hindi), Hinglish & 195+ globale sprog';
 
   @override
   String get home_screen_widgets => 'Home Screen Widgets';
 
   @override
-  String get widgets_sub =>
-      'Live Android-widgets: Hub, Steps, Water, Nutrition & Mascot';
+  String get widgets_sub => 'Live Android-widgets: Hub, Steps, Water, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch-ledsager, fliser, komplikationer og live vitals';
+  String get wear_os_sub => 'Smartwatch-ledsager, fliser, komplikationer og live vitals';
 
   @override
   String get goals_wellness => 'MÅL OG INDSIGT I VELVÆRELSE';
@@ -726,15 +712,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get nutrition_targets => 'Ernæringsmål og makroopdeling';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kaloriemål, protein, kulhydrater, fedt og vandmål';
+  String get nutrition_targets_sub => 'Kaloriemål, protein, kulhydrater, fedt og vandmål';
 
   @override
   String get weekly_recap => 'Ugentlig wellness-recap';
 
   @override
-  String get weekly_recap_sub =>
-      '7-dages kaloriegennemsnit, makroforhold og bedste dag';
+  String get weekly_recap_sub => '7-dages kaloriegennemsnit, makroforhold og bedste dag';
 
   @override
   String get streaks_milestones => 'Streaks & Milepæle';
@@ -749,22 +733,19 @@ class AppLocalizationsDa extends AppLocalizations {
   String get devices_hub => 'Enheder & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Omgivelser & vejr';
 
   @override
-  String get surroundings_sub =>
-      'Luftkvalitet (AQI), UV-indeks og vejrhydreringstips';
+  String get surroundings_sub => 'Luftkvalitet (AQI), UV-indeks og vejrhydreringstips';
 
   @override
   String get bloomi_pro => 'Bloomi Pro abonnement';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 startskærm-widgets og vitale sporing';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 startskærm-widgets og vitale sporing';
 
   @override
   String get about_security => 'OM & SIKKERHED';
@@ -785,15 +766,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get terms_conditions => 'Vilkår og betingelser';
 
   @override
-  String get terms_conditions_sub =>
-      'Servicevilkår og retningslinjer for wellness';
+  String get terms_conditions_sub => 'Servicevilkår og retningslinjer for wellness';
 
   @override
   String get delete_account => 'Slet konto og data';
 
   @override
-  String get delete_account_sub =>
-      'Slet irreversibelt lokale SQLite-data og cloud-backups';
+  String get delete_account_sub => 'Slet irreversibelt lokale SQLite-data og cloud-backups';
 
   @override
   String get healthy_habits => 'Opbyg blide, varige wellness-vaner';
@@ -808,12 +787,10 @@ class AppLocalizationsDa extends AppLocalizations {
   String get languages_available => 'Tilgængelige sprog';
 
   @override
-  String get no_matching_languages =>
-      'Der blev ikke fundet nogen matchende sprog';
+  String get no_matching_languages => 'Der blev ikke fundet nogen matchende sprog';
 
   @override
-  String get try_searching =>
-      'Prøv at søge efter indfødt script eller engelsk stavemåde';
+  String get try_searching => 'Prøv at søge efter indfødt script eller engelsk stavemåde';
 
   @override
   String get partially_translated => 'Delvist oversat';
@@ -842,8 +819,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get surroundings_humidity => 'Fugtighed';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Hold dig godt hydreret under de nuværende vejrforhold.';
+  String get surroundings_hydration_advice => 'Hold dig godt hydreret under de nuværende vejrforhold.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -939,8 +915,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get onboard_welcome => 'Velkommen til Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Din venlige, offline-første sundheds- og ernæringsledsager.';
+  String get onboard_sub => 'Din venlige, offline-første sundheds- og ernæringsledsager.';
 
   @override
   String get onboard_get_started => 'Kom i gang';
@@ -976,15 +951,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get onboard_permissions_title => 'Tilladelser og systemadgang';
 
   @override
-  String get onboard_permissions_sub =>
-      'Giv adgang til synkronisering af trin, træning og påmindelser.';
+  String get onboard_permissions_sub => 'Giv adgang til synkronisering af trin, træning og påmindelser.';
 
   @override
   String get onboard_plan_ready_title => 'Din tilpassede plan er klar!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Vi har lavet en skånsom, personlig ernærings- og wellness-køreplan til dig.';
+  String get onboard_plan_ready_sub => 'Vi har lavet en skånsom, personlig ernærings- og wellness-køreplan til dig.';
 
   @override
   String get onboard_enter_bloomi => 'Indtast Bloomi';
@@ -1071,8 +1044,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get home_health_permission_req => 'Health Connect-tilladelse påkrævet';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi kræver Health Connect-tilladelse for at trække rigtige skridt, puls og synkronisere mobilhome-widgets i realtid.';
+  String get home_health_permission_desc => 'Bloomi kræver Health Connect-tilladelse for at trække rigtige skridt, puls og synkronisere mobilhome-widgets i realtid.';
 
   @override
   String get home_allow_health => 'Tillad Health Connect';
@@ -1109,8 +1081,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get home_details => 'Detaljer';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Opgrader for at låse op for personlige daglige mål og AI-plan';
+  String get home_upgrade_plan_desc => 'Opgrader for at låse op for personlige daglige mål og AI-plan';
 
   @override
   String get home_unlock => 'Lås op 👑';
@@ -1152,8 +1123,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get food_barcode_found => 'Produkt fundet!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Vi kunne ikke finde denne stregkode i den åbne database. Du kan tilføje det som specialmad.';
+  String get food_barcode_not_found_desc => 'Vi kunne ikke finde denne stregkode i den åbne database. Du kan tilføje det som specialmad.';
 
   @override
   String get food_add_custom_btn => 'Tilføj tilpasset mad';
@@ -1165,8 +1135,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get food_review_items => 'Gennemgå opdagede fødevarer';
 
   @override
-  String get food_review_hint =>
-      'Juster mængder, eller fjern enhver genkendt genstand';
+  String get food_review_hint => 'Juster mængder, eller fjern enhver genkendt genstand';
 
   @override
   String get food_log_selected => 'Log udvalgte fødevarer';
@@ -1178,8 +1147,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get food_recent_title => 'Nylige fødevarer';
 
   @override
-  String get food_no_favourites =>
-      'Ingen favoritmad endnu. Tryk hjerte på enhver mad for at gemme her.';
+  String get food_no_favourites => 'Ingen favoritmad endnu. Tryk hjerte på enhver mad for at gemme her.';
 
   @override
   String get food_no_recents => 'Ingen nyligt loggede fødevarer fundet.';
@@ -1232,8 +1200,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get water_intake_history => 'Dagens vandlogger';
 
   @override
-  String get water_no_logs_today =>
-      'Intet vand logget endnu i dag. Hydrat og tryk på en hurtig tilføjelsesknap!';
+  String get water_no_logs_today => 'Intet vand logget endnu i dag. Hydrat og tryk på en hurtig tilføjelsesknap!';
 
   @override
   String get water_adjust_goal => 'Juster dagligt mål';
@@ -1305,8 +1272,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get health_devices_title => 'Tilsluttede enheder og wearables';
 
   @override
-  String get health_devices_desc =>
-      'Administrer parrede smartwatches, fitness-trackere og sundhedssensorer.';
+  String get health_devices_desc => 'Administrer parrede smartwatches, fitness-trackere og sundhedssensorer.';
 
   @override
   String get health_workout_editor_title => 'Rediger træning';
@@ -1391,8 +1357,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get profile_gender_other => 'Andet / Foretrækker ikke at sige';
 
   @override
-  String get profile_activity_sedentary =>
-      'Stillesiddende (lidt til ingen motion)';
+  String get profile_activity_sedentary => 'Stillesiddende (lidt til ingen motion)';
 
   @override
   String get profile_activity_light => 'Let aktiv (1-3 dage/uge)';
@@ -1407,15 +1372,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Installer Bloomi-flisen og komplikationen på dit Wear OS-ur for at se på kalorier, vand og trin.';
+  String get settings_wear_os_desc => 'Installer Bloomi-flisen og komplikationen på dit Wear OS-ur for at se på kalorier, vand og trin.';
 
   @override
   String get settings_widgets_header => 'Interaktive Android-widgets';
 
   @override
-  String get settings_widgets_desc =>
-      'Fastgør widgets i realtid på din enheds startskærm for øjeblikkelige opdateringer.';
+  String get settings_widgets_desc => 'Fastgør widgets i realtid på din enheds startskærm for øjeblikkelige opdateringer.';
 
   @override
   String get settings_about_header => 'Om Bloomi';
@@ -1427,8 +1390,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settings_about_build => 'Byg 100';
 
   @override
-  String get settings_about_credits =>
-      'Udformet med omhu for en opmærksom, sund livsstil.';
+  String get settings_about_credits => 'Udformet med omhu for en opmærksom, sund livsstil.';
 
   @override
   String get settings_terms_header => 'Vilkår og betingelser';
@@ -1440,8 +1402,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settings_delete_header => 'Slet konto og data';
 
   @override
-  String get settings_delete_warning =>
-      'Denne handling kan ikke fortrydes. Alle dine måltider, træning, vitale funktioner og profil slettes permanent.';
+  String get settings_delete_warning => 'Denne handling kan ikke fortrydes. Alle dine måltider, træning, vitale funktioner og profil slettes permanent.';
 
   @override
   String get settings_delete_confirm_btn => 'Slet permanent';
@@ -1450,8 +1411,7 @@ class AppLocalizationsDa extends AppLocalizations {
   String get onboard_welcome_headline => 'Velkommen til Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Blid, opmærksom wellness-sporing designet omkring dit liv.';
+  String get onboard_welcome_tagline => 'Blid, opmærksom wellness-sporing designet omkring dit liv.';
 
   @override
   String get onboard_step_about => 'Om dig';
@@ -1493,19 +1453,16 @@ class AppLocalizationsDa extends AppLocalizations {
   String get notif_channel_hydration_desc => 'Blide vandpåmindelser hele dagen';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Påmindelser om måltider og ernæring';
+  String get notif_channel_nutrition_name => 'Påmindelser om måltider og ernæring';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Påmindelser om morgenmad, frokost og middag';
+  String get notif_channel_nutrition_desc => 'Påmindelser om morgenmad, frokost og middag';
 
   @override
   String get notif_channel_steps_name => 'Trin Milepæle';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Fejring, når man når daglige skridtmål';
+  String get notif_channel_steps_desc => 'Fejring, når man når daglige skridtmål';
 
   @override
   String get notif_channel_vitals_name => 'Sundheds- og vitale kontrol';

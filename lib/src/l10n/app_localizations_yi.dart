@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get home_insights_title => 'הייַנט ס ינסייץ';
 
   @override
-  String get home_quote =>
-      'קליין געזונט ברירות מאַכן בלומינג טראַנספאָרמאַציע.';
+  String get home_quote => 'קליין געזונט ברירות מאַכן בלומינג טראַנספאָרמאַציע.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI קאָוטש';
@@ -363,8 +361,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get food_empty_diary => 'קיין מילז לאָגד פֿאַר דעם טאָג';
 
   @override
-  String get food_log_first_meal =>
-      'צאַפּן + צו קלאָץ דיין ערשטער געשמאַק מאָלצייַט';
+  String get food_log_first_meal => 'צאַפּן + צו קלאָץ דיין ערשטער געשמאַק מאָלצייַט';
 
   @override
   String get food_quick_add => 'שנעל לייג';
@@ -391,8 +388,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get food_macro_summary => 'מאַקראָנוטריענט ברייקדאַון';
 
   @override
-  String get food_delete_meal_confirm =>
-      'זענט איר זיכער אַז איר ווילט צונעמען דעם נומער?';
+  String get food_delete_meal_confirm => 'זענט איר זיכער אַז איר ווילט צונעמען דעם נומער?';
 
   @override
   String get food_item_deleted => 'עסנוואַרג נומער אַוועקגענומען';
@@ -439,8 +435,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get barcode_not_found => 'פּראָדוקט ניט געפֿונען אין דייטאַבייס';
 
   @override
-  String get barcode_premium_feature =>
-      'באַרקאָדע סקאַנינג איז בנימצא מיט Bloomi Pro';
+  String get barcode_premium_feature => 'באַרקאָדע סקאַנינג איז בנימצא מיט Bloomi Pro';
 
   @override
   String get camera_title => 'אַי פוד סקאַננער';
@@ -503,8 +498,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get water_custom_amount => 'מנהג סומע';
 
   @override
-  String get water_reminder_tip =>
-      'טרינקען וואַסער קעסיידער איבער דעם טאָג פֿאַר פעסט ענערגיע.';
+  String get water_reminder_tip => 'טרינקען וואַסער קעסיידער איבער דעם טאָג פֿאַר פעסט ענערגיע.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -673,50 +667,43 @@ class AppLocalizationsYi extends AppLocalizations {
   String get appearance_theme => 'אויסזען & טעמע';
 
   @override
-  String get appearance_theme_sub =>
-      'דאַרק, ליכט, סיסטעם מאָדע און אַפּ הינטערגרונט אָפּציעס';
+  String get appearance_theme_sub => 'דאַרק, ליכט, סיסטעם מאָדע און אַפּ הינטערגרונט אָפּציעס';
 
   @override
   String get permissions => 'פּערמישאַנז & סיסטעם אַקסעס';
 
   @override
-  String get permissions_sub =>
-      'געזונט קאָננעקט, סטעפּ סענסאָרס, גפּס, נאָוטאַפאַקיישאַנז און אַפּאַראַט';
+  String get permissions_sub => 'געזונט קאָננעקט, סטעפּ סענסאָרס, גפּס, נאָוטאַפאַקיישאַנז און אַפּאַראַט';
 
   @override
   String get reminders_notifications => 'רימיינדערז און נאָוטאַפאַקיישאַנז';
 
   @override
-  String get reminders_sub =>
-      'מאָלצייַט צייט, וואַסער, וואָג טשעק-אין און בעדטיים רימיינדערז';
+  String get reminders_sub => 'מאָלצייַט צייט, וואַסער, וואָג טשעק-אין און בעדטיים רימיינדערז';
 
   @override
   String get units_of_measurement => 'וניץ פון מעזשערמאַנט';
 
   @override
-  String get units_sub =>
-      'מעטריק (קג, סענטימעטער, מל, קילאמעטער) אָדער ימפּעריאַל (lbs, ft/in, fl oz)';
+  String get units_sub => 'מעטריק (קג, סענטימעטער, מל, קילאמעטער) אָדער ימפּעריאַל (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'אַפּ שפּראַך';
 
   @override
-  String get language_sub =>
-      'ענגליש, हिन्दी (הינדי), הינגליש און 195+ גלאבאלע שפּראַכן';
+  String get language_sub => 'ענגליש, हिन्दी (הינדי), הינגליש און 195+ גלאבאלע שפּראַכן';
 
   @override
   String get home_screen_widgets => 'היים פאַרשטעלן ווידזשיץ';
 
   @override
-  String get widgets_sub =>
-      'לעבן אַנדרויד ווידזשיץ: הוב, סטעפּס, וואַסער, דערנערונג און מאַסקאַט';
+  String get widgets_sub => 'לעבן אַנדרויד ווידזשיץ: הוב, סטעפּס, וואַסער, דערנערונג און מאַסקאַט';
 
   @override
   String get wear_os_watch_app => 'טראָגן OS וואַך אַפּ';
 
   @override
-  String get wear_os_sub =>
-      'סמאַרטוואַטטש באַגלייטער, טיילז, קאַמפּלאַקיישאַנז און לעבן וויטאַל';
+  String get wear_os_sub => 'סמאַרטוואַטטש באַגלייטער, טיילז, קאַמפּלאַקיישאַנז און לעבן וויטאַל';
 
   @override
   String get goals_wellness => 'צילן און געזונט ינסייץ';
@@ -725,15 +712,13 @@ class AppLocalizationsYi extends AppLocalizations {
   String get nutrition_targets => 'דערנערונג טאַרגאַץ און מאַקראָו שפּאַלטן';
 
   @override
-  String get nutrition_targets_sub =>
-      'קאַלאָריע ציל, פּראָטעין, קאַרבס, פעט און וואַסער ציל';
+  String get nutrition_targets_sub => 'קאַלאָריע ציל, פּראָטעין, קאַרבס, פעט און וואַסער ציל';
 
   @override
   String get weekly_recap => 'וויקלי וועללנעסס רעקאַפּ';
 
   @override
-  String get weekly_recap_sub =>
-      '7-טאָג קאַלאָריע דורכשניטלעך, מאַקראָו פאַרהעלטעניש און בעסטער טאָג';
+  String get weekly_recap_sub => '7-טאָג קאַלאָריע דורכשניטלעך, מאַקראָו פאַרהעלטעניש און בעסטער טאָג';
 
   @override
   String get streaks_milestones => 'סטריקס & מיילסטאָונז';
@@ -748,22 +733,19 @@ class AppLocalizationsYi extends AppLocalizations {
   String get devices_hub => 'דעוויסעס און סמאַרטוואַטטש הוב';
 
   @override
-  String get devices_hub_sub =>
-      'געזונט קאָננעקט, גאַלאַקסי וואַך, פּיקסעל וואַך, גאַרמין';
+  String get devices_hub_sub => 'געזונט קאָננעקט, גאַלאַקסי וואַך, פּיקסעל וואַך, גאַרמין';
 
   @override
   String get surroundings_weather => 'סעראַונדז & וועטער';
 
   @override
-  String get surroundings_sub =>
-      'עצות פֿאַר לופט קוואַליטעט (AQI), UV אינדעקס און וועטער כיידריישאַן';
+  String get surroundings_sub => 'עצות פֿאַר לופט קוואַליטעט (AQI), UV אינדעקס און וועטער כיידריישאַן';
 
   @override
   String get bloomi_pro => 'Bloomi פּראָ אַבאָנעמענט';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI פּלאַן קאָוטש, 5 היים פאַרשטעלן ווידזשיץ און וויטאַל טראַקינג';
+  String get bloomi_pro_sub => 'AI פּלאַן קאָוטש, 5 היים פאַרשטעלן ווידזשיץ און וויטאַל טראַקינג';
 
   @override
   String get about_security => 'וועגן & זיכערהייט';
@@ -778,22 +760,19 @@ class AppLocalizationsYi extends AppLocalizations {
   String get privacy_policy => 'פּריוואַטקייט פּאָליטיק';
 
   @override
-  String get privacy_policy_sub =>
-      'אָפפלינע-ערשטער, אויף-מיטל דאַטן אַרקאַטעקטשער';
+  String get privacy_policy_sub => 'אָפפלינע-ערשטער, אויף-מיטל דאַטן אַרקאַטעקטשער';
 
   @override
   String get terms_conditions => 'תּנאָים & קאָנדיטיאָנס';
 
   @override
-  String get terms_conditions_sub =>
-      'תּנאָים פון דינסט און וועללנעסס גיידליינז';
+  String get terms_conditions_sub => 'תּנאָים פון דינסט און וועללנעסס גיידליינז';
 
   @override
   String get delete_account => 'ויסמעקן אַקאַונט & דאַטן';
 
   @override
-  String get delete_account_sub =>
-      'יריווערסאַבאַל מעקן היגע SQLite דאַטן און וואָלקן באַקאַפּס';
+  String get delete_account_sub => 'יריווערסאַבאַל מעקן היגע SQLite דאַטן און וואָלקן באַקאַפּס';
 
   @override
   String get healthy_habits => 'בויען מילד, בלייַביק וועללנעסס געוווינהייטן';
@@ -811,8 +790,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get no_matching_languages => 'קיין שטיפערישע שפראכן געפונען';
 
   @override
-  String get try_searching =>
-      'פּרוּווט זוכן דורך געבוירן שריפט אָדער ענגליש אויסלייג';
+  String get try_searching => 'פּרוּווט זוכן דורך געבוירן שריפט אָדער ענגליש אויסלייג';
 
   @override
   String get partially_translated => 'טייל איבערגעזעצט';
@@ -841,8 +819,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get surroundings_humidity => 'הומידיטי';
 
   @override
-  String get surroundings_hydration_advice =>
-      'בלייבן געזונט כיידרייטאַד אין קראַנט וועטער טנאָים.';
+  String get surroundings_hydration_advice => 'בלייבן געזונט כיידרייטאַד אין קראַנט וועטער טנאָים.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -938,8 +915,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get onboard_welcome => 'ברוכים הבאים צו Bloomi';
 
   @override
-  String get onboard_sub =>
-      'דיין פרייַנדלעך, אָפפלינע-ערשטער באַגלייטער פֿאַר געזונט און דערנערונג.';
+  String get onboard_sub => 'דיין פרייַנדלעך, אָפפלינע-ערשטער באַגלייטער פֿאַר געזונט און דערנערונג.';
 
   @override
   String get onboard_get_started => 'באַקומען סטאַרטעד';
@@ -975,15 +951,13 @@ class AppLocalizationsYi extends AppLocalizations {
   String get onboard_permissions_title => 'פּערמישאַנז & סיסטעם אַקסעס';
 
   @override
-  String get onboard_permissions_sub =>
-      'געבן אַקסעס צו סינק סטעפּס, ווערקאַוץ און רימיינדערז.';
+  String get onboard_permissions_sub => 'געבן אַקסעס צו סינק סטעפּס, ווערקאַוץ און רימיינדערז.';
 
   @override
   String get onboard_plan_ready_title => 'דיין מנהג פּלאַן איז גרייט!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'מיר קראַפטעד אַ מילד, פערזענליכען דערנערונג און וועלנאַס ראָאַדמאַפּ נאָר פֿאַר איר.';
+  String get onboard_plan_ready_sub => 'מיר קראַפטעד אַ מילד, פערזענליכען דערנערונג און וועלנאַס ראָאַדמאַפּ נאָר פֿאַר איר.';
 
   @override
   String get onboard_enter_bloomi => 'אַרייַן בלומי';
@@ -1067,12 +1041,10 @@ class AppLocalizationsYi extends AppLocalizations {
   String get home_unable_load => 'ניט געקענט צו לאָדן דאַשבאָרד';
 
   @override
-  String get home_health_permission_req =>
-      'געזונט קאָננעקט דערלויבעניש פארלאנגט';
+  String get home_health_permission_req => 'געזונט קאָננעקט דערלויבעניש פארלאנגט';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi ריקווייערז געזונט קאָננעקט דערלויבעניש צו ציען פאַקטיש סטעפּס, האַרץ קורס און סינק ווידזשיץ פֿאַר רירעוודיק היים אין פאַקטיש צייט.';
+  String get home_health_permission_desc => 'Bloomi ריקווייערז געזונט קאָננעקט דערלויבעניש צו ציען פאַקטיש סטעפּס, האַרץ קורס און סינק ווידזשיץ פֿאַר רירעוודיק היים אין פאַקטיש צייט.';
 
   @override
   String get home_allow_health => 'לאָזן געזונט קאָננעקט';
@@ -1109,15 +1081,13 @@ class AppLocalizationsYi extends AppLocalizations {
   String get home_details => 'דעטאַילס';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'אַפּגרייד צו ופשליסן פערזענליכען טעגלעך טאַרגאַץ און אַי פּלאַן';
+  String get home_upgrade_plan_desc => 'אַפּגרייד צו ופשליסן פערזענליכען טעגלעך טאַרגאַץ און אַי פּלאַן';
 
   @override
   String get home_unlock => 'ופשליסן 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'געשווינד רעקאָרדירן אַ וועללנעסס פּאָזיציע';
+  String get home_quick_log_hint => 'געשווינד רעקאָרדירן אַ וועללנעסס פּאָזיציע';
 
   @override
   String get food_serving_size => 'סערווינג גרייס';
@@ -1153,8 +1123,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get food_barcode_found => 'פּראָדוקט געפֿונען!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'מיר קען נישט געפֿינען דעם באַרקאָדע אין די אָפֿן דאַטאַבייס. איר קענען לייגן עס ווי אַ מנהג עסנוואַרג.';
+  String get food_barcode_not_found_desc => 'מיר קען נישט געפֿינען דעם באַרקאָדע אין די אָפֿן דאַטאַבייס. איר קענען לייגן עס ווי אַ מנהג עסנוואַרג.';
 
   @override
   String get food_add_custom_btn => 'לייג מנהג פוד';
@@ -1166,8 +1135,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get food_review_items => 'איבערבליק דיטעקטיד פודז';
 
   @override
-  String get food_review_hint =>
-      'סטרויערן קוואַנטאַטיז אָדער באַזייַטיקן קיין אַנרעקאַגנייזד נומער';
+  String get food_review_hint => 'סטרויערן קוואַנטאַטיז אָדער באַזייַטיקן קיין אַנרעקאַגנייזד נומער';
 
   @override
   String get food_log_selected => 'קלאָץ סעלעקטעד פודז';
@@ -1179,8 +1147,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get food_recent_title => 'לעצטע פאָאָדס';
 
   @override
-  String get food_no_favourites =>
-      'ניט קיין באַליבסטע פודז נאָך. צאַפּן האַרץ אויף קיין עסנוואַרג צו ראַטעווען דאָ.';
+  String get food_no_favourites => 'ניט קיין באַליבסטע פודז נאָך. צאַפּן האַרץ אויף קיין עסנוואַרג צו ראַטעווען דאָ.';
 
   @override
   String get food_no_recents => 'ניט לעצטנס לאָגד פודז געפֿונען.';
@@ -1233,8 +1200,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get water_intake_history => 'הייַנט ס וואַסער לאָגס';
 
   @override
-  String get water_no_logs_today =>
-      'קיין וואַסער לאָגד נאָך הייַנט. כיידרייט און צאַפּן אויף אַ שנעל לייגן קנעפּל!';
+  String get water_no_logs_today => 'קיין וואַסער לאָגד נאָך הייַנט. כיידרייט און צאַפּן אויף אַ שנעל לייגן קנעפּל!';
 
   @override
   String get water_adjust_goal => 'סטרויערן די טעגלעך ציל';
@@ -1306,8 +1272,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get health_devices_title => 'קאָננעקטעד דעוויסעס און וועראַבאַלז';
 
   @override
-  String get health_devices_desc =>
-      'פירן פּערד סמאַרטוואַטטשעס, טויגיקייט טראַקערז און געזונט סענסאָרס.';
+  String get health_devices_desc => 'פירן פּערד סמאַרטוואַטטשעס, טויגיקייט טראַקערז און געזונט סענסאָרס.';
 
   @override
   String get health_workout_editor_title => 'רעדאַגירן וואָרקאָוט';
@@ -1407,15 +1372,13 @@ class AppLocalizationsYi extends AppLocalizations {
   String get settings_wear_os_header => 'טראָגן OS Companion אַפּ';
 
   @override
-  String get settings_wear_os_desc =>
-      'ינסטאַלירן די Bloomi קאַכל און קאַמפּלאַקיישאַנז אויף דיין Wear OS וואַך צו קוקן אין קאַלאָריעס, וואַסער און סטעפּס.';
+  String get settings_wear_os_desc => 'ינסטאַלירן די Bloomi קאַכל און קאַמפּלאַקיישאַנז אויף דיין Wear OS וואַך צו קוקן אין קאַלאָריעס, וואַסער און סטעפּס.';
 
   @override
   String get settings_widgets_header => 'ינטעראַקטיווע אַנדרויד ווידזשיץ';
 
   @override
-  String get settings_widgets_desc =>
-      'שטיפט פאַקטיש-צייט ווידזשיץ אויף דיין מיטל פאַרשטעלן פֿאַר רעגע דערהייַנטיקונגען.';
+  String get settings_widgets_desc => 'שטיפט פאַקטיש-צייט ווידזשיץ אויף דיין מיטל פאַרשטעלן פֿאַר רעגע דערהייַנטיקונגען.';
 
   @override
   String get settings_about_header => 'וועגן בלומי';
@@ -1427,8 +1390,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get settings_about_build => 'בויען 100';
 
   @override
-  String get settings_about_credits =>
-      'קראַפטעד מיט זאָרג פֿאַר מיינדפאַל, געזונט לעבעדיק.';
+  String get settings_about_credits => 'קראַפטעד מיט זאָרג פֿאַר מיינדפאַל, געזונט לעבעדיק.';
 
   @override
   String get settings_terms_header => 'תּנאָים און קאָנדיטיאָנס';
@@ -1440,8 +1402,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get settings_delete_header => 'ויסמעקן אַקאַונט & דאַטן';
 
   @override
-  String get settings_delete_warning =>
-      'דעם קאַמף קענען ניט זיין ומקערן. אַלע דיין מילז, ווערקאַוץ, וויטאַל און פּראָפיל וועט זיין פּערמאַנאַנטלי אויסגעמעקט.';
+  String get settings_delete_warning => 'דעם קאַמף קענען ניט זיין ומקערן. אַלע דיין מילז, ווערקאַוץ, וויטאַל און פּראָפיל וועט זיין פּערמאַנאַנטלי אויסגעמעקט.';
 
   @override
   String get settings_delete_confirm_btn => 'פּערמאַנענטלי ויסמעקן';
@@ -1450,8 +1411,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get onboard_welcome_headline => 'ברוכים הבאים צו Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'מילד, מיינדפאַל וועלנאַס טראַקינג דיזיינד אַרום דיין לעבן.';
+  String get onboard_welcome_tagline => 'מילד, מיינדפאַל וועלנאַס טראַקינג דיזיינד אַרום דיין לעבן.';
 
   @override
   String get onboard_step_about => 'וועגן איר';
@@ -1475,8 +1435,7 @@ class AppLocalizationsYi extends AppLocalizations {
   String get onboard_step_sensors_perm => 'שריט קאָונטער סענסאָר';
 
   @override
-  String get onboard_notif_perm =>
-      'מיינדפאַל רימיינדערז און נאָוטאַפאַקיישאַנז';
+  String get onboard_notif_perm => 'מיינדפאַל רימיינדערז און נאָוטאַפאַקיישאַנז';
 
   @override
   String get onboard_camera_perm => 'אַפּאַראַט (באַרקאָדע און פוד סקאַננער)';
@@ -1491,23 +1450,19 @@ class AppLocalizationsYi extends AppLocalizations {
   String get notif_channel_hydration_name => 'הידראַטיאָן נודגעס';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'מילד וואַסער רימיינדערז איבער דעם טאָג';
+  String get notif_channel_hydration_desc => 'מילד וואַסער רימיינדערז איבער דעם טאָג';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'רימיינדערז פֿאַר מאָלצייַט און דערנערונג';
+  String get notif_channel_nutrition_name => 'רימיינדערז פֿאַר מאָלצייַט און דערנערונג';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'דערמאָנונג אַלערץ פֿאַר פרישטיק, לאָנטש און מיטאָג';
+  String get notif_channel_nutrition_desc => 'דערמאָנונג אַלערץ פֿאַר פרישטיק, לאָנטש און מיטאָג';
 
   @override
   String get notif_channel_steps_name => 'שריט מיילסטאָונז';
 
   @override
-  String get notif_channel_steps_desc =>
-      'סעלאַבריישאַנז ווען ריטשינג טעגלעך שריט טאַרגאַץ';
+  String get notif_channel_steps_desc => 'סעלאַבריישאַנז ווען ריטשינג טעגלעך שריט טאַרגאַץ';
 
   @override
   String get notif_channel_vitals_name => 'געזונט & וויטאַל טשעקס';

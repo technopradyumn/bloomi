@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get offline => 'Offline-imik atuineq';
 
   @override
-  String get offline_sub =>
-      'Allanngortiterinerit synkroniseqartassapput attaveqaqqittoqarpat';
+  String get offline_sub => 'Allanngortiterinerit synkroniseqartassapput attaveqaqqittoqarpat';
 
   @override
   String get undo => 'Utertitsineq';
@@ -303,8 +301,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get home_insights_title => 'Ullumikkut Paasissutissat';
 
   @override
-  String get home_quote =>
-      'Peqqissumik toqqakkat mikisut allanngortitsinernik pilersitsisarput.';
+  String get home_quote => 'Peqqissumik toqqakkat mikisut allanngortitsinernik pilersitsisarput.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI-mik sungiusaasuq';
@@ -358,16 +355,13 @@ class AppLocalizationsKl extends AppLocalizations {
   String get food_total_calories => 'Katillugit Kaloriit';
 
   @override
-  String get food_empty_meal =>
-      'Nerisassat tassunga suli nerisassat nalunaarsorneqarsimanngillat';
+  String get food_empty_meal => 'Nerisassat tassunga suli nerisassat nalunaarsorneqarsimanngillat';
 
   @override
-  String get food_empty_diary =>
-      'Ulloq manna nerisassanik nalunaarsortoqanngilaq';
+  String get food_empty_diary => 'Ulloq manna nerisassanik nalunaarsortoqanngilaq';
 
   @override
-  String get food_log_first_meal =>
-      '+ tooruk nerisassat mamartut siulliit nalunaarsorniarlugit';
+  String get food_log_first_meal => '+ tooruk nerisassat mamartut siulliit nalunaarsorniarlugit';
 
   @override
   String get food_quick_add => 'Sukkanniut ilanngussaq';
@@ -394,8 +388,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get food_macro_summary => 'Makronutrientinik agguaassineq';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Qularnanngilaq atortoq una peerniarlugu?';
+  String get food_delete_meal_confirm => 'Qularnanngilaq atortoq una peerniarlugu?';
 
   @override
   String get food_item_deleted => 'Nerisassaq peerneqarpoq';
@@ -430,23 +423,19 @@ class AppLocalizationsKl extends AppLocalizations {
   String get foodSearch_popular => 'Nerisassat nuannarineqarluartut';
 
   @override
-  String get foodSearch_no_results =>
-      'Nerisassat ujaasinernut naleqquttut peqanngillat';
+  String get foodSearch_no_results => 'Nerisassat ujaasinernut naleqquttut peqanngillat';
 
   @override
   String get barcode_title => 'Stregkode-mik scanneri';
 
   @override
-  String get barcode_align =>
-      'Kamerap qalipaataata iluani stregkode-mik naleqqussaaneq';
+  String get barcode_align => 'Kamerap qalipaataata iluani stregkode-mik naleqqussaaneq';
 
   @override
-  String get barcode_not_found =>
-      'Nioqqutissaq paasissutissaavimmi nassaarineqanngilaq';
+  String get barcode_not_found => 'Nioqqutissaq paasissutissaavimmi nassaarineqanngilaq';
 
   @override
-  String get barcode_premium_feature =>
-      'Stregkode-mik scannerneq Bloomi Pro atorlugu atorneqarsinnaavoq';
+  String get barcode_premium_feature => 'Stregkode-mik scannerneq Bloomi Pro atorlugu atorneqarsinnaavoq';
 
   @override
   String get camera_title => 'AI Nerisassanik Skanner';
@@ -509,8 +498,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get water_custom_amount => 'Aningaasat atuuttut';
 
   @override
-  String get water_reminder_tip =>
-      'Ulloq naallugu imeq imertaruk, nukissaq toqqissisimasumik pissarsiariniarlugu.';
+  String get water_reminder_tip => 'Ulloq naallugu imeq imertaruk, nukissaq toqqissisimasumik pissarsiariniarlugu.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -575,8 +563,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get health_sleep_tracking => 'Sinnattumik malinnaaneq';
 
   @override
-  String get health_weight_tracking =>
-      'Oqimaaqatigiinneq & Timimik sananeqaateqarneq';
+  String get health_weight_tracking => 'Oqimaaqatigiinneq & Timimik sananeqaateqarneq';
 
   @override
   String get health_waist_hip => 'Talje-til-Hip-Ratio';
@@ -605,8 +592,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get plan_title => 'Ullormut Pilersaarut';
 
   @override
-  String get plan_weekly_title =>
-      'Sapaatip akunnerani Peqqissutsimut Pilersaarut';
+  String get plan_weekly_title => 'Sapaatip akunnerani Peqqissutsimut Pilersaarut';
 
   @override
   String get plan_calorie_target => 'Kaloriinik anguniagaq';
@@ -630,8 +616,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get plan_coach_advice => 'Bloomi AI-mik sungiusaasutut siunnersuutit';
 
   @override
-  String get plan_generated_title =>
-      'Ullormut pilersaarusiorneq nammineq piumassutsimik';
+  String get plan_generated_title => 'Ullormut pilersaarusiorneq nammineq piumassutsimik';
 
   @override
   String get profile_title => 'Profili';
@@ -682,51 +667,43 @@ class AppLocalizationsKl extends AppLocalizations {
   String get appearance_theme => 'Isikkoq & Tema';
 
   @override
-  String get appearance_theme_sub =>
-      'Taartoq, Qaamasoq, Systemmodus & App-ip tunuliaqutaa toqqagassat';
+  String get appearance_theme_sub => 'Taartoq, Qaamasoq, Systemmodus & App-ip tunuliaqutaa toqqagassat';
 
   @override
   String get permissions => 'Akuersissutit & Systemimut isersinnaaneq';
 
   @override
-  String get permissions_sub =>
-      'Peqqissutsimut attaveqarneq, trinsensorit, GPS, nalunaarutit & Kamera';
+  String get permissions_sub => 'Peqqissutsimut attaveqarneq, trinsensorit, GPS, nalunaarutit & Kamera';
 
   @override
-  String get reminders_notifications =>
-      'Eqqaatissiissutit & Nalunaarutiginninnerit';
+  String get reminders_notifications => 'Eqqaatissiissutit & Nalunaarutiginninnerit';
 
   @override
-  String get reminders_sub =>
-      'Nerisaqarnerup piffissaa, imeq, oqimaassutsimik check-in & unnuinermut eqqaamasassanik';
+  String get reminders_sub => 'Nerisaqarnerup piffissaa, imeq, oqimaassutsimik check-in & unnuinermut eqqaamasassanik';
 
   @override
   String get units_of_measurement => 'Mittarfiit Unitit';
 
   @override
-  String get units_sub =>
-      'Mittarfik (kg, cm, ml, km) imaluunniit imperial (pund, ft/in, fl oz)';
+  String get units_sub => 'Mittarfik (kg, cm, ml, km) imaluunniit imperial (pund, ft/in, fl oz)';
 
   @override
   String get app_language => 'App Oqaatsit';
 
   @override
-  String get language_sub =>
-      'Tuluttut, हिन्दी (hindi), hingliskisut & 195+ nunarsuarmi oqaatsit';
+  String get language_sub => 'Tuluttut, हिन्दी (hindi), hingliskisut & 195+ nunarsuarmi oqaatsit';
 
   @override
   String get home_screen_widgets => 'Angerlarsimaffimmi Widgetit';
 
   @override
-  String get widgets_sub =>
-      'Android-imik atortut: Hub, Trin, Imeq, Nerisassat & Maskot';
+  String get widgets_sub => 'Android-imik atortut: Hub, Trin, Imeq, Nerisassat & Maskot';
 
   @override
   String get wear_os_watch_app => 'OS-imik Ulloriarsiorneq App-imik atuineq';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch-imik ilaqutariit, fliser, ajornartorsiutit & inuunermi pingaaruteqartut';
+  String get wear_os_sub => 'Smartwatch-imik ilaqutariit, fliser, ajornartorsiutit & inuunermi pingaaruteqartut';
 
   @override
   String get goals_wellness => 'ANGUNERSAAT & PISSARSIARSIORNERMUT PAASISSAQ';
@@ -735,15 +712,13 @@ class AppLocalizationsKl extends AppLocalizations {
   String get nutrition_targets => 'Nerisaqarnermut Anguniagassat & Makro Split';
 
   @override
-  String get nutrition_targets_sub =>
-      'Kaloriinik anguniagaq, proteini, kulhydratit, fedt & imermik anguniagaq';
+  String get nutrition_targets_sub => 'Kaloriinik anguniagaq, proteini, kulhydratit, fedt & imermik anguniagaq';
 
   @override
   String get weekly_recap => 'Sapaatip akunnerani Wellness Recap';
 
   @override
-  String get weekly_recap_sub =>
-      'Ullut 7-it kaloriinik agguaqatigiissillugu, makro-ratio & ulloq pitsaanerpaaq';
+  String get weekly_recap_sub => 'Ullut 7-it kaloriinik agguaqatigiissillugu, makro-ratio & ulloq pitsaanerpaaq';
 
   @override
   String get streaks_milestones => 'Streaks & Milestenit';
@@ -758,22 +733,19 @@ class AppLocalizationsKl extends AppLocalizations {
   String get devices_hub => 'Atortut & Smartur Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Peqqissutsimut attaveqarneq, Galaxy-ur, Pixel-ur, Garmin';
+  String get devices_hub_sub => 'Peqqissutsimut attaveqarneq, Galaxy-ur, Pixel-ur, Garmin';
 
   @override
   String get surroundings_weather => 'Eqqaani & Sila';
 
   @override
-  String get surroundings_sub =>
-      'Silaannaap pitsaassusaa (AQI), UV-indeksi & silap pissusaata allanngoriartorneranut siunnersuutit';
+  String get surroundings_sub => 'Silaannaap pitsaassusaa (AQI), UV-indeksi & silap pissusaata allanngoriartorneranut siunnersuutit';
 
   @override
   String get bloomi_pro => 'Bloomi Pro-mik pisartagaqarneq';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI-mik pilersaarummik sungiusaasuq, hjemmeskærmimi widgetit 5-it & pingaaruteqartunik malinnaaneq';
+  String get bloomi_pro_sub => 'AI-mik pilersaarummik sungiusaasuq, hjemmeskærmimi widgetit 5-it & pingaaruteqartunik malinnaaneq';
 
   @override
   String get about_security => 'PILLUGIT & ISULLANNEQ';
@@ -782,51 +754,43 @@ class AppLocalizationsKl extends AppLocalizations {
   String get about_bloomi => 'Bloomi pillugu';
 
   @override
-  String get about_bloomi_sub =>
-      'Immikkuualuttut sanaartorneq, saqqummersitsineq, tunniussineq';
+  String get about_bloomi_sub => 'Immikkuualuttut sanaartorneq, saqqummersitsineq, tunniussineq';
 
   @override
   String get privacy_policy => 'Personvernpolitikki';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-siullermik, atortumi paasissutissanik sanaartorneq';
+  String get privacy_policy_sub => 'Offline-siullermik, atortumi paasissutissanik sanaartorneq';
 
   @override
   String get terms_conditions => 'Atukkat & Piumasaqaatit';
 
   @override
-  String get terms_conditions_sub =>
-      'Sullissinermut piumasaqaatit aamma wellness-imut najoqqutassat';
+  String get terms_conditions_sub => 'Sullissinermut piumasaqaatit aamma wellness-imut najoqqutassat';
 
   @override
   String get delete_account => 'Konto & Data-t piiakkit';
 
   @override
-  String get delete_account_sub =>
-      'Sumiiffinni SQLite-data-t aamma cloud-imi sillimmasiissutit utertinneqarsinnaanngitsumik piiarsinnaavatit';
+  String get delete_account_sub => 'Sumiiffinni SQLite-data-t aamma cloud-imi sillimmasiissutit utertinneqarsinnaanngitsumik piiarsinnaavatit';
 
   @override
-  String get healthy_habits =>
-      'Pilersitsigit sapinngisamik, piujuartumik wellness-imik ileqqut';
+  String get healthy_habits => 'Pilersitsigit sapinngisamik, piujuartumik wellness-imik ileqqut';
 
   @override
   String get all_logs => 'Uanga malinnaavigineqarsimasut Data & Logs';
 
   @override
-  String get search_language =>
-      'Oqaatsit imaluunniit nunap inoqqaavisa allattorsimaffiat malillugu ujarlerneq...';
+  String get search_language => 'Oqaatsit imaluunniit nunap inoqqaavisa allattorsimaffiat malillugu ujarlerneq...';
 
   @override
   String get languages_available => 'Oqaatsit Atorneqarsinnaasut';
 
   @override
-  String get no_matching_languages =>
-      'Oqaatsit naleqquttut nassaarineqanngillat';
+  String get no_matching_languages => 'Oqaatsit naleqquttut nassaarineqanngillat';
 
   @override
-  String get try_searching =>
-      'Nunap inoqqaavisa allattorsimaffiat imaluunniit tuluttut allattorsimaffik atorlugu ujarlerneq misilikkit';
+  String get try_searching => 'Nunap inoqqaavisa allattorsimaffiat imaluunniit tuluttut allattorsimaffik atorlugu ujarlerneq misilikkit';
 
   @override
   String get partially_translated => 'Ilaatigut nutserneqarsimasoq';
@@ -855,8 +819,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get surroundings_humidity => 'Imermik';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Ullumikkut silap pissusaata allanngoriartornerani hydraterluartarit.';
+  String get surroundings_hydration_advice => 'Ullumikkut silap pissusaata allanngoriartornerani hydraterluartarit.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -889,8 +852,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get notifications_empty => 'Nutaanik nalunaaruteqartoqanngilaq';
 
   @override
-  String get notifications_mark_read =>
-      'Tamarmik Atuarsimasutut nalunaarutigiuk';
+  String get notifications_mark_read => 'Tamarmik Atuarsimasutut nalunaarutigiuk';
 
   @override
   String get notifications_clear => 'Tamarmik erseqqissarlugit';
@@ -953,8 +915,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get onboard_welcome => 'Bloomimut tikilluaqqusaagut';
 
   @override
-  String get onboard_sub =>
-      'Illit ikinngutaasoq, offline-siullertut peqqissutsimut nerisaqarnermullu inngiaqatitit.';
+  String get onboard_sub => 'Illit ikinngutaasoq, offline-siullertut peqqissutsimut nerisaqarnermullu inngiaqatitit.';
 
   @override
   String get onboard_get_started => 'Aallartitsigit';
@@ -966,8 +927,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get onboard_skip => 'Aallarit';
 
   @override
-  String get onboard_choose_goal =>
-      'Wellness-imik anguniagassat pingaarnerpaaq sunaava?';
+  String get onboard_choose_goal => 'Wellness-imik anguniagassat pingaarnerpaaq sunaava?';
 
   @override
   String get onboard_goal_weight_loss => 'Sakkukitsumik oqimaassuseq';
@@ -988,19 +948,16 @@ class AppLocalizationsKl extends AppLocalizations {
   String get onboard_lifestyle => 'Ulluinnarni Rutini';
 
   @override
-  String get onboard_permissions_title =>
-      'Akuersissutit & Systemimut isersinnaaneq';
+  String get onboard_permissions_title => 'Akuersissutit & Systemimut isersinnaaneq';
 
   @override
-  String get onboard_permissions_sub =>
-      'Synkroniseringsstep-inut, timersornernut, aamma eqqaamasassanut isertitsigit.';
+  String get onboard_permissions_sub => 'Synkroniseringsstep-inut, timersornernut, aamma eqqaamasassanut isertitsigit.';
 
   @override
   String get onboard_plan_ready_title => 'Pilersaarut Piareersimavoq!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Nerisaqarnermut peqqissutsimullu aqqutissiuussineq ajunngitsoq, nammineq piumassutsimik suliarisimavarput.';
+  String get onboard_plan_ready_sub => 'Nerisaqarnermut peqqissutsimullu aqqutissiuussineq ajunngitsoq, nammineq piumassutsimik suliarisimavarput.';
 
   @override
   String get onboard_enter_bloomi => 'Bloomimut iserit';
@@ -1084,19 +1041,16 @@ class AppLocalizationsKl extends AppLocalizations {
   String get home_unable_load => 'Dashboardimik ikkussinnaanngilaq';
 
   @override
-  String get home_health_permission_req =>
-      'Peqqissutsimut attaveqarnermut akuersissut pisariaqarpoq';
+  String get home_health_permission_req => 'Peqqissutsimut attaveqarnermut akuersissut pisariaqarpoq';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomip Health Connect-imik akuersissummik piumasaqarpoq, iliuusissat ilumoortut, uummallunneq, aamma mobilhjemminut widgetit piffissaq eqqorlugu synkroniserisinnaallugit.';
+  String get home_health_permission_desc => 'Bloomip Health Connect-imik akuersissummik piumasaqarpoq, iliuusissat ilumoortut, uummallunneq, aamma mobilhjemminut widgetit piffissaq eqqorlugu synkroniserisinnaallugit.';
 
   @override
   String get home_allow_health => 'Peqqissutsimut Attaveqarneq Akueriuk';
 
   @override
-  String get home_ready_mindful_day =>
-      'Ulloq eqqarsaatersorluni piareersimavit? ✨';
+  String get home_ready_mindful_day => 'Ulloq eqqarsaatersorluni piareersimavit? ✨';
 
   @override
   String get home_quick_add => 'Sukkanniut ilanngussaq';
@@ -1127,15 +1081,13 @@ class AppLocalizationsKl extends AppLocalizations {
   String get home_details => 'Immikkuualuttut';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Ulluinnarni anguniakkanik nammineq piumassutsimik & AI-mik pilersaarut ammarniarlugu nutarterineq';
+  String get home_upgrade_plan_desc => 'Ulluinnarni anguniakkanik nammineq piumassutsimik & AI-mik pilersaarut ammarniarlugu nutarterineq';
 
   @override
   String get home_unlock => 'Avammut 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'Wellness-imik allaaserisaq sukkasuumik allattorlugu';
+  String get home_quick_log_hint => 'Wellness-imik allaaserisaq sukkasuumik allattorlugu';
 
   @override
   String get food_serving_size => 'Servering Annertussuseq';
@@ -1165,15 +1117,13 @@ class AppLocalizationsKl extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Servering Nerisassat';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Nerisassat naleqquttut iluatsilluartumik annaaneqarput!';
+  String get food_recipe_saved_toast => 'Nerisassat naleqquttut iluatsilluartumik annaaneqarput!';
 
   @override
   String get food_barcode_found => 'Nioqqutissaq Nassaarineqarpoq!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Stregkode taanna ammasumik paasissutissaavimmi nassaarisinnaasimanngilagut. Nerisassatut ilanngussinnaavat.';
+  String get food_barcode_not_found_desc => 'Stregkode taanna ammasumik paasissutissaavimmi nassaarisinnaasimanngilagut. Nerisassatut ilanngussinnaavat.';
 
   @override
   String get food_add_custom_btn => 'Nerisassat Custom-it ilanngukkit';
@@ -1185,8 +1135,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get food_review_items => 'Review Nerisassat Nassaarneqartut';
 
   @override
-  String get food_review_hint =>
-      'Amerlassutsit naleqqussarlugit imaluunniit tunniunneqanngitsut peerlugit';
+  String get food_review_hint => 'Amerlassutsit naleqqussarlugit imaluunniit tunniunneqanngitsut peerlugit';
 
   @override
   String get food_log_selected => 'Log Nerisassat Toqqakkat';
@@ -1198,16 +1147,13 @@ class AppLocalizationsKl extends AppLocalizations {
   String get food_recent_title => 'Nerisassat kingulliit';
 
   @override
-  String get food_no_favourites =>
-      'Suli nerisassat nuannarinerpaasavut. Uani annaasaqarnissamut nerisassat suulluunniit pillugit uummat tooruk.';
+  String get food_no_favourites => 'Suli nerisassat nuannarinerpaasavut. Uani annaasaqarnissamut nerisassat suulluunniit pillugit uummat tooruk.';
 
   @override
-  String get food_no_recents =>
-      'Nerisassat kingullermik nalunaarsorneqarsimasut nassaarineqanngillat.';
+  String get food_no_recents => 'Nerisassat kingullermik nalunaarsorneqarsimasut nassaarineqanngillat.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Ulluinnarni Nerisaqarnermut Detaljer';
+  String get food_nutrition_details_title => 'Ulluinnarni Nerisaqarnermut Detaljer';
 
   @override
   String get food_macro_protein_label => 'Proteinimik avitseqatigiinneq';
@@ -1254,8 +1200,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get water_intake_history => 'Ullumikkut Imeq Logs';
 
   @override
-  String get water_no_logs_today =>
-      'Ullumikkut suli imeq nalunaarsorneqanngilaq. Hydratere aammalu quick add-knappi tooruk!';
+  String get water_no_logs_today => 'Ullumikkut suli imeq nalunaarsorneqanngilaq. Hydratere aammalu quick add-knappi tooruk!';
 
   @override
   String get water_adjust_goal => 'Ullormut anguniagaq naleqqussarlugu';
@@ -1291,8 +1236,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get health_history_trends => 'Oqaluttuarisaanermi pissutsit';
 
   @override
-  String get health_sync_success =>
-      'Peqqissutsimut paasissutissat iluatsilluartumik synkroniseerneqarput!';
+  String get health_sync_success => 'Peqqissutsimut paasissutissat iluatsilluartumik synkroniseerneqarput!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1328,8 +1272,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get health_devices_title => 'Atortut attaveqarfiusut & Wearables';
 
   @override
-  String get health_devices_desc =>
-      'Smartwatchit paarlattuanik, timersornermut malinnaaviit, aamma peqqissutsimut maluginiagassat aqukkit.';
+  String get health_devices_desc => 'Smartwatchit paarlattuanik, timersornermut malinnaaviit, aamma peqqissutsimut maluginiagassat aqukkit.';
 
   @override
   String get health_workout_editor_title => 'Edit Timersorneq';
@@ -1341,8 +1284,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get health_workout_duration_label => 'Sivisussusaa (minutsit)';
 
   @override
-  String get health_workout_calories_label =>
-      'Naatsorsuutigineqartut kaloriit (kcal)';
+  String get health_workout_calories_label => 'Naatsorsuutigineqartut kaloriit (kcal)';
 
   @override
   String get health_workout_date_label => 'Ulloq aamma nalunaaqutaq';
@@ -1387,8 +1329,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get profile_body_stats => 'Timimik Mittarfeqarneq';
 
   @override
-  String get profile_app_preferences =>
-      'Piumasaqaatit & App-ip inissititerneqarnera';
+  String get profile_app_preferences => 'Piumasaqaatit & App-ip inissititerneqarnera';
 
   @override
   String get profile_edit_name_hint => 'Aqqatit';
@@ -1416,34 +1357,28 @@ class AppLocalizationsKl extends AppLocalizations {
   String get profile_gender_other => 'Allat / Oqannginnissaq piumasaraara';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentary (Timersorneq annikitsumik imaluunniit annikitsumik)';
+  String get profile_activity_sedentary => 'Sedentary (Timersorneq annikitsumik imaluunniit annikitsumik)';
 
   @override
-  String get profile_activity_light =>
-      'Qinngasaartumik (ullut 1-3/sapaatip akunnerani)';
+  String get profile_activity_light => 'Qinngasaartumik (ullut 1-3/sapaatip akunnerani)';
 
   @override
-  String get profile_activity_moderate =>
-      'Annertuumik Aktiv (ullut 3-5/sapaatip akunnerani)';
+  String get profile_activity_moderate => 'Annertuumik Aktiv (ullut 3-5/sapaatip akunnerani)';
 
   @override
-  String get profile_activity_very =>
-      'Annertuumik aallaaveqartoq (ullut 6-7/sapaatip akunnerani)';
+  String get profile_activity_very => 'Annertuumik aallaaveqartoq (ullut 6-7/sapaatip akunnerani)';
 
   @override
   String get settings_wear_os_header => 'OS-imik ilaasortaq App-imik atuineq';
 
   @override
-  String get settings_wear_os_desc =>
-      'Wear OS-imi ur-imut Bloomi-mik fliser aamma komplikation ikkukkit, kaloriit, imermik aamma trin-inik qiviarnissamut.';
+  String get settings_wear_os_desc => 'Wear OS-imi ur-imut Bloomi-mik fliser aamma komplikation ikkukkit, kaloriit, imermik aamma trin-inik qiviarnissamut.';
 
   @override
   String get settings_widgets_header => 'Android-imut atortut atorsinnaasut';
 
   @override
-  String get settings_widgets_desc =>
-      'Piffissaq eqqorlugu widgetit atortup hjemmeskærmianut ikkukkit, piaartumik nutarterisoqarnissaanut.';
+  String get settings_widgets_desc => 'Piffissaq eqqorlugu widgetit atortup hjemmeskærmianut ikkukkit, piaartumik nutarterisoqarnissaanut.';
 
   @override
   String get settings_about_header => 'Bloomi pillugu';
@@ -1455,8 +1390,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get settings_about_build => '100-nik sanaartorneq';
 
   @override
-  String get settings_about_credits =>
-      'Eqqarsaatigilluarlugu, peqqissumik inuuneqarnissamut isumaginninnikkut suliarineqarsimavoq.';
+  String get settings_about_credits => 'Eqqarsaatigilluarlugu, peqqissumik inuuneqarnissamut isumaginninnikkut suliarineqarsimavoq.';
 
   @override
   String get settings_terms_header => 'Piumasaqaatit aamma Piumasaqaatit';
@@ -1468,8 +1402,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get settings_delete_header => 'Konto & Data-t piiakkit';
 
   @override
-  String get settings_delete_warning =>
-      'Suliaq taanna unitsinneqarsinnaanngilaq. Nerisassat, timersornerit, vitalit, aamma profilit tamarmik piujuartumik piiarneqassapput.';
+  String get settings_delete_warning => 'Suliaq taanna unitsinneqarsinnaanngilaq. Nerisassat, timersornerit, vitalit, aamma profilit tamarmik piujuartumik piiarneqassapput.';
 
   @override
   String get settings_delete_confirm_btn => 'Permanent-imik piiaaneq';
@@ -1478,8 +1411,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get onboard_welcome_headline => 'Bloomimut tikilluaqqusaavutit ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Sapinngisamik, eqqarsaatersorluni wellness-imik malinnaaneq inuunerpit eqqaani sananeqarsimasoq.';
+  String get onboard_welcome_tagline => 'Sapinngisamik, eqqarsaatersorluni wellness-imik malinnaaneq inuunerpit eqqaani sananeqarsimasoq.';
 
   @override
   String get onboard_step_about => 'Illit pillugu';
@@ -1503,8 +1435,7 @@ class AppLocalizationsKl extends AppLocalizations {
   String get onboard_step_sensors_perm => 'Trin-imik naatsorsuinermik Sensor';
 
   @override
-  String get onboard_notif_perm =>
-      'Mindful Eqqaatissiissutit & Nalunaarutiginninnerit';
+  String get onboard_notif_perm => 'Mindful Eqqaatissiissutit & Nalunaarutiginninnerit';
 
   @override
   String get onboard_camera_perm => 'Kamera (Stregkode & Nerisassanik Scanner)';
@@ -1519,30 +1450,25 @@ class AppLocalizationsKl extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydraterineq Nukiit';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Ulloq naallugu imermik eqqaamasassanik';
+  String get notif_channel_hydration_desc => 'Ulloq naallugu imermik eqqaamasassanik';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Nerisassat & Nerisaqarnermut Eqqaatissiissutit';
+  String get notif_channel_nutrition_name => 'Nerisassat & Nerisaqarnermut Eqqaatissiissutit';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Ullaakkorsiornermut, ullup-qeqqanut, unnukkorsiornermullu eqqaamasassanik mianersoqqussut';
+  String get notif_channel_nutrition_desc => 'Ullaakkorsiornermut, ullup-qeqqanut, unnukkorsiornermullu eqqaamasassanik mianersoqqussut';
 
   @override
   String get notif_channel_steps_name => 'Trin Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Ulluinnarni step-target-it anguneqarneranni nalliuttorsiornerit';
+  String get notif_channel_steps_desc => 'Ulluinnarni step-target-it anguneqarneranni nalliuttorsiornerit';
 
   @override
   String get notif_channel_vitals_name => 'Peqqinneq & Vitals Misissuinerit';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Oqimaaqatigiissitsineq aamma unnuinermi wind-down-imik eqqaamasassanik';
+  String get notif_channel_vitals_desc => 'Oqimaaqatigiissitsineq aamma unnuinermi wind-down-imik eqqaamasassanik';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

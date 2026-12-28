@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get home_insights_title => 'Паянхи ӑнланусем';
 
   @override
-  String get home_quote =>
-      'Пӗчӗк сывлӑхлӑ суйласа илӳсем чечекленекен улшӑнусем тӑваҫҫӗ.';
+  String get home_quote => 'Пӗчӗк сывлӑхлӑ суйласа илӳсем чечекленекен улшӑнусем тӑваҫҫӗ.';
 
   @override
   String get home_ai_coach_tip => 'Блуми ИИ тренерӗ';
@@ -357,22 +355,19 @@ class AppLocalizationsCv extends AppLocalizations {
   String get food_total_calories => 'Пӗтӗмӗшле калори';
 
   @override
-  String get food_empty_meal =>
-      'Ку апат валли хальлӗхе нимӗнле апат-ҫимӗҫ те ҫырса хуман';
+  String get food_empty_meal => 'Ку апат валли хальлӗхе нимӗнле апат-ҫимӗҫ те ҫырса хуман';
 
   @override
   String get food_empty_diary => 'Ҫак кун апат-ҫимӗҫе ҫырса хуман';
 
   @override
-  String get food_log_first_meal =>
-      'Пӗрремӗш тутлӑ апат-ҫимӗҫе ҫырса пыма + пусӑр';
+  String get food_log_first_meal => 'Пӗрремӗш тутлӑ апат-ҫимӗҫе ҫырса пыма + пусӑр';
 
   @override
   String get food_quick_add => 'Хӑвӑрт хуш';
 
   @override
-  String get food_search_hint =>
-      'Апат-ҫимӗҫ, ҫимӗҫсем, дал, роти шыраса тупӑр...';
+  String get food_search_hint => 'Апат-ҫимӗҫ, ҫимӗҫсем, дал, роти шыраса тупӑр...';
 
   @override
   String get food_custom_recipe => 'Ятарлӑ апат-ҫимӗҫ тата рецепт';
@@ -393,8 +388,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get food_macro_summary => 'Макроэлементсен пайланӑвӗ';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Эсир ҫак япалана кӑларса пӑрахасшӑн-и?';
+  String get food_delete_meal_confirm => 'Эсир ҫак япалана кӑларса пӑрахасшӑн-и?';
 
   @override
   String get food_item_deleted => 'Апат-ҫимӗҫе кӑларса пӑрахнӑ';
@@ -429,8 +423,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get foodSearch_popular => 'Халӑх хушшинче анлӑ сарӑлнӑ апат-ҫимӗҫ';
 
   @override
-  String get foodSearch_no_results =>
-      'Сирӗн шыравпа килӗшсе тӑракан апат-ҫимӗҫ ҫук';
+  String get foodSearch_no_results => 'Сирӗн шыравпа килӗшсе тӑракан апат-ҫимӗҫ ҫук';
 
   @override
   String get barcode_title => 'Штрих-код сканерӗ';
@@ -442,8 +435,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get barcode_not_found => 'Продукт базӑра тупӑнман';
 
   @override
-  String get barcode_premium_feature =>
-      'Штрих-кодсене сканерлама Bloomi Pro пулӑшать';
+  String get barcode_premium_feature => 'Штрих-кодсене сканерлама Bloomi Pro пулӑшать';
 
   @override
   String get camera_title => 'ИИ апат-ҫимӗҫ сканерӗ';
@@ -506,8 +498,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get water_custom_amount => 'Ятарлӑ сумма';
 
   @override
-  String get water_reminder_tip =>
-      'Вӑй-хал ҫирӗп пултӑр тесен, кунӗпех тӑтӑшах шыв ӗҫӗр.';
+  String get water_reminder_tip => 'Вӑй-хал ҫирӗп пултӑр тесен, кунӗпех тӑтӑшах шыв ӗҫӗр.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -676,50 +667,43 @@ class AppLocalizationsCv extends AppLocalizations {
   String get appearance_theme => 'Сӑн-сӑпат тата тема';
 
   @override
-  String get appearance_theme_sub =>
-      'Тӗттӗм, ҫутӑ, системӑллӑ режим тата приложени фонӗн опцийӗсем';
+  String get appearance_theme_sub => 'Тӗттӗм, ҫутӑ, системӑллӑ режим тата приложени фонӗн опцийӗсем';
 
   @override
   String get permissions => 'Ирӗксем тата системӑна кӗме ирӗк';
 
   @override
-  String get permissions_sub =>
-      'Сывлӑх ҫыхӑнӑвӗ, утӑм сенсорӗсем, GPS, пӗлтерӳсем тата камера';
+  String get permissions_sub => 'Сывлӑх ҫыхӑнӑвӗ, утӑм сенсорӗсем, GPS, пӗлтерӳсем тата камера';
 
   @override
   String get reminders_notifications => 'Аса илтерӳсем тата пӗлтерӳсем';
 
   @override
-  String get reminders_sub =>
-      'Апат вӑхӑчӗ, шыв, йывӑрӑша тӗрӗслесси тата ҫывӑрма выртас умӗнхи асаилӳсем';
+  String get reminders_sub => 'Апат вӑхӑчӗ, шыв, йывӑрӑша тӗрӗслесси тата ҫывӑрма выртас умӗнхи асаилӳсем';
 
   @override
   String get units_of_measurement => 'Виҫе единицисем';
 
   @override
-  String get units_sub =>
-      'Метрика (кг, см, мл, км) е Империал (фунт, фут/дюйм, фл унци)';
+  String get units_sub => 'Метрика (кг, см, мл, км) е Империал (фунт, фут/дюйм, фл унци)';
 
   @override
   String get app_language => 'Приложени чӗлхи';
 
   @override
-  String get language_sub =>
-      'Акӑлчан, हिन्दी (хинди), хинглиш тата 195+ тӗнчери чӗлхесем';
+  String get language_sub => 'Акӑлчан, हिन्दी (хинди), хинглиш тата 195+ тӗнчери чӗлхесем';
 
   @override
   String get home_screen_widgets => 'Тӗп экран виджетӗсем';
 
   @override
-  String get widgets_sub =>
-      'Чӗрӗ Android виджетсем: Хаб, Утӑмсем, Шыв, Апатлану тата Талисман';
+  String get widgets_sub => 'Чӗрӗ Android виджетсем: Хаб, Утӑмсем, Шыв, Апатлану тата Талисман';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Ӑслӑ сехет юлташӗ, плиткӑсем, йывӑрлӑхсем тата чӗрӗ пурнӑҫ';
+  String get wear_os_sub => 'Ӑслӑ сехет юлташӗ, плиткӑсем, йывӑрлӑхсем тата чӗрӗ пурнӑҫ';
 
   @override
   String get goals_wellness => 'Тӗллевсем тата сывлӑх ҫинчен шухӑшлани';
@@ -728,15 +712,13 @@ class AppLocalizationsCv extends AppLocalizations {
   String get nutrition_targets => 'Апатлану тӗллевӗсем тата макро пайланӑвӗ';
 
   @override
-  String get nutrition_targets_sub =>
-      'Калори тӗллевӗ, белок, углеводсем, ҫу тата шыв тӗллевӗ';
+  String get nutrition_targets_sub => 'Калори тӗллевӗ, белок, углеводсем, ҫу тата шыв тӗллевӗ';
 
   @override
   String get weekly_recap => 'Эрнере пӗрре сывлӑх ҫинчен пӗтӗмлетӳ';
 
   @override
-  String get weekly_recap_sub =>
-      'кунлӑх вӑтам калори, макро шайлашӑвӗ тата чи лайӑх кун';
+  String get weekly_recap_sub => 'кунлӑх вӑтам калори, макро шайлашӑвӗ тата чи лайӑх кун';
 
   @override
   String get streaks_milestones => 'Ҫулсем тата ҫитӗнӳсем';
@@ -751,22 +733,19 @@ class AppLocalizationsCv extends AppLocalizations {
   String get devices_hub => 'Устройствӑсем тата ӑслӑ сехетсен центрӗ';
 
   @override
-  String get devices_hub_sub =>
-      'Сывлӑх ҫыхӑнӑвӗ, Галактика сехечӗ, Пиксель сехечӗ, Гармин';
+  String get devices_hub_sub => 'Сывлӑх ҫыхӑнӑвӗ, Галактика сехечӗ, Пиксель сехечӗ, Гармин';
 
   @override
   String get surroundings_weather => 'Тавралӑх тата ҫанталӑк';
 
   @override
-  String get surroundings_sub =>
-      'Сывлӑш пахалӑхӗ (AQI), УФ индексӗ тата ҫанталӑк гидратаци канашӗсем';
+  String get surroundings_sub => 'Сывлӑш пахалӑхӗ (AQI), УФ индексӗ тата ҫанталӑк гидратаци канашӗсем';
 
   @override
   String get bloomi_pro => 'Bloomi Pro ҫырӑнӑвӗ';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 тӗп экран виджетӗ тата пурнӑҫри виталсене сӑнаса тӑрасси';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 тӗп экран виджетӗ тата пурнӑҫри виталсене сӑнаса тӑрасси';
 
   @override
   String get about_security => 'ҪИНЧЕН & ХӐРӐВЛӐХ';
@@ -775,29 +754,25 @@ class AppLocalizationsCv extends AppLocalizations {
   String get about_bloomi => 'Блуми ҫинчен';
 
   @override
-  String get about_bloomi_sub =>
-      'Строительство спецификацийӗсем, версийӗ, атрибуцийӗсем';
+  String get about_bloomi_sub => 'Строительство спецификацийӗсем, версийӗ, атрибуцийӗсем';
 
   @override
   String get privacy_policy => 'Конфиденциаллӑх политики';
 
   @override
-  String get privacy_policy_sub =>
-      'Офлайн-пӗрремӗш, хатӗр ҫинчи даннӑйсен архитектури';
+  String get privacy_policy_sub => 'Офлайн-пӗрремӗш, хатӗр ҫинчи даннӑйсен архитектури';
 
   @override
   String get terms_conditions => 'Условисем';
 
   @override
-  String get terms_conditions_sub =>
-      'Ӗҫ условийӗсем тата сывлӑх сыхлавӗн йӗркисем';
+  String get terms_conditions_sub => 'Ӗҫ условийӗсем тата сывлӑх сыхлавӗн йӗркисем';
 
   @override
   String get delete_account => 'Аккаунтпа даннӑйсене пӗтерӗр';
 
   @override
-  String get delete_account_sub =>
-      'Вырӑнти SQLite даннӑйӗсене тата пӗлӗтри резерв копийӗсене каялла тавӑрмалла мар ҫухатмалла';
+  String get delete_account_sub => 'Вырӑнти SQLite даннӑйӗсене тата пӗлӗтри резерв копийӗсене каялла тавӑрмалла мар ҫухатмалла';
 
   @override
   String get healthy_habits => 'Ҫемҫе те ҫирӗп сывлӑх йӑлисене йӗркелесе пырӑр';
@@ -815,8 +790,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get no_matching_languages => 'Пӗр пек чӗлхесем тупӑнман';
 
   @override
-  String get try_searching =>
-      'Тӑван ҫыру е акӑлчан орфографийӗ тӑрӑх шыраса пӑхӑр';
+  String get try_searching => 'Тӑван ҫыру е акӑлчан орфографийӗ тӑрӑх шыраса пӑхӑр';
 
   @override
   String get partially_translated => 'Пӗр пайне куҫарнӑ';
@@ -845,8 +819,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get surroundings_humidity => 'Нӳрлӗх';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Хальхи ҫанталӑкра шыв лайӑх ӗҫмелле.';
+  String get surroundings_hydration_advice => 'Хальхи ҫанталӑкра шыв лайӑх ӗҫмелле.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -942,8 +915,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get onboard_welcome => 'Bloomi ҫине хапӑл туса кӗтетпӗр';
 
   @override
-  String get onboard_sub =>
-      'Сирӗн туслӑ, офлайн-пӗрремӗш сывлӑх тата апатлану юлташӗ.';
+  String get onboard_sub => 'Сирӗн туслӑ, офлайн-пӗрремӗш сывлӑх тата апатлану юлташӗ.';
 
   @override
   String get onboard_get_started => 'Пуҫла';
@@ -979,15 +951,13 @@ class AppLocalizationsCv extends AppLocalizations {
   String get onboard_permissions_title => 'Ирӗксем тата системӑна кӗме ирӗк';
 
   @override
-  String get onboard_permissions_sub =>
-      'Синхронизаци утӑмӗсене, тренировкӑсене тата аса илтерӳсене кӗме ирӗк парӑр.';
+  String get onboard_permissions_sub => 'Синхронизаци утӑмӗсене, тренировкӑсене тата аса илтерӳсене кӗме ирӗк парӑр.';
 
   @override
   String get onboard_plan_ready_title => 'Сирӗн ятарлӑ план хатӗр!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Эпир сирӗн валли ҫемҫе, персонализациленӗ апатлану тата сывлӑх ҫул-йӗр карттине хатӗрлерӗмӗр.';
+  String get onboard_plan_ready_sub => 'Эпир сирӗн валли ҫемҫе, персонализациленӗ апатлану тата сывлӑх ҫул-йӗр карттине хатӗрлерӗмӗр.';
 
   @override
   String get onboard_enter_bloomi => 'Bloomi кӗрӗр';
@@ -1074,8 +1044,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get home_health_permission_req => 'Health Connect ирӗкӗ кирлӗ';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi чӑн-чӑн утӑмсене, чӗре таппи тата куҫса ҫӳрекен ҫурт виджетӗсене чӑн вӑхӑтра синхронизацилеме Health Connect ирӗкне ыйтать.';
+  String get home_health_permission_desc => 'Bloomi чӑн-чӑн утӑмсене, чӗре таппи тата куҫса ҫӳрекен ҫурт виджетӗсене чӑн вӑхӑтра синхронизацилеме Health Connect ирӗкне ыйтать.';
 
   @override
   String get home_allow_health => 'Сывлӑх ҫыхӑнӑвне ирӗк парӑр';
@@ -1112,8 +1081,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get home_details => 'Тӗплӗнрех';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Персонализациленӗ кулленхи тӗллевсене тата ИИ планне уҫма ҫӗнетмелле';
+  String get home_upgrade_plan_desc => 'Персонализациленӗ кулленхи тӗллевсене тата ИИ планне уҫма ҫӗнетмелле';
 
   @override
   String get home_unlock => 'Уҫӑр 👑';
@@ -1149,15 +1117,13 @@ class AppLocalizationsCv extends AppLocalizations {
   String get food_recipe_per_serving => 'Пӗр порци апатланӑвӗ';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Ятарлӑ апат-ҫимӗҫе ӑнӑҫлӑн перекетленӗ!';
+  String get food_recipe_saved_toast => 'Ятарлӑ апат-ҫимӗҫе ӑнӑҫлӑн перекетленӗ!';
 
   @override
   String get food_barcode_found => 'Продукт тупӑнчӗ!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Эпир ҫак штрих-кода уҫӑ базӑра тупаймарӑмӑр. Ӑна ятарлӑ апат пек хушма пулать.';
+  String get food_barcode_not_found_desc => 'Эпир ҫак штрих-кода уҫӑ базӑра тупаймарӑмӑр. Ӑна ятарлӑ апат пек хушма пулать.';
 
   @override
   String get food_add_custom_btn => 'Ятарлӑ апат-ҫимӗҫ хушӑр';
@@ -1169,8 +1135,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get food_review_items => 'Тупнӑ апат-ҫимӗҫе пӑхса тухӑр';
 
   @override
-  String get food_review_hint =>
-      'Йышсене тӳрлетӗр е паллӑ мар япалана кӑларса пӑрахӑр';
+  String get food_review_hint => 'Йышсене тӳрлетӗр е паллӑ мар япалана кӑларса пӑрахӑр';
 
   @override
   String get food_log_selected => 'Суйласа илнӗ апат-ҫимӗҫе ҫырса хурӑр';
@@ -1182,12 +1147,10 @@ class AppLocalizationsCv extends AppLocalizations {
   String get food_recent_title => 'Юлашки апат-ҫимӗҫ';
 
   @override
-  String get food_no_favourites =>
-      'Юратнӑ апат-ҫимӗҫ ҫук-ха. Кунта перекетлеме кирек мӗнле апат-ҫимӗҫе те чӗререн ҫапӑр.';
+  String get food_no_favourites => 'Юратнӑ апат-ҫимӗҫ ҫук-ха. Кунта перекетлеме кирек мӗнле апат-ҫимӗҫе те чӗререн ҫапӑр.';
 
   @override
-  String get food_no_recents =>
-      'Нумаях пулмасть ҫырса илнӗ апат-ҫимӗҫ тупӑнман.';
+  String get food_no_recents => 'Нумаях пулмасть ҫырса илнӗ апат-ҫимӗҫ тупӑнман.';
 
   @override
   String get food_nutrition_details_title => 'Кулленхи апатлану ҫинчен';
@@ -1237,8 +1200,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get water_intake_history => 'Паянхи шыв ҫырӑвӗсем';
 
   @override
-  String get water_no_logs_today =>
-      'Паян шыв ҫук-ха. Шыв ӗҫтерӗр те хӑвӑрт хушмалли кнопкӑна пусӑр!';
+  String get water_no_logs_today => 'Паян шыв ҫук-ха. Шыв ӗҫтерӗр те хӑвӑрт хушмалли кнопкӑна пусӑр!';
 
   @override
   String get water_adjust_goal => 'Кулленхи тӗллеве тӳрлетӗр';
@@ -1274,8 +1236,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get health_history_trends => 'Историллӗ юхӑмсем';
 
   @override
-  String get health_sync_success =>
-      'Сывлӑх даннӑйӗсем ӑнӑҫлӑн синхронизациленнӗ!';
+  String get health_sync_success => 'Сывлӑх даннӑйӗсем ӑнӑҫлӑн синхронизациленнӗ!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1308,12 +1269,10 @@ class AppLocalizationsCv extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Ҫыхӑннӑ хатӗрсем тата тӑхӑнмалли хатӗрсем';
+  String get health_devices_title => 'Ҫыхӑннӑ хатӗрсем тата тӑхӑнмалли хатӗрсем';
 
   @override
-  String get health_devices_desc =>
-      'Мӑшӑрлӑ ӑслӑ сехетсене, фитнес-трекерсене тата сывлӑх сенсорӗсене тытса пырӑр.';
+  String get health_devices_desc => 'Мӑшӑрлӑ ӑслӑ сехетсене, фитнес-трекерсене тата сывлӑх сенсорӗсене тытса пырӑр.';
 
   @override
   String get health_workout_editor_title => 'Тӳрлетӳ тренировки';
@@ -1331,8 +1290,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get health_workout_date_label => 'Кун тата вӑхӑт';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'Сирӗн персонализациленӗ ҫул-йӗр картти';
+  String get plan_daily_wellness_roadmap => 'Сирӗн персонализациленӗ ҫул-йӗр картти';
 
   @override
   String get plan_morning_routine => 'Ирхи йӗрке';
@@ -1399,8 +1357,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get profile_gender_other => 'Ытти / Каласшӑн мар';
 
   @override
-  String get profile_activity_sedentary =>
-      'Ларса ҫӳрекен (сахал е пачах та хусканусем туман)';
+  String get profile_activity_sedentary => 'Ларса ҫӳрекен (сахал е пачах та хусканусем туман)';
 
   @override
   String get profile_activity_light => 'Ҫӑмӑл хастар (1-3 кун/эрне)';
@@ -1415,15 +1372,13 @@ class AppLocalizationsCv extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Калори, шыв тата утӑмсем ҫине пӑхма Wear OS сехечӗ ҫине Bloomi плиткине тата йывӑрлӑхне вырнаҫтарӑр.';
+  String get settings_wear_os_desc => 'Калори, шыв тата утӑмсем ҫине пӑхма Wear OS сехечӗ ҫине Bloomi плиткине тата йывӑрлӑхне вырнаҫтарӑр.';
 
   @override
   String get settings_widgets_header => 'Интерактивлӑ Android виджетсем';
 
   @override
-  String get settings_widgets_desc =>
-      'Ҫийӗнчех ҫӗнетме хӑвӑрӑн устройствӑн тӗп экранӗ ҫине чӑн-чӑн вӑхӑтри виджетсене ҫирӗплетӗр.';
+  String get settings_widgets_desc => 'Ҫийӗнчех ҫӗнетме хӑвӑрӑн устройствӑн тӗп экранӗ ҫине чӑн-чӑн вӑхӑтри виджетсене ҫирӗплетӗр.';
 
   @override
   String get settings_about_header => 'Блуми ҫинчен';
@@ -1447,8 +1402,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get settings_delete_header => 'Аккаунтпа даннӑйсене пӗтерӗр';
 
   @override
-  String get settings_delete_warning =>
-      'Ку ӗҫе каялла тавӑрма май ҫук. Сирӗн мӗнпур апат-ҫимӗҫ, тренировкӑсем, пурнӑҫ ҫинчен калакан даннӑйсем тата профиль яланлӑхах пӗтӗҫ.';
+  String get settings_delete_warning => 'Ку ӗҫе каялла тавӑрма май ҫук. Сирӗн мӗнпур апат-ҫимӗҫ, тренировкӑсем, пурнӑҫ ҫинчен калакан даннӑйсем тата профиль яланлӑхах пӗтӗҫ.';
 
   @override
   String get settings_delete_confirm_btn => 'Яланлӑхах пӗтермелле';
@@ -1457,8 +1411,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get onboard_welcome_headline => 'Bloomi ҫине хапӑл туса кӗтетпӗр ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Сирӗн пурнӑҫ тавра йӗркеленӗ ҫемҫе, ӑслӑ сывлӑх сыхлавӗ.';
+  String get onboard_welcome_tagline => 'Сирӗн пурнӑҫ тавра йӗркеленӗ ҫемҫе, ӑслӑ сывлӑх сыхлавӗ.';
 
   @override
   String get onboard_step_about => 'Сирӗн ҫинчен';
@@ -1485,8 +1438,7 @@ class AppLocalizationsCv extends AppLocalizations {
   String get onboard_notif_perm => 'Ӑслӑ асаилӳсемпе пӗлтерӳсем';
 
   @override
-  String get onboard_camera_perm =>
-      'Камера (штрих-код тата апат-ҫимӗҫ сканерӗ)';
+  String get onboard_camera_perm => 'Камера (штрих-код тата апат-ҫимӗҫ сканерӗ)';
 
   @override
   String get onboard_grant_permissions => 'Ирӗксем парӑр';
@@ -1498,30 +1450,25 @@ class AppLocalizationsCv extends AppLocalizations {
   String get notif_channel_hydration_name => 'Гидратаци ҫивӗчлӗхӗсем';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Кунӗпех ҫемҫе шыв аса илтерекенсем';
+  String get notif_channel_hydration_desc => 'Кунӗпех ҫемҫе шыв аса илтерекенсем';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Апат тата апатлану ҫинчен аса илтерекенсем';
+  String get notif_channel_nutrition_name => 'Апат тата апатлану ҫинчен аса илтерекенсем';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Ирхи, кӑнтӑрлахи тата каҫхи апат ҫинчен аса илтерекен сигналсем';
+  String get notif_channel_nutrition_desc => 'Ирхи, кӑнтӑрлахи тата каҫхи апат ҫинчен аса илтерекен сигналсем';
 
   @override
   String get notif_channel_steps_name => 'Утӑм ҫул-йӗрӗсем';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Кулленхи утӑм тӗллевӗсене пурнӑҫланӑ чухнехи уявсем';
+  String get notif_channel_steps_desc => 'Кулленхи утӑм тӗллевӗсене пурнӑҫланӑ чухнехи уявсем';
 
   @override
   String get notif_channel_vitals_name => 'Сывлӑх тата пурнӑҫ шайне тӗрӗслесси';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Йывӑрӑш тата ҫывӑрма выртас умӗнхи ҫил ҫинчен аса илтерекенсем';
+  String get notif_channel_vitals_desc => 'Йывӑрӑш тата ҫывӑрма выртас умӗнхи ҫил ҫинчен аса илтерекенсем';
 
   @override
   String get notif_action_log_water => '💧 Лог +250мл';

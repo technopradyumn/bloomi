@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -362,8 +361,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get food_empty_diary => 'ʻAʻohe meaʻai i kākau ʻia no kēia lā';
 
   @override
-  String get food_log_first_meal =>
-      'Kaomi + no ka hoʻopaʻa inoa ʻana i kāu ʻai ʻono mua';
+  String get food_log_first_meal => 'Kaomi + no ka hoʻopaʻa inoa ʻana i kāu ʻai ʻono mua';
 
   @override
   String get food_quick_add => 'Hoʻohui wikiwiki';
@@ -431,15 +429,13 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get barcode_title => 'ʻO ka mākaʻikaʻi barcode';
 
   @override
-  String get barcode_align =>
-      'E hoʻopololei i ka barcode i loko o ka pahu pahupaʻikiʻi';
+  String get barcode_align => 'E hoʻopololei i ka barcode i loko o ka pahu pahupaʻikiʻi';
 
   @override
   String get barcode_not_found => 'ʻAʻole ʻike ʻia ka huahana ma ka waihona';
 
   @override
-  String get barcode_premium_feature =>
-      'Loaʻa ka nānā ʻana i ka barcode me Bloomi Pro';
+  String get barcode_premium_feature => 'Loaʻa ka nānā ʻana i ka barcode me Bloomi Pro';
 
   @override
   String get camera_title => 'ʻAi ʻAi ʻAi';
@@ -502,8 +498,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get water_custom_amount => 'Ka nui maʻamau';
 
   @override
-  String get water_reminder_tip =>
-      'E inu mau i ka wai a puni ka lā no ka ikehu mau.';
+  String get water_reminder_tip => 'E inu mau i ka wai a puni ka lā no ka ikehu mau.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -672,50 +667,43 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get appearance_theme => 'Nānā a me ke kumuhana';
 
   @override
-  String get appearance_theme_sub =>
-      'Pōʻeleʻele, Māmā, ʻAno Pūnaehana & Nā Koho Kākoʻo App';
+  String get appearance_theme_sub => 'Pōʻeleʻele, Māmā, ʻAno Pūnaehana & Nā Koho Kākoʻo App';
 
   @override
   String get permissions => 'Nā ʻae a me ke komo pūnaewele';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Step Sensors, GPS, Notifications & Camera';
+  String get permissions_sub => 'Health Connect, Step Sensors, GPS, Notifications & Camera';
 
   @override
   String get reminders_notifications => 'Hoʻomanaʻo & Hoʻolaha';
 
   @override
-  String get reminders_sub =>
-      'ʻO ka manawa ʻai, ka wai, ka nānā ʻana i ke kaumaha a me ka hoʻomanaʻo ʻana i ka wā moe';
+  String get reminders_sub => 'ʻO ka manawa ʻai, ka wai, ka nānā ʻana i ke kaumaha a me ka hoʻomanaʻo ʻana i ka wā moe';
 
   @override
   String get units_of_measurement => 'Unite o Ana';
 
   @override
-  String get units_sub =>
-      'Metric (kg, knm, ml, km) a i ʻole Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, knm, ml, km) a i ʻole Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'App Language';
 
   @override
-  String get language_sub =>
-      'English, हिन्दी (Hindi), Hinglish & 195+ mau ʻōlelo honua';
+  String get language_sub => 'English, हिन्दी (Hindi), Hinglish & 195+ mau ʻōlelo honua';
 
   @override
   String get home_screen_widgets => 'Nā ʻōkuhi pale home';
 
   @override
-  String get widgets_sub =>
-      'Nā widget Android ola: Hub, Steps, Water, Nutrition & Mascot';
+  String get widgets_sub => 'Nā widget Android ola: Hub, Steps, Water, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'ʻO ka hoa Smartwatch, nā tile, nā pilikia a me nā mea ola';
+  String get wear_os_sub => 'ʻO ka hoa Smartwatch, nā tile, nā pilikia a me nā mea ola';
 
   @override
   String get goals_wellness => 'NA PAHUNUI & NUI';
@@ -724,15 +712,13 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get nutrition_targets => 'Nā Pahu Nutrition & Māhele Macro';
 
   @override
-  String get nutrition_targets_sub =>
-      'Calorie target, protein, carbs, fat & water goal';
+  String get nutrition_targets_sub => 'Calorie target, protein, carbs, fat & water goal';
 
   @override
   String get weekly_recap => 'ʻO ka hoʻoponopono olakino olakino';
 
   @override
-  String get weekly_recap_sub =>
-      '7-lā calorie awelika, macro ratio & lā maikaʻi loa';
+  String get weekly_recap_sub => '7-lā calorie awelika, macro ratio & lā maikaʻi loa';
 
   @override
   String get streaks_milestones => 'Nā kaha a me nā Milestone';
@@ -747,22 +733,19 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get devices_hub => 'Nā hāmeʻa & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Ka puni a me ka lewa';
 
   @override
-  String get surroundings_sub =>
-      'ʻO ka maikaʻi o ka ea (AQI), ka helu UV a me nā ʻōlelo aʻoaʻo hoʻomaʻemaʻe ʻana i ka wā';
+  String get surroundings_sub => 'ʻO ka maikaʻi o ka ea (AQI), ka helu UV a me nā ʻōlelo aʻoaʻo hoʻomaʻemaʻe ʻana i ka wā';
 
   @override
   String get bloomi_pro => 'Kakau inoa Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'ʻO AI Plan Coach, 5 mau hāmeʻa home a me nā mea hoʻoikaika kino';
+  String get bloomi_pro_sub => 'ʻO AI Plan Coach, 5 mau hāmeʻa home a me nā mea hoʻoikaika kino';
 
   @override
   String get about_security => 'NO KA & PALU';
@@ -777,22 +760,19 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get privacy_policy => 'Kulekele pilikino';
 
   @override
-  String get privacy_policy_sub =>
-      'Pahemo-mua, hoʻolālā ʻikepili ma ka polokalamu';
+  String get privacy_policy_sub => 'Pahemo-mua, hoʻolālā ʻikepili ma ka polokalamu';
 
   @override
   String get terms_conditions => 'Nā Kūlana a me nā Kūlana';
 
   @override
-  String get terms_conditions_sub =>
-      'Nā ʻōlelo aʻoaʻo o ka lawelawe a me ke olakino';
+  String get terms_conditions_sub => 'Nā ʻōlelo aʻoaʻo o ka lawelawe a me ke olakino';
 
   @override
   String get delete_account => 'Holoi moʻokāki & ʻikepili';
 
   @override
-  String get delete_account_sub =>
-      'Holoi hiki ʻole ke hoʻololi i ka ʻikepili SQLite kūloko a me nā waihona kapuaʻi';
+  String get delete_account_sub => 'Holoi hiki ʻole ke hoʻololi i ka ʻikepili SQLite kūloko a me nā waihona kapuaʻi';
 
   @override
   String get healthy_habits => 'E kūkulu i nā ʻano olakino maikaʻi a mau loa';
@@ -801,8 +781,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get all_logs => 'ʻO kaʻu ʻikepili i mālama ʻia a me nā moʻolelo';
 
   @override
-  String get search_language =>
-      'Huli ma ka ʻōlelo a i ʻole ka palapala ʻōiwi...';
+  String get search_language => 'Huli ma ka ʻōlelo a i ʻole ka palapala ʻōiwi...';
 
   @override
   String get languages_available => 'Loaʻa nā ʻōlelo';
@@ -811,8 +790,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get no_matching_languages => 'ʻAʻohe ʻōlelo i ʻike ʻia';
 
   @override
-  String get try_searching =>
-      'E hoʻāʻo e ʻimi ma ka palapala ʻōiwi a i ʻole ka ʻōlelo Pelekania';
+  String get try_searching => 'E hoʻāʻo e ʻimi ma ka palapala ʻōiwi a i ʻole ka ʻōlelo Pelekania';
 
   @override
   String get partially_translated => 'Unuhi hapa';
@@ -841,8 +819,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get surroundings_humidity => 'Ka haʻahaʻa';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Noho maikaʻi i ka wai i nā kūlana o kēia manawa.';
+  String get surroundings_hydration_advice => 'Noho maikaʻi i ka wai i nā kūlana o kēia manawa.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -919,8 +896,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   }
 
   @override
-  String get reminders_weight_title =>
-      'Ke kaupaona ʻana i kēlā me kēia pule ⚖️';
+  String get reminders_weight_title => 'Ke kaupaona ʻana i kēlā me kēia pule ⚖️';
 
   @override
   String reminders_weight_body(Object time) {
@@ -939,8 +915,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get onboard_welcome => 'Welina mai iā Bloomi';
 
   @override
-  String get onboard_sub =>
-      'ʻO kou hoa aloha, hoʻopahemo-mua i ke olakino a me ka meaʻai.';
+  String get onboard_sub => 'ʻO kou hoa aloha, hoʻopahemo-mua i ke olakino a me ka meaʻai.';
 
   @override
   String get onboard_get_started => 'E hoʻomaka';
@@ -961,8 +936,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get onboard_goal_muscle => 'Loaʻa i ka ʻiʻo a me ka ikaika';
 
   @override
-  String get onboard_goal_energy =>
-      'ʻO ka ikaika a me ke ola o kēlā me kēia lā';
+  String get onboard_goal_energy => 'ʻO ka ikaika a me ke ola o kēlā me kēia lā';
 
   @override
   String get onboard_goal_habits => 'ʻAi Noʻonoʻo Ola';
@@ -977,15 +951,13 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get onboard_permissions_title => 'Nā ʻae a me ke komo pūnaewele';
 
   @override
-  String get onboard_permissions_sub =>
-      'Hāʻawi i ke komo i nā ʻanuʻu sync, nā hoʻomaʻamaʻa, a me nā hoʻomanaʻo.';
+  String get onboard_permissions_sub => 'Hāʻawi i ke komo i nā ʻanuʻu sync, nā hoʻomaʻamaʻa, a me nā hoʻomanaʻo.';
 
   @override
   String get onboard_plan_ready_title => 'Ua mākaukau kāu hoʻolālā maʻamau!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Ua hana mākou i kahi palapala ʻai meaʻai maʻalahi, pilikino a me ka maikaʻi no ʻoe wale nō.';
+  String get onboard_plan_ready_sub => 'Ua hana mākou i kahi palapala ʻai meaʻai maʻalahi, pilikino a me ka maikaʻi no ʻoe wale nō.';
 
   @override
   String get onboard_enter_bloomi => 'Komo Bloomi';
@@ -1072,8 +1044,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get home_health_permission_req => 'Pono ka ʻae Hoʻohui Ola';
 
   @override
-  String get home_health_permission_desc =>
-      'Pono ʻo Bloomi i ka ʻae ʻana i ka Health Connect e huki i nā ʻanuʻu maoli, ka puʻuwai puʻuwai, a me ka hoʻonohonoho ʻana i nā widget home kelepona i ka manawa maoli.';
+  String get home_health_permission_desc => 'Pono ʻo Bloomi i ka ʻae ʻana i ka Health Connect e huki i nā ʻanuʻu maoli, ka puʻuwai puʻuwai, a me ka hoʻonohonoho ʻana i nā widget home kelepona i ka manawa maoli.';
 
   @override
   String get home_allow_health => 'E ʻae iā Health Connect';
@@ -1099,8 +1070,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get home_tap_water_tracker => 'Paʻi no ka mea mālama wai 💧';
 
   @override
-  String get home_water_goal_reached =>
-      'Ua hiki i ka pahuhopu i kēlā me kēia lā 🎉';
+  String get home_water_goal_reached => 'Ua hiki i ka pahuhopu i kēlā me kēia lā 🎉';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1111,8 +1081,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get home_details => 'Nā kikoʻī';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Hoʻonui e wehe i nā pahuhopu i kēlā me kēia lā a me ka hoʻolālā AI';
+  String get home_upgrade_plan_desc => 'Hoʻonui e wehe i nā pahuhopu i kēlā me kēia lā a me ka hoʻolālā AI';
 
   @override
   String get home_unlock => 'Wehe i ka 👑';
@@ -1154,8 +1123,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get food_barcode_found => 'Huahana Loaʻa!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'ʻAʻole hiki iā mākou ke loaʻa kēia barcode ma ka waihona hāmama. Hiki iā ʻoe ke hoʻohui iā ia ma ke ʻano he meaʻai maʻamau.';
+  String get food_barcode_not_found_desc => 'ʻAʻole hiki iā mākou ke loaʻa kēia barcode ma ka waihona hāmama. Hiki iā ʻoe ke hoʻohui iā ia ma ke ʻano he meaʻai maʻamau.';
 
   @override
   String get food_add_custom_btn => 'Hoʻohui i nā meaʻai maʻamau';
@@ -1167,8 +1135,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get food_review_items => 'Nānā i nā meaʻai i ʻike ʻia';
 
   @override
-  String get food_review_hint =>
-      'Hoʻoponopono i ka nui a i ʻole wehe i kekahi mea ʻike ʻole ʻia';
+  String get food_review_hint => 'Hoʻoponopono i ka nui a i ʻole wehe i kekahi mea ʻike ʻole ʻia';
 
   @override
   String get food_log_selected => 'Log Nā meaʻai i wae ʻia';
@@ -1180,8 +1147,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get food_recent_title => 'Nā Meaʻai Hou';
 
   @override
-  String get food_no_favourites =>
-      'ʻAʻohe meaʻai punahele i kēia manawa. E kaomi i ka naʻau i kekahi meaʻai e mālama ai ma ʻaneʻi.';
+  String get food_no_favourites => 'ʻAʻohe meaʻai punahele i kēia manawa. E kaomi i ka naʻau i kekahi meaʻai e mālama ai ma ʻaneʻi.';
 
   @override
   String get food_no_recents => 'ʻAʻohe meaʻai i hoʻopaʻa inoa hou ʻia.';
@@ -1234,12 +1200,10 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get water_intake_history => 'Nā Loko Wai o kēia lā';
 
   @override
-  String get water_no_logs_today =>
-      'ʻAʻohe wai i hoʻopaʻa ʻia i kēia lā. Hydrate a paʻi i kahi pihi hoʻohui wikiwiki!';
+  String get water_no_logs_today => 'ʻAʻohe wai i hoʻopaʻa ʻia i kēia lā. Hydrate a paʻi i kahi pihi hoʻohui wikiwiki!';
 
   @override
-  String get water_adjust_goal =>
-      'Hoʻoponopono i ka pahuhopu o kēlā me kēia lā';
+  String get water_adjust_goal => 'Hoʻoponopono i ka pahuhopu o kēlā me kēia lā';
 
   @override
   String get health_connect_banner => 'Hoʻopili ʻia me Health Connect';
@@ -1308,8 +1272,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get health_devices_title => 'Nā mea hoʻopili a me nā mea komo';
 
   @override
-  String get health_devices_desc =>
-      'Hoʻoponopono i nā wati akamai i hui pū ʻia, nā mea hoʻomaʻamaʻa kino, a me nā mea ʻike olakino.';
+  String get health_devices_desc => 'Hoʻoponopono i nā wati akamai i hui pū ʻia, nā mea hoʻomaʻamaʻa kino, a me nā mea ʻike olakino.';
 
   @override
   String get health_workout_editor_title => 'Hoʻoponopono Workout';
@@ -1348,8 +1311,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get plan_targets_title => 'Nā Pahuhopu Ola';
 
   @override
-  String get plan_calorie_budget_label =>
-      'ʻO ke kālā Calorie o kēlā me kēia lā';
+  String get plan_calorie_budget_label => 'ʻO ke kālā Calorie o kēlā me kēia lā';
 
   @override
   String get plan_water_budget_label => 'Pahu Wai i kēlā me kēia lā';
@@ -1392,19 +1354,16 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get profile_gender_female => 'Wahine';
 
   @override
-  String get profile_gender_other =>
-      'ʻO nā mea ʻē aʻe / makemake ʻole e ʻōlelo';
+  String get profile_gender_other => 'ʻO nā mea ʻē aʻe / makemake ʻole e ʻōlelo';
 
   @override
-  String get profile_activity_sedentary =>
-      'Noho noho (Liʻiliʻi a ʻaʻole hoʻoikaika kino)';
+  String get profile_activity_sedentary => 'Noho noho (Liʻiliʻi a ʻaʻole hoʻoikaika kino)';
 
   @override
   String get profile_activity_light => 'Hoʻoikaika māmā (1-3 lā / pule)';
 
   @override
-  String get profile_activity_moderate =>
-      'Hoʻoikaika maʻalahi (3-5 mau lā / pule)';
+  String get profile_activity_moderate => 'Hoʻoikaika maʻalahi (3-5 mau lā / pule)';
 
   @override
   String get profile_activity_very => 'Hoʻoikaika loa (6-7 lā / pule)';
@@ -1413,15 +1372,13 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'E hoʻouka i ka tile Bloomi a me ka hoʻopiʻi ma kāu wati Wear OS e nānā i nā calorie, ka wai, a me nā ʻanuʻu.';
+  String get settings_wear_os_desc => 'E hoʻouka i ka tile Bloomi a me ka hoʻopiʻi ma kāu wati Wear OS e nānā i nā calorie, ka wai, a me nā ʻanuʻu.';
 
   @override
   String get settings_widgets_header => 'Nā hāmeʻa Android pāʻani';
 
   @override
-  String get settings_widgets_desc =>
-      'E hoʻopaʻa i nā widget manawa maoli ma ka pale home o kāu kelepona no ka hoʻonui koke.';
+  String get settings_widgets_desc => 'E hoʻopaʻa i nā widget manawa maoli ma ka pale home o kāu kelepona no ka hoʻonui koke.';
 
   @override
   String get settings_about_header => 'No Bloomi';
@@ -1433,8 +1390,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get settings_about_build => 'Kukulu 100';
 
   @override
-  String get settings_about_credits =>
-      'Hana ʻia me ka mālama no ka noʻonoʻo, ola olakino.';
+  String get settings_about_credits => 'Hana ʻia me ka mālama no ka noʻonoʻo, ola olakino.';
 
   @override
   String get settings_terms_header => 'Nā Kūlana a me nā Kūlana';
@@ -1446,8 +1402,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get settings_delete_header => 'Holoi moʻokāki & ʻikepili';
 
   @override
-  String get settings_delete_warning =>
-      'ʻAʻole hiki ke hoʻopau ʻia kēia hana. E holoi mau ʻia kāu mau meaʻai a pau, nā hoʻomaʻamaʻa, nā mea ola a me nā ʻaoʻao.';
+  String get settings_delete_warning => 'ʻAʻole hiki ke hoʻopau ʻia kēia hana. E holoi mau ʻia kāu mau meaʻai a pau, nā hoʻomaʻamaʻa, nā mea ola a me nā ʻaoʻao.';
 
   @override
   String get settings_delete_confirm_btn => 'Holoi mau';
@@ -1456,8 +1411,7 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get onboard_welcome_headline => 'Welina mai iā Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Hoʻolālā maikaʻi a noʻonoʻo noʻonoʻo a puni kou ola.';
+  String get onboard_welcome_tagline => 'Hoʻolālā maikaʻi a noʻonoʻo noʻonoʻo a puni kou ola.';
 
   @override
   String get onboard_step_about => 'E pili ana iā ʻoe';
@@ -1502,22 +1456,19 @@ class AppLocalizationsHaw extends AppLocalizations {
   String get notif_channel_nutrition_name => 'Mea Hoʻomanaʻo Meaʻai & Meaʻai';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'ʻO ka ʻaina kakahiaka, ka ʻaina awakea, a me ka ʻaina ahiahi';
+  String get notif_channel_nutrition_desc => 'ʻO ka ʻaina kakahiaka, ka ʻaina awakea, a me ka ʻaina ahiahi';
 
   @override
   String get notif_channel_steps_name => 'KaʻAnuʻu Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'ʻO nā hoʻolauleʻa i ka wā e hiki ai i nā pahuhopu i kēlā me kēia lā';
+  String get notif_channel_steps_desc => 'ʻO nā hoʻolauleʻa i ka wā e hiki ai i nā pahuhopu i kēlā me kēia lā';
 
   @override
   String get notif_channel_vitals_name => 'Nānā Ola & Vitals';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Nā hoʻomanaʻo hoʻomanaʻo ʻana i ke kaumaha a me ka wā moe';
+  String get notif_channel_vitals_desc => 'Nā hoʻomanaʻo hoʻomanaʻo ʻana i ke kaumaha a me ka wā moe';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

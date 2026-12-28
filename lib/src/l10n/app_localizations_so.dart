@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get offline => 'Qaabka khadka tooska ah';
 
   @override
-  String get offline_sub =>
-      'Isbeddellada ayaa iswaafajin doona marka dib loo xidho';
+  String get offline_sub => 'Isbeddellada ayaa iswaafajin doona marka dib loo xidho';
 
   @override
   String get undo => 'Ka noqo';
@@ -303,8 +301,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get home_insights_title => 'Aragtida Maanta';
 
   @override
-  String get home_quote =>
-      'Doorashooyin yaryar oo caafimaad qaba ayaa abuura isbeddel ubaxeed.';
+  String get home_quote => 'Doorashooyin yaryar oo caafimaad qaba ayaa abuura isbeddel ubaxeed.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Tababaraha';
@@ -364,8 +361,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get food_empty_diary => 'Cunto lama diiwaan gelin maalintan';
 
   @override
-  String get food_log_first_meal =>
-      'Taabo + si aad u gasho cuntadaada macaan ee ugu horeysa';
+  String get food_log_first_meal => 'Taabo + si aad u gasho cuntadaada macaan ee ugu horeysa';
 
   @override
   String get food_quick_add => 'Dhakhso ku dar';
@@ -392,8 +388,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get food_macro_summary => 'Burburinta Macronutrients';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Ma hubtaa inaad doonayso inaad ka saarto shaygan?';
+  String get food_delete_meal_confirm => 'Ma hubtaa inaad doonayso inaad ka saarto shaygan?';
 
   @override
   String get food_item_deleted => 'Shayga cuntada waa la saaray';
@@ -428,8 +423,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get foodSearch_popular => 'Suxuunta caanka ah';
 
   @override
-  String get foodSearch_no_results =>
-      'Ma jiraan cuntooyin ku habboon raadintaada';
+  String get foodSearch_no_results => 'Ma jiraan cuntooyin ku habboon raadintaada';
 
   @override
   String get barcode_title => 'Barcode Scanner';
@@ -441,8 +435,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get barcode_not_found => 'Alaabta lagama helin kaydka xogta';
 
   @override
-  String get barcode_premium_feature =>
-      'Baadhitaanka Barcode ayaa la heli karaa Bloomi Pro';
+  String get barcode_premium_feature => 'Baadhitaanka Barcode ayaa la heli karaa Bloomi Pro';
 
   @override
   String get camera_title => 'Sawir-qaade Cunnada AI';
@@ -505,8 +498,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get water_custom_amount => 'Qadarka gaarka ah';
 
   @override
-  String get water_reminder_tip =>
-      'Biyaha si joogto ah u cab maalintii oo dhan si aad u hesho tamar joogto ah.';
+  String get water_reminder_tip => 'Biyaha si joogto ah u cab maalintii oo dhan si aad u hesho tamar joogto ah.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -541,8 +533,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get workout_empty => 'Ma jiro jimicsi la soo galay maanta';
 
   @override
-  String get workout_save_success =>
-      'Jimicsiga waa la badbaadiyay si guul leh!';
+  String get workout_save_success => 'Jimicsiga waa la badbaadiyay si guul leh!';
 
   @override
   String get workout_type => 'Nooca Jimicsiga';
@@ -595,8 +586,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get health_metric_detail => 'Faahfaahinta Metric';
 
   @override
-  String get health_connected_sensors =>
-      'Dareemayaasha Caafimaadka ee ku xiran';
+  String get health_connected_sensors => 'Dareemayaasha Caafimaadka ee ku xiran';
 
   @override
   String get plan_title => 'Qorshaha maalinlaha ah';
@@ -626,8 +616,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get plan_coach_advice => 'Talooyinka Tababaraha Bloomi AI';
 
   @override
-  String get plan_generated_title =>
-      'Jadwalka maalinlaha ah ee shakhsi ahaaneed';
+  String get plan_generated_title => 'Jadwalka maalinlaha ah ee shakhsi ahaaneed';
 
   @override
   String get profile_title => 'Profile';
@@ -678,75 +667,64 @@ class AppLocalizationsSo extends AppLocalizations {
   String get appearance_theme => 'Muuqaalka & Dulucda';
 
   @override
-  String get appearance_theme_sub =>
-      'Madow, Iftiin, Qaabka Nidaamka & Xulashada asalka App';
+  String get appearance_theme_sub => 'Madow, Iftiin, Qaabka Nidaamka & Xulashada asalka App';
 
   @override
   String get permissions => 'Ogolaanshaha & Helitaanka Nidaamka';
 
   @override
-  String get permissions_sub =>
-      'Isku xirka Caafimaadka, Dareemayaasha Tallaabada, GPS, Ogeysiisyada & Kamarada';
+  String get permissions_sub => 'Isku xirka Caafimaadka, Dareemayaasha Tallaabada, GPS, Ogeysiisyada & Kamarada';
 
   @override
   String get reminders_notifications => 'Xusuusin & Ogeysiisyo';
 
   @override
-  String get reminders_sub =>
-      'Waqtiyada cuntada, biyaha, hubinta miisaanka iyo xasuusinta wakhtiga jiifka';
+  String get reminders_sub => 'Waqtiyada cuntada, biyaha, hubinta miisaanka iyo xasuusinta wakhtiga jiifka';
 
   @override
   String get units_of_measurement => 'Unugyada Cabbirka';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) ama Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, cm, ml, km) ama Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Luuqada App-ka';
 
   @override
-  String get language_sub =>
-      'Ingiriisi, हिन्दी (Hindi), Hinglish & 195+ luqadaha caalamiga ah';
+  String get language_sub => 'Ingiriisi, हिन्दी (Hindi), Hinglish & 195+ luqadaha caalamiga ah';
 
   @override
   String get home_screen_widgets => 'Qalabka Shaashada Guriga';
 
   @override
-  String get widgets_sub =>
-      'Widgets-ka tooska ah ee Android: Hub, Talaabooyinka, Biyaha, Nafaqada & Mascot';
+  String get widgets_sub => 'Widgets-ka tooska ah ee Android: Hub, Talaabooyinka, Biyaha, Nafaqada & Mascot';
 
   @override
   String get wear_os_watch_app => 'Xiro OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Saaxiibka Smartwatch, foornada, dhibaatooyinka & waxyaabaha muhiimka ah ee nool';
+  String get wear_os_sub => 'Saaxiibka Smartwatch, foornada, dhibaatooyinka & waxyaabaha muhiimka ah ee nool';
 
   @override
   String get goals_wellness => 'Himilooyinka & Fayo-qabka';
 
   @override
-  String get nutrition_targets =>
-      'Bartilmaameedyada Nafaqada & Kala Qaybsanaanta Macro';
+  String get nutrition_targets => 'Bartilmaameedyada Nafaqada & Kala Qaybsanaanta Macro';
 
   @override
-  String get nutrition_targets_sub =>
-      'Bartilmaameedka kalooriga, borotiinka, karbohaydraytyada, baruurta & yoolka biyaha';
+  String get nutrition_targets_sub => 'Bartilmaameedka kalooriga, borotiinka, karbohaydraytyada, baruurta & yoolka biyaha';
 
   @override
   String get weekly_recap => 'Soo koobida Fayodhawrka Todobaadlaha';
 
   @override
-  String get weekly_recap_sub =>
-      'Celceliska kaloriyada 7-maalmood, saamiga macro & maalinta ugu fiican';
+  String get weekly_recap_sub => 'Celceliska kaloriyada 7-maalmood, saamiga macro & maalinta ugu fiican';
 
   @override
   String get streaks_milestones => 'Diritaannada & Horumarrada';
 
   @override
-  String get streaks_sub =>
-      'Xariijimaha ubaxa ee firfircoon, calaamadaha & guulaha';
+  String get streaks_sub => 'Xariijimaha ubaxa ee firfircoon, calaamadaha & guulaha';
 
   @override
   String get connected_devices => 'AALADAHA KU XIDHNOW & ECOSYSTEM';
@@ -755,22 +733,19 @@ class AppLocalizationsSo extends AppLocalizations {
   String get devices_hub => 'Qalabka & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Connect Health, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Connect Health, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Hareeraha & Cimilada';
 
   @override
-  String get surroundings_sub =>
-      'Tayada hawada (AQI), UV index & talooyinka fuuq-celinta cimilada';
+  String get surroundings_sub => 'Tayada hawada (AQI), UV index & talooyinka fuuq-celinta cimilada';
 
   @override
   String get bloomi_pro => 'Isdiiwaangelinta Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'Tababaraha Qorshaha AI, 5 widgets shaashadda guriga & raadraaca muhiimka ah';
+  String get bloomi_pro_sub => 'Tababaraha Qorshaha AI, 5 widgets shaashadda guriga & raadraaca muhiimka ah';
 
   @override
   String get about_security => 'KU SAABSAN & AMNIGA';
@@ -785,22 +760,19 @@ class AppLocalizationsSo extends AppLocalizations {
   String get privacy_policy => 'Siyaasadda Qarsoonnimada';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-koowaad, qaab dhismeedka xogta qalabka';
+  String get privacy_policy_sub => 'Offline-koowaad, qaab dhismeedka xogta qalabka';
 
   @override
   String get terms_conditions => 'Shuruudaha & Shuruudaha';
 
   @override
-  String get terms_conditions_sub =>
-      'Shuruudaha adeegga iyo tilmaamaha fayoqabka';
+  String get terms_conditions_sub => 'Shuruudaha adeegga iyo tilmaamaha fayoqabka';
 
   @override
   String get delete_account => 'Tirtir Koontada & Xogta';
 
   @override
-  String get delete_account_sub =>
-      'Si aan ka noqosho lahayn u tirtir xogta SQLite ee deegaanka iyo kaydinta daruuraha';
+  String get delete_account_sub => 'Si aan ka noqosho lahayn u tirtir xogta SQLite ee deegaanka iyo kaydinta daruuraha';
 
   @override
   String get healthy_habits => 'Dhis caadooyin roon oo waara';
@@ -818,8 +790,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get no_matching_languages => 'Lama helin luqado u dhigma';
 
   @override
-  String get try_searching =>
-      'Isku day inaad ku raadiso far hooyo ama higgaad Ingiriisi';
+  String get try_searching => 'Isku day inaad ku raadiso far hooyo ama higgaad Ingiriisi';
 
   @override
   String get partially_translated => 'Qayb ahaan la turjumay';
@@ -848,8 +819,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get surroundings_humidity => 'Qoyaanka';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Si fiican u waraabi xaaladaha cimilada hadda jirta.';
+  String get surroundings_hydration_advice => 'Si fiican u waraabi xaaladaha cimilada hadda jirta.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -882,8 +852,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get notifications_empty => 'Ma jiro wargelin cusub';
 
   @override
-  String get notifications_mark_read =>
-      'Ku calaamadee dhammaan sida loo akhriyo';
+  String get notifications_mark_read => 'Ku calaamadee dhammaan sida loo akhriyo';
 
   @override
   String get notifications_clear => 'Nadiifi Dhammaan';
@@ -935,8 +904,7 @@ class AppLocalizationsSo extends AppLocalizations {
   }
 
   @override
-  String get reminders_sleep_title =>
-      'Waqtiga jiifka dabayshu hoos u dhacday 🌙';
+  String get reminders_sleep_title => 'Waqtiga jiifka dabayshu hoos u dhacday 🌙';
 
   @override
   String reminders_sleep_body(Object time) {
@@ -959,8 +927,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get onboard_skip => 'Ka bood';
 
   @override
-  String get onboard_choose_goal =>
-      'Waa maxay yoolkaaga fayoobi ee aasaasiga ah?';
+  String get onboard_choose_goal => 'Waa maxay yoolkaaga fayoobi ee aasaasiga ah?';
 
   @override
   String get onboard_goal_weight_loss => 'Miisaanka dabacsan';
@@ -984,15 +951,13 @@ class AppLocalizationsSo extends AppLocalizations {
   String get onboard_permissions_title => 'Ogolaanshaha & Helitaanka Nidaamka';
 
   @override
-  String get onboard_permissions_sub =>
-      'U oggolow marin u helka tillaabooyinka isku xidhka, jimicsiga, iyo xusuusinta.';
+  String get onboard_permissions_sub => 'U oggolow marin u helka tillaabooyinka isku xidhka, jimicsiga, iyo xusuusinta.';
 
   @override
   String get onboard_plan_ready_title => 'Qorshahaaga gaarka ah waa diyaar!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Waxaanu kuu samaynay khariidad nafaqayn oo shakhsi ah iyo khariidad fayoobi adiga oo keliya.';
+  String get onboard_plan_ready_sub => 'Waxaanu kuu samaynay khariidad nafaqayn oo shakhsi ah iyo khariidad fayoobi adiga oo keliya.';
 
   @override
   String get onboard_enter_bloomi => 'Gali Bloomi';
@@ -1076,12 +1041,10 @@ class AppLocalizationsSo extends AppLocalizations {
   String get home_unable_load => 'Aan awoodin in la shubo dashboard-ka';
 
   @override
-  String get home_health_permission_req =>
-      'Ogolaanshaha isku xirka caafimaadka ayaa loo baahan yahay';
+  String get home_health_permission_req => 'Ogolaanshaha isku xirka caafimaadka ayaa loo baahan yahay';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi waxay u baahan tahay ogolaansho Connection Health si ay u jiidato tillaabooyinka dhabta ah, garaaca wadnaha, iyo isku xidhka aaladaha guriga mobilada wakhtiga dhabta ah.';
+  String get home_health_permission_desc => 'Bloomi waxay u baahan tahay ogolaansho Connection Health si ay u jiidato tillaabooyinka dhabta ah, garaaca wadnaha, iyo isku xidhka aaladaha guriga mobilada wakhtiga dhabta ah.';
 
   @override
   String get home_allow_health => 'Allow ku xidhidh caafimaad';
@@ -1107,8 +1070,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get home_tap_water_tracker => 'Taabo Biyo-raaciyaha Biyaha 💧';
 
   @override
-  String get home_water_goal_reached =>
-      'Hadafka maalinlaha ah ayaa la gaarey 🎉';
+  String get home_water_goal_reached => 'Hadafka maalinlaha ah ayaa la gaarey 🎉';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1119,8 +1081,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get home_details => 'Faahfaahin';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Kor u qaad si aad u furto bartilmaameedyada maalinlaha ah iyo qorshaha AI';
+  String get home_upgrade_plan_desc => 'Kor u qaad si aad u furto bartilmaameedyada maalinlaha ah iyo qorshaha AI';
 
   @override
   String get home_unlock => 'Fur 👑';
@@ -1156,15 +1117,13 @@ class AppLocalizationsSo extends AppLocalizations {
   String get food_recipe_per_serving => 'Adeegga Nafaqada';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Cunto gaar ah ayaa loo badbaadiyay si guul leh!';
+  String get food_recipe_saved_toast => 'Cunto gaar ah ayaa loo badbaadiyay si guul leh!';
 
   @override
   String get food_barcode_found => 'Alaabta La Helay!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Waanu ka heli waynay barcode-kan kaydka xogta furan. Waxaad ku dari kartaa sidii cunto caadi ah.';
+  String get food_barcode_not_found_desc => 'Waanu ka heli waynay barcode-kan kaydka xogta furan. Waxaad ku dari kartaa sidii cunto caadi ah.';
 
   @override
   String get food_add_custom_btn => 'Kudar Cunto Caadi ah';
@@ -1176,8 +1135,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get food_review_items => 'Dib u eeg Cuntooyinka La Ogaaday';
 
   @override
-  String get food_review_hint =>
-      'Hagaajin tirada ama ka saar shay kasta oo aan la aqoonsan';
+  String get food_review_hint => 'Hagaajin tirada ama ka saar shay kasta oo aan la aqoonsan';
 
   @override
   String get food_log_selected => 'Log Foods Selected';
@@ -1189,15 +1147,13 @@ class AppLocalizationsSo extends AppLocalizations {
   String get food_recent_title => 'Cuntooyinkii dhawaa';
 
   @override
-  String get food_no_favourites =>
-      'Weli ma jiraan cuntooyin aad jeceshahay. Taabo cunto kasta si aad halkan u kaydsato.';
+  String get food_no_favourites => 'Weli ma jiraan cuntooyin aad jeceshahay. Taabo cunto kasta si aad halkan u kaydsato.';
 
   @override
   String get food_no_recents => 'Cuntooyin dhawaan la qoray lama helin';
 
   @override
-  String get food_nutrition_details_title =>
-      'Faahfaahinta Nafaqada Maalinlaha ah';
+  String get food_nutrition_details_title => 'Faahfaahinta Nafaqada Maalinlaha ah';
 
   @override
   String get food_macro_protein_label => 'Burburinta borotiinka';
@@ -1244,8 +1200,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get water_intake_history => 'Diiwaanka Biyaha ee Maanta';
 
   @override
-  String get water_no_logs_today =>
-      'Wali biyo ma galin maanta. Wareeji oo taabo badhan ku dar degdeg ah!';
+  String get water_no_logs_today => 'Wali biyo ma galin maanta. Wareeji oo taabo badhan ku dar degdeg ah!';
 
   @override
   String get water_adjust_goal => 'Hagaaji yoolka maalinlaha ah';
@@ -1281,8 +1236,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get health_history_trends => 'Isbeddellada Taariikhiga ah';
 
   @override
-  String get health_sync_success =>
-      'Xogta caafimaadka si guul leh ayaa loo habeeyey!';
+  String get health_sync_success => 'Xogta caafimaadka si guul leh ayaa loo habeeyey!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1318,8 +1272,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get health_devices_title => 'Aalado ku xidhan & Wearables';
 
   @override
-  String get health_devices_desc =>
-      'Maamul saacadaha smartwatch ee lammaane ah, raad-raacayaasha jir dhiska, iyo dareemayaasha caafimaadka.';
+  String get health_devices_desc => 'Maamul saacadaha smartwatch ee lammaane ah, raad-raacayaasha jir dhiska, iyo dareemayaasha caafimaadka.';
 
   @override
   String get health_workout_editor_title => 'Wax ka beddel jimicsiga';
@@ -1358,8 +1311,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get plan_targets_title => 'Bartilmaameedyada Fayoqabka & Yoolalka';
 
   @override
-  String get plan_calorie_budget_label =>
-      'Miisaaniyadda kalooriga maalinlaha ah';
+  String get plan_calorie_budget_label => 'Miisaaniyadda kalooriga maalinlaha ah';
 
   @override
   String get plan_water_budget_label => 'Bartilmaameedka Biyaha Maalinlaha ah';
@@ -1405,35 +1357,28 @@ class AppLocalizationsSo extends AppLocalizations {
   String get profile_gender_other => 'Mid kale / doorbidi lahaa inaan la odhan';
 
   @override
-  String get profile_activity_sedentary =>
-      'Fadhiid (Jimicsi yar oo aan lahayn)';
+  String get profile_activity_sedentary => 'Fadhiid (Jimicsi yar oo aan lahayn)';
 
   @override
-  String get profile_activity_light =>
-      'Dhaqdhaqaaq yar (1-3 maalmood/toddobaadkii)';
+  String get profile_activity_light => 'Dhaqdhaqaaq yar (1-3 maalmood/toddobaadkii)';
 
   @override
-  String get profile_activity_moderate =>
-      'Dhaqdhaqaaq dhexdhexaad ah (3-5 maalmood/toddobaadkii)';
+  String get profile_activity_moderate => 'Dhaqdhaqaaq dhexdhexaad ah (3-5 maalmood/toddobaadkii)';
 
   @override
-  String get profile_activity_very =>
-      'Aad u firfircoon (6-7 maalmood/toddobaadkii)';
+  String get profile_activity_very => 'Aad u firfircoon (6-7 maalmood/toddobaadkii)';
 
   @override
   String get settings_wear_os_header => 'Xiro App Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Ku rakib foornada Bloomi iyo dhibka saacaddaada Wear OS si aad u eegto kalooriyooyinka, biyaha, iyo tallaabooyinka.';
+  String get settings_wear_os_desc => 'Ku rakib foornada Bloomi iyo dhibka saacaddaada Wear OS si aad u eegto kalooriyooyinka, biyaha, iyo tallaabooyinka.';
 
   @override
-  String get settings_widgets_header =>
-      'Widgets-ka Android-ka ah ee is-dhexgalka';
+  String get settings_widgets_header => 'Widgets-ka Android-ka ah ee is-dhexgalka';
 
   @override
-  String get settings_widgets_desc =>
-      'Ku dheji widgets-ka-waqtiga-dhabta ah shaashadda guriga ee qalabka si aad u hesho cusboonaysiinta degdega ah.';
+  String get settings_widgets_desc => 'Ku dheji widgets-ka-waqtiga-dhabta ah shaashadda guriga ee qalabka si aad u hesho cusboonaysiinta degdega ah.';
 
   @override
   String get settings_about_header => 'Ku saabsan Bloomi';
@@ -1445,8 +1390,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settings_about_build => 'Dhis 100';
 
   @override
-  String get settings_about_credits =>
-      'Lagu farsameeyay daryeelka si miyir leh, nolol caafimaad leh.';
+  String get settings_about_credits => 'Lagu farsameeyay daryeelka si miyir leh, nolol caafimaad leh.';
 
   @override
   String get settings_terms_header => 'Shuruudaha iyo Shuruudaha';
@@ -1458,8 +1402,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get settings_delete_header => 'Tirtir Koontada & Xogta';
 
   @override
-  String get settings_delete_warning =>
-      'Tallaabadan lama noqon karo. Dhammaan cuntooyinkaaga, jimicsigaaga, waxyaabaha muhiimka ah, iyo astaanta guud waa la tirtiri doonaa si joogto ah.';
+  String get settings_delete_warning => 'Tallaabadan lama noqon karo. Dhammaan cuntooyinkaaga, jimicsigaaga, waxyaabaha muhiimka ah, iyo astaanta guud waa la tirtiri doonaa si joogto ah.';
 
   @override
   String get settings_delete_confirm_btn => 'Si joogto ah u tirtir';
@@ -1468,8 +1411,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get onboard_welcome_headline => 'Ku soo dhawoow Bloomi✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Dabagalka fayoqabka ee naxariista leh, ee maskaxda ku haysa ee loogu talagalay hareeraha noloshaada.';
+  String get onboard_welcome_tagline => 'Dabagalka fayoqabka ee naxariista leh, ee maskaxda ku haysa ee loogu talagalay hareeraha noloshaada.';
 
   @override
   String get onboard_step_about => 'Ku saabsan adiga';
@@ -1487,8 +1429,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get onboard_step_plan => 'Diyaar ah!';
 
   @override
-  String get onboard_health_connect_perm =>
-      'Helitaanka Isku Xidhka Caafimaadka';
+  String get onboard_health_connect_perm => 'Helitaanka Isku Xidhka Caafimaadka';
 
   @override
   String get onboard_step_sensors_perm => 'Talaabada Counter Sensor';
@@ -1509,29 +1450,25 @@ class AppLocalizationsSo extends AppLocalizations {
   String get notif_channel_hydration_name => 'Nadiifinta fuuq-baxa';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Xusuusinta biyaha dabacsan maalintii oo dhan';
+  String get notif_channel_hydration_desc => 'Xusuusinta biyaha dabacsan maalintii oo dhan';
 
   @override
   String get notif_channel_nutrition_name => 'Xusuusinta Cuntada & Nafaqada';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Ogeysiisyada xusuusinta quraacda, qadada, iyo cashada';
+  String get notif_channel_nutrition_desc => 'Ogeysiisyada xusuusinta quraacda, qadada, iyo cashada';
 
   @override
   String get notif_channel_steps_name => 'Tallaabooyinka Horumarka';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Dabaaldegga marka la gaaro yoolalka maalinlaha ah ee tillaabooyinka';
+  String get notif_channel_steps_desc => 'Dabaaldegga marka la gaaro yoolalka maalinlaha ah ee tillaabooyinka';
 
   @override
   String get notif_channel_vitals_name => 'Caafimaadka & Hubinta Muhiimka ah';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Miisaanka iyo wakhtiga jiifka xasuusinta dabayl hoos u dhaca';
+  String get notif_channel_vitals_desc => 'Miisaanka iyo wakhtiga jiifka xasuusinta dabayl hoos u dhaca';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get offline => 'Yanayin Wuta';
 
   @override
-  String get offline_sub =>
-      'Canje-canje za su yi aiki tare da zarar an sake haɗawa';
+  String get offline_sub => 'Canje-canje za su yi aiki tare da zarar an sake haɗawa';
 
   @override
   String get undo => 'Gyara';
@@ -303,8 +301,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get home_insights_title => 'Fahimtar Yau';
 
   @override
-  String get home_quote =>
-      'Ƙananan zaɓuɓɓuka masu lafiya suna haifar da canje-canje masu girma.';
+  String get home_quote => 'Ƙananan zaɓuɓɓuka masu lafiya suna haifar da canje-canje masu girma.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -358,22 +355,19 @@ class AppLocalizationsHa extends AppLocalizations {
   String get food_total_calories => 'Jimlar Calories';
 
   @override
-  String get food_empty_meal =>
-      'Babu abincin da aka shiga don wannan abincin tukuna';
+  String get food_empty_meal => 'Babu abincin da aka shiga don wannan abincin tukuna';
 
   @override
   String get food_empty_diary => 'Ba a shigar da abinci don wannan rana ba';
 
   @override
-  String get food_log_first_meal =>
-      'Matsa + don shiga abincinku na farko mai daɗi';
+  String get food_log_first_meal => 'Matsa + don shiga abincinku na farko mai daɗi';
 
   @override
   String get food_quick_add => 'Ƙara sauri';
 
   @override
-  String get food_search_hint =>
-      'Bincika jita-jita, \'ya\'yan itatuwa, dal, roti...';
+  String get food_search_hint => 'Bincika jita-jita, \'ya\'yan itatuwa, dal, roti...';
 
   @override
   String get food_custom_recipe => 'Abincin Abinci & Girke-girke';
@@ -394,8 +388,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get food_macro_summary => 'Ragewar Macronutrient';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Ka tabbata kana son cire wannan abun?';
+  String get food_delete_meal_confirm => 'Ka tabbata kana son cire wannan abun?';
 
   @override
   String get food_item_deleted => 'An cire kayan abinci';
@@ -442,8 +435,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get barcode_not_found => 'Ba a samo samfurin a cikin bayanai ba';
 
   @override
-  String get barcode_premium_feature =>
-      'Ana samun sikanin barcode tare da Bloomi Pro';
+  String get barcode_premium_feature => 'Ana samun sikanin barcode tare da Bloomi Pro';
 
   @override
   String get camera_title => 'AI Abinci Scanner';
@@ -506,8 +498,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get water_custom_amount => 'Adadin al\'ada';
 
   @override
-  String get water_reminder_tip =>
-      'Sha ruwa akai-akai a tsawon yini don samun kuzari.';
+  String get water_reminder_tip => 'Sha ruwa akai-akai a tsawon yini don samun kuzari.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -676,50 +667,43 @@ class AppLocalizationsHa extends AppLocalizations {
   String get appearance_theme => 'Bayyanawa & Jigo';
 
   @override
-  String get appearance_theme_sub =>
-      'Duhu, Haske, Yanayin Tsarin & Zaɓuɓɓukan Fayil na App';
+  String get appearance_theme_sub => 'Duhu, Haske, Yanayin Tsarin & Zaɓuɓɓukan Fayil na App';
 
   @override
   String get permissions => 'Izini & Shigar Tsarin';
 
   @override
-  String get permissions_sub =>
-      'Haɗin Kiwon Lafiya, Na\'urori na Mataki, GPS, Fadakarwa & Kamara';
+  String get permissions_sub => 'Haɗin Kiwon Lafiya, Na\'urori na Mataki, GPS, Fadakarwa & Kamara';
 
   @override
   String get reminders_notifications => 'Tunatarwa & Fadakarwa';
 
   @override
-  String get reminders_sub =>
-      'Lokutan abinci, ruwa, dubawar nauyi & tunasarwar lokacin kwanciya barci';
+  String get reminders_sub => 'Lokutan abinci, ruwa, dubawar nauyi & tunasarwar lokacin kwanciya barci';
 
   @override
   String get units_of_measurement => 'Raka\'a na Ma\'auni';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) ko Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, cm, ml, km) ko Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Harshen App';
 
   @override
-  String get language_sub =>
-      'Turanci, हिन्दी (Hindi), Hinglish & 195+ harsunan duniya';
+  String get language_sub => 'Turanci, हिन्दी (Hindi), Hinglish & 195+ harsunan duniya';
 
   @override
   String get home_screen_widgets => 'Widgets na allo';
 
   @override
-  String get widgets_sub =>
-      'Live widgets na Android: Hub, Matakai, Ruwa, Abinci & Mascot';
+  String get widgets_sub => 'Live widgets na Android: Hub, Matakai, Ruwa, Abinci & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Abokin Smartwatch, fale-falen fale-falen buraka, rikitarwa & abubuwan rayuwa masu rai';
+  String get wear_os_sub => 'Abokin Smartwatch, fale-falen fale-falen buraka, rikitarwa & abubuwan rayuwa masu rai';
 
   @override
   String get goals_wellness => 'MANUFOFI & CIWON LAFIYA';
@@ -728,15 +712,13 @@ class AppLocalizationsHa extends AppLocalizations {
   String get nutrition_targets => 'Makasudin Nutrition & Macro Rarraba';
 
   @override
-  String get nutrition_targets_sub =>
-      'Manufar calorie, furotin, carbohydrates, mai & burin ruwa';
+  String get nutrition_targets_sub => 'Manufar calorie, furotin, carbohydrates, mai & burin ruwa';
 
   @override
   String get weekly_recap => 'Makomar Lafiya ta mako-mako';
 
   @override
-  String get weekly_recap_sub =>
-      'Matsakaicin kalori na kwanaki 7, rabon macro & mafi kyawun rana';
+  String get weekly_recap_sub => 'Matsakaicin kalori na kwanaki 7, rabon macro & mafi kyawun rana';
 
   @override
   String get streaks_milestones => 'Rarraba & Mahimmanci';
@@ -751,22 +733,19 @@ class AppLocalizationsHa extends AppLocalizations {
   String get devices_hub => 'Na\'urori & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Haɗin Lafiya, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Haɗin Lafiya, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Kewaye & Yanayi';
 
   @override
-  String get surroundings_sub =>
-      'Ingantacciyar iska (AQI), UV index & nasihu na ruwa';
+  String get surroundings_sub => 'Ingantacciyar iska (AQI), UV index & nasihu na ruwa';
 
   @override
   String get bloomi_pro => 'Biyan kuɗi na Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'Kocin Shirin AI, widget din allo na gida 5 & bin diddigin abubuwan rayuwa';
+  String get bloomi_pro_sub => 'Kocin Shirin AI, widget din allo na gida 5 & bin diddigin abubuwan rayuwa';
 
   @override
   String get about_security => 'GAME & TSARO';
@@ -781,8 +760,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get privacy_policy => 'Manufar Keɓantawa';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-na farko, gine-ginen bayanan na\'urar';
+  String get privacy_policy_sub => 'Offline-na farko, gine-ginen bayanan na\'urar';
 
   @override
   String get terms_conditions => 'Sharuɗɗa & Sharuɗɗa';
@@ -794,8 +772,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get delete_account => 'Share Account & Data';
 
   @override
-  String get delete_account_sub =>
-      'Goge bayanan SQLite na gida ba tare da juyowa ba da madaidaitan gajimare';
+  String get delete_account_sub => 'Goge bayanan SQLite na gida ba tare da juyowa ba da madaidaitan gajimare';
 
   @override
   String get healthy_habits => 'Gina tausasawa, halaye masu ɗorewa';
@@ -813,8 +790,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get no_matching_languages => 'Ba a sami yarukan da suka dace ba';
 
   @override
-  String get try_searching =>
-      'Gwada bincike ta hanyar rubutun asali ko harafin Turanci';
+  String get try_searching => 'Gwada bincike ta hanyar rubutun asali ko harafin Turanci';
 
   @override
   String get partially_translated => 'Fassara juzu\'i';
@@ -843,8 +819,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get surroundings_humidity => 'Danshi';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Kasance cikin ruwa sosai a yanayin yanayi na yanzu.';
+  String get surroundings_hydration_advice => 'Kasance cikin ruwa sosai a yanayin yanayi na yanzu.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -940,8 +915,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get onboard_welcome => 'Barka da zuwa Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Abokin abokantaka, lafiya da abinci na farko a layi.';
+  String get onboard_sub => 'Abokin abokantaka, lafiya da abinci na farko a layi.';
 
   @override
   String get onboard_get_started => 'Fara';
@@ -977,16 +951,13 @@ class AppLocalizationsHa extends AppLocalizations {
   String get onboard_permissions_title => 'Izini & Shigar Tsarin';
 
   @override
-  String get onboard_permissions_sub =>
-      'Bada dama ga matakan daidaitawa, motsa jiki, da masu tuni.';
+  String get onboard_permissions_sub => 'Bada dama ga matakan daidaitawa, motsa jiki, da masu tuni.';
 
   @override
-  String get onboard_plan_ready_title =>
-      'Shirye-shiryenku na Musamman ya Shirya!';
+  String get onboard_plan_ready_title => 'Shirye-shiryenku na Musamman ya Shirya!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Mun ƙirƙira taswirar abinci mai sauƙi, keɓaɓɓen abinci da taswirar lafiya kawai gare ku.';
+  String get onboard_plan_ready_sub => 'Mun ƙirƙira taswirar abinci mai sauƙi, keɓaɓɓen abinci da taswirar lafiya kawai gare ku.';
 
   @override
   String get onboard_enter_bloomi => 'Shiga Bloomi';
@@ -1073,8 +1044,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get home_health_permission_req => 'Ana Bukatar Izinin Haɗin Lafiya';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi yana buƙatar izinin Haɗin Lafiya don cire matakai na gaske, ƙimar zuciya, da daidaita kayan aikin gida ta hannu a ainihin lokacin.';
+  String get home_health_permission_desc => 'Bloomi yana buƙatar izinin Haɗin Lafiya don cire matakai na gaske, ƙimar zuciya, da daidaita kayan aikin gida ta hannu a ainihin lokacin.';
 
   @override
   String get home_allow_health => 'Bada Haɗin Lafiya';
@@ -1111,8 +1081,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get home_details => 'Cikakkun bayanai';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Haɓaka don buɗe keɓaɓɓun manufofin yau da kullun & shirin AI';
+  String get home_upgrade_plan_desc => 'Haɓaka don buɗe keɓaɓɓun manufofin yau da kullun & shirin AI';
 
   @override
   String get home_unlock => 'Bude 👑';
@@ -1148,15 +1117,13 @@ class AppLocalizationsHa extends AppLocalizations {
   String get food_recipe_per_serving => 'Ta hanyar Bada Abinci';
 
   @override
-  String get food_recipe_saved_toast =>
-      'An adana abinci na musamman cikin nasara!';
+  String get food_recipe_saved_toast => 'An adana abinci na musamman cikin nasara!';
 
   @override
   String get food_barcode_found => 'Samfurin Samfura!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Ba mu iya samun wannan barcode a cikin buɗaɗɗen bayanai ba. Kuna iya ƙara shi azaman abincin al\'ada.';
+  String get food_barcode_not_found_desc => 'Ba mu iya samun wannan barcode a cikin buɗaɗɗen bayanai ba. Kuna iya ƙara shi azaman abincin al\'ada.';
 
   @override
   String get food_add_custom_btn => 'Ƙara Abinci na Musamman';
@@ -1168,8 +1135,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get food_review_items => 'Bitar Abincin da Aka Gano';
 
   @override
-  String get food_review_hint =>
-      'Daidaita adadi ko cire duk wani abu da ba a gane shi ba';
+  String get food_review_hint => 'Daidaita adadi ko cire duk wani abu da ba a gane shi ba';
 
   @override
   String get food_log_selected => 'Shiga Zaɓaɓɓen Abinci';
@@ -1181,8 +1147,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get food_recent_title => 'Abinci na baya-bayan nan';
 
   @override
-  String get food_no_favourites =>
-      'Babu abincin da aka fi so tukuna. Matsa zuciyar kowane abinci don adanawa anan.';
+  String get food_no_favourites => 'Babu abincin da aka fi so tukuna. Matsa zuciyar kowane abinci don adanawa anan.';
 
   @override
   String get food_no_recents => 'Ba a sami abinci kwanan nan ba.';
@@ -1235,8 +1200,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get water_intake_history => 'Ragowar Ruwan Yau';
 
   @override
-  String get water_no_logs_today =>
-      'Har yanzu ba a sami ruwa a yau ba. Sanya ruwa kuma danna maɓallin ƙara sauri!';
+  String get water_no_logs_today => 'Har yanzu ba a sami ruwa a yau ba. Sanya ruwa kuma danna maɓallin ƙara sauri!';
 
   @override
   String get water_adjust_goal => 'Daidaita Manufar Kullum';
@@ -1308,8 +1272,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get health_devices_title => 'Na\'urorin Haɗe & Abubuwan Sawa';
 
   @override
-  String get health_devices_desc =>
-      'Sarrafa agogon smartwatches guda biyu, na\'urorin motsa jiki, da na\'urori masu auna lafiya.';
+  String get health_devices_desc => 'Sarrafa agogon smartwatches guda biyu, na\'urorin motsa jiki, da na\'urori masu auna lafiya.';
 
   @override
   String get health_workout_editor_title => 'Gyara Ayyukan motsa jiki';
@@ -1394,8 +1357,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get profile_gender_other => 'Wani / Fi son kar a faɗi';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentary (Kadan zuwa babu motsa jiki)';
+  String get profile_activity_sedentary => 'Sedentary (Kadan zuwa babu motsa jiki)';
 
   @override
   String get profile_activity_light => 'Aiki Mai Sauƙi (kwanaki 1-3/mako)';
@@ -1410,15 +1372,13 @@ class AppLocalizationsHa extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Shigar da tayal na Bloomi da rikitarwa akan agogon Wear OS ɗin ku don kallon adadin kuzari, ruwa, da matakai.';
+  String get settings_wear_os_desc => 'Shigar da tayal na Bloomi da rikitarwa akan agogon Wear OS ɗin ku don kallon adadin kuzari, ruwa, da matakai.';
 
   @override
   String get settings_widgets_header => 'Widgets masu hulɗa da Android';
 
   @override
-  String get settings_widgets_desc =>
-      'Sanya widgets na ainihi akan allon gida na na\'urar don sabuntawa nan take.';
+  String get settings_widgets_desc => 'Sanya widgets na ainihi akan allon gida na na\'urar don sabuntawa nan take.';
 
   @override
   String get settings_about_header => 'Game da Bloomi';
@@ -1430,8 +1390,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get settings_about_build => 'Gina 100';
 
   @override
-  String get settings_about_credits =>
-      'An yi shi tare da kulawa da hankali, rayuwa lafiya.';
+  String get settings_about_credits => 'An yi shi tare da kulawa da hankali, rayuwa lafiya.';
 
   @override
   String get settings_terms_header => 'Sharuɗɗa da Sharuɗɗa';
@@ -1443,8 +1402,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get settings_delete_header => 'Share Account & Data';
 
   @override
-  String get settings_delete_warning =>
-      'Ba za a iya soke wannan aikin ba. Duk abincinku, ayyukan motsa jiki, abubuwan rayuwa, da bayanan martaba za a share su har abada.';
+  String get settings_delete_warning => 'Ba za a iya soke wannan aikin ba. Duk abincinku, ayyukan motsa jiki, abubuwan rayuwa, da bayanan martaba za a share su har abada.';
 
   @override
   String get settings_delete_confirm_btn => 'Share na dindindin';
@@ -1453,8 +1411,7 @@ class AppLocalizationsHa extends AppLocalizations {
   String get onboard_welcome_headline => 'Barka da zuwa Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'M, kula da lafiya mai hankali da aka tsara a rayuwar ku.';
+  String get onboard_welcome_tagline => 'M, kula da lafiya mai hankali da aka tsara a rayuwar ku.';
 
   @override
   String get onboard_step_about => 'Game da Kai';
@@ -1493,29 +1450,25 @@ class AppLocalizationsHa extends AppLocalizations {
   String get notif_channel_hydration_name => 'Ruwan Ruwa';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Tunasarwar ruwa mai laushi a cikin yini';
+  String get notif_channel_hydration_desc => 'Tunasarwar ruwa mai laushi a cikin yini';
 
   @override
   String get notif_channel_nutrition_name => 'Tunasarwar Abinci & Gina Jiki';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Faɗakarwar tunatarwar karin kumallo, abincin rana, da abincin dare';
+  String get notif_channel_nutrition_desc => 'Faɗakarwar tunatarwar karin kumallo, abincin rana, da abincin dare';
 
   @override
   String get notif_channel_steps_name => 'Matsalolin Matakai';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Bukukuwa lokacin da aka cimma burin matakan yau da kullun';
+  String get notif_channel_steps_desc => 'Bukukuwa lokacin da aka cimma burin matakan yau da kullun';
 
   @override
   String get notif_channel_vitals_name => 'Binciken Lafiya & Muhimmanci';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Nauyi da lokacin bacci abin tunatarwa';
+  String get notif_channel_vitals_desc => 'Nauyi da lokacin bacci abin tunatarwa';
 
   @override
   String get notif_action_log_water => '💧 Login + 250ml';

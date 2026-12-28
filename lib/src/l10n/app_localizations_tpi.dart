@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get offline => 'Oflain Mod';
 
   @override
-  String get offline_sub =>
-      'Ol senis bai wok bung wantaim taim yu konektim gen';
+  String get offline_sub => 'Ol senis bai wok bung wantaim taim yu konektim gen';
 
   @override
   String get undo => 'Undo';
@@ -303,8 +301,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get home_insights_title => 'Ol tingting bilong tude';
 
   @override
-  String get home_quote =>
-      'Ol liklik helti disisen i save kamapim ol gutpela senis.';
+  String get home_quote => 'Ol liklik helti disisen i save kamapim ol gutpela senis.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Kosa';
@@ -364,8 +361,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get food_empty_diary => 'Nogat kaikai i stap long dispela de';
 
   @override
-  String get food_log_first_meal =>
-      'Taitim + long kisim namba wan gutpela kaikai bilong yu';
+  String get food_log_first_meal => 'Taitim + long kisim namba wan gutpela kaikai bilong yu';
 
   @override
   String get food_quick_add => 'Kwik Putim';
@@ -392,8 +388,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get food_macro_summary => 'Makronutrien Brekdaun';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Yu save tru olsem yu laik rausim dispela samting?';
+  String get food_delete_meal_confirm => 'Yu save tru olsem yu laik rausim dispela samting?';
 
   @override
   String get food_item_deleted => 'Ol i rausim kaikai';
@@ -422,15 +417,13 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get foodSearch_custom_food => 'Wokim Kastom Kaikai';
 
   @override
-  String get foodSearch_recent_searches =>
-      'Ol wok painim i no long taim i go pinis';
+  String get foodSearch_recent_searches => 'Ol wok painim i no long taim i go pinis';
 
   @override
   String get foodSearch_popular => 'Ol kaikai we ol man i save laikim';
 
   @override
-  String get foodSearch_no_results =>
-      'Nogat kaikai i wankain olsem painim bilong yu';
+  String get foodSearch_no_results => 'Nogat kaikai i wankain olsem painim bilong yu';
 
   @override
   String get barcode_title => 'Barkod Skena';
@@ -442,15 +435,13 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get barcode_not_found => 'Prodak i no stap insait long databes';
 
   @override
-  String get barcode_premium_feature =>
-      'Barcode scanning i stap wantaim Bloomi Pro';
+  String get barcode_premium_feature => 'Barcode scanning i stap wantaim Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
 
   @override
-  String get camera_tap_hint =>
-      'Kisim wanpela klia poto bilong kaikai bilong yu';
+  String get camera_tap_hint => 'Kisim wanpela klia poto bilong kaikai bilong yu';
 
   @override
   String get camera_analysing => 'Skelim plet bilong kaikai...';
@@ -471,8 +462,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get customFood_title => 'Kastom Kaikai & Resipi';
 
   @override
-  String get customFood_name_hint =>
-      'Nem bilong kaikai o samting bilong kukim kaikai';
+  String get customFood_name_hint => 'Nem bilong kaikai o samting bilong kukim kaikai';
 
   @override
   String get customFood_calories_hint => 'Kalori (kcal)';
@@ -508,8 +498,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get water_custom_amount => 'Kastom Amaunt';
 
   @override
-  String get water_reminder_tip =>
-      'Dring wara oltaim long de bilong kisim strong.';
+  String get water_reminder_tip => 'Dring wara oltaim long de bilong kisim strong.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -627,8 +616,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get plan_coach_advice => 'Bloomi AI Kosa Rekomendasen';
 
   @override
-  String get plan_generated_title =>
-      'Sediul bilong olgeta de we i stret long yu yet';
+  String get plan_generated_title => 'Sediul bilong olgeta de we i stret long yu yet';
 
   @override
   String get profile_title => 'Profail';
@@ -679,50 +667,43 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get appearance_theme => 'Lukluk na Het Tok';
 
   @override
-  String get appearance_theme_sub =>
-      'Tudak, Lait, Sistem Mod na Ap Bekgraun Opsen';
+  String get appearance_theme_sub => 'Tudak, Lait, Sistem Mod na Ap Bekgraun Opsen';
 
   @override
   String get permissions => 'Ol tok orait na sistem akses';
 
   @override
-  String get permissions_sub =>
-      'Helt Konekt, Step Sensa, GPS, Notifikesen na Kamera';
+  String get permissions_sub => 'Helt Konekt, Step Sensa, GPS, Notifikesen na Kamera';
 
   @override
   String get reminders_notifications => 'Ol toksave na toksave';
 
   @override
-  String get reminders_sub =>
-      'Taim bilong kaikai, wara, sekim hevi bilong bodi na ol toksave bilong slip';
+  String get reminders_sub => 'Taim bilong kaikai, wara, sekim hevi bilong bodi na ol toksave bilong slip';
 
   @override
   String get units_of_measurement => 'Ol yunit bilong skelim';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) o Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, cm, ml, km) o Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Tokples bilong Ap';
 
   @override
-  String get language_sub =>
-      'Inglis, हिन्दी (Hindi), Hinglish & 195+ global tokples';
+  String get language_sub => 'Inglis, हिन्दी (Hindi), Hinglish & 195+ global tokples';
 
   @override
   String get home_screen_widgets => 'Ol \'Home Screen Widgets\'';
 
   @override
-  String get widgets_sub =>
-      'Ol laip Android widget: Hub, Step, Wara, Nutrisen & Maskot';
+  String get widgets_sub => 'Ol laip Android widget: Hub, Step, Wara, Nutrisen & Maskot';
 
   @override
   String get wear_os_watch_app => 'Werim OS Was Ap';
 
   @override
-  String get wear_os_sub =>
-      'Smatwats poroman, ol tail, ol hevi na ol laip vitals';
+  String get wear_os_sub => 'Smatwats poroman, ol tail, ol hevi na ol laip vitals';
 
   @override
   String get goals_wellness => 'OL MAK & OL TINGTING BILONG WELLNESS';
@@ -731,8 +712,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get nutrition_targets => 'Ol Nutrisen Taget na Makro Split';
 
   @override
-  String get nutrition_targets_sub =>
-      'Mak bilong kalori, protin, karbohidret, gris na wara';
+  String get nutrition_targets_sub => 'Mak bilong kalori, protin, karbohidret, gris na wara';
 
   @override
   String get weekly_recap => 'Weekly Wellness Recap';
@@ -744,8 +724,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get streaks_milestones => 'Ol mak na mak';
 
   @override
-  String get streaks_sub =>
-      'Ol mak bilong plaua, ol \'badge\' na ol samting yu winim';
+  String get streaks_sub => 'Ol mak bilong plaua, ol \'badge\' na ol samting yu winim';
 
   @override
   String get connected_devices => 'OL KONEKTED DIVAIS & EKOSISTEM';
@@ -754,22 +733,19 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get devices_hub => 'Ol divais na smatwats hab';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Ol samting i stap klostu na weta';
 
   @override
-  String get surroundings_sub =>
-      'Kwaliti bilong win (AQI), UV indeks na ol toksave bilong haidresen long weta';
+  String get surroundings_sub => 'Kwaliti bilong win (AQI), UV indeks na ol toksave bilong haidresen long weta';
 
   @override
   String get bloomi_pro => 'Bloomi Pro sabskripsen';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5-pela \'home screen widgets\' na \'vitals tracking\'';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5-pela \'home screen widgets\' na \'vitals tracking\'';
 
   @override
   String get about_security => 'LONG & SEKURITI';
@@ -778,8 +754,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get about_bloomi => 'Long Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Ol spesifikasen bilong wokim, vesen, ol atribiusen';
+  String get about_bloomi_sub => 'Ol spesifikasen bilong wokim, vesen, ol atribiusen';
 
   @override
   String get privacy_policy => 'Polisi bilong Praivesi';
@@ -791,15 +766,13 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get terms_conditions => 'Ol tok orait na kondisen';
 
   @override
-  String get terms_conditions_sub =>
-      'Ol tok bilong sevis na ol stia tok bilong helt';
+  String get terms_conditions_sub => 'Ol tok bilong sevis na ol stia tok bilong helt';
 
   @override
   String get delete_account => 'Rausim Akaun na Data';
 
   @override
-  String get delete_account_sub =>
-      'Rausim ol lokol SQLite data na ol klaut bekap';
+  String get delete_account_sub => 'Rausim ol lokol SQLite data na ol klaut bekap';
 
   @override
   String get healthy_habits => 'Kamapim ol gutpela pasin bilong stap gut';
@@ -846,8 +819,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get surroundings_humidity => 'Humidity';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Stap dring gut wara long weta kondisen bilong nau.';
+  String get surroundings_hydration_advice => 'Stap dring gut wara long weta kondisen bilong nau.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -943,8 +915,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get onboard_welcome => 'Welkam long Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Prenli, oflain-pastaim helt na nutrisen poroman bilong yu.';
+  String get onboard_sub => 'Prenli, oflain-pastaim helt na nutrisen poroman bilong yu.';
 
   @override
   String get onboard_get_started => 'Stat';
@@ -956,8 +927,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get onboard_skip => 'Skip';
 
   @override
-  String get onboard_choose_goal =>
-      'Wanem em i nambawan mak bilong yu long kamap gutpela?';
+  String get onboard_choose_goal => 'Wanem em i nambawan mak bilong yu long kamap gutpela?';
 
   @override
   String get onboard_goal_weight_loss => 'Smol Weit Lus';
@@ -981,15 +951,13 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get onboard_permissions_title => 'Ol tok orait na sistem akses';
 
   @override
-  String get onboard_permissions_sub =>
-      'Givim rot long ol step bilong \'sync\', ol wok aut, na ol \'reminder\'.';
+  String get onboard_permissions_sub => 'Givim rot long ol step bilong \'sync\', ol wok aut, na ol \'reminder\'.';
 
   @override
   String get onboard_plan_ready_title => 'Kastom Plen bilong yu i redi!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Mipela i wokim wanpela gutpela, pesonel nutrisen na welnes rotmap bilong yu tasol.';
+  String get onboard_plan_ready_sub => 'Mipela i wokim wanpela gutpela, pesonel nutrisen na welnes rotmap bilong yu tasol.';
 
   @override
   String get onboard_enter_bloomi => 'Putim Bloomi';
@@ -1073,12 +1041,10 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get home_unable_load => 'No inap long putim \'dashboard\'';
 
   @override
-  String get home_health_permission_req =>
-      'Yu mas kisim tok orait long Helt Konekt';
+  String get home_health_permission_req => 'Yu mas kisim tok orait long Helt Konekt';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi i nidim tok orait bilong Health Connect long pulim ol step tru, \'heart rate\', na \'sync\' ol \'mobile home widgets\' long taim stret.';
+  String get home_health_permission_desc => 'Bloomi i nidim tok orait bilong Health Connect long pulim ol step tru, \'heart rate\', na \'sync\' ol \'mobile home widgets\' long taim stret.';
 
   @override
   String get home_allow_health => 'Larim Helt Konekt';
@@ -1115,8 +1081,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get home_details => 'Ol ditel';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Apgredim long opim ol mak bilong yu yet na AI plen';
+  String get home_upgrade_plan_desc => 'Apgredim long opim ol mak bilong yu yet na AI plen';
 
   @override
   String get home_unlock => 'Opim 👑';
@@ -1158,8 +1123,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get food_barcode_found => 'Ol i painim pinis prodak!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Mipela i no inap painim dispela \'barcode\' insait long \'open database\'. Yu ken putim olsem wanpela kaikai bilong yu yet.';
+  String get food_barcode_not_found_desc => 'Mipela i no inap painim dispela \'barcode\' insait long \'open database\'. Yu ken putim olsem wanpela kaikai bilong yu yet.';
 
   @override
   String get food_add_custom_btn => 'Putim Kastom Kaikai';
@@ -1168,12 +1132,10 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get food_scan_again => 'Sken gen';
 
   @override
-  String get food_review_items =>
-      'Lukluk gen long ol kaikai we ol i painim pinis';
+  String get food_review_items => 'Lukluk gen long ol kaikai we ol i painim pinis';
 
   @override
-  String get food_review_hint =>
-      'Stretim namba o rausim olgeta samting yu no luksave long en';
+  String get food_review_hint => 'Stretim namba o rausim olgeta samting yu no luksave long en';
 
   @override
   String get food_log_selected => 'Raitim ol kaikai yu makim';
@@ -1185,16 +1147,13 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get food_recent_title => 'Ol nupela kaikai';
 
   @override
-  String get food_no_favourites =>
-      'Nogat ol feveret kaikai yet. Putim bel long wanem kain kaikai yu laik sevim long hia.';
+  String get food_no_favourites => 'Nogat ol feveret kaikai yet. Putim bel long wanem kain kaikai yu laik sevim long hia.';
 
   @override
-  String get food_no_recents =>
-      'Nogat ol kaikai we ol i bin logim i no long taim i go pinis.';
+  String get food_no_recents => 'Nogat ol kaikai we ol i bin logim i no long taim i go pinis.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Ol Ditel bilong Nutrisen long olgeta de';
+  String get food_nutrition_details_title => 'Ol Ditel bilong Nutrisen long olgeta de';
 
   @override
   String get food_macro_protein_label => 'Protin Brekdaun';
@@ -1241,8 +1200,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get water_intake_history => 'Ol wara log bilong tude';
 
   @override
-  String get water_no_logs_today =>
-      'Nogat wara i kapsait yet tude. Putim wara na paitim wanpela \'quick add\' baten!';
+  String get water_no_logs_today => 'Nogat wara i kapsait yet tude. Putim wara na paitim wanpela \'quick add\' baten!';
 
   @override
   String get water_adjust_goal => 'Stretim mak bilong olgeta de';
@@ -1311,12 +1269,10 @@ class AppLocalizationsTpi extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title =>
-      'Ol samting we i konektim na ol samting bilong werim';
+  String get health_devices_title => 'Ol samting we i konektim na ol samting bilong werim';
 
   @override
-  String get health_devices_desc =>
-      'Lukautim ol \'smartwatch\', ol \'fitness tracker\', na ol \'health sensor\'.';
+  String get health_devices_desc => 'Lukautim ol \'smartwatch\', ol \'fitness tracker\', na ol \'health sensor\'.';
 
   @override
   String get health_workout_editor_title => 'Stretim Wokaut';
@@ -1355,8 +1311,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get plan_targets_title => 'Ol mak na mak bilong helt';
 
   @override
-  String get plan_calorie_budget_label =>
-      'Baset bilong ol kalori long olgeta de';
+  String get plan_calorie_budget_label => 'Baset bilong ol kalori long olgeta de';
 
   @override
   String get plan_water_budget_label => 'Mak bilong wara long olgeta de';
@@ -1374,8 +1329,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get profile_body_stats => 'Skelim bilong bodi';
 
   @override
-  String get profile_app_preferences =>
-      'Ol samting yu laikim na ol seting bilong ap';
+  String get profile_app_preferences => 'Ol samting yu laikim na ol seting bilong ap';
 
   @override
   String get profile_edit_name_hint => 'Nem bilong yu';
@@ -1403,8 +1357,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get profile_gender_other => 'Narapela / Mi no laik tok';
 
   @override
-  String get profile_activity_sedentary =>
-      'Noken sindaun (Liklik o nogat eksasais)';
+  String get profile_activity_sedentary => 'Noken sindaun (Liklik o nogat eksasais)';
 
   @override
   String get profile_activity_light => 'Lait Aktiv (1-3 de/wik)';
@@ -1419,15 +1372,13 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Putim Bloomi tile na komplikesen long Wear OS wats bilong yu long lukluk long ol kalori, wara, na ol step.';
+  String get settings_wear_os_desc => 'Putim Bloomi tile na komplikesen long Wear OS wats bilong yu long lukluk long ol kalori, wara, na ol step.';
 
   @override
   String get settings_widgets_header => 'Ol Android Widget we i wok wantaim';
 
   @override
-  String get settings_widgets_desc =>
-      'Pinim ol \'real-time widget\' long \'home screen\' bilong divais bilong yu long kisim ol \'update\' hariap.';
+  String get settings_widgets_desc => 'Pinim ol \'real-time widget\' long \'home screen\' bilong divais bilong yu long kisim ol \'update\' hariap.';
 
   @override
   String get settings_about_header => 'Long Bloomi';
@@ -1439,8 +1390,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get settings_about_build => 'Wokim 100';
 
   @override
-  String get settings_about_credits =>
-      'Ol i wokim wantaim gutpela tingting na helti laip.';
+  String get settings_about_credits => 'Ol i wokim wantaim gutpela tingting na helti laip.';
 
   @override
   String get settings_terms_header => 'Ol tok orait na kondisen';
@@ -1452,8 +1402,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get settings_delete_header => 'Rausim Akaun na Data';
 
   @override
-  String get settings_delete_warning =>
-      'Dispela eksen i no inap long kamap gen. Olgeta kaikai, wok aut, ol \'vitals\', na \'profile\' bilong yu bai pinis olgeta.';
+  String get settings_delete_warning => 'Dispela eksen i no inap long kamap gen. Olgeta kaikai, wok aut, ol \'vitals\', na \'profile\' bilong yu bai pinis olgeta.';
 
   @override
   String get settings_delete_confirm_btn => 'Rausim Oltaim';
@@ -1462,8 +1411,7 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get onboard_welcome_headline => 'Welkam long Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Gutpela, gutpela \'wellness tracking\' we ol i wokim long laip bilong yu.';
+  String get onboard_welcome_tagline => 'Gutpela, gutpela \'wellness tracking\' we ol i wokim long laip bilong yu.';
 
   @override
   String get onboard_step_about => 'Long Yu';
@@ -1508,22 +1456,19 @@ class AppLocalizationsTpi extends AppLocalizations {
   String get notif_channel_nutrition_name => 'Kaikai na Nutrisen Rimainda';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Ol tok lukaut bilong tingim belo kaikai, belo kaikai, na apinun';
+  String get notif_channel_nutrition_desc => 'Ol tok lukaut bilong tingim belo kaikai, belo kaikai, na apinun';
 
   @override
   String get notif_channel_steps_name => 'Step Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Ol selebresen taim ol i winim ol step mak bilong olgeta de';
+  String get notif_channel_steps_desc => 'Ol selebresen taim ol i winim ol step mak bilong olgeta de';
 
   @override
   String get notif_channel_vitals_name => 'Helt na Vitals Sekim';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'Ol samting bilong tingim hevi bilong bodi na taim bilong slip';
+  String get notif_channel_vitals_desc => 'Ol samting bilong tingim hevi bilong bodi na taim bilong slip';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

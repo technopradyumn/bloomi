@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get offline => 'ಆಫ್ಲೈನ್ ಮೋಡ್';
 
   @override
-  String get offline_sub =>
-      'ಒಂಜಿ ಸರ್ತಿ ಮರುಸಂಪರ್ಕ ಮಲ್ತ್ ಂಡ ಬದಲಾವಣೆಲು ಸಿಂಕ್ ಆಪುಂಡು';
+  String get offline_sub => 'ಒಂಜಿ ಸರ್ತಿ ಮರುಸಂಪರ್ಕ ಮಲ್ತ್ ಂಡ ಬದಲಾವಣೆಲು ಸಿಂಕ್ ಆಪುಂಡು';
 
   @override
   String get undo => 'ರದ್ದು ಮಲ್ಪುಲೆ';
@@ -303,8 +301,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get home_insights_title => 'ಇತ್ತೆದ ಒಳನೋಟೊಲು';
 
   @override
-  String get home_quote =>
-      'ಎಲ್ಯ ಆರೋಗ್ಯಕರ ಆಯ್ಕೆಲು ಬುಲೆಯಿನ ರೂಪಾಂತರೊಲೆನ್ ಸೃಷ್ಟಿ ಮಲ್ಪುಂಡು.';
+  String get home_quote => 'ಎಲ್ಯ ಆರೋಗ್ಯಕರ ಆಯ್ಕೆಲು ಬುಲೆಯಿನ ರೂಪಾಂತರೊಲೆನ್ ಸೃಷ್ಟಿ ಮಲ್ಪುಂಡು.';
 
   @override
   String get home_ai_coach_tip => 'ಬ್ಲೂಮಿ ಎಐ ಕೋಚ್';
@@ -364,15 +361,13 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get food_empty_diary => 'ಈ ದಿನೊಕ್ಲೆಗ್ ಒವ್ವೆ ಊಟ ಲಾಗ್ ಆಯಿಜಿ';
 
   @override
-  String get food_log_first_meal =>
-      'ನಿಕ್ಲೆನ ಸುರುತ ರುಚಿಯಾದ್ ಉಪ್ಪುನ ಊಟೊನು ಲಾಗ್ ಮಲ್ಪರೆ + ನ್ ಒತ್ತುಲೆ';
+  String get food_log_first_meal => 'ನಿಕ್ಲೆನ ಸುರುತ ರುಚಿಯಾದ್ ಉಪ್ಪುನ ಊಟೊನು ಲಾಗ್ ಮಲ್ಪರೆ + ನ್ ಒತ್ತುಲೆ';
 
   @override
   String get food_quick_add => 'ತ್ವರಿತ ಸೇರ್ಪಡೆ';
 
   @override
-  String get food_search_hint =>
-      'ಖಾದ್ಯ, ಫಲವಸ್ತುಲು, ದಾಲ್, ರೊಟ್ಟಿ ಸರ್ಚ್ ಮಲ್ಪುಲೆ...';
+  String get food_search_hint => 'ಖಾದ್ಯ, ಫಲವಸ್ತುಲು, ದಾಲ್, ರೊಟ್ಟಿ ಸರ್ಚ್ ಮಲ್ಪುಲೆ...';
 
   @override
   String get food_custom_recipe => 'ಕಸ್ಟಮ್ ಫುಡ್ ಬೊಕ್ಕ ರೆಸಿಪಿ';
@@ -393,8 +388,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get food_macro_summary => 'ಮ್ಯಾಕ್ರೊನ್ಯೂಟ್ರಿಯೆಂಟ್ ಬ್ರೇಕ್ ಡೌನ್';
 
   @override
-  String get food_delete_meal_confirm =>
-      'ಈ ಐಟಂನ್ ದೆತ್ತ್ ಪಾಡೊಡು ಪನ್ಪಿನೆಟ್ ನಿಕುಲು ಖಚಿತ್ ಉಲ್ಲರ್?';
+  String get food_delete_meal_confirm => 'ಈ ಐಟಂನ್ ದೆತ್ತ್ ಪಾಡೊಡು ಪನ್ಪಿನೆಟ್ ನಿಕುಲು ಖಚಿತ್ ಉಲ್ಲರ್?';
 
   @override
   String get food_item_deleted => 'ಆಹಾರ ವಸ್ತುನ್ ದೆತ್ತ್ ಪಾಡ್ದೆರ್';
@@ -441,8 +435,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get barcode_not_found => 'ಡೇಟಾಬೇಸ್ ಡ್ ಉತ್ಪನ್ನ ತೋಜಿಜಿ';
 
   @override
-  String get barcode_premium_feature =>
-      'ಬಾರ್ಕೋಡ್ ಸ್ಕ್ಯಾನಿಂಗ್ ಬ್ಲೂಮಿ ಪ್ರೊ ಡ್ ಲಭ್ಯ ಉಂಡು';
+  String get barcode_premium_feature => 'ಬಾರ್ಕೋಡ್ ಸ್ಕ್ಯಾನಿಂಗ್ ಬ್ಲೂಮಿ ಪ್ರೊ ಡ್ ಲಭ್ಯ ಉಂಡು';
 
   @override
   String get camera_title => 'ಎಐ ಫುಡ್ ಸ್ಕ್ಯಾನರ್';
@@ -505,8 +498,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get water_custom_amount => 'ಕಸ್ಟಮ್ ಮೊತ್ತ';
 
   @override
-  String get water_reminder_tip =>
-      'ಸ್ಥಿರ ಶಕ್ತಿಗಾತ್ರ ದಿನೊಟು ನಿಯಮಿತವಾದ್ ನೀರ್ ಪರ್ಲೆ.';
+  String get water_reminder_tip => 'ಸ್ಥಿರ ಶಕ್ತಿಗಾತ್ರ ದಿನೊಟು ನಿಯಮಿತವಾದ್ ನೀರ್ ಪರ್ಲೆ.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -675,50 +667,43 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get appearance_theme => 'ತೋಜುನ ರೂಪ ಬೊಕ್ಕ ವಿಷಯ';
 
   @override
-  String get appearance_theme_sub =>
-      'ಕಪ್ಪು, ಬೊಲ್ಪು, ಸಿಸ್ಟಮ್ ಮೋಡ್ ಬೊಕ್ಕ ಅಪ್ಲಿಕೇಶನ್ ಹಿನ್ನೆಲೆ ಆಯ್ಕೆಲು';
+  String get appearance_theme_sub => 'ಕಪ್ಪು, ಬೊಲ್ಪು, ಸಿಸ್ಟಮ್ ಮೋಡ್ ಬೊಕ್ಕ ಅಪ್ಲಿಕೇಶನ್ ಹಿನ್ನೆಲೆ ಆಯ್ಕೆಲು';
 
   @override
   String get permissions => 'ಅನುಮತಿಲು ಬೊಕ್ಕ ಸಿಸ್ಟಮ್ ಪ್ರವೇಶ';
 
   @override
-  String get permissions_sub =>
-      'ಆರೋಗ್ಯ ಸಂಪರ್ಕ, ಸ್ಟೆಪ್ ಸೆನ್ಸರ್ಸ್, ಜಿಪಿಎಸ್, ಅಧಿಸೂಚನೆಲು ಬೊಕ್ಕ ಕ್ಯಾಮೆರಾ';
+  String get permissions_sub => 'ಆರೋಗ್ಯ ಸಂಪರ್ಕ, ಸ್ಟೆಪ್ ಸೆನ್ಸರ್ಸ್, ಜಿಪಿಎಸ್, ಅಧಿಸೂಚನೆಲು ಬೊಕ್ಕ ಕ್ಯಾಮೆರಾ';
 
   @override
   String get reminders_notifications => 'ನೆನಪುಲು ಬೊಕ್ಕ ಅಧಿಸೂಚನೆಲು';
 
   @override
-  String get reminders_sub =>
-      'ಊಟದ ಸಮಯ, ನೀರ್, ತೂಕ ತಪಾಸಣೆ & ನಿದ್ರೆದ ಸಮಯದ ನೆನಪುಲು';
+  String get reminders_sub => 'ಊಟದ ಸಮಯ, ನೀರ್, ತೂಕ ತಪಾಸಣೆ & ನಿದ್ರೆದ ಸಮಯದ ನೆನಪುಲು';
 
   @override
   String get units_of_measurement => 'ಅಳತೆದ ಘಟಕೊಲು';
 
   @override
-  String get units_sub =>
-      'ಮೆಟ್ರಿಕ್ (ಕೆಜಿ, ಸೆಂ, ಮಿಲಿ, ಕಿ.ಮೀ) ಅತ್ತಂದೆ ಇಂಪೀರಿಯಲ್ (ಪೌಂಡ್ಸ್, ಅಡಿ/ಇನ್, ಫ್ಲೋ ಔನ್ಸ್)';
+  String get units_sub => 'ಮೆಟ್ರಿಕ್ (ಕೆಜಿ, ಸೆಂ, ಮಿಲಿ, ಕಿ.ಮೀ) ಅತ್ತಂದೆ ಇಂಪೀರಿಯಲ್ (ಪೌಂಡ್ಸ್, ಅಡಿ/ಇನ್, ಫ್ಲೋ ಔನ್ಸ್)';
 
   @override
   String get app_language => 'ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆ';
 
   @override
-  String get language_sub =>
-      'ಇಂಗ್ಲಿಷ್, ಹಿन्दी (ಹಿಂದಿ), ಹಿಂಗ್ಲಿಷ್ ಬೊಕ್ಕ 195+ ಜಾಗತಿಕ ಭಾಷೆಲು';
+  String get language_sub => 'ಇಂಗ್ಲಿಷ್, ಹಿन्दी (ಹಿಂದಿ), ಹಿಂಗ್ಲಿಷ್ ಬೊಕ್ಕ 195+ ಜಾಗತಿಕ ಭಾಷೆಲು';
 
   @override
   String get home_screen_widgets => 'ಮುಖ್ಯ ಪರದೆದ ವಿಜೆಟ್ ಲು';
 
   @override
-  String get widgets_sub =>
-      'ಲೈವ್ ಆಂಡ್ರಾಯ್ಡ್ ವಿಜೆಟ್ ಲು: ಹಬ್, ಸ್ಟೆಪ್ಸ್, ವಾಟರ್, ನ್ಯೂಟ್ರಿಷನ್ & ಮ್ಯಾಸ್ಕಾಟ್';
+  String get widgets_sub => 'ಲೈವ್ ಆಂಡ್ರಾಯ್ಡ್ ವಿಜೆಟ್ ಲು: ಹಬ್, ಸ್ಟೆಪ್ಸ್, ವಾಟರ್, ನ್ಯೂಟ್ರಿಷನ್ & ಮ್ಯಾಸ್ಕಾಟ್';
 
   @override
   String get wear_os_watch_app => 'ಓಎಸ್ ವಾಚ್ ಅಪ್ಲಿಕೇಶನ್ ನ್ ಪಾಡ್ಲೆ';
 
   @override
-  String get wear_os_sub =>
-      'ಸ್ಮಾರ್ಟ್ ವಾಚ್ ಕಂಪ್ಯಾನಿಯನ್, ಟೈಲ್ಸ್, ಕಾಂಪ್ಲಿಕೇಶನ್ಸ್ & ಲೈವ್ ವಿಟಲ್ಸ್';
+  String get wear_os_sub => 'ಸ್ಮಾರ್ಟ್ ವಾಚ್ ಕಂಪ್ಯಾನಿಯನ್, ಟೈಲ್ಸ್, ಕಾಂಪ್ಲಿಕೇಶನ್ಸ್ & ಲೈವ್ ವಿಟಲ್ಸ್';
 
   @override
   String get goals_wellness => 'ಗುರಿಲು ಬೊಕ್ಕ ಯೋಗಕ್ಷೇಮದ ಒಳನೋಟೊಲು';
@@ -727,22 +712,19 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get nutrition_targets => 'ಪೌಷ್ಟಿಕಾಂಶದ ಗುರಿಲು ಬೊಕ್ಕ ಮ್ಯಾಕ್ರೊ ಸ್ಪ್ಲಿಟ್';
 
   @override
-  String get nutrition_targets_sub =>
-      'ಕ್ಯಾಲೊರಿ ಗುರಿ, ಪ್ರೋಟೀನ್, ಕಾರ್ಬ್ಸ್, ಕೊಬ್ಬು ಬೊಕ್ಕ ನೀರ್ದ ಗುರಿ';
+  String get nutrition_targets_sub => 'ಕ್ಯಾಲೊರಿ ಗುರಿ, ಪ್ರೋಟೀನ್, ಕಾರ್ಬ್ಸ್, ಕೊಬ್ಬು ಬೊಕ್ಕ ನೀರ್ದ ಗುರಿ';
 
   @override
   String get weekly_recap => 'ವಾರೊಡ್ ಒಂಜಿ ಸಲ ವೆಲ್ನೆಸ್ ರಿಕ್ಯಾಪ್';
 
   @override
-  String get weekly_recap_sub =>
-      '7-ದಿನೊತ ಕ್ಯಾಲೊರಿ ಸರಾಸರಿ, ಮ್ಯಾಕ್ರೊ ಅನುಪಾತ & ಎಡ್ಡೆ ದಿನ';
+  String get weekly_recap_sub => '7-ದಿನೊತ ಕ್ಯಾಲೊರಿ ಸರಾಸರಿ, ಮ್ಯಾಕ್ರೊ ಅನುಪಾತ & ಎಡ್ಡೆ ದಿನ';
 
   @override
   String get streaks_milestones => 'ಸ್ಟ್ರೀಕ್ಸ್ ಬೊಕ್ಕ ಮೈಲ್ಸ್ಟೋನ್ಸ್';
 
   @override
-  String get streaks_sub =>
-      'ಕ್ರಿಯಾತ್ಮಕ ಪುಷ್ಪ ಗೀರುಲು, ಬ್ಯಾಡ್ಜ್ ಲು ಬೊಕ್ಕ ಸಾಧನೆಲು';
+  String get streaks_sub => 'ಕ್ರಿಯಾತ್ಮಕ ಪುಷ್ಪ ಗೀರುಲು, ಬ್ಯಾಡ್ಜ್ ಲು ಬೊಕ್ಕ ಸಾಧನೆಲು';
 
   @override
   String get connected_devices => 'ಸಂಪರ್ಕೊಡುಪ್ಪುನ ಸಾಧನೊಲು ಬೊಕ್ಕ ಪರಿಸರ ವ್ಯವಸ್ಥೆ';
@@ -751,22 +733,19 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get devices_hub => 'ಸಾಧನೊಲು ಬೊಕ್ಕ ಸ್ಮಾರ್ಟ್ ವಾಚ್ ಹಬ್';
 
   @override
-  String get devices_hub_sub =>
-      'ಹೆಲ್ತ್ ಕನೆಕ್ಟ್, ಗ್ಯಾಲಕ್ಸಿ ವಾಚ್, ಪಿಕ್ಸೆಲ್ ವಾಚ್, ಗಾರ್ಮಿನ್';
+  String get devices_hub_sub => 'ಹೆಲ್ತ್ ಕನೆಕ್ಟ್, ಗ್ಯಾಲಕ್ಸಿ ವಾಚ್, ಪಿಕ್ಸೆಲ್ ವಾಚ್, ಗಾರ್ಮಿನ್';
 
   @override
   String get surroundings_weather => 'ಸುತ್ತಮುತ್ತಲ ಬೊಕ್ಕ ಹವಾಮಾನ';
 
   @override
-  String get surroundings_sub =>
-      'ಗಾಳಿದ ಗುಣಮಟ್ಟ (ಎಕ್ಯುಐ), ಯುವಿ ಸೂಚ್ಯಂಕ ಬೊಕ್ಕ ಹವಾಮಾನ ಜಲಸಂಚಯನ ಸಲಹೆಲು';
+  String get surroundings_sub => 'ಗಾಳಿದ ಗುಣಮಟ್ಟ (ಎಕ್ಯುಐ), ಯುವಿ ಸೂಚ್ಯಂಕ ಬೊಕ್ಕ ಹವಾಮಾನ ಜಲಸಂಚಯನ ಸಲಹೆಲು';
 
   @override
   String get bloomi_pro => 'ಬ್ಲೂಮಿ ಪ್ರೊ ಚಂದಾದಾರಿಕೆ';
 
   @override
-  String get bloomi_pro_sub =>
-      'ಎಐ ಪ್ಲಾನ್ ಕೋಚ್, 5 ಹೋಮ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್ಸ್ & ವೈಟಲ್ಸ್ ಟ್ರ್ಯಾಕಿಂಗ್';
+  String get bloomi_pro_sub => 'ಎಐ ಪ್ಲಾನ್ ಕೋಚ್, 5 ಹೋಮ್ ಸ್ಕ್ರೀನ್ ವಿಜೆಟ್ಸ್ & ವೈಟಲ್ಸ್ ಟ್ರ್ಯಾಕಿಂಗ್';
 
   @override
   String get about_security => 'ಬಗ್ಗೆ ಬೊಕ್ಕ ಸುರಕ್ಷತೆ';
@@ -781,26 +760,22 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get privacy_policy => 'ಗೌಪ್ಯತಾ ನೀತಿ';
 
   @override
-  String get privacy_policy_sub =>
-      'ಆಫ್ಲೈನ್-ಫಸ್ಟ್, ಆನ್-ಡಿವೈಸ್ ಡಾಟಾ ಆರ್ಕಿಟೆಕ್ಚರ್';
+  String get privacy_policy_sub => 'ಆಫ್ಲೈನ್-ಫಸ್ಟ್, ಆನ್-ಡಿವೈಸ್ ಡಾಟಾ ಆರ್ಕಿಟೆಕ್ಚರ್';
 
   @override
   String get terms_conditions => 'ನಿಯಮ ಬೊಕ್ಕ ಷರತ್ತುಲು';
 
   @override
-  String get terms_conditions_sub =>
-      'ಸೇವೆದ ನಿಯಮೊಲು ಬೊಕ್ಕ ಸ್ವಾಸ್ಥ್ಯದ ಮಾರ್ಗಸೂಚಿಲು';
+  String get terms_conditions_sub => 'ಸೇವೆದ ನಿಯಮೊಲು ಬೊಕ್ಕ ಸ್ವಾಸ್ಥ್ಯದ ಮಾರ್ಗಸೂಚಿಲು';
 
   @override
   String get delete_account => 'ಖಾತೆ ಬೊಕ್ಕ ಡೇಟಾನ್ ಅಳಿಸೊಡು';
 
   @override
-  String get delete_account_sub =>
-      'ಸ್ಥಳೀಯ ಎಸ್ ಕ್ಯೂಲೈಟ್ ಡೇಟಾ ಬೊಕ್ಕ ಮೋಡದ ಬ್ಯಾಕಪ್ ಲೆನ್ ಬದಲಾವಣೆ ಆವಂದಿನ ರೀತಿಡ್ ಅಳಿಸೊಡು';
+  String get delete_account_sub => 'ಸ್ಥಳೀಯ ಎಸ್ ಕ್ಯೂಲೈಟ್ ಡೇಟಾ ಬೊಕ್ಕ ಮೋಡದ ಬ್ಯಾಕಪ್ ಲೆನ್ ಬದಲಾವಣೆ ಆವಂದಿನ ರೀತಿಡ್ ಅಳಿಸೊಡು';
 
   @override
-  String get healthy_habits =>
-      'ಸೌಮ್ಯ, ಶಾಶ್ವತ ಸ್ವಾಸ್ಥ್ಯದ ಅಭ್ಯಾಸೊಲೆನ್ ನಿರ್ಮಾಣ ಮಲ್ಪುಲೆ';
+  String get healthy_habits => 'ಸೌಮ್ಯ, ಶಾಶ್ವತ ಸ್ವಾಸ್ಥ್ಯದ ಅಭ್ಯಾಸೊಲೆನ್ ನಿರ್ಮಾಣ ಮಲ್ಪುಲೆ';
 
   @override
   String get all_logs => 'ಎನ್ನ ಟ್ರ್ಯಾಕ್ ಮಲ್ತಿನ ಡೇಟಾ ಬೊಕ್ಕ ಲಾಗ್ ಲು';
@@ -815,8 +790,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get no_matching_languages => 'ಒವ್ವೆ ಒಂಜಿ ಸರಿಹೊಂದುನ ಬಾಸೆಲು ತೋಜಿಜಿ';
 
   @override
-  String get try_searching =>
-      'ಸ್ಥಳೀಯ ಲಿಪಿ ಅತ್ತ್ಂಡ ಇಂಗ್ಲಿಷ್ ಕಾಗುಣಿತೊಡು ಸರ್ಚ್ ಮಲ್ಪೆರೆ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ';
+  String get try_searching => 'ಸ್ಥಳೀಯ ಲಿಪಿ ಅತ್ತ್ಂಡ ಇಂಗ್ಲಿಷ್ ಕಾಗುಣಿತೊಡು ಸರ್ಚ್ ಮಲ್ಪೆರೆ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ';
 
   @override
   String get partially_translated => 'ಭಾಗಶಃ ಅನುವಾದ ಆತ್ಂಡ್';
@@ -845,8 +819,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get surroundings_humidity => 'ಆರ್ದ್ರತೆ';
 
   @override
-  String get surroundings_hydration_advice =>
-      'ಇತ್ತೆದ ಹವಾಮಾನೊಡು ಎಡ್ಡೆ ಜಲಸಂಚಯನೊಡು ಉಪ್ಪುಲೆ.';
+  String get surroundings_hydration_advice => 'ಇತ್ತೆದ ಹವಾಮಾನೊಡು ಎಡ್ಡೆ ಜಲಸಂಚಯನೊಡು ಉಪ್ಪುಲೆ.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -942,8 +915,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get onboard_welcome => 'ಬ್ಲೂಮಿಗ್ ಸ್ವಾಗತ';
 
   @override
-  String get onboard_sub =>
-      'ನಿಕ್ಲೆನ ಸ್ನೇಹಿ, ಆಫ್ಲೈನ್-ಪ್ರಥಮ ಆರೋಗ್ಯ ಬೊಕ್ಕ ಪೌಷ್ಟಿಕಾಂಶದ ಜೊತೆಗಾರ.';
+  String get onboard_sub => 'ನಿಕ್ಲೆನ ಸ್ನೇಹಿ, ಆಫ್ಲೈನ್-ಪ್ರಥಮ ಆರೋಗ್ಯ ಬೊಕ್ಕ ಪೌಷ್ಟಿಕಾಂಶದ ಜೊತೆಗಾರ.';
 
   @override
   String get onboard_get_started => 'ಸುರು ಮಲ್ಪುಲೆ';
@@ -979,15 +951,13 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get onboard_permissions_title => 'ಅನುಮತಿಲು ಬೊಕ್ಕ ಸಿಸ್ಟಮ್ ಪ್ರವೇಶ';
 
   @override
-  String get onboard_permissions_sub =>
-      'ಸಿಂಕ್ ಸ್ಟೆಪ್ಸ್, ವರ್ಕ್ ಔಟ್ಸ್ ಬೊಕ್ಕ ರಿಮೈಂಡರ್ಸ್ ಗ್ ಪ್ರವೇಶ ಕೊರ್ಲೆ.';
+  String get onboard_permissions_sub => 'ಸಿಂಕ್ ಸ್ಟೆಪ್ಸ್, ವರ್ಕ್ ಔಟ್ಸ್ ಬೊಕ್ಕ ರಿಮೈಂಡರ್ಸ್ ಗ್ ಪ್ರವೇಶ ಕೊರ್ಲೆ.';
 
   @override
   String get onboard_plan_ready_title => 'ನಿಕ್ಲೆನ ಕಸ್ಟಮ್ ಪ್ಲಾನ್ ರೆಡಿ ಆತ್ಂಡ್!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'ನಿಕ್ಲೆಗ್ ಮಾತ್ರ ಒಂಜಿ ಸೌಮ್ಯ, ವೈಯಕ್ತಿಕ ಪೌಷ್ಟಿಕಾಂಶ ಬೊಕ್ಕ ಸ್ವಾಸ್ಥ್ಯದ ಮಾರ್ಗಸೂಚಿನ್ ನಮ ರಚನೆ ಮಲ್ತ.';
+  String get onboard_plan_ready_sub => 'ನಿಕ್ಲೆಗ್ ಮಾತ್ರ ಒಂಜಿ ಸೌಮ್ಯ, ವೈಯಕ್ತಿಕ ಪೌಷ್ಟಿಕಾಂಶ ಬೊಕ್ಕ ಸ್ವಾಸ್ಥ್ಯದ ಮಾರ್ಗಸೂಚಿನ್ ನಮ ರಚನೆ ಮಲ್ತ.';
 
   @override
   String get onboard_enter_bloomi => 'ಬ್ಲೂಮಿನ್ ನಮೂದು ಮಲ್ಪುಲೆ';
@@ -1074,8 +1044,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get home_health_permission_req => 'ಆರೋಗ್ಯ ಸಂಪರ್ಕ ಅನುಮತಿ ಬೋಡು';
 
   @override
-  String get home_health_permission_desc =>
-      'ರಿಯಲ್ ಸ್ಟೆಪ್ಸ್, ಹಾರ್ಟ್ ರೇಟ್, ಬೊಕ್ಕ ರಿಯಲ್ ಟೈಮ್ ಡ್ ಮೊಬೈಲ್ ಹೋಮ್ ವಿಜೆಟ್ ಲೆನ್ ಸಿಂಕ್ ಮಲ್ಪೆರೆ ಬ್ಲೂಮಿಗ್ ಹೆಲ್ತ್ ಕನೆಕ್ಟ್ ಅನುಮತಿ ಬೋಡಾಪುಂಡು.';
+  String get home_health_permission_desc => 'ರಿಯಲ್ ಸ್ಟೆಪ್ಸ್, ಹಾರ್ಟ್ ರೇಟ್, ಬೊಕ್ಕ ರಿಯಲ್ ಟೈಮ್ ಡ್ ಮೊಬೈಲ್ ಹೋಮ್ ವಿಜೆಟ್ ಲೆನ್ ಸಿಂಕ್ ಮಲ್ಪೆರೆ ಬ್ಲೂಮಿಗ್ ಹೆಲ್ತ್ ಕನೆಕ್ಟ್ ಅನುಮತಿ ಬೋಡಾಪುಂಡು.';
 
   @override
   String get home_allow_health => 'ಆರೋಗ್ಯ ಸಂಪರ್ಕೊಗು ಅನುಮತಿ ಕೊರ್ಲೆ';
@@ -1112,15 +1081,13 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get home_details => 'ವಿವರೊಲು';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'ವೈಯಕ್ತಿಕ ದೈನಂದಿನ ಗುರಿಲೆನ್ ಬೊಕ್ಕ ಎಐ ಯೋಜನೆನ್ ಅನ್ಲಾಕ್ ಮಲ್ಪೆರೆ ಅಪ್ಗ್ರೇಡ್ ಮಲ್ಪುಲೆ';
+  String get home_upgrade_plan_desc => 'ವೈಯಕ್ತಿಕ ದೈನಂದಿನ ಗುರಿಲೆನ್ ಬೊಕ್ಕ ಎಐ ಯೋಜನೆನ್ ಅನ್ಲಾಕ್ ಮಲ್ಪೆರೆ ಅಪ್ಗ್ರೇಡ್ ಮಲ್ಪುಲೆ';
 
   @override
   String get home_unlock => 'ಅನ್ಲಾಕ್ ಮಲ್ಪುಲೆ 👑';
 
   @override
-  String get home_quick_log_hint =>
-      'ಒಂಜಿ ವೆಲ್ನೆಸ್ ಎಂಟ್ರಿನ್ ತ್ವರಿತವಾದ್ ರೆಕಾರ್ಡ್ ಮಲ್ಪುಲೆ';
+  String get home_quick_log_hint => 'ಒಂಜಿ ವೆಲ್ನೆಸ್ ಎಂಟ್ರಿನ್ ತ್ವರಿತವಾದ್ ರೆಕಾರ್ಡ್ ಮಲ್ಪುಲೆ';
 
   @override
   String get food_serving_size => 'ಸರ್ವಿಂಗ್ ಸೈಜ್';
@@ -1156,8 +1123,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get food_barcode_found => 'ಉತ್ಪನ್ನ ಕಂಡು!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'ಓಪನ್ ಡೇಟಾಬೇಸ್ ಡ್ ಈ ಬಾರ್ಕೋಡ್ ನ್ ಎಂಕ್ಲೆಗ್ ತೂಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ. ಈರ್ ಉಂದೆನ್ ಒಂಜಿ ಕಸ್ಟಮ್ ಫುಡ್ ಆದ್ ಸೇರಾವೊಲಿ.';
+  String get food_barcode_not_found_desc => 'ಓಪನ್ ಡೇಟಾಬೇಸ್ ಡ್ ಈ ಬಾರ್ಕೋಡ್ ನ್ ಎಂಕ್ಲೆಗ್ ತೂಯೆರೆ ಸಾಧ್ಯ ಆಯಿಜಿ. ಈರ್ ಉಂದೆನ್ ಒಂಜಿ ಕಸ್ಟಮ್ ಫುಡ್ ಆದ್ ಸೇರಾವೊಲಿ.';
 
   @override
   String get food_add_custom_btn => 'ಕಸ್ಟಮ್ ಫುಡ್ ಪಾಡ್ಲೆ';
@@ -1169,8 +1135,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get food_review_items => 'ಕಂಡುಬತ್ತಿನ ಆಹಾರೊಲೆನ್ ಪರಿಶೀಲಿಸಲೆ';
 
   @override
-  String get food_review_hint =>
-      'ಪ್ರಮಾಣೊಲೆನ್ ಸರಿ ಮಲ್ಪುಲೆ ಅತ್ತಂದೆ ಗುರುತಿಸಂದಿನ ವಸ್ತುಲೆನ್ ತೆಗೆತ್ ಪಾಡ್ಲೆ';
+  String get food_review_hint => 'ಪ್ರಮಾಣೊಲೆನ್ ಸರಿ ಮಲ್ಪುಲೆ ಅತ್ತಂದೆ ಗುರುತಿಸಂದಿನ ವಸ್ತುಲೆನ್ ತೆಗೆತ್ ಪಾಡ್ಲೆ';
 
   @override
   String get food_log_selected => 'ಆಯ್ಕೆ ಮಲ್ತಿನ ಆಹಾರೊಲೆನ್ ಲಾಗ್ ಮಲ್ಪುಲೆ';
@@ -1182,8 +1147,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get food_recent_title => 'ಇತ್ತೆದ ಆಹಾರೊಲು';
 
   @override
-  String get food_no_favourites =>
-      'ಇತ್ತೆ ನೆಚ್ಚಿನ ಆಹಾರೊಲು ಇಜ್ಜಿ. ಮುಲ್ಪ ಉಳಿತಾಯ ಮಲ್ಪೆರೆ ಏತ್ ಆಹಾರೊಗುಲಾ ಹೃದಯೊನು ಟ್ಯಾಪ್ ಮಲ್ಪುಲೆ.';
+  String get food_no_favourites => 'ಇತ್ತೆ ನೆಚ್ಚಿನ ಆಹಾರೊಲು ಇಜ್ಜಿ. ಮುಲ್ಪ ಉಳಿತಾಯ ಮಲ್ಪೆರೆ ಏತ್ ಆಹಾರೊಗುಲಾ ಹೃದಯೊನು ಟ್ಯಾಪ್ ಮಲ್ಪುಲೆ.';
 
   @override
   String get food_no_recents => 'ಇತ್ತೆ ಲಾಗ್ ಮಲ್ತಿನ ಆಹಾರೊಲು ಇಜ್ಜಿ.';
@@ -1236,8 +1200,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get water_intake_history => 'ಇತ್ತೆದ ನೀರ್ ದ ಲಾಗ್ ಲು';
 
   @override
-  String get water_no_logs_today =>
-      'ಇನಿಲಾ ನೀರ್ ಲಾಗ್ ಆಯಿಜಿ. ಜಲಸಂಚಯನ ಮಲ್ಪುಲೆ ಬೊಕ್ಕ ಒಂಜಿ ತ್ವರಿತ ಸೇರ್ಪಡೆ ಬಟನ್ ನ್ ಒತ್ತುಲೆ!';
+  String get water_no_logs_today => 'ಇನಿಲಾ ನೀರ್ ಲಾಗ್ ಆಯಿಜಿ. ಜಲಸಂಚಯನ ಮಲ್ಪುಲೆ ಬೊಕ್ಕ ಒಂಜಿ ತ್ವರಿತ ಸೇರ್ಪಡೆ ಬಟನ್ ನ್ ಒತ್ತುಲೆ!';
 
   @override
   String get water_adjust_goal => 'ದೈನಂದಿನ ಗುರಿನ್ ಸರಿ ಮಲ್ಪುಲೆ';
@@ -1309,8 +1272,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get health_devices_title => 'ಸಂಪರ್ಕೊಡುಪ್ಪುನ ಸಾಧನೊಲು ಬೊಕ್ಕ ಧರಿಪುನವು';
 
   @override
-  String get health_devices_desc =>
-      'ಜೋಡಿ ಆಯಿನ ಸ್ಮಾರ್ಟ್ ವಾಚ್ ಲೆನ್, ಫಿಟ್ನೆಸ್ ಟ್ರ್ಯಾಕರ್ ಲೆನ್ ಬೊಕ್ಕ ಆರೋಗ್ಯ ಸಂವೇದಕೊಲೆನ್ ನಿರ್ವಹಿಸಲೆ.';
+  String get health_devices_desc => 'ಜೋಡಿ ಆಯಿನ ಸ್ಮಾರ್ಟ್ ವಾಚ್ ಲೆನ್, ಫಿಟ್ನೆಸ್ ಟ್ರ್ಯಾಕರ್ ಲೆನ್ ಬೊಕ್ಕ ಆರೋಗ್ಯ ಸಂವೇದಕೊಲೆನ್ ನಿರ್ವಹಿಸಲೆ.';
 
   @override
   String get health_workout_editor_title => 'ವರ್ಕ್ ಔಟ್ ನ್ ಎಡಿಟ್ ಮಲ್ಪುಲೆ';
@@ -1367,8 +1329,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get profile_body_stats => 'ದೇಹದ ಅಳತೆಲು';
 
   @override
-  String get profile_app_preferences =>
-      'ಆದ್ಯತೆಲು ಬೊಕ್ಕ ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್ ಲು';
+  String get profile_app_preferences => 'ಆದ್ಯತೆಲು ಬೊಕ್ಕ ಅಪ್ಲಿಕೇಶನ್ ಸೆಟ್ಟಿಂಗ್ ಲು';
 
   @override
   String get profile_edit_name_hint => 'ನಿಕ್ಲೆನ ಪುದರ್';
@@ -1396,15 +1357,13 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get profile_gender_other => 'ಬೇತೆ / ಪನ್ರೆ ಬಯಕುಜಿ';
 
   @override
-  String get profile_activity_sedentary =>
-      'ಕುಲ್ಲುನ (ವ್ಯಾಯಾಮ ಕಮ್ಮಿ ಅತ್ತ್ಂಡ ಇಜ್ಜಿ)';
+  String get profile_activity_sedentary => 'ಕುಲ್ಲುನ (ವ್ಯಾಯಾಮ ಕಮ್ಮಿ ಅತ್ತ್ಂಡ ಇಜ್ಜಿ)';
 
   @override
   String get profile_activity_light => 'ಲೈಟ್ಲಿ ಆಕ್ಟಿವ್ (1-3 ದಿನ/ವಾರ)';
 
   @override
-  String get profile_activity_moderate =>
-      'ಮಧ್ಯಮ ಕ್ರಿಯಾಶೀಲತೆ (3-5 ದಿನೊಕುಲು/ವಾರ)';
+  String get profile_activity_moderate => 'ಮಧ್ಯಮ ಕ್ರಿಯಾಶೀಲತೆ (3-5 ದಿನೊಕುಲು/ವಾರ)';
 
   @override
   String get profile_activity_very => 'ಮಸ್ತ್ ಕ್ರಿಯಾಶೀಲ (6-7 ದಿನೊಕುಲು/ವಾರ)';
@@ -1413,16 +1372,13 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get settings_wear_os_header => 'ವೇರ್ ಓಎಸ್ ಕಂಪ್ಯಾನಿಯನ್ ಆ್ಯಪ್';
 
   @override
-  String get settings_wear_os_desc =>
-      'ಕ್ಯಾಲೊರಿ, ನೀರ್ ಬೊಕ್ಕ ಸ್ಟೆಪ್ಸ್ ನ್ ತೂಯೆರೆ ನಿಕ್ಲೆನ ವೇರ್ ಓಎಸ್ ವಾಚ್ ಡ್ ಬ್ಲೂಮಿ ಟೈಲ್ ಬೊಕ್ಕ ಕಾಂಪ್ಲಿಕೇಶನ್ ನ್ ಇನ್ಸ್ಟಾಲ್ ಮಲ್ಪುಲೆ.';
+  String get settings_wear_os_desc => 'ಕ್ಯಾಲೊರಿ, ನೀರ್ ಬೊಕ್ಕ ಸ್ಟೆಪ್ಸ್ ನ್ ತೂಯೆರೆ ನಿಕ್ಲೆನ ವೇರ್ ಓಎಸ್ ವಾಚ್ ಡ್ ಬ್ಲೂಮಿ ಟೈಲ್ ಬೊಕ್ಕ ಕಾಂಪ್ಲಿಕೇಶನ್ ನ್ ಇನ್ಸ್ಟಾಲ್ ಮಲ್ಪುಲೆ.';
 
   @override
-  String get settings_widgets_header =>
-      'ಪರಸ್ಪರ ಕ್ರಿಯೆ ಮಲ್ಪುನ ಆಂಡ್ರಾಯ್ಡ್ ವಿಜೆಟ್ ಲು';
+  String get settings_widgets_header => 'ಪರಸ್ಪರ ಕ್ರಿಯೆ ಮಲ್ಪುನ ಆಂಡ್ರಾಯ್ಡ್ ವಿಜೆಟ್ ಲು';
 
   @override
-  String get settings_widgets_desc =>
-      'ತತ್ ಕ್ಷಣದ ಅಪ್ ಡೇಟ್ ಲೆಗ್ ನಿಕ್ಲೆನ ಸಾಧನದ ಮುಖ್ಯ ಪರದೆಡ್ ನೈಜ ಸಮಯದ ವಿಜೆಟ್ ಲೆನ್ ಪಿನ್ ಮಲ್ಪುಲೆ.';
+  String get settings_widgets_desc => 'ತತ್ ಕ್ಷಣದ ಅಪ್ ಡೇಟ್ ಲೆಗ್ ನಿಕ್ಲೆನ ಸಾಧನದ ಮುಖ್ಯ ಪರದೆಡ್ ನೈಜ ಸಮಯದ ವಿಜೆಟ್ ಲೆನ್ ಪಿನ್ ಮಲ್ಪುಲೆ.';
 
   @override
   String get settings_about_header => 'ಬ್ಲೂಮಿ ಬಗ್ಗೆ';
@@ -1434,8 +1390,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get settings_about_build => '100 ನ್ ನಿರ್ಮಾಣ ಮಲ್ಪುಲೆ';
 
   @override
-  String get settings_about_credits =>
-      'ಮನಸ್ಸಾಕ್ಷಿ, ಆರೋಗ್ಯವಂತ ಜೀವನೊಗು ಕಾಳಜಿಡ್ ತಯಾರ್ ಮಲ್ತೆರ್.';
+  String get settings_about_credits => 'ಮನಸ್ಸಾಕ್ಷಿ, ಆರೋಗ್ಯವಂತ ಜೀವನೊಗು ಕಾಳಜಿಡ್ ತಯಾರ್ ಮಲ್ತೆರ್.';
 
   @override
   String get settings_terms_header => 'ನಿಯಮ ಬೊಕ್ಕ ಷರತ್ತುಲು';
@@ -1447,8 +1402,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get settings_delete_header => 'ಖಾತೆ ಬೊಕ್ಕ ಡೇಟಾನ್ ಅಳಿಸೊಡು';
 
   @override
-  String get settings_delete_warning =>
-      'ಈ ಕ್ರಮೊನು ರದ್ದು ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಇಜ್ಜಿ. ನಿಕ್ಲೆನ ಮಾತಾ ಊಟೊಲು, ವರ್ಕ್ ಔಟ್ ಲು, ಜೀವನೊಲು, ಬೊಕ್ಕ ಪ್ರೊಫೈಲ್ ಶಾಶ್ವತವಾದ್ ಅಳಿಸಲ್ಪಡುಂಡು.';
+  String get settings_delete_warning => 'ಈ ಕ್ರಮೊನು ರದ್ದು ಮಲ್ಪೆರೆ ಸಾಧ್ಯ ಇಜ್ಜಿ. ನಿಕ್ಲೆನ ಮಾತಾ ಊಟೊಲು, ವರ್ಕ್ ಔಟ್ ಲು, ಜೀವನೊಲು, ಬೊಕ್ಕ ಪ್ರೊಫೈಲ್ ಶಾಶ್ವತವಾದ್ ಅಳಿಸಲ್ಪಡುಂಡು.';
 
   @override
   String get settings_delete_confirm_btn => 'ಶಾಶ್ವತವಾದ್ ಅಳಿಸೊಡು';
@@ -1457,8 +1411,7 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get onboard_welcome_headline => 'ಬ್ಲೂಮಿಗ್ ಸ್ವಾಗತ ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'ನಿಕ್ಲೆನ ಜೀವನೊದ ಸುತ್ತಲ ವಿನ್ಯಾಸಗೊಳಿಸಾಯಿನ ಸೌಮ್ಯ, ಮನಸ್ಸ್ ದ ಸ್ವಾಸ್ಥ್ಯ ಟ್ರ್ಯಾಕಿಂಗ್.';
+  String get onboard_welcome_tagline => 'ನಿಕ್ಲೆನ ಜೀವನೊದ ಸುತ್ತಲ ವಿನ್ಯಾಸಗೊಳಿಸಾಯಿನ ಸೌಮ್ಯ, ಮನಸ್ಸ್ ದ ಸ್ವಾಸ್ಥ್ಯ ಟ್ರ್ಯಾಕಿಂಗ್.';
 
   @override
   String get onboard_step_about => 'ನಿಕ್ಲೆನ ಬಗ್ಗೆ';
@@ -1503,22 +1456,19 @@ class AppLocalizationsTcy extends AppLocalizations {
   String get notif_channel_nutrition_name => 'ಊಟ ಬೊಕ್ಕ ಪೌಷ್ಟಿಕಾಂಶದ ನೆನಪುಲು';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'ಉಪಾಹಾರ, ಮಧ್ಯಾಹ್ನ, ಬೊಕ್ಕ ರಾತ್ರಿದ ಊಟದ ನೆಂಪು ಎಚ್ಚರಿಕೆಲು';
+  String get notif_channel_nutrition_desc => 'ಉಪಾಹಾರ, ಮಧ್ಯಾಹ್ನ, ಬೊಕ್ಕ ರಾತ್ರಿದ ಊಟದ ನೆಂಪು ಎಚ್ಚರಿಕೆಲು';
 
   @override
   String get notif_channel_steps_name => 'ಹೆಜ್ಜೆದ ಮೈಲಿಗಲ್ಲುಲು';
 
   @override
-  String get notif_channel_steps_desc =>
-      'ದೈನಂದಿನ ಹೆಜ್ಜೆ ಗುರಿಲೆನ್ ತಲುಪುನಗ ಆಚರಣೆಲು';
+  String get notif_channel_steps_desc => 'ದೈನಂದಿನ ಹೆಜ್ಜೆ ಗುರಿಲೆನ್ ತಲುಪುನಗ ಆಚರಣೆಲು';
 
   @override
   String get notif_channel_vitals_name => 'ಆರೋಗ್ಯ ಬೊಕ್ಕ ಜೀವನ ತಪಾಸಣೆಲು';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'ತೂಕ ಬೊಕ್ಕ ನಿದ್ರೆದ ಸಮಯದ ಗಾಳಿ-ಡೌನ್ ನೆನಪುಲು';
+  String get notif_channel_vitals_desc => 'ತೂಕ ಬೊಕ್ಕ ನಿದ್ರೆದ ಸಮಯದ ಗಾಳಿ-ಡೌನ್ ನೆನಪುಲು';
 
   @override
   String get notif_action_log_water => '💧 ಲಾಗ್ +250ml';

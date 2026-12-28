@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get home_insights_title => 'Insights di Awe';
 
   @override
-  String get home_quote =>
-      'Eskohonan chikitu i saludabel ta krea transformashonnan floresé.';
+  String get home_quote => 'Eskohonan chikitu i saludabel ta krea transformashonnan floresé.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -357,15 +355,13 @@ class AppLocalizationsPap extends AppLocalizations {
   String get food_total_calories => 'Kaloria Total';
 
   @override
-  String get food_empty_meal =>
-      'No tin kuminda registrá pa e kuminda aki ainda';
+  String get food_empty_meal => 'No tin kuminda registrá pa e kuminda aki ainda';
 
   @override
   String get food_empty_diary => 'No tin kuminda registrá pa e dia aki';
 
   @override
-  String get food_log_first_meal =>
-      'Primi + pa registrá bo promé kuminda dushi';
+  String get food_log_first_meal => 'Primi + pa registrá bo promé kuminda dushi';
 
   @override
   String get food_quick_add => 'Agregá Rápido';
@@ -392,8 +388,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get food_macro_summary => 'Desglose di Makronutriente';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Bo ta sigur ku bo ke kita e artíkulo aki?';
+  String get food_delete_meal_confirm => 'Bo ta sigur ku bo ke kita e artíkulo aki?';
 
   @override
   String get food_item_deleted => 'Artíkulo di kuminda a wòrdu kita';
@@ -428,8 +423,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get foodSearch_popular => 'Platonan Popular';
 
   @override
-  String get foodSearch_no_results =>
-      'No tin kuminda ku ta kuadra ku bo búskeda';
+  String get foodSearch_no_results => 'No tin kuminda ku ta kuadra ku bo búskeda';
 
   @override
   String get barcode_title => 'Skaner di kódigo di bara';
@@ -441,8 +435,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get barcode_not_found => 'Produkto no a haña den base di dato';
 
   @override
-  String get barcode_premium_feature =>
-      'Skan di kódigo di bara ta disponibel ku Bloomi Pro';
+  String get barcode_premium_feature => 'Skan di kódigo di bara ta disponibel ku Bloomi Pro';
 
   @override
   String get camera_title => 'Skaner di Kuminda di AI';
@@ -505,8 +498,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get water_custom_amount => 'Montante Personalisa';
 
   @override
-  String get water_reminder_tip =>
-      'Bebe awa regularmente durante henter dia pa energia konstante.';
+  String get water_reminder_tip => 'Bebe awa regularmente durante henter dia pa energia konstante.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -675,50 +667,43 @@ class AppLocalizationsPap extends AppLocalizations {
   String get appearance_theme => 'Aparensia i Tema';
 
   @override
-  String get appearance_theme_sub =>
-      'Skur, Kla, Modo di Sistema i Opshonnan di Fondo di App';
+  String get appearance_theme_sub => 'Skur, Kla, Modo di Sistema i Opshonnan di Fondo di App';
 
   @override
   String get permissions => 'Pèrmitnan i Akseso na Sistema';
 
   @override
-  String get permissions_sub =>
-      'Konekshon di Salú, Sensornan di Paso, GPS, Notifikashonnan i Kámara';
+  String get permissions_sub => 'Konekshon di Salú, Sensornan di Paso, GPS, Notifikashonnan i Kámara';
 
   @override
   String get reminders_notifications => 'Rekordatorionan i Notifikashonnan';
 
   @override
-  String get reminders_sub =>
-      'Ora di kome, awa, kòntròl di peso i rekordatorionan promé ku bai drumi';
+  String get reminders_sub => 'Ora di kome, awa, kòntròl di peso i rekordatorionan promé ku bai drumi';
 
   @override
   String get units_of_measurement => 'Unidatnan di Midi';
 
   @override
-  String get units_sub =>
-      'Métriko (kg, cm, ml, km) òf Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Métriko (kg, cm, ml, km) òf Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Idioma di App';
 
   @override
-  String get language_sub =>
-      'Ingles, हिन्दी (Hindi), Hinglish & 195+ idioma mundial';
+  String get language_sub => 'Ingles, हिन्दी (Hindi), Hinglish & 195+ idioma mundial';
 
   @override
   String get home_screen_widgets => 'Widgetnan di Pantaya di Kas';
 
   @override
-  String get widgets_sub =>
-      'Widgetnan di Android bibu: Hub, Pasonan, Awa, Nutrishon i Maskot';
+  String get widgets_sub => 'Widgetnan di Android bibu: Hub, Pasonan, Awa, Nutrishon i Maskot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Kompañero di reloj inteligente, tegelnan, komplikashonnan i vitalnan bibu';
+  String get wear_os_sub => 'Kompañero di reloj inteligente, tegelnan, komplikashonnan i vitalnan bibu';
 
   @override
   String get goals_wellness => 'METANAN & PERSONTASHON DI BIENESTAR';
@@ -727,15 +712,13 @@ class AppLocalizationsPap extends AppLocalizations {
   String get nutrition_targets => 'Metanan di Nutrishon & Split Makro';
 
   @override
-  String get nutrition_targets_sub =>
-      'Meta di kaloria, proteina, karbohidrato, vèt i awa';
+  String get nutrition_targets_sub => 'Meta di kaloria, proteina, karbohidrato, vèt i awa';
 
   @override
   String get weekly_recap => 'Rekapitulashon di Bienestar Semanal';
 
   @override
-  String get weekly_recap_sub =>
-      'Promedio di kaloria di 7 dia, proporshon makro i mihó dia';
+  String get weekly_recap_sub => 'Promedio di kaloria di 7 dia, proporshon makro i mihó dia';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones';
@@ -750,22 +733,19 @@ class AppLocalizationsPap extends AppLocalizations {
   String get devices_hub => 'Aparatonan i Hub di reloj inteligente';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Alrededor i Wer';
 
   @override
-  String get surroundings_sub =>
-      'Kalidat di aire (AQI), índise UV i tepnan di hidratashon di wer';
+  String get surroundings_sub => 'Kalidat di aire (AQI), índise UV i tepnan di hidratashon di wer';
 
   @override
   String get bloomi_pro => 'Suskripshon di Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, 5 widget di pantaya di inisio i rastreo di vitalnan';
+  String get bloomi_pro_sub => 'AI Plan Coach, 5 widget di pantaya di inisio i rastreo di vitalnan';
 
   @override
   String get about_security => 'TOKANTE & SEGURIDAT';
@@ -774,33 +754,28 @@ class AppLocalizationsPap extends AppLocalizations {
   String get about_bloomi => 'Tokante Bloomi';
 
   @override
-  String get about_bloomi_sub =>
-      'Spesifikashonnan di konstrukshon, vershon, atribushonnan';
+  String get about_bloomi_sub => 'Spesifikashonnan di konstrukshon, vershon, atribushonnan';
 
   @override
   String get privacy_policy => 'Polítika di Privasidat';
 
   @override
-  String get privacy_policy_sub =>
-      'Arkitektura di dato offline-promé, riba aparato';
+  String get privacy_policy_sub => 'Arkitektura di dato offline-promé, riba aparato';
 
   @override
   String get terms_conditions => 'Términonan i Kondishonnan';
 
   @override
-  String get terms_conditions_sub =>
-      'Kondishonnan di servisio i guianan di bienestar';
+  String get terms_conditions_sub => 'Kondishonnan di servisio i guianan di bienestar';
 
   @override
   String get delete_account => 'Elimina Kuenta i Dato';
 
   @override
-  String get delete_account_sub =>
-      'Elimina ireversibelmente datonan lokal di SQLite i backupnan di nubia';
+  String get delete_account_sub => 'Elimina ireversibelmente datonan lokal di SQLite i backupnan di nubia';
 
   @override
-  String get healthy_habits =>
-      'Konstruí kustumbernan di bienestar suave i duradero';
+  String get healthy_habits => 'Konstruí kustumbernan di bienestar suave i duradero';
 
   @override
   String get all_logs => 'Mi Datonan i Lognan Rastreá';
@@ -815,8 +790,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get no_matching_languages => 'No a haña idiomanan ku ta kuadra';
 
   @override
-  String get try_searching =>
-      'Purba buska pa skritura nativo òf ortografia ingles';
+  String get try_searching => 'Purba buska pa skritura nativo òf ortografia ingles';
 
   @override
   String get partially_translated => 'Tradusí parsialmente';
@@ -845,8 +819,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get surroundings_humidity => 'Humedat';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Keda bon hidratá den e kondishonnan di wer aktual.';
+  String get surroundings_hydration_advice => 'Keda bon hidratá den e kondishonnan di wer aktual.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -942,8 +915,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get onboard_welcome => 'Bon Bini na Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Bo kompañero di salú i nutrishon amistoso, offline-promé.';
+  String get onboard_sub => 'Bo kompañero di salú i nutrishon amistoso, offline-promé.';
 
   @override
   String get onboard_get_started => 'Kuminsá';
@@ -979,15 +951,13 @@ class AppLocalizationsPap extends AppLocalizations {
   String get onboard_permissions_title => 'Pèrmitnan i Akseso na Sistema';
 
   @override
-  String get onboard_permissions_sub =>
-      'Duna akseso na pasonan di sinkronisashon, ehersisio i rekordatorionan.';
+  String get onboard_permissions_sub => 'Duna akseso na pasonan di sinkronisashon, ehersisio i rekordatorionan.';
 
   @override
   String get onboard_plan_ready_title => 'Bo Plan Personalisa ta Kla!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Nos a traha un mapa di kaminda di nutrishon i bienestar suave i personalisá djis pa bo.';
+  String get onboard_plan_ready_sub => 'Nos a traha un mapa di kaminda di nutrishon i bienestar suave i personalisá djis pa bo.';
 
   @override
   String get onboard_enter_bloomi => 'Drenta Bloomi';
@@ -1071,12 +1041,10 @@ class AppLocalizationsPap extends AppLocalizations {
   String get home_unable_load => 'No por karga e dashboard';
 
   @override
-  String get home_health_permission_req =>
-      'Pèrmit di Health Connect ta nesesario';
+  String get home_health_permission_req => 'Pèrmit di Health Connect ta nesesario';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi ta rekerí pèrmit di Health Connect pa hala pasonan real, batimentu di kurason i sinkronisá widgetnan di kas mobil den tempu real.';
+  String get home_health_permission_desc => 'Bloomi ta rekerí pèrmit di Health Connect pa hala pasonan real, batimentu di kurason i sinkronisá widgetnan di kas mobil den tempu real.';
 
   @override
   String get home_allow_health => 'Permití Konekshon di Salú';
@@ -1113,8 +1081,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get home_details => 'Detayenan';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Upgrade pa desblokea metanan diario personalisá i plan di inteligensi artifisial';
+  String get home_upgrade_plan_desc => 'Upgrade pa desblokea metanan diario personalisá i plan di inteligensi artifisial';
 
   @override
   String get home_unlock => 'Desblokea 👑';
@@ -1150,15 +1117,13 @@ class AppLocalizationsPap extends AppLocalizations {
   String get food_recipe_per_serving => 'Nutrishon pa porshon';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Kuminda personalisá a wòrdu wardá ku éksito!';
+  String get food_recipe_saved_toast => 'Kuminda personalisá a wòrdu wardá ku éksito!';
 
   @override
   String get food_barcode_found => 'Produkto Hañá!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Nos no por a haña e kódigo di bara aki den e base di dato habrí. Bo por agreg’é komo un kuminda personalisá.';
+  String get food_barcode_not_found_desc => 'Nos no por a haña e kódigo di bara aki den e base di dato habrí. Bo por agreg’é komo un kuminda personalisá.';
 
   @override
   String get food_add_custom_btn => 'Agregá Kuminda Personalisa';
@@ -1170,8 +1135,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get food_review_items => 'Repasá Kuminda Detektá';
 
   @override
-  String get food_review_hint =>
-      'Ahustá kantidatnan òf kita kualke artíkulo no rekonosé';
+  String get food_review_hint => 'Ahustá kantidatnan òf kita kualke artíkulo no rekonosé';
 
   @override
   String get food_log_selected => 'Log Kuminda Selektá';
@@ -1183,8 +1147,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get food_recent_title => 'Kuminda Resiente';
 
   @override
-  String get food_no_favourites =>
-      'No tin kuminda faborito ainda. Tap kurason riba kualke kuminda pa spar aki.';
+  String get food_no_favourites => 'No tin kuminda faborito ainda. Tap kurason riba kualke kuminda pa spar aki.';
 
   @override
   String get food_no_recents => 'No a haña kuminda registrá resientemente.';
@@ -1237,8 +1200,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get water_intake_history => 'E Lognan di Awa di Awe';
 
   @override
-  String get water_no_logs_today =>
-      'No tin awa registrá ainda awe. Hidratá i primi un boton di agregá lihé!';
+  String get water_no_logs_today => 'No tin awa registrá ainda awe. Hidratá i primi un boton di agregá lihé!';
 
   @override
   String get water_adjust_goal => 'Ahustá Meta di Dia';
@@ -1310,8 +1272,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get health_devices_title => 'Aparatonan Konektá i Bistibelnan';
 
   @override
-  String get health_devices_desc =>
-      'Manehá smartwatch pareá, trackernan di fitness i sensornan di salú.';
+  String get health_devices_desc => 'Manehá smartwatch pareá, trackernan di fitness i sensornan di salú.';
 
   @override
   String get health_workout_editor_title => 'Edita Ehersisio';
@@ -1396,15 +1357,13 @@ class AppLocalizationsPap extends AppLocalizations {
   String get profile_gender_other => 'Otro / Preferá pa no bisa';
 
   @override
-  String get profile_activity_sedentary =>
-      'Sedentario (Poko òf ningun ehersisio)';
+  String get profile_activity_sedentary => 'Sedentario (Poko òf ningun ehersisio)';
 
   @override
   String get profile_activity_light => 'Lihé Aktivo (1-3 dia/siman)';
 
   @override
-  String get profile_activity_moderate =>
-      'Moderadamente Aktivo (3-5 dia/siman)';
+  String get profile_activity_moderate => 'Moderadamente Aktivo (3-5 dia/siman)';
 
   @override
   String get profile_activity_very => 'Hopi Aktivo (6-7 dia/siman)';
@@ -1413,15 +1372,13 @@ class AppLocalizationsPap extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Instalá e tegel i komplikashon di Bloomi riba bo reloj Wear OS pa tira un bista riba kaloria, awa i pasonan.';
+  String get settings_wear_os_desc => 'Instalá e tegel i komplikashon di Bloomi riba bo reloj Wear OS pa tira un bista riba kaloria, awa i pasonan.';
 
   @override
   String get settings_widgets_header => 'Widgetnan Interaktivo di Android';
 
   @override
-  String get settings_widgets_desc =>
-      'Pin widgetnan den tempu real riba pantaya di inisio di bo aparato pa aktualisashonnan instantáneo.';
+  String get settings_widgets_desc => 'Pin widgetnan den tempu real riba pantaya di inisio di bo aparato pa aktualisashonnan instantáneo.';
 
   @override
   String get settings_about_header => 'Tokante Bloomi';
@@ -1433,8 +1390,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get settings_about_build => 'Konstruí 100';
 
   @override
-  String get settings_about_credits =>
-      'Trahá ku kuido pa un bida konsiente i saludabel.';
+  String get settings_about_credits => 'Trahá ku kuido pa un bida konsiente i saludabel.';
 
   @override
   String get settings_terms_header => 'Términonan i Kondishonnan';
@@ -1446,8 +1402,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get settings_delete_header => 'Elimina Kuenta i Dato';
 
   @override
-  String get settings_delete_warning =>
-      'E akshon aki no por wòrdu deshací. Tur bo kuminda, ehersisio, vitalnan i profil lo wòrdu eliminá permanentemente.';
+  String get settings_delete_warning => 'E akshon aki no por wòrdu deshací. Tur bo kuminda, ehersisio, vitalnan i profil lo wòrdu eliminá permanentemente.';
 
   @override
   String get settings_delete_confirm_btn => 'Elimina Permanentemente';
@@ -1456,8 +1411,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get onboard_welcome_headline => 'Bon Bini na Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Tracking di bienestar suave i konsiente diseñá rònt di bo bida.';
+  String get onboard_welcome_tagline => 'Tracking di bienestar suave i konsiente diseñá rònt di bo bida.';
 
   @override
   String get onboard_step_about => 'Tokante di Bo';
@@ -1481,8 +1435,7 @@ class AppLocalizationsPap extends AppLocalizations {
   String get onboard_step_sensors_perm => 'Sensor di Kontadó di Paso';
 
   @override
-  String get onboard_notif_perm =>
-      'Rekordatorionan i Notifikashonnan Konsiente';
+  String get onboard_notif_perm => 'Rekordatorionan i Notifikashonnan Konsiente';
 
   @override
   String get onboard_camera_perm => 'Kámara (Barcode & Food Scanner)';
@@ -1497,23 +1450,19 @@ class AppLocalizationsPap extends AppLocalizations {
   String get notif_channel_hydration_name => 'Empuhe di Hidratashon';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Rekordatorionan di awa suave durante henter dia';
+  String get notif_channel_hydration_desc => 'Rekordatorionan di awa suave durante henter dia';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Rekordatorionan di Kuminda i Nutrishon';
+  String get notif_channel_nutrition_name => 'Rekordatorionan di Kuminda i Nutrishon';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Alertanan di rekordatorio di desayuno, almuerso i sena';
+  String get notif_channel_nutrition_desc => 'Alertanan di rekordatorio di desayuno, almuerso i sena';
 
   @override
   String get notif_channel_steps_name => 'Hitonan di Paso';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Selebrashonnan ora di alkansá metanan di paso diario';
+  String get notif_channel_steps_desc => 'Selebrashonnan ora di alkansá metanan di paso diario';
 
   @override
   String get notif_channel_vitals_name => 'Kontrolnan di Salú i Vitalnan';

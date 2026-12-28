@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get home_insights_title => 'بینش امروز';
 
   @override
-  String get home_quote =>
-      'انتخاب های کوچک سالم، دگرگونی های شکوفایی ایجاد می کنند.';
+  String get home_quote => 'انتخاب های کوچک سالم، دگرگونی های شکوفایی ایجاد می کنند.';
 
   @override
   String get home_ai_coach_tip => 'مربی هوش مصنوعی بلومی';
@@ -357,15 +355,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get food_total_calories => 'کل کالری';
 
   @override
-  String get food_empty_meal =>
-      'هنوز هیچ غذایی برای این وعده غذایی ثبت نشده است';
+  String get food_empty_meal => 'هنوز هیچ غذایی برای این وعده غذایی ثبت نشده است';
 
   @override
   String get food_empty_diary => 'هیچ وعده غذایی برای این روز ثبت نشده است';
 
   @override
-  String get food_log_first_meal =>
-      'برای ثبت اولین غذای خوشمزه خود روی + ضربه بزنید';
+  String get food_log_first_meal => 'برای ثبت اولین غذای خوشمزه خود روی + ضربه بزنید';
 
   @override
   String get food_quick_add => 'افزودن سریع';
@@ -392,8 +388,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get food_macro_summary => 'تجزیه درشت مغذی ها';
 
   @override
-  String get food_delete_meal_confirm =>
-      'آیا مطمئن هستید که می خواهید این مورد را حذف کنید؟';
+  String get food_delete_meal_confirm => 'آیا مطمئن هستید که می خواهید این مورد را حذف کنید؟';
 
   @override
   String get food_item_deleted => 'ماده غذایی حذف شد';
@@ -503,8 +498,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get water_custom_amount => 'مقدار سفارشی';
 
   @override
-  String get water_reminder_tip =>
-      'برای داشتن انرژی پایدار در طول روز به طور منظم آب بنوشید.';
+  String get water_reminder_tip => 'برای داشتن انرژی پایدار در طول روز به طور منظم آب بنوشید.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -673,15 +667,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get appearance_theme => 'ظاهر و تم';
 
   @override
-  String get appearance_theme_sub =>
-      'گزینه های تاریک، روشن، حالت سیستم و پس زمینه برنامه';
+  String get appearance_theme_sub => 'گزینه های تاریک، روشن، حالت سیستم و پس زمینه برنامه';
 
   @override
   String get permissions => 'مجوزها و دسترسی به سیستم';
 
   @override
-  String get permissions_sub =>
-      'Health Connect، سنسورهای مرحله، GPS، اعلان‌ها و دوربین';
+  String get permissions_sub => 'Health Connect، سنسورهای مرحله، GPS، اعلان‌ها و دوربین';
 
   @override
   String get reminders_notifications => 'یادآوری ها و اعلان ها';
@@ -693,29 +685,25 @@ class AppLocalizationsFa extends AppLocalizations {
   String get units_of_measurement => 'واحدهای اندازه گیری';
 
   @override
-  String get units_sub =>
-      'متریک (کیلوگرم، سانتی‌متر، میلی‌لیتر، کیلومتر) یا امپریال (پوند، فوت/اینچ، اونس فلوریدا)';
+  String get units_sub => 'متریک (کیلوگرم، سانتی‌متر، میلی‌لیتر، کیلومتر) یا امپریال (پوند، فوت/اینچ، اونس فلوریدا)';
 
   @override
   String get app_language => 'زبان برنامه';
 
   @override
-  String get language_sub =>
-      'انگلیسی، हिन्दी (هندی)، هندی، و بیش از 195 زبان جهانی';
+  String get language_sub => 'انگلیسی، हिन्दी (هندی)، هندی، و بیش از 195 زبان جهانی';
 
   @override
   String get home_screen_widgets => 'ابزارک های صفحه اصلی';
 
   @override
-  String get widgets_sub =>
-      'ویجت‌های زنده اندروید: Hub، Steps، Water، Nutrition و Mascot';
+  String get widgets_sub => 'ویجت‌های زنده اندروید: Hub، Steps، Water، Nutrition و Mascot';
 
   @override
   String get wear_os_watch_app => 'برنامه Watch OS را بپوشید';
 
   @override
-  String get wear_os_sub =>
-      'همراه ساعت هوشمند، کاشی‌ها، عوارض و موارد حیاتی زنده';
+  String get wear_os_sub => 'همراه ساعت هوشمند، کاشی‌ها، عوارض و موارد حیاتی زنده';
 
   @override
   String get goals_wellness => 'اهداف و بینش سلامتی';
@@ -724,8 +712,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get nutrition_targets => 'اهداف تغذیه و تقسیم کلان';
 
   @override
-  String get nutrition_targets_sub =>
-      'هدف کالری، پروتئین، کربوهیدرات، چربی و آب';
+  String get nutrition_targets_sub => 'هدف کالری، پروتئین، کربوهیدرات، چربی و آب';
 
   @override
   String get weekly_recap => 'خلاصه هفتگی سلامتی';
@@ -746,22 +733,19 @@ class AppLocalizationsFa extends AppLocalizations {
   String get devices_hub => 'دستگاه ها و هاب ساعت هوشمند';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect، Galaxy Watch، Pixel Watch، Garmin';
+  String get devices_hub_sub => 'Health Connect، Galaxy Watch، Pixel Watch، Garmin';
 
   @override
   String get surroundings_weather => 'محیط و آب و هوا';
 
   @override
-  String get surroundings_sub =>
-      'کیفیت هوا (AQI)، شاخص UV و نکات هیدراتاسیون آب و هوا';
+  String get surroundings_sub => 'کیفیت هوا (AQI)، شاخص UV و نکات هیدراتاسیون آب و هوا';
 
   @override
   String get bloomi_pro => 'اشتراک Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'مربی طرح هوش مصنوعی، 5 ویجت صفحه اصلی و ردیابی موارد حیاتی';
+  String get bloomi_pro_sub => 'مربی طرح هوش مصنوعی، 5 ویجت صفحه اصلی و ردیابی موارد حیاتی';
 
   @override
   String get about_security => 'درباره و امنیت';
@@ -788,8 +772,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get delete_account => 'حذف حساب و داده';
 
   @override
-  String get delete_account_sub =>
-      'داده‌های محلی SQLite و پشتیبان‌گیری‌های ابری را به‌طور برگشت‌ناپذیر پاک کنید';
+  String get delete_account_sub => 'داده‌های محلی SQLite و پشتیبان‌گیری‌های ابری را به‌طور برگشت‌ناپذیر پاک کنید';
 
   @override
   String get healthy_habits => 'عادات سلامتی ملایم و پایدار ایجاد کنید';
@@ -807,8 +790,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get no_matching_languages => 'هیچ زبان منطبقی یافت نشد';
 
   @override
-  String get try_searching =>
-      'سعی کنید با اسکریپت بومی یا املای انگلیسی جستجو کنید';
+  String get try_searching => 'سعی کنید با اسکریپت بومی یا املای انگلیسی جستجو کنید';
 
   @override
   String get partially_translated => 'تا حدی ترجمه شده است';
@@ -837,8 +819,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get surroundings_humidity => 'رطوبت';
 
   @override
-  String get surroundings_hydration_advice =>
-      'در شرایط آب و هوایی فعلی به خوبی هیدراته بمانید.';
+  String get surroundings_hydration_advice => 'در شرایط آب و هوایی فعلی به خوبی هیدراته بمانید.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -970,15 +951,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get onboard_permissions_title => 'مجوزها و دسترسی به سیستم';
 
   @override
-  String get onboard_permissions_sub =>
-      'به مراحل همگام‌سازی، تمرین‌ها و یادآوری‌ها دسترسی بدهید.';
+  String get onboard_permissions_sub => 'به مراحل همگام‌سازی، تمرین‌ها و یادآوری‌ها دسترسی بدهید.';
 
   @override
   String get onboard_plan_ready_title => 'طرح سفارشی شما آماده است!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'ما یک نقشه راه ملایم و شخصی سازی شده تغذیه و تندرستی را فقط برای شما تهیه کردیم.';
+  String get onboard_plan_ready_sub => 'ما یک نقشه راه ملایم و شخصی سازی شده تغذیه و تندرستی را فقط برای شما تهیه کردیم.';
 
   @override
   String get onboard_enter_bloomi => 'بلومی را وارد کنید';
@@ -1065,8 +1044,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get home_health_permission_req => 'مجوز Health Connect مورد نیاز است';
 
   @override
-  String get home_health_permission_desc =>
-      'بلومی برای برداشتن گام‌های واقعی، ضربان قلب و همگام‌سازی ویجت‌های خانه تلفن همراه در زمان واقعی، به مجوز Health Connect نیاز دارد.';
+  String get home_health_permission_desc => 'بلومی برای برداشتن گام‌های واقعی، ضربان قلب و همگام‌سازی ویجت‌های خانه تلفن همراه در زمان واقعی، به مجوز Health Connect نیاز دارد.';
 
   @override
   String get home_allow_health => 'به Health Connect اجازه دهید';
@@ -1103,8 +1081,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get home_details => 'جزئیات';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'برای باز کردن قفل اهداف روزانه شخصی و برنامه هوش مصنوعی ارتقا دهید';
+  String get home_upgrade_plan_desc => 'برای باز کردن قفل اهداف روزانه شخصی و برنامه هوش مصنوعی ارتقا دهید';
 
   @override
   String get home_unlock => 'باز کن 👑';
@@ -1146,8 +1123,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get food_barcode_found => 'محصول پیدا شد!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'ما نتوانستیم این بارکد را در پایگاه داده باز پیدا کنیم. می توانید آن را به عنوان یک غذای سفارشی اضافه کنید.';
+  String get food_barcode_not_found_desc => 'ما نتوانستیم این بارکد را در پایگاه داده باز پیدا کنیم. می توانید آن را به عنوان یک غذای سفارشی اضافه کنید.';
 
   @override
   String get food_add_custom_btn => 'غذای سفارشی را اضافه کنید';
@@ -1159,8 +1135,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get food_review_items => 'بررسی غذاهای شناسایی شده';
 
   @override
-  String get food_review_hint =>
-      'مقدار را تنظیم کنید یا هر مورد ناشناس را حذف کنید';
+  String get food_review_hint => 'مقدار را تنظیم کنید یا هر مورد ناشناس را حذف کنید';
 
   @override
   String get food_log_selected => 'ورود به سیستم غذاهای انتخابی';
@@ -1172,8 +1147,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get food_recent_title => 'غذاهای اخیر';
 
   @override
-  String get food_no_favourites =>
-      'هنوز غذاهای مورد علاقه وجود ندارد. روی هر غذایی که در اینجا ذخیره کنید ضربه بزنید.';
+  String get food_no_favourites => 'هنوز غذاهای مورد علاقه وجود ندارد. روی هر غذایی که در اینجا ذخیره کنید ضربه بزنید.';
 
   @override
   String get food_no_recents => 'هیچ غذایی که اخیراً ثبت شده است یافت نشد.';
@@ -1226,8 +1200,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get water_intake_history => 'سیاهههای آب امروز';
 
   @override
-  String get water_no_logs_today =>
-      'امروز هنوز آب قطع نشده است هیدراته کنید و روی دکمه افزودن سریع ضربه بزنید!';
+  String get water_no_logs_today => 'امروز هنوز آب قطع نشده است هیدراته کنید و روی دکمه افزودن سریع ضربه بزنید!';
 
   @override
   String get water_adjust_goal => 'تنظیم هدف روزانه';
@@ -1299,8 +1272,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get health_devices_title => 'دستگاه‌های متصل و پوشیدنی';
 
   @override
-  String get health_devices_desc =>
-      'ساعت‌های هوشمند جفت شده، ردیاب‌های تناسب اندام و حسگرهای سلامت را مدیریت کنید.';
+  String get health_devices_desc => 'ساعت‌های هوشمند جفت شده، ردیاب‌های تناسب اندام و حسگرهای سلامت را مدیریت کنید.';
 
   @override
   String get health_workout_editor_title => 'ویرایش تمرین';
@@ -1400,15 +1372,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'کاشی بلومی و پیچیدگی را روی ساعت Wear OS خود نصب کنید تا به کالری، آب و مراحل نگاه کنید.';
+  String get settings_wear_os_desc => 'کاشی بلومی و پیچیدگی را روی ساعت Wear OS خود نصب کنید تا به کالری، آب و مراحل نگاه کنید.';
 
   @override
   String get settings_widgets_header => 'ابزارک های تعاملی اندروید';
 
   @override
-  String get settings_widgets_desc =>
-      'برای به‌روزرسانی‌های فوری، ویجت‌ها را در صفحه اصلی دستگاه خود پین کنید.';
+  String get settings_widgets_desc => 'برای به‌روزرسانی‌های فوری، ویجت‌ها را در صفحه اصلی دستگاه خود پین کنید.';
 
   @override
   String get settings_about_header => 'درباره بلومی';
@@ -1420,8 +1390,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get settings_about_build => 'ساخت 100';
 
   @override
-  String get settings_about_credits =>
-      'با مراقبت برای زندگی آگاهانه و سالم ساخته شده است.';
+  String get settings_about_credits => 'با مراقبت برای زندگی آگاهانه و سالم ساخته شده است.';
 
   @override
   String get settings_terms_header => 'شرایط و ضوابط';
@@ -1433,8 +1402,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get settings_delete_header => 'حذف حساب و داده';
 
   @override
-  String get settings_delete_warning =>
-      'این عمل قابل لغو نیست. تمام وعده های غذایی، تمرینات، موارد حیاتی و نمایه شما برای همیشه حذف می شود.';
+  String get settings_delete_warning => 'این عمل قابل لغو نیست. تمام وعده های غذایی، تمرینات، موارد حیاتی و نمایه شما برای همیشه حذف می شود.';
 
   @override
   String get settings_delete_confirm_btn => 'برای همیشه حذف کنید';
@@ -1443,8 +1411,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get onboard_welcome_headline => 'به بلومی خوش آمدید ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'ردیابی سلامت ملایم و آگاهانه که در سراسر زندگی شما طراحی شده است.';
+  String get onboard_welcome_tagline => 'ردیابی سلامت ملایم و آگاهانه که در سراسر زندگی شما طراحی شده است.';
 
   @override
   String get onboard_step_about => 'درباره شما';
@@ -1489,15 +1456,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get notif_channel_nutrition_name => 'یادآوری وعده های غذایی و تغذیه';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'هشدارهای یادآوری صبحانه، ناهار و شام';
+  String get notif_channel_nutrition_desc => 'هشدارهای یادآوری صبحانه، ناهار و شام';
 
   @override
   String get notif_channel_steps_name => 'نقاط عطف مرحله';
 
   @override
-  String get notif_channel_steps_desc =>
-      'جشن ها هنگام رسیدن به اهداف گام روزانه';
+  String get notif_channel_steps_desc => 'جشن ها هنگام رسیدن به اهداف گام روزانه';
 
   @override
   String get notif_channel_vitals_name => 'چک های سلامتی و حیاتی';

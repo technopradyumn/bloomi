@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -302,8 +301,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get home_insights_title => 'Zowona Zamasiku Ano';
 
   @override
-  String get home_quote =>
-      'Zosankha zing\'onozing\'ono zathanzi zimapanga masinthidwe ophuka.';
+  String get home_quote => 'Zosankha zing\'onozing\'ono zathanzi zimapanga masinthidwe ophuka.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -357,15 +355,13 @@ class AppLocalizationsNy extends AppLocalizations {
   String get food_total_calories => 'Ma calories Onse';
 
   @override
-  String get food_empty_meal =>
-      'Palibe zakudya zomwe zasungidwa pa chakudyachi';
+  String get food_empty_meal => 'Palibe zakudya zomwe zasungidwa pa chakudyachi';
 
   @override
   String get food_empty_diary => 'Palibe zakudya zatsiku lino';
 
   @override
-  String get food_log_first_meal =>
-      'Dinani + kuti mulembe chakudya chanu choyamba chokoma';
+  String get food_log_first_meal => 'Dinani + kuti mulembe chakudya chanu choyamba chokoma';
 
   @override
   String get food_quick_add => 'Quick Add';
@@ -392,8 +388,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get food_macro_summary => 'Kuwonongeka kwa Macronutrient';
 
   @override
-  String get food_delete_meal_confirm =>
-      'Kodi mukutsimikiza kuti mukufuna kuchotsa chinthuchi?';
+  String get food_delete_meal_confirm => 'Kodi mukutsimikiza kuti mukufuna kuchotsa chinthuchi?';
 
   @override
   String get food_item_deleted => 'Chakudya chachotsedwa';
@@ -428,22 +423,19 @@ class AppLocalizationsNy extends AppLocalizations {
   String get foodSearch_popular => 'Zakudya Zotchuka';
 
   @override
-  String get foodSearch_no_results =>
-      'Palibe zakudya zofanana ndi zomwe mwasaka';
+  String get foodSearch_no_results => 'Palibe zakudya zofanana ndi zomwe mwasaka';
 
   @override
   String get barcode_title => 'Barcode Scanner';
 
   @override
-  String get barcode_align =>
-      'Gwirizanitsani barcode mkati mwa chimango cha kamera';
+  String get barcode_align => 'Gwirizanitsani barcode mkati mwa chimango cha kamera';
 
   @override
   String get barcode_not_found => 'Zogulitsa sizinapezeke mu database';
 
   @override
-  String get barcode_premium_feature =>
-      'Kusanthula kwa barcode kumapezeka ndi Bloomi Pro';
+  String get barcode_premium_feature => 'Kusanthula kwa barcode kumapezeka ndi Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -506,8 +498,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get water_custom_amount => 'Mtengo Wamakonda';
 
   @override
-  String get water_reminder_tip =>
-      'Imwani madzi pafupipafupi tsiku lonse kuti mukhale ndi mphamvu zokhazikika.';
+  String get water_reminder_tip => 'Imwani madzi pafupipafupi tsiku lonse kuti mukhale ndi mphamvu zokhazikika.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -676,50 +667,43 @@ class AppLocalizationsNy extends AppLocalizations {
   String get appearance_theme => 'Maonekedwe & Mutu';
 
   @override
-  String get appearance_theme_sub =>
-      'Mwakuda, Kuwala, Kachitidwe Kachitidwe & Zosankha Zakumapeto kwa App';
+  String get appearance_theme_sub => 'Mwakuda, Kuwala, Kachitidwe Kachitidwe & Zosankha Zakumapeto kwa App';
 
   @override
   String get permissions => 'Zilolezo & Kufikira Kwadongosolo';
 
   @override
-  String get permissions_sub =>
-      'Health Connect, Step Sensor, GPS, Zidziwitso & Kamera';
+  String get permissions_sub => 'Health Connect, Step Sensor, GPS, Zidziwitso & Kamera';
 
   @override
   String get reminders_notifications => 'Zikumbutso & Zidziwitso';
 
   @override
-  String get reminders_sub =>
-      'Nthawi yachakudya, madzi, kuwunika kulemera ndi zikumbutso zogona';
+  String get reminders_sub => 'Nthawi yachakudya, madzi, kuwunika kulemera ndi zikumbutso zogona';
 
   @override
   String get units_of_measurement => 'Mayunitsi Oyezera';
 
   @override
-  String get units_sub =>
-      'Metric (kg, cm, ml, km) kapena Imperial (lbs, ft/in, fl oz)';
+  String get units_sub => 'Metric (kg, cm, ml, km) kapena Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Chiyankhulo cha App';
 
   @override
-  String get language_sub =>
-      'Chingerezi, हिन्दी (Hindi), Hinglish & 195+ zilankhulo zapadziko lonse lapansi';
+  String get language_sub => 'Chingerezi, हिन्दी (Hindi), Hinglish & 195+ zilankhulo zapadziko lonse lapansi';
 
   @override
   String get home_screen_widgets => 'Home Screen Widgets';
 
   @override
-  String get widgets_sub =>
-      'Makatani amoyo a Android: Hub, Masitepe, Madzi, Zakudya & Mascot';
+  String get widgets_sub => 'Makatani amoyo a Android: Hub, Masitepe, Madzi, Zakudya & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub =>
-      'Smartwatch nzake, matailosi, zovuta & zofunika zamoyo';
+  String get wear_os_sub => 'Smartwatch nzake, matailosi, zovuta & zofunika zamoyo';
 
   @override
   String get goals_wellness => 'ZOLINGA NDI ZABWINO ZABWINO';
@@ -728,15 +712,13 @@ class AppLocalizationsNy extends AppLocalizations {
   String get nutrition_targets => 'Zolinga Zazakudya & Kugawikana kwa Macro';
 
   @override
-  String get nutrition_targets_sub =>
-      'Zopatsa mphamvu zama calorie, mapuloteni, ma carbs, mafuta & cholinga chamadzi';
+  String get nutrition_targets_sub => 'Zopatsa mphamvu zama calorie, mapuloteni, ma carbs, mafuta & cholinga chamadzi';
 
   @override
   String get weekly_recap => 'Weekly Wellness Recap';
 
   @override
-  String get weekly_recap_sub =>
-      '7-day calorie average, macro ratio & tsiku labwino kwambiri';
+  String get weekly_recap_sub => '7-day calorie average, macro ratio & tsiku labwino kwambiri';
 
   @override
   String get streaks_milestones => 'Mitsinje & Milestones';
@@ -751,22 +733,19 @@ class AppLocalizationsNy extends AppLocalizations {
   String get devices_hub => 'Zipangizo & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub =>
-      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Zozungulira & Nyengo';
 
   @override
-  String get surroundings_sub =>
-      'Ubwino wa mpweya (AQI), index ya UV & maupangiri anyengo';
+  String get surroundings_sub => 'Ubwino wa mpweya (AQI), index ya UV & maupangiri anyengo';
 
   @override
   String get bloomi_pro => 'Kulembetsa kwa Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub =>
-      'AI Plan Coach, ma widget 5 a skrini yakunyumba & kutsatira zofunikira';
+  String get bloomi_pro_sub => 'AI Plan Coach, ma widget 5 a skrini yakunyumba & kutsatira zofunikira';
 
   @override
   String get about_security => 'ZA & CHITENDERO';
@@ -781,22 +760,19 @@ class AppLocalizationsNy extends AppLocalizations {
   String get privacy_policy => 'Mfundo Zazinsinsi';
 
   @override
-  String get privacy_policy_sub =>
-      'Offline-choyamba, kapangidwe ka data pazida';
+  String get privacy_policy_sub => 'Offline-choyamba, kapangidwe ka data pazida';
 
   @override
   String get terms_conditions => 'Terms & Conditions';
 
   @override
-  String get terms_conditions_sub =>
-      'Migwirizano yazantchito ndi malangizo azaumoyo';
+  String get terms_conditions_sub => 'Migwirizano yazantchito ndi malangizo azaumoyo';
 
   @override
   String get delete_account => 'Chotsani Akaunti ndi Data';
 
   @override
-  String get delete_account_sub =>
-      'Chotsani mosasinthika deta yanu ya SQLite ndi zosunga zobwezeretsera zamtambo';
+  String get delete_account_sub => 'Chotsani mosasinthika deta yanu ya SQLite ndi zosunga zobwezeretsera zamtambo';
 
   @override
   String get healthy_habits => 'Pangani zizolowezi zofatsa komanso zokhalitsa';
@@ -805,19 +781,16 @@ class AppLocalizationsNy extends AppLocalizations {
   String get all_logs => 'Deta Yanga Yotsatiridwa & Zolemba';
 
   @override
-  String get search_language =>
-      'Sakani ndi chilankhulo kapena zilembo zakubadwa...';
+  String get search_language => 'Sakani ndi chilankhulo kapena zilembo zakubadwa...';
 
   @override
   String get languages_available => 'Zinenero Zilipo';
 
   @override
-  String get no_matching_languages =>
-      'Palibe zilankhulo zofanana zomwe zapezeka';
+  String get no_matching_languages => 'Palibe zilankhulo zofanana zomwe zapezeka';
 
   @override
-  String get try_searching =>
-      'Yesani kusaka ndi zilembo zachibadwidwe kapena kalembedwe kachingerezi';
+  String get try_searching => 'Yesani kusaka ndi zilembo zachibadwidwe kapena kalembedwe kachingerezi';
 
   @override
   String get partially_translated => 'Omasuliridwa pang\'ono';
@@ -846,8 +819,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get surroundings_humidity => 'Chinyezi';
 
   @override
-  String get surroundings_hydration_advice =>
-      'Khalani ndi madzi okwanira munyengo yamakono.';
+  String get surroundings_hydration_advice => 'Khalani ndi madzi okwanira munyengo yamakono.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -943,8 +915,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get onboard_welcome => 'Takulandilani ku Bloomi';
 
   @override
-  String get onboard_sub =>
-      'Mnzanu wochezeka, wopanda intaneti komanso wathanzi komanso wathanzi.';
+  String get onboard_sub => 'Mnzanu wochezeka, wopanda intaneti komanso wathanzi komanso wathanzi.';
 
   @override
   String get onboard_get_started => 'Yambanipo';
@@ -956,8 +927,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get onboard_skip => 'Dumphani';
 
   @override
-  String get onboard_choose_goal =>
-      'Kodi cholinga chanu chachikulu cha thanzi labwino ndi chiyani?';
+  String get onboard_choose_goal => 'Kodi cholinga chanu chachikulu cha thanzi labwino ndi chiyani?';
 
   @override
   String get onboard_goal_weight_loss => 'Kuwonda Modekha';
@@ -981,15 +951,13 @@ class AppLocalizationsNy extends AppLocalizations {
   String get onboard_permissions_title => 'Zilolezo & Kufikira Kwadongosolo';
 
   @override
-  String get onboard_permissions_sub =>
-      'Perekani mwayi wolumikizira masitepe, masewera olimbitsa thupi, ndi zikumbutso.';
+  String get onboard_permissions_sub => 'Perekani mwayi wolumikizira masitepe, masewera olimbitsa thupi, ndi zikumbutso.';
 
   @override
   String get onboard_plan_ready_title => 'Mapulani Anu Akonzeka!';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'Takupangirani njira yochepetsera, yopatsa thanzi komanso thanzi lanu kwa inu.';
+  String get onboard_plan_ready_sub => 'Takupangirani njira yochepetsera, yopatsa thanzi komanso thanzi lanu kwa inu.';
 
   @override
   String get onboard_enter_bloomi => 'Lowani Bloomi';
@@ -1073,12 +1041,10 @@ class AppLocalizationsNy extends AppLocalizations {
   String get home_unable_load => 'Takanika kutsegula dashboard';
 
   @override
-  String get home_health_permission_req =>
-      'Chilolezo cha Health Connect Chofunikira';
+  String get home_health_permission_req => 'Chilolezo cha Health Connect Chofunikira';
 
   @override
-  String get home_health_permission_desc =>
-      'Bloomi imafuna chilolezo cha Health Connect kuti ikoke masitepe enieni, kugunda kwamtima, ndi kulunzanitsa ma widget akunyumba yam\'manja munthawi yeniyeni.';
+  String get home_health_permission_desc => 'Bloomi imafuna chilolezo cha Health Connect kuti ikoke masitepe enieni, kugunda kwamtima, ndi kulunzanitsa ma widget akunyumba yam\'manja munthawi yeniyeni.';
 
   @override
   String get home_allow_health => 'Lolani Health Connect';
@@ -1115,8 +1081,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get home_details => 'Tsatanetsatane';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'Sinthani kuti mutsegule zolinga zanu zatsiku ndi tsiku & dongosolo la AI';
+  String get home_upgrade_plan_desc => 'Sinthani kuti mutsegule zolinga zanu zatsiku ndi tsiku & dongosolo la AI';
 
   @override
   String get home_unlock => 'Tsegulani 👑';
@@ -1152,15 +1117,13 @@ class AppLocalizationsNy extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Serving Nutrition';
 
   @override
-  String get food_recipe_saved_toast =>
-      'Chakudya chanthawi zonse chasungidwa bwino!';
+  String get food_recipe_saved_toast => 'Chakudya chanthawi zonse chasungidwa bwino!';
 
   @override
   String get food_barcode_found => 'Zapezeka!';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'Sitinapeze barcode iyi pankhokwe yotseguka. Mukhoza kuwonjezera ngati chakudya chachizolowezi.';
+  String get food_barcode_not_found_desc => 'Sitinapeze barcode iyi pankhokwe yotseguka. Mukhoza kuwonjezera ngati chakudya chachizolowezi.';
 
   @override
   String get food_add_custom_btn => 'Onjezani Chakudya Chokhazikika';
@@ -1172,8 +1135,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get food_review_items => 'Onaninso Zakudya Zomwe Zapezeka';
 
   @override
-  String get food_review_hint =>
-      'Sinthani kuchuluka kapena chotsani chilichonse chosadziwika';
+  String get food_review_hint => 'Sinthani kuchuluka kapena chotsani chilichonse chosadziwika';
 
   @override
   String get food_log_selected => 'Log Zakudya Zosankhidwa';
@@ -1185,15 +1147,13 @@ class AppLocalizationsNy extends AppLocalizations {
   String get food_recent_title => 'Zakudya Zaposachedwa';
 
   @override
-  String get food_no_favourites =>
-      'Palibe zakudya zomwe mumakonda. Dinani pamtima pa chakudya chilichonse kuti musunge apa.';
+  String get food_no_favourites => 'Palibe zakudya zomwe mumakonda. Dinani pamtima pa chakudya chilichonse kuti musunge apa.';
 
   @override
   String get food_no_recents => 'Palibe zakudya zomwe zasungidwa posachedwa.';
 
   @override
-  String get food_nutrition_details_title =>
-      'Tsatanetsatane wa Zakudya Zatsiku ndi Tsiku';
+  String get food_nutrition_details_title => 'Tsatanetsatane wa Zakudya Zatsiku ndi Tsiku';
 
   @override
   String get food_macro_protein_label => 'Kuwonongeka kwa Mapuloteni';
@@ -1240,8 +1200,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get water_intake_history => 'Masiku Ano Zipika Zamadzi';
 
   @override
-  String get water_no_logs_today =>
-      'Palibe madzi omwe adathiridwabe lero. Tsitsani ndikudina batani lowonjezera mwachangu!';
+  String get water_no_logs_today => 'Palibe madzi omwe adathiridwabe lero. Tsitsani ndikudina batani lowonjezera mwachangu!';
 
   @override
   String get water_adjust_goal => 'Sinthani Cholinga cha Tsiku ndi Tsiku';
@@ -1313,8 +1272,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get health_devices_title => 'Zida Zolumikizidwa & Zovala';
 
   @override
-  String get health_devices_desc =>
-      'Sinthani mawotchi apawiri, zolondolera zolimbitsa thupi, ndi zowunikira zaumoyo.';
+  String get health_devices_desc => 'Sinthani mawotchi apawiri, zolondolera zolimbitsa thupi, ndi zowunikira zaumoyo.';
 
   @override
   String get health_workout_editor_title => 'Sinthani kulimbitsa thupi';
@@ -1399,8 +1357,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get profile_gender_other => 'Zina / Ndimakonda kusanena';
 
   @override
-  String get profile_activity_sedentary =>
-      'Ongokhala (Pang\'ono mpaka osachita masewera olimbitsa thupi)';
+  String get profile_activity_sedentary => 'Ongokhala (Pang\'ono mpaka osachita masewera olimbitsa thupi)';
 
   @override
   String get profile_activity_light => 'Kuchita Mopepuka (1-3 masiku / sabata)';
@@ -1415,15 +1372,13 @@ class AppLocalizationsNy extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc =>
-      'Ikani matailosi a Bloomi ndi zovuta pa wotchi yanu ya Wear OS kuti muwone ma calories, madzi, ndi masitepe.';
+  String get settings_wear_os_desc => 'Ikani matailosi a Bloomi ndi zovuta pa wotchi yanu ya Wear OS kuti muwone ma calories, madzi, ndi masitepe.';
 
   @override
   String get settings_widgets_header => 'Interactive Android Widgets';
 
   @override
-  String get settings_widgets_desc =>
-      'Lembani ma widget a nthawi yeniyeni pakompyuta yanu yakunyumba kuti musinthe pompopompo.';
+  String get settings_widgets_desc => 'Lembani ma widget a nthawi yeniyeni pakompyuta yanu yakunyumba kuti musinthe pompopompo.';
 
   @override
   String get settings_about_header => 'Za Bloomi';
@@ -1435,8 +1390,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get settings_about_build => 'Kupanga 100';
 
   @override
-  String get settings_about_credits =>
-      'Kupangidwa mosamala kuti mukhale ndi moyo wathanzi.';
+  String get settings_about_credits => 'Kupangidwa mosamala kuti mukhale ndi moyo wathanzi.';
 
   @override
   String get settings_terms_header => 'Migwirizano ndi Zokwaniritsa';
@@ -1448,8 +1402,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get settings_delete_header => 'Chotsani Akaunti ndi Data';
 
   @override
-  String get settings_delete_warning =>
-      'Izi sizingasinthidwe. Zakudya zanu zonse, zolimbitsa thupi, zofunika, ndi mbiri yanu zichotsedwa kwamuyaya.';
+  String get settings_delete_warning => 'Izi sizingasinthidwe. Zakudya zanu zonse, zolimbitsa thupi, zofunika, ndi mbiri yanu zichotsedwa kwamuyaya.';
 
   @override
   String get settings_delete_confirm_btn => 'Chotsani Kwamuyaya';
@@ -1458,8 +1411,7 @@ class AppLocalizationsNy extends AppLocalizations {
   String get onboard_welcome_headline => 'Takulandilani ku Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline =>
-      'Kutsata kofatsa, koganizira za thanzi lopangidwa mozungulira moyo wanu.';
+  String get onboard_welcome_tagline => 'Kutsata kofatsa, koganizira za thanzi lopangidwa mozungulira moyo wanu.';
 
   @override
   String get onboard_step_about => 'Za Inu';
@@ -1498,23 +1450,19 @@ class AppLocalizationsNy extends AppLocalizations {
   String get notif_channel_hydration_name => 'Mitundu ya Hydration';
 
   @override
-  String get notif_channel_hydration_desc =>
-      'Zikumbutso za madzi odekha tsiku lonse';
+  String get notif_channel_hydration_desc => 'Zikumbutso za madzi odekha tsiku lonse';
 
   @override
-  String get notif_channel_nutrition_name =>
-      'Zikumbutso za Chakudya & Chakudya Chakudya';
+  String get notif_channel_nutrition_name => 'Zikumbutso za Chakudya & Chakudya Chakudya';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'Zikumbutso zachakudya cham\'mawa, chamasana, ndi chakudya chamadzulo';
+  String get notif_channel_nutrition_desc => 'Zikumbutso zachakudya cham\'mawa, chamasana, ndi chakudya chamadzulo';
 
   @override
   String get notif_channel_steps_name => 'Step Milestones';
 
   @override
-  String get notif_channel_steps_desc =>
-      'Zikondwerero mukakwaniritsa zomwe mukufuna kuchita tsiku ndi tsiku';
+  String get notif_channel_steps_desc => 'Zikondwerero mukakwaniritsa zomwe mukufuna kuchita tsiku ndi tsiku';
 
   @override
   String get notif_channel_vitals_name => 'Macheke a Zaumoyo & Vitals';

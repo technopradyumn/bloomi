@@ -1,6 +1,5 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
-
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -115,8 +114,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get offline => 'དྲ་རྒྱའི་ཕྱི་རོལ་གྱི་ཐབས་ལམ།';
 
   @override
-  String get offline_sub =>
-      'བསྐྱར་དུ་མཐུད་རྗེས་བསྒྱུར་བཅོས་དུས་མཉམ་བཟོ་གི་རེད།';
+  String get offline_sub => 'བསྐྱར་དུ་མཐུད་རྗེས་བསྒྱུར་བཅོས་དུས་མཉམ་བཟོ་གི་རེད།';
 
   @override
   String get undo => 'ཕྱིར་འཐེན་བྱེད་པ།';
@@ -303,8 +301,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get home_insights_title => 'དེ་རིང་གི་ཤེས་རྟོགས།';
 
   @override
-  String get home_quote =>
-      'འཕྲོད་བསྟེན་ལྡན་པའི་འདམ་ག་ཆུང་ཆུང་གིས་མེ་ཏོག་བཞད་པའི་འགྱུར་ལྡོག་བསྐྲུན་གྱི་ཡོད།';
+  String get home_quote => 'འཕྲོད་བསྟེན་ལྡན་པའི་འདམ་ག་ཆུང་ཆུང་གིས་མེ་ཏོག་བཞད་པའི་འགྱུར་ལྡོག་བསྐྲུན་གྱི་ཡོད།';
 
   @override
   String get home_ai_coach_tip => 'བྷུ་ལུ་མི་མིས་བཟོས་རིག་ནུས་སློབ་སྟོན་པ།';
@@ -358,15 +355,13 @@ class AppLocalizationsDz extends AppLocalizations {
   String get food_total_calories => 'ཚ་དྲོད་བསྡོམས་འབོར།';
 
   @override
-  String get food_empty_meal =>
-      'ཁ་ལག་འདིའི་ཆེད་དུ་ད་དུང་ཟས་རིགས་གང་ཡང་ཐོ་འགོད་བྱས་མེད།';
+  String get food_empty_meal => 'ཁ་ལག་འདིའི་ཆེད་དུ་ད་དུང་ཟས་རིགས་གང་ཡང་ཐོ་འགོད་བྱས་མེད།';
 
   @override
   String get food_empty_diary => 'ཉིན་འདིར་ཁ་ལག་ཐོ་འགོད་བྱས་མེད།';
 
   @override
-  String get food_log_first_meal =>
-      'ཁྱེད་རང་གི་ཁ་ལག་ཞིམ་པོ་ཐོག་མ་དེ་ཐོ་འགོད་བྱེད་པར་+ལ་མནན་དགོས།';
+  String get food_log_first_meal => 'ཁྱེད་རང་གི་ཁ་ལག་ཞིམ་པོ་ཐོག་མ་དེ་ཐོ་འགོད་བྱེད་པར་+ལ་མནན་དགོས།';
 
   @override
   String get food_quick_add => 'མགྱོགས་མྱུར་ཁ་སྣོན།';
@@ -393,8 +388,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get food_macro_summary => 'འཚོ་བཅུད་ཆེ་མོའི་དབྱེ་འབྱེད།';
 
   @override
-  String get food_delete_meal_confirm =>
-      'ཁྱེད་ཀྱིས་རྣམ་གྲངས་འདི་མེད་པར་བཟོ་རྒྱུ་ཡིན་པ་གཏན་ཁེལ་ཡིན་ནམ།';
+  String get food_delete_meal_confirm => 'ཁྱེད་ཀྱིས་རྣམ་གྲངས་འདི་མེད་པར་བཟོ་རྒྱུ་ཡིན་པ་གཏན་ཁེལ་ཡིན་ནམ།';
 
   @override
   String get food_item_deleted => 'བཟའ་བཅའི་རྣམ་གྲངས་མེད་པར་བཟོས་པ།';
@@ -429,22 +423,19 @@ class AppLocalizationsDz extends AppLocalizations {
   String get foodSearch_popular => 'ཡོངས་གྲགས་ཅན་གྱི་ཟས་རིགས།';
 
   @override
-  String get foodSearch_no_results =>
-      'ཁྱེད་རང་གི་འཚོལ་ཞིབ་དང་མཐུན་པའི་ཟས་རིགས་མེད།';
+  String get foodSearch_no_results => 'ཁྱེད་རང་གི་འཚོལ་ཞིབ་དང་མཐུན་པའི་ཟས་རིགས་མེད།';
 
   @override
   String get barcode_title => 'ཐིག་རིས་པར་བཤེར་འཕྲུལ་ཆས།';
 
   @override
-  String get barcode_align =>
-      'པར་ཆས་ཀྱི་སྒྲོམ་གཞིའི་ནང་དུ་ཐིག་རིས་ཕྲེང་བསྒྲིགས།';
+  String get barcode_align => 'པར་ཆས་ཀྱི་སྒྲོམ་གཞིའི་ནང་དུ་ཐིག་རིས་ཕྲེང་བསྒྲིགས།';
 
   @override
   String get barcode_not_found => 'ཐོན་རྫས་གཞི་གྲངས་མཛོད་ནང་མ་རྙེད།';
 
   @override
-  String get barcode_premium_feature =>
-      'ཐིག་རིས་པར་བཤུས་བྱེད་པ་དེ་Blooomi Pro དང་མཉམ་དུ་ཐོབ་ཐུབ།';
+  String get barcode_premium_feature => 'ཐིག་རིས་པར་བཤུས་བྱེད་པ་དེ་Blooomi Pro དང་མཉམ་དུ་ཐོབ་ཐུབ།';
 
   @override
   String get camera_title => 'AIཟས་རིགས་པར་བཤེར་འཕྲུལ་ཆས།';
@@ -507,8 +498,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get water_custom_amount => 'རང་མོས་དངུལ་འབོར།';
 
   @override
-  String get water_reminder_tip =>
-      'ནུས་ཤུགས་བརྟན་པོ་ཡོང་ཆེད་ཉིན་གང་བོར་རྒྱུན་དུ་ཆུ་འཐུང་དགོས།';
+  String get water_reminder_tip => 'ནུས་ཤུགས་བརྟན་པོ་ཡོང་ཆེད་ཉིན་གང་བོར་རྒྱུན་དུ་ཆུ་འཐུང་དགོས།';
 
   @override
   String water_logged_toast(Object amount) {
@@ -543,8 +533,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get workout_empty => 'དེ་རིང་ལུས་རྩལ་གང་ཡང་ཐོ་འགོད་བྱས་མེད།';
 
   @override
-  String get workout_save_success =>
-      'ལུས་རྩལ་དེ་ལེགས་འགྲུབ་བྱུང་ནས་ཉར་ཚགས་བྱས།';
+  String get workout_save_success => 'ལུས་རྩལ་དེ་ལེགས་འགྲུབ་བྱུང་ནས་ཉར་ཚགས་བྱས།';
 
   @override
   String get workout_type => 'ལུས་རྩལ་གྱི་རིགས།';
@@ -624,8 +613,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get plan_healthy_habits => 'བདེ་ཐང་གི་གོམས་གཤིས་དང་བསླབ་བྱ།';
 
   @override
-  String get plan_coach_advice =>
-      'བྷུ་ལུའོ་མིས་མིས་བཟོས་རིག་ནུས་སློབ་སྟོན་པའི་བསམ་འཆར།';
+  String get plan_coach_advice => 'བྷུ་ལུའོ་མིས་མིས་བཟོས་རིག་ནུས་སློབ་སྟོན་པའི་བསམ་འཆར།';
 
   @override
   String get plan_generated_title => 'མི་སྒེར་གྱི་ཉིན་རེའི་འཆར་གཞི།';
@@ -679,50 +667,43 @@ class AppLocalizationsDz extends AppLocalizations {
   String get appearance_theme => 'ཕྱི་ཚུལ་དང་བརྗོད་གཞི།';
 
   @override
-  String get appearance_theme_sub =>
-      'མུན་ནག་དང་འོད་དང་མ་ལག་གི་ཐབས་ལམ་དང་མཉེན་ཆས་ཀྱི་རྒྱབ་ལྗོངས་གདམ་ག';
+  String get appearance_theme_sub => 'མུན་ནག་དང་འོད་དང་མ་ལག་གི་ཐབས་ལམ་དང་མཉེན་ཆས་ཀྱི་རྒྱབ་ལྗོངས་གདམ་ག';
 
   @override
   String get permissions => 'ཆོག་མཆན་དང་མ་ལག་གི་འཛུལ་སྤྱོད།';
 
   @override
-  String get permissions_sub =>
-      'འཕྲོད་བསྟེན་མཐུད་ཁ། གོམ་པ་ཚོར་བྱེད། GPS། བརྡ་ཐོ། པར་ཆས།';
+  String get permissions_sub => 'འཕྲོད་བསྟེན་མཐུད་ཁ། གོམ་པ་ཚོར་བྱེད། GPS། བརྡ་ཐོ། པར་ཆས།';
 
   @override
   String get reminders_notifications => 'དྲན་སྐུལ་དང་བརྡ་ཐོ།';
 
   @override
-  String get reminders_sub =>
-      'ཁ་ལག་གི་དུས་ཚོད་དང་། ཆུ། ལྗིད་ཚད་ཞིབ་བཤེར་དང་ཉལ་བའི་དུས་ཚོད་ཀྱི་དྲན་སྐུལ།';
+  String get reminders_sub => 'ཁ་ལག་གི་དུས་ཚོད་དང་། ཆུ། ལྗིད་ཚད་ཞིབ་བཤེར་དང་ཉལ་བའི་དུས་ཚོད་ཀྱི་དྲན་སྐུལ།';
 
   @override
   String get units_of_measurement => 'ཚད་གཞིའི་ཚད་གཞི།';
 
   @override
-  String get units_sub =>
-      'མེ་ཊིག་(ཀེ་ཇི་, སེནཊི་མི་ཊར་, མི་ལི་ལི་ཊར་, ཀི་ལོ་མི་ཊར་) ཡང་ན་ཨིམ་པི་རི་ཡལ་ (ལྗིད་ཐིག ཕིཊ་/ཨིན་ཙི། ཕོ་ལོ་ཟི)';
+  String get units_sub => 'མེ་ཊིག་(ཀེ་ཇི་, སེནཊི་མི་ཊར་, མི་ལི་ལི་ཊར་, ཀི་ལོ་མི་ཊར་) ཡང་ན་ཨིམ་པི་རི་ཡལ་ (ལྗིད་ཐིག ཕིཊ་/ཨིན་ཙི། ཕོ་ལོ་ཟི)';
 
   @override
   String get app_language => 'མཉེན་ཆས་སྐད་ཡིག';
 
   @override
-  String get language_sub =>
-      'དབྱིན་ཡིག, हिन्दी (ཧིན་དུ།), ཧིན་ལིཤ་ & 195+ འཛམ་གླིང་སྐད་ཡིག';
+  String get language_sub => 'དབྱིན་ཡིག, हिन्दी (ཧིན་དུ།), ཧིན་ལིཤ་ & 195+ འཛམ་གླིང་སྐད་ཡིག';
 
   @override
   String get home_screen_widgets => 'གཙོ་གཟུགས་འཆར་ཤེལ་གྱི་ཆ་ཤས།';
 
   @override
-  String get widgets_sub =>
-      'ཐད་གཏོང་ཨེན་ཀྲོཌ་ཡོ་ཆས། ལྟེ་གནས་དང་། གོམ་པ་། ཆུ། འཚོ་བཅུད། མཚོན་རྟགས།';
+  String get widgets_sub => 'ཐད་གཏོང་ཨེན་ཀྲོཌ་ཡོ་ཆས། ལྟེ་གནས་དང་། གོམ་པ་། ཆུ། འཚོ་བཅུད། མཚོན་རྟགས།';
 
   @override
   String get wear_os_watch_app => 'OS ཆུ་ཚོད་མཉེན་ཆས་གྱོན།';
 
   @override
-  String get wear_os_sub =>
-      'ཆུ་ཚོད་རིག་ནུས་ཀྱི་གྲོགས་པོ། རྡོ་གཡར། རྙོག་འཛིང་དང་འཚོ་བའི་གལ་ཆེའི་ཆ་རྐྱེན།';
+  String get wear_os_sub => 'ཆུ་ཚོད་རིག་ནུས་ཀྱི་གྲོགས་པོ། རྡོ་གཡར། རྙོག་འཛིང་དང་འཚོ་བའི་གལ་ཆེའི་ཆ་རྐྱེན།';
 
   @override
   String get goals_wellness => 'དམིགས་ཡུལ་དང་བདེ་ཐང་ཤེས་རྟོགས།';
@@ -731,15 +712,13 @@ class AppLocalizationsDz extends AppLocalizations {
   String get nutrition_targets => 'འཚོ་བཅུད་དམིགས་འབེན་དང་ཆེ་གྲས་བགོ་འགྲེམས།';
 
   @override
-  String get nutrition_targets_sub =>
-      'འཚོ་བཅུད་དམིགས་འབེན་དང་། ཟས་བཅུད། མངར་ཆ། ཚིལ་དང་ཆུའི་དམིགས་ཡུལ།';
+  String get nutrition_targets_sub => 'འཚོ་བཅུད་དམིགས་འབེན་དང་། ཟས་བཅུད། མངར་ཆ། ཚིལ་དང་ཆུའི་དམིགས་ཡུལ།';
 
   @override
   String get weekly_recap => 'བདུན་ཕྲག་རེའི་བདེ་ཐང་ཕྱོགས་བསྡོམས།';
 
   @override
-  String get weekly_recap_sub =>
-      'ཉིན་7ཡི་ཚ་ཚད་ཆ་སྙོམས་དང་། ཆེས་ཆེ་བའི་ཆ་སྙོམས། ཉིན་མོ་ཡག་ཤོས།';
+  String get weekly_recap_sub => 'ཉིན་7ཡི་ཚ་ཚད་ཆ་སྙོམས་དང་། ཆེས་ཆེ་བའི་ཆ་སྙོམས། ཉིན་མོ་ཡག་ཤོས།';
 
   @override
   String get streaks_milestones => 'ལམ་ཐིག་དང་ལམ་ཚད་རྡོ་རིང་།';
@@ -754,22 +733,19 @@ class AppLocalizationsDz extends AppLocalizations {
   String get devices_hub => 'ཡོ་ཆས་དང་ཆུ་ཚོད་རིག་ནུས་ལྟེ་གནས།';
 
   @override
-  String get devices_hub_sub =>
-      'འཕྲོད་བསྟེན་མཐུད་ཁ། གྷ་ལེག་སི་ཆུ་ཚོད། པིག་སེལ་ཆུ་ཚོད། གྷར་མིན།';
+  String get devices_hub_sub => 'འཕྲོད་བསྟེན་མཐུད་ཁ། གྷ་ལེག་སི་ཆུ་ཚོད། པིག་སེལ་ཆུ་ཚོད། གྷར་མིན།';
 
   @override
   String get surroundings_weather => 'མཐའ་འཁོར་དང་གནམ་གཤིས།';
 
   @override
-  String get surroundings_sub =>
-      'རླུང་གི་སྤུས་ཚད་(AQI)དང་། UVཟུར་ཐོ། གནམ་གཤིས་ཆུ་བསྡུ་བའི་བསླབ་བྱ།';
+  String get surroundings_sub => 'རླུང་གི་སྤུས་ཚད་(AQI)དང་། UVཟུར་ཐོ། གནམ་གཤིས་ཆུ་བསྡུ་བའི་བསླབ་བྱ།';
 
   @override
   String get bloomi_pro => 'བྷུ་ལུ་མི་པྲོ་ཡི་མངགས་ཉོ།';
 
   @override
-  String get bloomi_pro_sub =>
-      'མིས་བཟོས་རིག་ནུས་འཆར་གཞིའི་སློབ་སྟོན་པ། ཁྱིམ་གྱི་གློག་ཀླད་ཀྱི་ཡོ་ཆས་5དང་གལ་ཆེའི་རྗེས་འདེད།';
+  String get bloomi_pro_sub => 'མིས་བཟོས་རིག་ནུས་འཆར་གཞིའི་སློབ་སྟོན་པ། ཁྱིམ་གྱི་གློག་ཀླད་ཀྱི་ཡོ་ཆས་5དང་གལ་ཆེའི་རྗེས་འདེད།';
 
   @override
   String get about_security => 'སྐོར་དང་བདེ་འཇགས།';
@@ -778,15 +754,13 @@ class AppLocalizationsDz extends AppLocalizations {
   String get about_bloomi => 'བྷུ་ལུ་མིའི་སྐོར།';
 
   @override
-  String get about_bloomi_sub =>
-      'བཟོ་བསྐྲུན་གྱི་ཆ་རྐྱེན་དང་། ཐོན་རིམ། ཁྱད་ཆོས།';
+  String get about_bloomi_sub => 'བཟོ་བསྐྲུན་གྱི་ཆ་རྐྱེན་དང་། ཐོན་རིམ། ཁྱད་ཆོས།';
 
   @override
   String get privacy_policy => 'གསང་བའི་སྲིད་ཇུས།';
 
   @override
-  String get privacy_policy_sub =>
-      'དྲ་རྒྱའི་ཕྱི་རོལ་གྱི་ཐོག་མ། ཡོ་ཆས་སྟེང་གི་གྲངས་ཐོའི་བཟོ་བཀོད།';
+  String get privacy_policy_sub => 'དྲ་རྒྱའི་ཕྱི་རོལ་གྱི་ཐོག་མ། ཡོ་ཆས་སྟེང་གི་གྲངས་ཐོའི་བཟོ་བཀོད།';
 
   @override
   String get terms_conditions => 'ཆ་རྐྱེན་དང་ཆ་རྐྱེན།';
@@ -798,19 +772,16 @@ class AppLocalizationsDz extends AppLocalizations {
   String get delete_account => 'རྩིས་ཁྲ་དང་གྲངས་ཐོ་སུབ་པ།';
 
   @override
-  String get delete_account_sub =>
-      'ཕྱིར་མི་ལྡོག་པར་ས་གནས་ཀྱི་SQLiteགཞི་གྲངས་དང་སྤྲིན་པའི་རྒྱབ་སྣོན་བསུབས་ཐུབ།';
+  String get delete_account_sub => 'ཕྱིར་མི་ལྡོག་པར་ས་གནས་ཀྱི་SQLiteགཞི་གྲངས་དང་སྤྲིན་པའི་རྒྱབ་སྣོན་བསུབས་ཐུབ།';
 
   @override
-  String get healthy_habits =>
-      'འཇམ་པོ་དང་ཡུན་རིང་བདེ་ཐང་གི་གོམས་གཤིས་འཛུགས་དགོས།';
+  String get healthy_habits => 'འཇམ་པོ་དང་ཡུན་རིང་བདེ་ཐང་གི་གོམས་གཤིས་འཛུགས་དགོས།';
 
   @override
   String get all_logs => 'ངའི་རྗེས་འདེད་བྱས་པའི་གཞི་གྲངས་དང་དྲན་ཐོ།';
 
   @override
-  String get search_language =>
-      'སྐད་ཡིག ཡང་ན་ས་གནས་ཀྱི་ཡི་གེ་ལ་བརྟེན་ནས་འཚོལ་ཞིབ།';
+  String get search_language => 'སྐད་ཡིག ཡང་ན་ས་གནས་ཀྱི་ཡི་གེ་ལ་བརྟེན་ནས་འཚོལ་ཞིབ།';
 
   @override
   String get languages_available => 'སྐད་ཡིག་ཡོད་པ།';
@@ -819,8 +790,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get no_matching_languages => 'མཐུན་པའི་སྐད་ཡིག་མ་རྙེད།';
 
   @override
-  String get try_searching =>
-      'ས་གནས་ཀྱི་ཡི་གེའམ་དབྱིན་ཡིག་གི་དག་ཆ་ལ་བརྟེན་ནས་འཚོལ་བཤེར་ཚོད་ལྟ་བྱོས།';
+  String get try_searching => 'ས་གནས་ཀྱི་ཡི་གེའམ་དབྱིན་ཡིག་གི་དག་ཆ་ལ་བརྟེན་ནས་འཚོལ་བཤེར་ཚོད་ལྟ་བྱོས།';
 
   @override
   String get partially_translated => 'ཆ་ཤས་བསྒྱུར།';
@@ -849,8 +819,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get surroundings_humidity => 'བརླན་ཚད།';
 
   @override
-  String get surroundings_hydration_advice =>
-      'ད་ལྟའི་གནམ་གཤིས་ཆ་རྐྱེན་འོག་ཆུ་ཡག་པོ་བསྡད་དགོས།';
+  String get surroundings_hydration_advice => 'ད་ལྟའི་གནམ་གཤིས་ཆ་རྐྱེན་འོག་ཆུ་ཡག་པོ་བསྡད་དགོས།';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -946,8 +915,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get onboard_welcome => 'བྷུ་ལུ་མི་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།';
 
   @override
-  String get onboard_sub =>
-      'ཁྱེད་ཀྱི་གྲོགས་པོ་དང་དྲ་རྒྱའི་ཕྱི་རོལ་གྱི་འཕྲོད་བསྟེན་དང་འཚོ་བཅུད་ཀྱི་གྲོགས་པོ།';
+  String get onboard_sub => 'ཁྱེད་ཀྱི་གྲོགས་པོ་དང་དྲ་རྒྱའི་ཕྱི་རོལ་གྱི་འཕྲོད་བསྟེན་དང་འཚོ་བཅུད་ཀྱི་གྲོགས་པོ།';
 
   @override
   String get onboard_get_started => 'འགོ་འཛུགས།';
@@ -959,8 +927,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get onboard_skip => 'མཆོང་།';
 
   @override
-  String get onboard_choose_goal =>
-      'ཁྱེད་རང་གི་བདེ་ཐང་གི་དམིགས་ཡུལ་གཙོ་བོ་གང་ཡིན་ནམ།';
+  String get onboard_choose_goal => 'ཁྱེད་རང་གི་བདེ་ཐང་གི་དམིགས་ཡུལ་གཙོ་བོ་གང་ཡིན་ནམ།';
 
   @override
   String get onboard_goal_weight_loss => 'ལྗིད་ཚད་འཇམ་པོ།';
@@ -984,15 +951,13 @@ class AppLocalizationsDz extends AppLocalizations {
   String get onboard_permissions_title => 'ཆོག་མཆན་དང་མ་ལག་གི་འཛུལ་སྤྱོད།';
 
   @override
-  String get onboard_permissions_sub =>
-      'དུས་མཉམ་གྱི་གོམ་པ་དང་ལུས་རྩལ་དང་དྲན་སྐུལ་ལ་འཛུལ་ཞུགས་བྱེད།';
+  String get onboard_permissions_sub => 'དུས་མཉམ་གྱི་གོམ་པ་དང་ལུས་རྩལ་དང་དྲན་སྐུལ་ལ་འཛུལ་ཞུགས་བྱེད།';
 
   @override
   String get onboard_plan_ready_title => 'ཁྱེད་རང་གི་འཆར་གཞི་གྲ་སྒྲིག་ཟིན་འདུག';
 
   @override
-  String get onboard_plan_ready_sub =>
-      'ང་ཚོས་ཁྱེད་ཀྱི་ཆེད་དུ་ཟས་བཅུད་དང་བདེ་ཐང་གི་ལམ་ཕྱོགས་འཇམ་པོ་དང་སྒེར་གྱི་ལམ་ཕྱོགས་ཤིག་བཟོས་ཡོད།';
+  String get onboard_plan_ready_sub => 'ང་ཚོས་ཁྱེད་ཀྱི་ཆེད་དུ་ཟས་བཅུད་དང་བདེ་ཐང་གི་ལམ་ཕྱོགས་འཇམ་པོ་དང་སྒེར་གྱི་ལམ་ཕྱོགས་ཤིག་བཟོས་ཡོད།';
 
   @override
   String get onboard_enter_bloomi => 'བྷུ་ལུམ་ནང་དུ་འཛུལ་རོགས།';
@@ -1076,19 +1041,16 @@ class AppLocalizationsDz extends AppLocalizations {
   String get home_unable_load => 'མཛུབ་སྟོན་སྒྲོམ་མངོན་མི་ཐུབ།';
 
   @override
-  String get home_health_permission_req =>
-      'འཕྲོད་བསྟེན་མཐུད་ཆོག་པའི་ཆོག་མཆན་དགོས།';
+  String get home_health_permission_req => 'འཕྲོད་བསྟེན་མཐུད་ཆོག་པའི་ཆོག་མཆན་དགོས།';
 
   @override
-  String get home_health_permission_desc =>
-      'བུལུ་མི་ལ་དུས་ཚོད་ངོ་མའི་ནང་གོམ་པ་ངོ་མ་དང་། སྙིང་གི་འཕར་ཚད། དེ་བཞིན་ཁ་པར་གྱི་ཁྱིམ་གྱི་ཡོ་ཆས་མཉམ་སྒྲིག་བྱེད་པར་འཕྲོད་བསྟེན་མཐུད་ཆོག་པའི་ཆོག་མཆན་དགོས།';
+  String get home_health_permission_desc => 'བུལུ་མི་ལ་དུས་ཚོད་ངོ་མའི་ནང་གོམ་པ་ངོ་མ་དང་། སྙིང་གི་འཕར་ཚད། དེ་བཞིན་ཁ་པར་གྱི་ཁྱིམ་གྱི་ཡོ་ཆས་མཉམ་སྒྲིག་བྱེད་པར་འཕྲོད་བསྟེན་མཐུད་ཆོག་པའི་ཆོག་མཆན་དགོས།';
 
   @override
   String get home_allow_health => 'འཕྲོད་བསྟེན་འབྲེལ་མཐུད་བྱེད་དུ་འཇུག་པ།';
 
   @override
-  String get home_ready_mindful_day =>
-      'སེམས་ཁམས་ལྡན་པའི་ཉིན་མོ་ཞིག་ལ་གྲ་སྒྲིག་ཡིན་ནམ། ✨ .';
+  String get home_ready_mindful_day => 'སེམས་ཁམས་ལྡན་པའི་ཉིན་མོ་ཞིག་ལ་གྲ་སྒྲིག་ཡིན་ནམ། ✨ .';
 
   @override
   String get home_quick_add => 'མགྱོགས་མྱུར་ཁ་སྣོན།';
@@ -1119,8 +1081,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get home_details => 'ཞིབ་ཕྲ།';
 
   @override
-  String get home_upgrade_plan_desc =>
-      'སྒེར་གྱི་ཉིན་རེའི་དམིགས་འབེན་དང་མིས་བཟོས་རིག་ནུས་འཆར་གཞིའི་ལྡེ་མིག་ཕྱེ་བར་རིམ་སྤོར།';
+  String get home_upgrade_plan_desc => 'སྒེར་གྱི་ཉིན་རེའི་དམིགས་འབེན་དང་མིས་བཟོས་རིག་ནུས་འཆར་གཞིའི་ལྡེ་མིག་ཕྱེ་བར་རིམ་སྤོར།';
 
   @override
   String get home_unlock => 'ལྡེ་མིག་ཕྱེ་བ།';
@@ -1156,15 +1117,13 @@ class AppLocalizationsDz extends AppLocalizations {
   String get food_recipe_per_serving => 'ཟས་བཅུད་ཟས་རིགས་རེ།';
 
   @override
-  String get food_recipe_saved_toast =>
-      'སྲོལ་རྒྱུན་གྱི་ཟ་མ་ལེགས་འགྲུབ་བྱུང་ནས་ཉར་ཚགས་བྱས།';
+  String get food_recipe_saved_toast => 'སྲོལ་རྒྱུན་གྱི་ཟ་མ་ལེགས་འགྲུབ་བྱུང་ནས་ཉར་ཚགས་བྱས།';
 
   @override
   String get food_barcode_found => 'ཐོན་རྫས་རྙེད་སོང་།';
 
   @override
-  String get food_barcode_not_found_desc =>
-      'ང་ཚོས་ཁ་ཕྱེ་བའི་གཞི་གྲངས་མཛོད་ནས་ཐིག་རིས་འདི་རྙེད་མ་ཐུབ། ཁྱེད་ཀྱིས་དེ་སྲོལ་རྒྱུན་གྱི་ཟས་རིགས་ལྟར་ཁ་སྣོན་བྱེད་ཐུབ།';
+  String get food_barcode_not_found_desc => 'ང་ཚོས་ཁ་ཕྱེ་བའི་གཞི་གྲངས་མཛོད་ནས་ཐིག་རིས་འདི་རྙེད་མ་ཐུབ། ཁྱེད་ཀྱིས་དེ་སྲོལ་རྒྱུན་གྱི་ཟས་རིགས་ལྟར་ཁ་སྣོན་བྱེད་ཐུབ།';
 
   @override
   String get food_add_custom_btn => 'རང་མོས་ཟས་རིགས་ཁ་སྣོན།';
@@ -1176,8 +1135,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get food_review_items => 'བརྟག་དཔྱད་བྱས་པའི་ཟས་རིགས།';
 
   @override
-  String get food_review_hint =>
-      'གྲངས་ཚད་སྙོམ་སྒྲིག་བྱེད་པའམ་ཡང་ན་ངོས་འཛིན་མ་ཐུབ་པའི་དངོས་པོ་གང་རུང་མེད་པར་བཟོ་བ།';
+  String get food_review_hint => 'གྲངས་ཚད་སྙོམ་སྒྲིག་བྱེད་པའམ་ཡང་ན་ངོས་འཛིན་མ་ཐུབ་པའི་དངོས་པོ་གང་རུང་མེད་པར་བཟོ་བ།';
 
   @override
   String get food_log_selected => 'ལོག་བདམས་པའི་ཟས་རིགས།';
@@ -1189,8 +1147,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get food_recent_title => 'ཉེ་ཆར་གྱི་ཟས་རིགས།';
 
   @override
-  String get food_no_favourites =>
-      'ད་དུང་དགའ་མོས་ཆེ་ཤོས་ཀྱི་ཟ་མ་མེད། འདིར་ཉར་ཚགས་བྱེད་པའི་ཁ་ལག་གང་རུང་ཞིག་ལ་སེམས་ལ་རྡེབ་རོགས།';
+  String get food_no_favourites => 'ད་དུང་དགའ་མོས་ཆེ་ཤོས་ཀྱི་ཟ་མ་མེད། འདིར་ཉར་ཚགས་བྱེད་པའི་ཁ་ལག་གང་རུང་ཞིག་ལ་སེམས་ལ་རྡེབ་རོགས།';
 
   @override
   String get food_no_recents => 'ཉེ་ཆར་ཐོ་འགོད་བྱས་པའི་ཟས་རིགས་གང་ཡང་རྙེད་མེད།';
@@ -1243,8 +1200,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get water_intake_history => 'དེ་རིང་གི་ཆུ་ལོག།';
 
   @override
-  String get water_no_logs_today =>
-      'དེ་རིང་ད་དུང་ཆུ་འཛག་མེད། ཆུ་བླུགས་ནས་མགྱོགས་མྱུར་ཁ་སྣོན་བྱེད་པའི་མཐེབ་གཞོང་ལ་རྡེབ་རོགས།';
+  String get water_no_logs_today => 'དེ་རིང་ད་དུང་ཆུ་འཛག་མེད། ཆུ་བླུགས་ནས་མགྱོགས་མྱུར་ཁ་སྣོན་བྱེད་པའི་མཐེབ་གཞོང་ལ་རྡེབ་རོགས།';
 
   @override
   String get water_adjust_goal => 'ཉིན་རེའི་དམིགས་འབེན་སྙོམ་སྒྲིག་བྱེད་པ།';
@@ -1280,8 +1236,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get health_history_trends => 'ལོ་རྒྱུས་ཀྱི་འགྲོ་ཕྱོགས།';
 
   @override
-  String get health_sync_success =>
-      'འཕྲོད་བསྟེན་གྱི་གཞི་གྲངས་ལེགས་འགྲུབ་བྱུང་ནས་མཉམ་སྒྲིག་བྱས།';
+  String get health_sync_success => 'འཕྲོད་བསྟེན་གྱི་གཞི་གྲངས་ལེགས་འགྲུབ་བྱུང་ནས་མཉམ་སྒྲིག་བྱས།';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1317,8 +1272,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get health_devices_title => 'མཐུད་པའི་སྒྲིག་ཆས་དང་གྱོན་ཆས།';
 
   @override
-  String get health_devices_desc =>
-      'ཆུ་ཚོད་རིག་རྩལ་ཆ་གཅིག་དང་ལུས་རྩལ་རྗེས་འདེད་འཕྲུལ་ཆས་དང་འཕྲོད་བསྟེན་ཚོར་བྱེད་དོ་དམ་བྱེད།';
+  String get health_devices_desc => 'ཆུ་ཚོད་རིག་རྩལ་ཆ་གཅིག་དང་ལུས་རྩལ་རྗེས་འདེད་འཕྲུལ་ཆས་དང་འཕྲོད་བསྟེན་ཚོར་བྱེད་དོ་དམ་བྱེད།';
 
   @override
   String get health_workout_editor_title => 'ལུས་རྩལ་རྩོམ་སྒྲིག';
@@ -1336,8 +1290,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get health_workout_date_label => 'ཚེས་གྲངས་དང་དུས་ཚོད།';
 
   @override
-  String get plan_daily_wellness_roadmap =>
-      'ཁྱེད་རང་གི་སྒེར་གྱི་ལམ་ཕྱོགས་ས་ཁྲ།';
+  String get plan_daily_wellness_roadmap => 'ཁྱེད་རང་གི་སྒེར་གྱི་ལམ་ཕྱོགས་ས་ཁྲ།';
 
   @override
   String get plan_morning_routine => 'ཞོགས་པའི་རྒྱུན་སྲོལ།';
@@ -1407,30 +1360,25 @@ class AppLocalizationsDz extends AppLocalizations {
   String get profile_activity_sedentary => 'ལུས་རྩལ་ཉུང་ཉུང་ནས་མེད་པ)';
 
   @override
-  String get profile_activity_light =>
-      'ཅུང་ཟད་འགུལ་སྐྱོད་བྱེད་པ། (བདུན་ཕྲག་རེར་ཉིན་1-3)';
+  String get profile_activity_light => 'ཅུང་ཟད་འགུལ་སྐྱོད་བྱེད་པ། (བདུན་ཕྲག་རེར་ཉིན་1-3)';
 
   @override
-  String get profile_activity_moderate =>
-      'བར་མའི་འགུལ་སྐྱོད་(བདུན་ཕྲག་རེར་ཉིན་3ནས་5བར)';
+  String get profile_activity_moderate => 'བར་མའི་འགུལ་སྐྱོད་(བདུན་ཕྲག་རེར་ཉིན་3ནས་5བར)';
 
   @override
-  String get profile_activity_very =>
-      'ཧ་ཅང་འགུལ་སྐྱོད་ཆེན་པོ་ཡོད། (བདུན་ཕྲག་རེར་ཉིན་6-7)';
+  String get profile_activity_very => 'ཧ་ཅང་འགུལ་སྐྱོད་ཆེན་པོ་ཡོད། (བདུན་ཕྲག་རེར་ཉིན་6-7)';
 
   @override
   String get settings_wear_os_header => 'OS མཉམ་རོགས་མཉེན་ཆས་གྱོན།';
 
   @override
-  String get settings_wear_os_desc =>
-      'ཁྱེད་རང་གི་Wear OSཆུ་ཚོད་སྟེང་ལ་Bluomi གྱི་རྡོ་ཆས་དང་མགོ་རྙོག་དེ་བཙུགས་ནས་ཚ་དྲོད་དང་། ཆུ། གོམ་པ་སོགས་ལ་ལྟ་དགོས།';
+  String get settings_wear_os_desc => 'ཁྱེད་རང་གི་Wear OSཆུ་ཚོད་སྟེང་ལ་Bluomi གྱི་རྡོ་ཆས་དང་མགོ་རྙོག་དེ་བཙུགས་ནས་ཚ་དྲོད་དང་། ཆུ། གོམ་པ་སོགས་ལ་ལྟ་དགོས།';
 
   @override
   String get settings_widgets_header => 'འབྲེལ་འདྲིས་ཅན་གྱི་ཨེན་ཀྲོཌ་ཡོ་ཆས།';
 
   @override
-  String get settings_widgets_desc =>
-      'ལམ་སེང་གསར་བརྗེ་བྱེད་ཆེད་དུ་དུས་ཚོད་ངོ་མའི་ཝི་ཇེཊ་རྣམས་ཁྱེད་ཀྱི་ཐབས་འཕྲུལ་གྱི་གདོང་ངོས་སྟེང་ལ་སྦྱར་རོགས།';
+  String get settings_widgets_desc => 'ལམ་སེང་གསར་བརྗེ་བྱེད་ཆེད་དུ་དུས་ཚོད་ངོ་མའི་ཝི་ཇེཊ་རྣམས་ཁྱེད་ཀྱི་ཐབས་འཕྲུལ་གྱི་གདོང་ངོས་སྟེང་ལ་སྦྱར་རོགས།';
 
   @override
   String get settings_about_header => 'བྷུ་ལུ་མིའི་སྐོར།';
@@ -1442,8 +1390,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get settings_about_build => '100 བཟོ་སྐྲུན།';
 
   @override
-  String get settings_about_credits =>
-      'སེམས་ཁམས་ལྡན་པ་དང་བདེ་ཐང་གི་འཚོ་བ་སྐྱེལ་ཆེད་དུ་གཟབ་གཟབ་བྱས་ནས་བཟོས་ཡོད།';
+  String get settings_about_credits => 'སེམས་ཁམས་ལྡན་པ་དང་བདེ་ཐང་གི་འཚོ་བ་སྐྱེལ་ཆེད་དུ་གཟབ་གཟབ་བྱས་ནས་བཟོས་ཡོད།';
 
   @override
   String get settings_terms_header => 'ཆ་རྐྱེན་དང་ཆ་རྐྱེན།';
@@ -1455,8 +1402,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get settings_delete_header => 'རྩིས་ཁྲ་དང་གྲངས་ཐོ་སུབ་པ།';
 
   @override
-  String get settings_delete_warning =>
-      'བྱ་སྤྱོད་འདི་ཕྱིར་འཐེན་བྱེད་མི་ཐུབ། ཁྱེད་ཀྱི་ཁ་ལག་དང་། ལུས་རྩལ། གལ་ཆེའི་དངོས་པོ། དེ་བཞིན་ངོ་སྤྲོད་བཅས་ཚང་མ་གཏན་འཇགས་སུ་བསུབས་རྒྱུ་རེད།';
+  String get settings_delete_warning => 'བྱ་སྤྱོད་འདི་ཕྱིར་འཐེན་བྱེད་མི་ཐུབ། ཁྱེད་ཀྱི་ཁ་ལག་དང་། ལུས་རྩལ། གལ་ཆེའི་དངོས་པོ། དེ་བཞིན་ངོ་སྤྲོད་བཅས་ཚང་མ་གཏན་འཇགས་སུ་བསུབས་རྒྱུ་རེད།';
 
   @override
   String get settings_delete_confirm_btn => 'གཏན་དུ་བསུབ་པ།';
@@ -1465,8 +1411,7 @@ class AppLocalizationsDz extends AppLocalizations {
   String get onboard_welcome_headline => 'བྷུ་ལུ་མི་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།';
 
   @override
-  String get onboard_welcome_tagline =>
-      'ཁྱེད་རང་གི་མི་ཚེའི་མཐའ་འཁོར་དུ་བཟོས་པའི་འཇམ་པོ་དང་སེམས་ཁམས་ལྡན་པའི་བདེ་ཐང་རྗེས་འདེད་བྱེད་པ།';
+  String get onboard_welcome_tagline => 'ཁྱེད་རང་གི་མི་ཚེའི་མཐའ་འཁོར་དུ་བཟོས་པའི་འཇམ་པོ་དང་སེམས་ཁམས་ལྡན་པའི་བདེ་ཐང་རྗེས་འདེད་བྱེད་པ།';
 
   @override
   String get onboard_step_about => 'ཁྱེད་ཀྱི་སྐོར།';
@@ -1511,23 +1456,19 @@ class AppLocalizationsDz extends AppLocalizations {
   String get notif_channel_nutrition_name => 'ཁ་ལག་དང་འཚོ་བཅུད་དྲན་སྐུལ།';
 
   @override
-  String get notif_channel_nutrition_desc =>
-      'ཞོགས་ཇ་དང་གུང་ཚིགས་དང་དགོང་ཚིགས་དྲན་སྐུལ་ཉེན་བརྡ།';
+  String get notif_channel_nutrition_desc => 'ཞོགས་ཇ་དང་གུང་ཚིགས་དང་དགོང་ཚིགས་དྲན་སྐུལ་ཉེན་བརྡ།';
 
   @override
   String get notif_channel_steps_name => 'གོམ་སྟབས་ཀྱི་ལམ་ཚད།';
 
   @override
-  String get notif_channel_steps_desc =>
-      'ཉིན་རེའི་གོམ་སྟབས་དམིགས་འབེན་ལ་སླེབས་སྐབས་རྟེན་འབྲེལ་ཞུ་བ།';
+  String get notif_channel_steps_desc => 'ཉིན་རེའི་གོམ་སྟབས་དམིགས་འབེན་ལ་སླེབས་སྐབས་རྟེན་འབྲེལ་ཞུ་བ།';
 
   @override
-  String get notif_channel_vitals_name =>
-      'འཕྲོད་བསྟེན་དང་ཚེ་སྲོག་གི་བརྟག་དཔྱད།';
+  String get notif_channel_vitals_name => 'འཕྲོད་བསྟེན་དང་ཚེ་སྲོག་གི་བརྟག་དཔྱད།';
 
   @override
-  String get notif_channel_vitals_desc =>
-      'ལྗིད་ཚད་དང་ཉལ་དུས་ཀྱི་རླུང་མར་དྲན་སྐུལ་བྱེད་པ།';
+  String get notif_channel_vitals_desc => 'ལྗིད་ཚད་དང་ཉལ་དུས་ཀྱི་རླུང་མར་དྲན་སྐུལ་བྱེད་པ།';
 
   @override
   String get notif_action_log_water => '💧 ལོག་+250ml';
