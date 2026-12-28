@@ -31,7 +31,8 @@ class OnboardingBloc extends Bloc<OnboardingEvent, OnboardingState> {
   final OnboardingRepository _onboardingRepository;
 
   void _onInitialized(OnboardingInitialized event, Emitter<OnboardingState> emit) {
-    final initialName = event.initialName ?? 'Friend';
+    final raw = (event.initialName ?? '').trim();
+    final initialName = (raw.toLowerCase() == 'friend' || raw.toLowerCase() == 'unknown') ? '' : raw;
     emit(OnboardingLoadedState(state.profile.copyWith(name: initialName)));
   }
 

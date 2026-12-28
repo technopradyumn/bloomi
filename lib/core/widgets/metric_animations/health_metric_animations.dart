@@ -92,18 +92,28 @@ class _AnimatedWaterWaveMetricState extends State<AnimatedWaterWaveMetric>
   @override
   Widget build(BuildContext context) {
     final waveColor = widget.color ?? (context.isDarkMode ? const Color(0xFF38BDF8) : AppColors.sky);
+    final targetProgress = widget.progress.clamp(0.0, 1.0);
     return SizedBox(
       width: widget.size,
       height: widget.size,
-      child: AnimatedBuilder(
-        animation: _controller,
-        builder: (context, _) {
-          return CustomPaint(
-            painter: _WaterWavePainter(
-              wavePhase: isReduceMotion ? 0.0 : _controller.value * 2 * math.pi,
-              fillLevel: widget.progress.clamp(0.08, 0.95),
-              color: waveColor,
-            ),
+      child: TweenAnimationBuilder<double>(
+        tween: Tween<double>(end: targetProgress),
+        duration: isReduceMotion
+            ? Duration.zero
+            : const Duration(milliseconds: 750),
+        curve: Curves.easeInOutCubic,
+        builder: (context, animatedProgress, _) {
+          return AnimatedBuilder(
+            animation: _controller,
+            builder: (context, _) {
+              return CustomPaint(
+                painter: _WaterWavePainter(
+                  wavePhase: isReduceMotion ? 0.0 : _controller.value * 2 * math.pi,
+                  fillLevel: animatedProgress.clamp(0.04, 0.96),
+                  color: waveColor,
+                ),
+              );
+            },
           );
         },
       ),

@@ -1,5 +1,6 @@
-import 'package:bloomi/core/localization/app_localizations.dart';
 import 'dart:async';
+import 'dart:convert';
+import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/app/di/injection.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
@@ -9,6 +10,7 @@ import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/features/food/domain/entities/barcode_product_entity.dart';
 import 'package:bloomi/features/food/domain/entities/nutrient_snapshot_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
+import 'package:bloomi/features/food/presentation/utils/food_date_helper.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
@@ -18,12 +20,14 @@ class BarcodeScanPage extends StatefulWidget {
   final bool isEmbedded;
   final String? mealType;
   final bool isActive;
+  final DateTime? targetDate;
 
   const BarcodeScanPage({
     super.key,
     this.isEmbedded = false,
     this.mealType,
     this.isActive = true,
+    this.targetDate,
   });
 
   @override
@@ -67,6 +71,7 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
       detectionSpeed: DetectionSpeed.normal,
       facing: CameraFacing.back,
       torchEnabled: false,
+      formats: const [BarcodeFormat.all],
     );
     _kcalCtrl = TextEditingController();
     _proteinCtrl = TextEditingController();
@@ -115,8 +120,73 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
     _fatCtrl.text = product.fatPer100g.toStringAsFixed(1);
   }
 
-  Future<void> _searchBarcode(String barcode) async {
-    if (barcode.trim().isEmpty) return;
+  BarcodeProductEntity? _tryParseQrFoodPayload(String raw) {
+    final trimmed = raw.trim();
+    if (!trimmed.startsWith('{') || !trimmed.endsWith('}')) return null;
+    try {
+      final map = jsonDecode(trimmed) as Map<String, dynamic>;
+      final name = (map['name'] ?? map['title'] ?? map['food'] ?? '').toString().trim();
+      if (name.isEmpty) return null;
+      double toDouble(dynamic v, [double fallback = 0]) {
+        if (v is num) return v.toDouble();
+        if (v is String) return double.tryParse(v) ?? fallback;
+        return fallback;
+      }
+
+      final kcal = toDouble(map['kcal'] ?? map['calories'] ?? map['kcalPer100g']);
+      final protein = toDouble(map['protein'] ?? map['proteinPer100g']);
+      final carbs = toDouble(map['carbs'] ?? map['carbsPer100g']);
+      final fat = toDouble(map['fat'] ?? map['fatPer100g']);
+      final fibre = toDouble(map['fibre'] ?? map['fiber'] ?? map['fibrePer100g']);
+      final servingGrams = toDouble(map['servingGrams'] ?? map['grams'], 100.0);
+      final brand = (map['brand'] ?? 'QR Food').toString();
+      final servingSize = (map['servingSize'] ?? '${servingGrams.round()} g').toString();
+
+      return BarcodeProductEntity(
+        barcode: (map['barcode'] ?? 'qr_${name.hashCode}').toString(),
+        name: name,
+        brand: brand,
+        servingSize: servingSize,
+        servingGrams: servingGrams > 0 ? servingGrams : 100.0,
+        kcalPer100g: kcal,
+        proteinPer100g: protein,
+        carbsPer100g: carbs,
+        fatPer100g: fat,
+        fibrePer100g: fibre,
+      );
+    } catch (_) {
+      return null;
+    }
+  }
+
+  String _extractBarcodeFromQrOrText(String raw) {
+    final trimmed = raw.trim();
+    // If it's a URL (e.g. OpenFoodFacts QR code), extract 8-14 digit EAN/UPC
+    final match = RegExp(r'(\d{8,14})').firstMatch(trimmed);
+    if (trimmed.startsWith('http') && match != null) {
+      return match.group(1)!;
+    }
+    return trimmed;
+  }
+
+  Future<void> _searchBarcode(String rawInput) async {
+    final trimmed = rawInput.trim();
+    if (trimmed.isEmpty) return;
+
+    // 1. Check if the scanned value is a structured food QR code JSON payload
+    final qrProduct = _tryParseQrFoodPayload(trimmed);
+    if (qrProduct != null) {
+      setState(() {
+        _isLoading = false;
+        _errorMessage = null;
+        _foundProduct = qrProduct;
+        _servings = 1.0;
+        _populateNutrientControllers(qrProduct);
+      });
+      return;
+    }
+
+    final barcode = _extractBarcodeFromQrOrText(trimmed);
 
     setState(() {
       _isLoading = true;
@@ -124,7 +194,7 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
       _foundProduct = null;
     });
 
-    final product = await sl<FoodRepository>().lookupBarcode(barcode.trim());
+    final product = await sl<FoodRepository>().lookupBarcode(barcode);
 
     if (!mounted) return;
 
@@ -135,7 +205,7 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
         _servings = 1.0;
         _populateNutrientControllers(product);
       } else {
-        _errorMessage = 'Barcode "$barcode" not recognized in OpenFoodFacts.';
+        _errorMessage = 'Barcode / QR code "$barcode" not recognized in OpenFoodFacts.';
       }
     });
   }
@@ -170,6 +240,7 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
       unit: _foundProduct!.servingSize,
       totalGrams: grams,
       nutrients: snapshot,
+      timestamp: resolveMealTimestamp(widget.targetDate),
     );
 
     if (mounted) {
@@ -294,14 +365,14 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
                         },
                       ),
 
-                      // Custom Framing Guide Box
+                      // Custom Framing Guide Box (supports both Barcode & QR Code)
                       IgnorePointer(
                         child: Container(
-                          width: 220,
-                          height: 110,
+                          width: 210,
+                          height: 170,
                           decoration: BoxDecoration(
                             border: Border.all(color: AppColors.mint, width: 2.5),
-                            borderRadius: BorderRadius.circular(14),
+                            borderRadius: BorderRadius.circular(18),
                             boxShadow: [
                               BoxShadow(
                                 color: AppColors.mint.withValues(alpha: 0.25),
@@ -354,7 +425,7 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
                                   color: AppColors.mint, size: 14),
                               SizedBox(width: 6),
                               Text(
-                                'Align barcode inside frame',
+                                'Align Barcode or QR code inside frame',
                                 style: TextStyle(
                                   color: Colors.white,
                                   fontSize: 11,
@@ -387,10 +458,10 @@ class _BarcodeScanPageState extends State<BarcodeScanPage> {
               Expanded(
                 child: TextField(
                   controller: _barcodeCtrl,
-                  keyboardType: TextInputType.number,
+                  keyboardType: TextInputType.text,
                   style: TextStyle(color: context.appInk),
                   decoration: InputDecoration(
-                    hintText: 'Enter barcode (e.g. 8901030364951)',
+                    hintText: 'Enter barcode or QR value',
                     hintStyle: TextStyle(color: context.appSlate),
                     border: InputBorder.none,
                   ),

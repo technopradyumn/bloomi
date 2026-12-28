@@ -271,7 +271,8 @@ class HomeRepositoryImpl implements HomeRepository {
   }
 
   @override
-  Future<void> logWater({required int ml}) => _localDataSource.logWater(ml: ml);
+  Future<void> logWater({required int ml, DateTime? date}) =>
+      _localDataSource.logWater(ml: ml, timestamp: date);
 
   @override
   Future<void> logBodyEntry({

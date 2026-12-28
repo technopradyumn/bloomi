@@ -62,9 +62,11 @@ class _SplashPageState extends State<SplashPage>
       },
       child: Scaffold(
         backgroundColor: context.appBackground,
-        body: Stack(
-          alignment: Alignment.center,
-          children: [
+        body: SafeArea(
+          maintainBottomViewPadding: true,
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
             // Soft floating pastel icons in background
             if (!reduceMotion) ...[
               const _FloatingIcon(
@@ -106,9 +108,28 @@ class _SplashPageState extends State<SplashPage>
                     scale: reduceMotion
                         ? const AlwaysStoppedAnimation(1.0)
                         : _scaleAnimation,
-                    child: const MascotWidget(
-                      state: MascotState.wave,
-                      size: 140,
+                    child: Container(
+                      width: 132,
+                      height: 132,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(36),
+                        boxShadow: [
+                          BoxShadow(
+                            color: AppColors.mint.withAlpha(110),
+                            blurRadius: 28,
+                            offset: const Offset(0, 12),
+                          ),
+                        ],
+                      ),
+                      clipBehavior: Clip.antiAlias,
+                      child: Image.asset(
+                        'assets/images/app_logo_512.png',
+                        fit: BoxFit.cover,
+                        errorBuilder: (_, _, _) => const MascotWidget(
+                          state: MascotState.wave,
+                          size: 132,
+                        ),
+                      ),
                     ),
                   ),
                   const SizedBox(height: AppSpacing.lg),
@@ -145,7 +166,8 @@ class _SplashPageState extends State<SplashPage>
                 ],
               ),
             ),
-          ],
+            ],
+          ),
         ),
       ),
     );

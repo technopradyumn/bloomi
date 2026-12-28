@@ -36,6 +36,7 @@ class _PremiumPaywallPageState extends State<PremiumPaywallPage>
     with WidgetsBindingObserver {
   String? _selectedPlanId;
   bool _isLoadingPurchase = false;
+  bool _isRestoringPurchases = false;
   bool _isValidatingPromo = false;
   bool _isLoadingProducts = true;
   List<ProductDetails> _storeProducts = [];
@@ -123,12 +124,10 @@ class _PremiumPaywallPageState extends State<PremiumPaywallPage>
         });
       }
 
-      if (billingService.isAvailable) {
-        final restored = await billingService.syncActiveSubscriptions();
-        if (restored && mounted) {
-          context.read<SettingsBloc>().add(const LoadSettingsEvent());
-          await _syncWidgetsAfterUnlock();
-        }
+      final restored = await billingService.syncActiveSubscriptions();
+      if (restored && mounted) {
+        context.read<SettingsBloc>().add(const LoadSettingsEvent());
+        await _syncWidgetsAfterUnlock();
       }
     } catch (_) {
       if (mounted) {
@@ -275,6 +274,35 @@ class _PremiumPaywallPageState extends State<PremiumPaywallPage>
             billingService.lastError ??
             'Purchase could not be completed via Google Play.',
         icon: CupertinoIcons.exclamationmark_circle,
+      );
+    }
+  }
+
+  Future<void> _handleRestorePurchases() async {
+    if (_isRestoringPurchases || _isLoadingPurchase) return;
+    setState(() => _isRestoringPurchases = true);
+
+    final billingService = sl<BillingService>();
+    final restored = await billingService.restorePurchases();
+
+    if (!mounted) return;
+    context.read<SettingsBloc>().add(const LoadSettingsEvent());
+    setState(() => _isRestoringPurchases = false);
+
+    if (restored) {
+      await _syncWidgetsAfterUnlock();
+      if (!mounted) return;
+      BloomiToast.show(
+        context,
+        message: 'Premium subscription restored from Google Play! 🌸✨',
+      );
+    } else {
+      BloomiToast.show(
+        context,
+        message:
+            billingService.lastError ??
+            'No active subscription found for this Google Play account.',
+        icon: CupertinoIcons.info_circle,
       );
     }
   }
@@ -629,9 +657,30 @@ class _PremiumPaywallPageState extends State<PremiumPaywallPage>
                     label: _buttonLabel,
                     icon: CupertinoIcons.star_fill,
                     isLoading: _isLoadingPurchase,
-                    onPressed: (_isLoadingPurchase || _selectedPlanId == null)
+                    onPressed: (_isLoadingPurchase || _isRestoringPurchases || _selectedPlanId == null)
                         ? null
                         : _handlePurchase,
+                  ),
+                  const SizedBox(height: AppSpacing.sm),
+                  Center(
+                    child: TextButton.icon(
+                      onPressed: (_isRestoringPurchases || _isLoadingPurchase)
+                          ? null
+                          : _handleRestorePurchases,
+                      icon: _isRestoringPurchases
+                          ? const SizedBox(
+                              width: 14,
+                              height: 14,
+                              child: CircularProgressIndicator(strokeWidth: 2),
+                            )
+                          : const Icon(CupertinoIcons.arrow_clockwise, size: 16),
+                      label: Text(
+                        _isRestoringPurchases
+                            ? 'Checking Google Play...'
+                            : 'Restore Purchases',
+                        style: const TextStyle(fontWeight: FontWeight.w700),
+                      ),
+                    ),
                   ),
                 ],
               ] else ...[

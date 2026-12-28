@@ -19,6 +19,7 @@ import 'package:bloomi/features/health/domain/repositories/health_repository.dar
 import 'package:bloomi/features/home/data/health_motivation_quotes.dart';
 import 'package:bloomi/features/home/presentation/bloc/home_dashboard_bloc.dart';
 import 'package:bloomi/features/home/presentation/widgets/home_redesign_widgets.dart';
+import 'package:bloomi/features/home/presentation/widgets/home_streak_card.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
 import 'package:bloomi/features/surroundings/domain/entities/surroundings_entity.dart';
 import 'package:bloomi/features/surroundings/domain/repositories/surroundings_repository.dart';
@@ -459,6 +460,12 @@ class _HomeDashboardPageState extends State<HomeDashboardPage>
                               const SizedBox(height: HomeLayout.sectionGap),
                               // 7. Surroundings & AQI card
                               _buildSurroundingsCard(context),
+                              const SizedBox(height: HomeLayout.sectionGap),
+                              // 8. Illustrated & animated Streak Card (last on Home)
+                              HomeStreakCard(
+                                streakDays: data.streakDays,
+                                onTap: () => context.push('/insights/streaks'),
+                              ),
                             ],
                           ),
                         ),

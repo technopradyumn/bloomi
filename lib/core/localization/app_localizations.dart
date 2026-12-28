@@ -1,10 +1,9 @@
 import 'dart:convert';
-import 'dart:io';
+import 'package:bloomi/core/assets/xz_pack_loader.dart';
 import 'package:bloomi/core/localization/app_languages.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter/services.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart' hide TextDirection;
 
@@ -135,6 +134,7 @@ class BloomiLocalizations {
     'food_snacks': 'Snacks',
     'food_add_food': 'Add Food',
     'food_edit_food': 'Edit Food',
+    'food_copy_tomorrow': 'Copy to Tomorrow',
     'food_add_breakfast': 'Add Breakfast',
     'food_add_lunch': 'Add Lunch',
     'food_add_dinner': 'Add Dinner',
@@ -1143,13 +1143,8 @@ class BloomiLocalizations {
     return locale.languageCode.toLowerCase();
   }
 
-  static Future<String> _loadAssetString(String assetPath) async {
-    final data = await rootBundle.load(assetPath);
-    final rawBytes = data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
-    final bytes = (rawBytes.length >= 2 && rawBytes[0] == 0x1f && rawBytes[1] == 0x8b)
-        ? gzip.decode(rawBytes)
-        : rawBytes;
-    return utf8.decode(bytes);
+  static Future<String?> _loadLocaleJson(String code) async {
+    return L10nPackLoader.loadLocaleJson(code);
   }
 
   /// Asynchronously loads strings for the given locale using compute off the UI thread
@@ -1168,19 +1163,22 @@ class BloomiLocalizations {
     // 2. Lazy load selected language asset
     Map<String, String>? loadedMap;
     try {
-      final jsonStr = await _loadAssetString('assets/l10n/$cleanCode.json');
-      loadedMap = kReleaseMode
-          ? await compute(_parseJsonString, jsonStr)
-          : _parseJsonString(jsonStr);
-    } catch (_) {
-      if (baseCode != cleanCode) {
-        try {
-          final jsonStr = await _loadAssetString('assets/l10n/$baseCode.json');
+      final jsonStr = await _loadLocaleJson(cleanCode);
+      if (jsonStr != null) {
+        loadedMap = kReleaseMode
+            ? await compute(_parseJsonString, jsonStr)
+            : _parseJsonString(jsonStr);
+      }
+    } catch (_) {}
+    if (loadedMap == null && baseCode != cleanCode) {
+      try {
+        final jsonStr = await _loadLocaleJson(baseCode);
+        if (jsonStr != null) {
           loadedMap = kReleaseMode
               ? await compute(_parseJsonString, jsonStr)
               : _parseJsonString(jsonStr);
-        } catch (_) {}
-      }
+        }
+      } catch (_) {}
     }
 
     loadedMap ??= _fallbackEnglish;

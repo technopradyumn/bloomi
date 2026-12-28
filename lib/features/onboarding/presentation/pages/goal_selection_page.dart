@@ -86,7 +86,7 @@ class _GoalSelectionPageState extends State<GoalSelectionPage> {
             weightKg: profile.weightKg,
             heightCm: profile.heightCm,
             age: age,
-            gender: profile.gender,
+            gender: profile.gender ?? Gender.other,
             activityLevel: profile.activityLevel,
             goal: g,
           );
@@ -167,6 +167,8 @@ class _GoalSelectionPageState extends State<GoalSelectionPage> {
             ),
             body: SafeArea(
               top: widget.isStandalone,
+              bottom: true,
+              maintainBottomViewPadding: true,
               child: Column(
                 children: [
                   Expanded(
@@ -223,10 +225,16 @@ class _GoalSelectionPageState extends State<GoalSelectionPage> {
                                     ),
                                   ),
                                   const SizedBox(width: 8),
-                                  const FloatingIllustration(
-                                    child: HealthMetricAnimation(
-                                      metricType: 'calories',
-                                      size: 38,
+                                  ClipRRect(
+                                    borderRadius: BorderRadius.circular(12),
+                                    child: Image.asset(
+                                      'assets/images/app_logo_512.png',
+                                      width: 38,
+                                      height: 38,
+                                      fit: BoxFit.cover,
+                                      errorBuilder: (_, _, _) => const FloatingIllustration(
+                                        child: HealthMetricAnimation(metricType: 'calories', size: 38),
+                                      ),
                                     ),
                                   ),
                                 ],

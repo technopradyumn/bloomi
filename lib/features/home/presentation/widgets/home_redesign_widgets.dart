@@ -7,6 +7,7 @@ import 'package:bloomi/core/widgets/progress_ring.dart';
 import 'package:bloomi/features/home/domain/entities/home_dashboard_entity.dart';
 import 'package:bloomi/features/surroundings/domain/entities/surroundings_entity.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Shared spacing tokens for the Home dashboard.
@@ -653,7 +654,6 @@ class HomeHydrationCard extends StatelessWidget {
     final softBg = isDark ? const Color(0xFF142B3A) : const Color(0xFFE3F3FD);
     final topTint = isDark ? const Color(0xFF132635) : const Color(0xFFEDF8FE);
     final progress = data.waterProgress.clamp(0.0, 1.0);
-    final percent = (progress * 100).round();
     final remainingMl = (data.targetWaterMl - data.consumedWaterMl)
         .clamp(0, data.targetWaterMl)
         .toInt();
@@ -769,60 +769,73 @@ class HomeHydrationCard extends StatelessWidget {
                 ],
               ),
               const SizedBox(height: 12),
-              Row(
-                crossAxisAlignment: CrossAxisAlignment.baseline,
-                textBaseline: TextBaseline.alphabetic,
-                children: [
-                  Text(
-                    '${data.consumedWaterMl}',
-                    style: TextStyle(
-                      fontFamily: 'Baloo 2',
-                      fontSize: 28,
-                      fontWeight: FontWeight.w700,
-                      color: context.appInk,
-                      height: 1.0,
-                    ),
-                  ),
-                  Text(
-                    ' / ${data.targetWaterMl.toInt()} ml',
-                    style: TextStyle(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w600,
-                      color: context.appSlate,
-                    ),
-                  ),
-                  const Spacer(),
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 8,
-                      vertical: 3,
-                    ),
-                    decoration: BoxDecoration(
-                      color: softBg,
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    child: Text(
-                      '$percent%',
-                      style: TextStyle(
-                        fontFamily: 'Baloo 2',
-                        fontSize: 13,
-                        fontWeight: FontWeight.w700,
-                        color: accent,
+              TweenAnimationBuilder<double>(
+                tween: Tween<double>(end: progress),
+                duration: const Duration(milliseconds: 750),
+                curve: Curves.easeInOutCubic,
+                builder: (context, animatedProgress, _) {
+                  final animatedPercent = (animatedProgress * 100).round();
+                  return Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        crossAxisAlignment: CrossAxisAlignment.baseline,
+                        textBaseline: TextBaseline.alphabetic,
+                        children: [
+                          Text(
+                            '${data.consumedWaterMl}',
+                            style: TextStyle(
+                              fontFamily: 'Baloo 2',
+                              fontSize: 28,
+                              fontWeight: FontWeight.w700,
+                              color: context.appInk,
+                              height: 1.0,
+                            ),
+                          ),
+                          Text(
+                            ' / ${data.targetWaterMl.toInt()} ml',
+                            style: TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w600,
+                              color: context.appSlate,
+                            ),
+                          ),
+                          const Spacer(),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 8,
+                              vertical: 3,
+                            ),
+                            decoration: BoxDecoration(
+                              color: softBg,
+                              borderRadius: BorderRadius.circular(10),
+                            ),
+                            child: Text(
+                              '$animatedPercent%',
+                              style: TextStyle(
+                                fontFamily: 'Baloo 2',
+                                fontSize: 13,
+                                fontWeight: FontWeight.w700,
+                                color: accent,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
-                    ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 8),
-              // Segmented water progress bar (8 cups style)
-              ClipRRect(
-                borderRadius: BorderRadius.circular(8),
-                child: LinearProgressIndicator(
-                  value: progress,
-                  minHeight: 9,
-                  backgroundColor: softBg,
-                  valueColor: AlwaysStoppedAnimation<Color>(accent),
-                ),
+                      const SizedBox(height: 8),
+                      // Smoothly filling/draining water progress bar
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(8),
+                        child: LinearProgressIndicator(
+                          value: animatedProgress.clamp(0.0, 1.0),
+                          minHeight: 9,
+                          backgroundColor: softBg,
+                          valueColor: AlwaysStoppedAnimation<Color>(accent),
+                        ),
+                      ),
+                    ],
+                  );
+                },
               ),
               const SizedBox(height: 12),
               Row(
@@ -1641,11 +1654,12 @@ class HomeHeroBackdrop extends StatelessWidget {
       child: Stack(
         children: [
           Positioned.fill(
-            child: Image.asset(
-              'assets/images/home_hero_bloomi.jpg',
-              fit: BoxFit.cover,
-              alignment: const Alignment(0, -0.2),
-              errorBuilder: (_, _, _) => ColoredBox(color: scrim),
+            child: CustomPaint(
+              painter: _HomeHeroIllustrationPainter(
+                primaryColor: context.appPrimary,
+                backgroundColor: context.appBackground,
+                isDark: isDark,
+              ),
             ),
           ),
           Positioned.fill(
@@ -1655,11 +1669,11 @@ class HomeHeroBackdrop extends StatelessWidget {
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
                   colors: [
-                    scrim.withAlpha(20),
-                    scrim.withAlpha(isDark ? 110 : 20),
-                    context.appBackground.withAlpha(130),
+                    scrim.withAlpha(isDark ? 40 : 12),
+                    scrim.withAlpha(isDark ? 95 : 16),
+                    context.appBackground.withAlpha(isDark ? 185 : 125),
                   ],
-                  stops: const [0.0, 0.55, 1.0],
+                  stops: const [0.0, 0.58, 1.0],
                 ),
               ),
             ),
@@ -1708,34 +1722,48 @@ class HomeHeroBackdrop extends StatelessWidget {
                 ),
                 if (streakDays > 0) ...[
                   const SizedBox(height: 8),
-                  DecoratedBox(
-                    decoration: BoxDecoration(
-                      color: glass,
+                  Material(
+                    color: Colors.transparent,
+                    borderRadius: BorderRadius.circular(12),
+                    child: InkWell(
                       borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 9,
-                        vertical: 4,
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          const Icon(
-                            CupertinoIcons.flame_fill,
-                            size: 13,
-                            color: Color(0xFFEA580C),
+                      onTap: () => context.push('/insights/streaks'),
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: glass,
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 9,
+                            vertical: 4,
                           ),
-                          const SizedBox(width: 4),
-                          Text(
-                            '${streakDays}d',
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w800,
-                              color: ink,
-                            ),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              const Icon(
+                                CupertinoIcons.flame_fill,
+                                size: 13,
+                                color: Color(0xFFEA580C),
+                              ),
+                              const SizedBox(width: 4),
+                              Text(
+                                '${streakDays}d',
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w800,
+                                  color: ink,
+                                ),
+                              ),
+                              const SizedBox(width: 3),
+                              Icon(
+                                CupertinoIcons.calendar,
+                                size: 11,
+                                color: ink.withAlpha(180),
+                              ),
+                            ],
                           ),
-                        ],
+                        ),
                       ),
                     ),
                   ),
@@ -1793,4 +1821,189 @@ class _HeroButton extends StatelessWidget {
       ),
     );
   }
+}
+
+class _HomeHeroIllustrationPainter extends CustomPainter {
+  const _HomeHeroIllustrationPainter({
+    required this.primaryColor,
+    required this.backgroundColor,
+    required this.isDark,
+  });
+
+  final Color primaryColor;
+  final Color backgroundColor;
+  final bool isDark;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width;
+    final h = size.height;
+    final rect = Rect.fromLTWH(0, 0, w, h);
+
+    // 1. Theme-adaptive sky gradient
+    final topSky = isDark
+        ? Color.lerp(const Color(0xFF0A1418), primaryColor, 0.22)!
+        : Color.lerp(const Color(0xFFDFF4FB), primaryColor, 0.20)!;
+    final midSky = isDark
+        ? Color.lerp(const Color(0xFF102024), primaryColor, 0.14)!
+        : Color.lerp(const Color(0xFFEAF7F2), primaryColor, 0.12)!;
+    final bottomSky = Color.lerp(backgroundColor, primaryColor, isDark ? 0.08 : 0.06)!;
+
+    canvas.drawRect(
+      rect,
+      Paint()
+        ..shader = LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [topSky, midSky, bottomSky],
+          stops: const [0.0, 0.55, 1.0],
+        ).createShader(rect),
+    );
+
+    // 2. Soft ambient glow (sun in light mode, moon glow in dark mode)
+    final orbCenter = Offset(w * 0.80, h * 0.26);
+    final orbRadius = (h * 0.34).clamp(32.0, 68.0);
+    canvas.drawCircle(
+      orbCenter,
+      orbRadius * 1.45,
+      Paint()
+        ..shader = RadialGradient(
+          colors: isDark
+              ? [
+                  primaryColor.withAlpha(55),
+                  primaryColor.withAlpha(0),
+                ]
+              : [
+                  const Color(0xFFFFF4C2).withAlpha(200),
+                  const Color(0xFFFFF4C2).withAlpha(0),
+                ],
+        ).createShader(Rect.fromCircle(center: orbCenter, radius: orbRadius * 1.45)),
+    );
+
+    if (isDark) {
+      // Crescent moon
+      final moonColor = Color.lerp(const Color(0xFFE2E8F0), primaryColor, 0.22)!;
+      final moonPath = Path()
+        ..addOval(Rect.fromCircle(center: orbCenter, radius: orbRadius * 0.38));
+      final cutout = Path()
+        ..addOval(Rect.fromCircle(
+          center: Offset(orbCenter.dx + orbRadius * 0.16, orbCenter.dy - orbRadius * 0.08),
+          radius: orbRadius * 0.34,
+        ));
+      final crescent = Path.combine(PathOperation.difference, moonPath, cutout);
+      canvas.drawPath(crescent, Paint()..color = moonColor.withAlpha(190));
+
+      // Subtle stars
+      final starPaint = Paint()..color = Colors.white.withAlpha(135);
+      final stars = [
+        Offset(w * 0.14, h * 0.18),
+        Offset(w * 0.28, h * 0.12),
+        Offset(w * 0.44, h * 0.22),
+        Offset(w * 0.58, h * 0.14),
+        Offset(w * 0.68, h * 0.34),
+        Offset(w * 0.90, h * 0.16),
+      ];
+      for (var i = 0; i < stars.length; i++) {
+        canvas.drawCircle(stars[i], i.isEven ? 1.8 : 1.2, starPaint);
+      }
+    } else {
+      // Soft morning sun disc
+      canvas.drawCircle(
+        orbCenter,
+        orbRadius * 0.38,
+        Paint()..color = const Color(0xFFFDE68A).withAlpha(185),
+      );
+
+      // Gentle drifting clouds
+      final cloudPaint = Paint()..color = Colors.white.withAlpha(165);
+      _drawCloud(canvas, Offset(w * 0.22, h * 0.22), 26, cloudPaint);
+      _drawCloud(canvas, Offset(w * 0.58, h * 0.16), 20, cloudPaint);
+    }
+
+    // 3. Far layered rolling hill
+    final farHill = Path()
+      ..moveTo(0, h * 0.66)
+      ..quadraticBezierTo(w * 0.24, h * 0.44, w * 0.54, h * 0.60)
+      ..quadraticBezierTo(w * 0.78, h * 0.72, w, h * 0.50)
+      ..lineTo(w, h)
+      ..lineTo(0, h)
+      ..close();
+    canvas.drawPath(
+      farHill,
+      Paint()
+        ..color = isDark
+            ? Color.lerp(const Color(0xFF0E1D1B), primaryColor, 0.20)!.withAlpha(165)
+            : primaryColor.withAlpha(65),
+    );
+
+    // 4. Mid layered rolling hill
+    final midHill = Path()
+      ..moveTo(0, h * 0.76)
+      ..quadraticBezierTo(w * 0.32, h * 0.58, w * 0.64, h * 0.72)
+      ..quadraticBezierTo(w * 0.86, h * 0.80, w, h * 0.62)
+      ..lineTo(w, h)
+      ..lineTo(0, h)
+      ..close();
+    canvas.drawPath(
+      midHill,
+      Paint()
+        ..color = isDark
+            ? Color.lerp(const Color(0xFF0D1716), primaryColor, 0.28)!.withAlpha(190)
+            : primaryColor.withAlpha(95),
+    );
+
+    // 5. Subtle botanical leaf accents on left & right corners
+    _drawLeaf(
+      canvas,
+      Offset(w * 0.06, h * 0.72),
+      angle: -0.55,
+      size: 32,
+      color: primaryColor.withAlpha(isDark ? 95 : 115),
+    );
+    _drawLeaf(
+      canvas,
+      Offset(w * 0.12, h * 0.78),
+      angle: 0.25,
+      size: 24,
+      color: (isDark ? Colors.white : primaryColor).withAlpha(isDark ? 45 : 75),
+    );
+    _drawLeaf(
+      canvas,
+      Offset(w * 0.92, h * 0.72),
+      angle: 0.45,
+      size: 30,
+      color: primaryColor.withAlpha(isDark ? 85 : 105),
+    );
+  }
+
+  void _drawCloud(Canvas canvas, Offset center, double r, Paint paint) {
+    canvas.drawCircle(center, r * 0.65, paint);
+    canvas.drawCircle(Offset(center.dx - r * 0.55, center.dy + r * 0.12), r * 0.48, paint);
+    canvas.drawCircle(Offset(center.dx + r * 0.55, center.dy + r * 0.10), r * 0.50, paint);
+  }
+
+  void _drawLeaf(
+    Canvas canvas,
+    Offset base, {
+    required double angle,
+    required double size,
+    required Color color,
+  }) {
+    canvas.save();
+    canvas.translate(base.dx, base.dy);
+    canvas.rotate(angle);
+    final path = Path()
+      ..moveTo(0, 0)
+      ..quadraticBezierTo(size * 0.45, -size * 0.45, 0, -size)
+      ..quadraticBezierTo(-size * 0.45, -size * 0.45, 0, 0)
+      ..close();
+    canvas.drawPath(path, Paint()..color = color);
+    canvas.restore();
+  }
+
+  @override
+  bool shouldRepaint(covariant _HomeHeroIllustrationPainter oldDelegate) =>
+      oldDelegate.primaryColor != primaryColor ||
+      oldDelegate.backgroundColor != backgroundColor ||
+      oldDelegate.isDark != isDark;
 }

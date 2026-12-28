@@ -6,7 +6,6 @@ import 'package:bloomi/core/services/country_detection_service.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_widget.dart';
-import 'package:bloomi/core/widgets/metric_animations/floating_onboarding_illustration.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/features/settings/presentation/bloc/settings_bloc.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
@@ -451,7 +450,11 @@ class _OnboardingLanguagePageState extends State<OnboardingLanguagePage> {
                       ],
                     ],
                   ),
-            body: Column(
+            body: SafeArea(
+              top: false,
+              bottom: true,
+              maintainBottomViewPadding: true,
+              child: Column(
               children: [
                 Expanded(
                   child: ListView(
@@ -507,10 +510,17 @@ class _OnboardingLanguagePageState extends State<OnboardingLanguagePage> {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            const FloatingIllustration(
-                              child: MascotWidget(
-                                state: MascotState.happy,
-                                size: 36,
+                            ClipRRect(
+                              borderRadius: BorderRadius.circular(12),
+                              child: Image.asset(
+                                'assets/images/app_logo_512.png',
+                                width: 38,
+                                height: 38,
+                                fit: BoxFit.cover,
+                                errorBuilder: (_, _, _) => const MascotWidget(
+                                  state: MascotState.happy,
+                                  size: 36,
+                                ),
                               ),
                             ),
                           ],
@@ -662,6 +672,7 @@ class _OnboardingLanguagePageState extends State<OnboardingLanguagePage> {
                   ),
                 ),
               ],
+            ),
             ),
           ),
         );

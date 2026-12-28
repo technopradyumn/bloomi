@@ -64,7 +64,29 @@ class _AboutHelpPageState extends State<AboutHelpPage> {
                 child: Column(
                   children: [
                     const SizedBox(height: AppSpacing.sm),
-                    const MascotWidget(state: MascotState.cheer, size: 84),
+                    Container(
+                      width: 84,
+                      height: 84,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(24),
+                        boxShadow: [
+                          BoxShadow(
+                            color: AppColors.mint.withAlpha(90),
+                            blurRadius: 18,
+                            offset: const Offset(0, 6),
+                          ),
+                        ],
+                      ),
+                      clipBehavior: Clip.antiAlias,
+                      child: Image.asset(
+                        'assets/images/app_logo_512.png',
+                        fit: BoxFit.cover,
+                        errorBuilder: (_, _, _) => const MascotWidget(
+                          state: MascotState.cheer,
+                          size: 84,
+                        ),
+                      ),
+                    ),
                     const SizedBox(height: AppSpacing.sm),
                     Text(
                       appName,

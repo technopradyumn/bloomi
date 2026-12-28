@@ -5,6 +5,7 @@ import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/utils/health_calculators.dart';
+import 'package:bloomi/core/widgets/bloomi_date_selector.dart';
 import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/core/widgets/premium_lock_view.dart';
@@ -28,17 +29,34 @@ class WorkoutLogPage extends StatefulWidget {
 class _WorkoutLogPageState extends State<WorkoutLogPage> {
   bool _isPremium = false;
   StreamSubscription<bool>? _premiumSub;
-  late final Stream<List<WorkoutLog>> _workoutsStream;
+  late DateTime _selectedDate;
+  late Stream<List<WorkoutLog>> _workoutsStream;
+  late final Stream<List<WorkoutLog>> _allWorkoutsStream;
 
   @override
   void initState() {
     super.initState();
-    _workoutsStream = sl<HealthRepository>().watchWorkoutLogs();
+    final now = DateTime.now();
+    _selectedDate = DateTime(now.year, now.month, now.day);
+    _workoutsStream = sl<HealthRepository>().watchWorkoutLogs(date: _selectedDate);
+    _allWorkoutsStream = sl<HealthRepository>().watchWorkoutLogs();
     _checkPremium();
     _premiumSub = sl<BillingService>().onPremiumChanged.listen((val) {
       if (mounted) setState(() => _isPremium = val);
     });
   }
+
+  void _onDateSelected(DateTime date) {
+    final normalized = DateTime(date.year, date.month, date.day);
+    if (normalized == _selectedDate) return;
+    setState(() {
+      _selectedDate = normalized;
+      _workoutsStream = sl<HealthRepository>().watchWorkoutLogs(date: _selectedDate);
+    });
+  }
+
+  bool _isSameDay(DateTime a, DateTime b) =>
+      a.year == b.year && a.month == b.month && a.day == b.day;
 
   Future<void> _checkPremium() async {
     try {
@@ -58,7 +76,7 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
   void _openAddWorkoutScreen() {
     Navigator.of(context).push(
       CupertinoPageRoute<void>(
-        builder: (_) => const WorkoutEditorPage(),
+        builder: (_) => WorkoutEditorPage(initialDate: _selectedDate),
       ),
     );
   }
@@ -219,32 +237,40 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
             );
           }
           final workouts = snapshot.data ?? [];
+          final isToday = _isSameDay(_selectedDate, DateTime.now());
+          final dateLabel = isToday
+              ? 'today'
+              : 'on ${DateFormat('EEE, d MMM').format(_selectedDate)}';
 
           final totalMinutes = workouts.fold<int>(0, (acc, w) => acc + w.durationMinutes);
           final totalCalories = workouts.fold<double>(0.0, (acc, w) => acc + w.calories);
 
-          return ListView(
+          return StreamBuilder<List<WorkoutLog>>(
+            stream: _allWorkoutsStream,
+            builder: (context, allSnap) {
+              final activeDates = (allSnap.data ?? const <WorkoutLog>[])
+                  .map((w) => DateTime(w.recordedAt.year, w.recordedAt.month, w.recordedAt.day))
+                  .toSet();
+
+              return ListView(
             padding: const EdgeInsets.all(AppSpacing.md),
             children: [
+              // 7-day strip / Calendar date selector (default: 7 days)
+              BloomiDateSelector(
+                selectedDate: _selectedDate,
+                activeDates: activeDates,
+                accentLight: const Color(0xFFEA580C),
+                accentDark: const Color(0xFFFB923C),
+                padding: EdgeInsets.zero,
+                onDateSelected: _onDateSelected,
+              ),
+              const SizedBox(height: AppSpacing.md),
               // Guided Workouts Entry Hero Card (Free, no paywall)
               GuidedWorkoutsHeroCard(
                 showProBadge: !_isPremium,
                 onTap: () => context.push(
                   _isPremium ? '/exercise' : '/settings/premium',
                 ),
-              ),
-              const SizedBox(height: AppSpacing.md),
-              // Home-matched Pastel Workout Hero Banner
-              const BloomiPastelHeroBanner(
-                title: 'Movement & Energy',
-                subtitle: 'Log workouts & keep your daily burn in balance.',
-                icon: Icons.fitness_center_rounded,
-                accentLight: Color(0xFFEA580C),
-                accentDark: Color(0xFFFB923C),
-                bgTopLight: Color(0xFFFFF2E7),
-                bgBottomLight: Color(0xFFFFF9F0),
-                bgTopDark: Color(0xFF352014),
-                bgBottomDark: Color(0xFF281D16),
               ),
               const SizedBox(height: AppSpacing.md),
 
@@ -328,7 +354,10 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
                         ),
                         const SizedBox(height: AppSpacing.md),
                         Text(
-                          'No workouts logged yet',
+                          isToday
+                              ? 'No workouts logged yet'
+                              : 'No workouts logged $dateLabel',
+                          textAlign: TextAlign.center,
                           style: TextStyle(
                             fontFamily: 'Baloo 2',
                             fontWeight: FontWeight.w700,
@@ -446,6 +475,8 @@ class _WorkoutLogPageState extends State<WorkoutLogPage> {
                 }),
               const SizedBox(height: AppSpacing.xl),
             ],
+          );
+            },
           );
         },
       ),

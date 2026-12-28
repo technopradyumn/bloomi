@@ -2,12 +2,10 @@ import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/localization/app_languages.dart';
 import 'package:bloomi/core/services/country_detection_service.dart';
-import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
-import 'package:bloomi/core/widgets/mascot/mascot_widget.dart';
-import 'package:bloomi/core/widgets/metric_animations/floating_onboarding_illustration.dart';
 import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/onboarding/presentation/pages/onboarding_language_page.dart';
+import 'package:bloomi/features/onboarding/presentation/widgets/onboarding_animated_scenes.dart';
 import 'package:bloomi/features/settings/presentation/bloc/settings_bloc.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
@@ -33,25 +31,22 @@ class _IntroSlidesPageState extends State<IntroSlidesPage> {
       title: 'Real Portions You Understand',
       description:
           'Track your meals in everyday household measures: roti, katori, bowl, glass, or grams. No confusing guesswork.',
-      mascotState: MascotState.eating,
+      sceneType: OnboardingSceneType.meals,
       cardColor: AppColors.mint,
-      icon: CupertinoIcons.cart_fill,
     ),
     _SlideData(
-      title: 'Synced with Your Body & Widgets',
+      title: 'Move, Sync & Feel Energized',
       description:
-          'Connect with Google Health Connect to pull real steps, sleep, and heart rate, and sync seamlessly with real data on mobile home widgets.',
-      mascotState: MascotState.happy,
+          'Track your steps, sleep, heart rate, and workouts smoothly with live progress on your Home screen and widgets.',
+      sceneType: OnboardingSceneType.active,
       cardColor: AppColors.sky,
-      icon: CupertinoIcons.heart_fill,
     ),
     _SlideData(
       title: 'Gentle, Shame-Free Guidance',
       description:
           'No harsh red alarms or restrictive crash diets. Bloomi encourages you every step of the way with a kind daily plan.',
-      mascotState: MascotState.cheer,
+      sceneType: OnboardingSceneType.thrive,
       cardColor: AppColors.butter,
-      icon: CupertinoIcons.sparkles,
     ),
   ];
 
@@ -192,6 +187,7 @@ class _IntroSlidesPageState extends State<IntroSlidesPage> {
           ],
         ),
         body: SafeArea(
+          maintainBottomViewPadding: true,
           child: Column(
             children: [
               Expanded(
@@ -204,56 +200,51 @@ class _IntroSlidesPageState extends State<IntroSlidesPage> {
                   itemBuilder: (context, index) {
                     final slide = _slides[index];
                     return Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: AppSpacing.screenSide,
-                        vertical: AppSpacing.md,
+                      padding: const EdgeInsets.fromLTRB(
+                        AppSpacing.screenSide,
+                        AppSpacing.xs,
+                        AppSpacing.screenSide,
+                        AppSpacing.sm,
                       ),
                       child: Column(
-                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          FloatingIllustration(
-                            distance: 10,
+                          Expanded(
                             child: Container(
-                              padding: const EdgeInsets.all(AppSpacing.xl),
+                              width: double.infinity,
                               decoration: BoxDecoration(
-                                color: slide.cardColor.withAlpha(context.isDarkMode ? 70 : 50),
-                                shape: BoxShape.circle,
-                                boxShadow: [
-                                  BoxShadow(
-                                    color: slide.cardColor.withAlpha(60),
-                                    blurRadius: 20,
-                                    spreadRadius: 2,
-                                  ),
-                                ],
+                                borderRadius: BorderRadius.circular(28),
+                                border: Border.all(
+                                  color: slide.cardColor.withAlpha(context.isDarkMode ? 80 : 120),
+                                ),
+                                boxShadow: context.appCardShadow,
                               ),
-                              child: MascotWidget(
-                                state: slide.mascotState,
-                                size: 140,
+                              child: OnboardingAnimatedScene(
+                                sceneType: slide.sceneType,
                               ),
                             ),
                           ),
-                          const SizedBox(height: AppSpacing.xl),
+                          const SizedBox(height: AppSpacing.lg),
                           Text(
                             slide.title,
                             textAlign: TextAlign.center,
                             style: TextStyle(
                               fontFamily: 'Baloo 2',
                               fontWeight: FontWeight.w700,
-                              fontSize: 28,
+                              fontSize: 27,
                               color: context.appInk,
                               height: 1.15,
                             ),
                           ),
-                          const SizedBox(height: AppSpacing.md),
+                          const SizedBox(height: AppSpacing.xs),
                           Text(
                             slide.description,
                             textAlign: TextAlign.center,
                             style: TextStyle(
                               fontFamily: 'Nunito',
                               fontWeight: FontWeight.w600,
-                              fontSize: 15,
+                              fontSize: 14.5,
                               color: context.appSlate,
-                              height: 1.4,
+                              height: 1.38,
                             ),
                           ),
                         ],
@@ -309,14 +300,12 @@ class _SlideData {
   const _SlideData({
     required this.title,
     required this.description,
-    required this.mascotState,
+    required this.sceneType,
     required this.cardColor,
-    required this.icon,
   });
 
   final String title;
   final String description;
-  final MascotState mascotState;
+  final OnboardingSceneType sceneType;
   final Color cardColor;
-  final IconData icon;
 }

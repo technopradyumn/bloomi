@@ -118,17 +118,6 @@ class _PermissionsPageState extends State<PermissionsPage>
         _microphoneAllowed = isMicGranted;
         _activityRecognitionAllowed = isActGranted;
       });
-
-      // If Health Connect is supported and not yet allowed, prompt automatically on first arrival
-      if (!hasHealth &&
-          healthAvail != HealthConnectAvailability.unsupportedPlatform &&
-          !widget.isStandalone) {
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (mounted && !_healthConnectAllowed && !_isRequestingHealth) {
-            _toggleHealthConnect(true);
-          }
-        });
-      }
     }
   }
 
@@ -144,17 +133,14 @@ class _PermissionsPageState extends State<PermissionsPage>
     }
   }
 
-  void _handleContinue() async {
-    if (!_healthConnectAllowed &&
-        _healthAvailability != HealthConnectAvailability.unsupportedPlatform) {
+  void _handleContinue() {
+    if (!_healthConnectAllowed && !widget.isStandalone) {
       BloomiToast.show(
         context,
         message:
-            'Google Health Connect permission is mandatory to continue onboarding.',
-        icon: CupertinoIcons.lock_fill,
+            'Health information will not be shown until Health Connect is allowed. You can enable it anytime in Settings.',
+        icon: CupertinoIcons.info_circle,
       );
-      await _toggleHealthConnect(true);
-      return;
     }
 
     if (widget.isStandalone) {
@@ -170,11 +156,12 @@ class _PermissionsPageState extends State<PermissionsPage>
 
   Future<void> _toggleHealthConnect(bool val) async {
     if (!val) {
+      setState(() => _healthConnectAllowed = false);
       BloomiToast.show(
         context,
         message:
-            'Google Health Connect is mandatory to track real health data and sync widgets.',
-        icon: CupertinoIcons.lock_fill,
+            'Health information will not be shown in the app without Health Connect permission.',
+        icon: CupertinoIcons.info_circle,
       );
       return;
     }
@@ -228,16 +215,11 @@ class _PermissionsPageState extends State<PermissionsPage>
             await sl<HealthRepository>().getLatestBundle(forceRefresh: true);
           } catch (_) {}
         } else {
-          await BloomiDialog.show<void>(
+          BloomiToast.show(
             context,
-            title: 'Health Connect Permission',
-            content:
-                'Health Connect permission was not granted. Would you like to open Health Connect system settings to allow access?',
-            confirmLabel: 'Open Health Settings',
-            cancelLabel: 'Cancel',
-            onConfirm: () async {
-              await AppSettingsHelper.openHealthConnectSettings();
-            },
+            message:
+                'Health Connect not allowed. Health information will not be shown in the app.',
+            icon: CupertinoIcons.info_circle,
           );
         }
       }
@@ -423,6 +405,8 @@ class _PermissionsPageState extends State<PermissionsPage>
         ),
         body: SafeArea(
           top: widget.isStandalone,
+          bottom: true,
+          maintainBottomViewPadding: true,
           child: Column(
             children: [
               Expanded(
@@ -467,7 +451,7 @@ class _PermissionsPageState extends State<PermissionsPage>
                                     ),
                                     const SizedBox(height: 2),
                                     Text(
-                                      'To sync your steps and live widgets, Bloomi requires system permissions.',
+                                      'Permissions are optional. Allow them in-app anytime to unlock live health data and smart features.',
                                       style: TextStyle(
                                         fontFamily: 'Nunito',
                                         fontWeight: FontWeight.w600,
@@ -479,10 +463,16 @@ class _PermissionsPageState extends State<PermissionsPage>
                                 ),
                               ),
                               const SizedBox(width: 8),
-                              const FloatingIllustration(
-                                child: HealthMetricAnimation(
-                                  metricType: 'heart_rate',
-                                  size: 38,
+                              ClipRRect(
+                                borderRadius: BorderRadius.circular(12),
+                                child: Image.asset(
+                                  'assets/images/app_logo_512.png',
+                                  width: 38,
+                                  height: 38,
+                                  fit: BoxFit.cover,
+                                  errorBuilder: (_, _, _) => const FloatingIllustration(
+                                    child: HealthMetricAnimation(metricType: 'heart_rate', size: 38),
+                                  ),
                                 ),
                               ),
                             ],
@@ -619,23 +609,71 @@ class _PermissionsPageState extends State<PermissionsPage>
                         ),
                         const SizedBox(height: AppSpacing.md),
 
-                        // 1. Health Connect Card (Mandatory)
+                        // Health info visibility awareness banner when Health Connect is not granted
+                        if (!_healthConnectAllowed) ...[
+                          Container(
+                            padding: const EdgeInsets.all(12),
+                            decoration: BoxDecoration(
+                              color: context.isDarkMode
+                                  ? const Color(0xFF3A2416)
+                                  : const Color(0xFFFFF4E6),
+                              borderRadius: BorderRadius.circular(
+                                AppSpacing.cardRadius,
+                              ),
+                              border: Border.all(
+                                color: context.isDarkMode
+                                    ? const Color(0xFFF59E0B).withAlpha(110)
+                                    : const Color(0xFFF59E0B).withAlpha(140),
+                              ),
+                            ),
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Icon(
+                                  CupertinoIcons.info_circle_fill,
+                                  color: context.isDarkMode
+                                      ? const Color(0xFFFBBF24)
+                                      : const Color(0xFFD97706),
+                                  size: 20,
+                                ),
+                                const SizedBox(width: 10),
+                                Expanded(
+                                  child: Text(
+                                    'Health information (steps, heart rate, sleep, and active energy) is not shown in the app unless Health Connect is allowed. You can continue now and allow it later.',
+                                    style: TextStyle(
+                                      fontFamily: 'Nunito',
+                                      fontSize: 12,
+                                      fontWeight: FontWeight.w600,
+                                      color: context.isDarkMode
+                                          ? const Color(0xFFFDE68A)
+                                          : const Color(0xFF92400E),
+                                      height: 1.35,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: AppSpacing.md),
+                        ],
+
+                        // 1. Health Connect Card (Optional)
                         _buildPermissionCard(
                           icon: CupertinoIcons.shield_fill,
                           color: AppColors.mint,
-                          title: 'Google Health Connect (Mandatory)',
+                          title: 'Google Health Connect (Optional)',
                           subtitle:
                               _healthAvailability ==
                                   HealthConnectAvailability.unsupportedPlatform
-                              ? 'Unsupported on this device version. Bloomi automatically tracks your steps using the built-in motion sensor below.'
-                              : 'Mandatory requirement: Syncs real steps, heart rate, sleep stages, and active workouts seamlessly with the app and mobile home screen widgets.',
+                              ? 'Unsupported on this device version. Bloomi can track steps using the built-in motion sensor below.'
+                              : 'Optional: Syncs real steps, heart rate, sleep stages, and active workouts. Without this, health information will not be shown in the app.',
                           statusBadge: _healthConnectAllowed
                               ? 'Connected'
                               : (_healthAvailability ==
                                         HealthConnectAvailability
                                             .unsupportedPlatform
                                     ? 'Unsupported'
-                                    : 'Mandatory'),
+                                    : 'Optional'),
                           isAllowed: _healthConnectAllowed,
                           isLoading: _isRequestingHealth,
                           onChanged: _toggleHealthConnect,
@@ -724,7 +762,9 @@ class _PermissionsPageState extends State<PermissionsPage>
                   child: PillButton(
                     label: widget.isStandalone
                         ? 'Done'
-                        : 'Continue to Your Plan',
+                        : (_healthConnectAllowed
+                            ? 'Continue to Your Plan'
+                            : 'Skip & Continue to Your Plan'),
                     icon: widget.isStandalone
                         ? CupertinoIcons.checkmark
                         : CupertinoIcons.arrow_right,

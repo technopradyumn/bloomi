@@ -9,14 +9,20 @@ import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/food/data/local/global_home_meals_seed.dart';
 import 'package:bloomi/features/food/domain/entities/food_search_result_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
+import 'package:bloomi/features/food/presentation/utils/food_date_helper.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:go_router/go_router.dart';
 
 class FoodSearchPage extends StatefulWidget {
-  const FoodSearchPage({this.mealType = 'lunch', super.key});
+  const FoodSearchPage({
+    this.mealType = 'lunch',
+    this.targetDate,
+    super.key,
+  });
 
   final String mealType;
+  final DateTime? targetDate;
 
   @override
   State<FoodSearchPage> createState() => _FoodSearchPageState();
@@ -499,7 +505,7 @@ class _FoodSearchPageState extends State<FoodSearchPage> {
                               ),
                               onTap: () {
                                 context.push(
-                                  '/food/detail/${item.id}?mealType=${widget.mealType}&name=${Uri.encodeComponent(displayName)}&kcal=${item.kcalPer100g}&p=${item.proteinPer100g}&c=${item.carbsPer100g}&f=${item.fatPer100g}&fib=${item.fibrePer100g}&isCustom=${item.isCustom}&servingGrams=${item.defaultServingGrams}',
+                                  '/food/detail/${item.id}?mealType=${widget.mealType}${appendFoodDateQuery(widget.targetDate)}&name=${Uri.encodeComponent(displayName)}&kcal=${item.kcalPer100g}&p=${item.proteinPer100g}&c=${item.carbsPer100g}&f=${item.fatPer100g}&fib=${item.fibrePer100g}&isCustom=${item.isCustom}&servingGrams=${item.defaultServingGrams}',
                                 );
                               },
                             );

@@ -42,17 +42,24 @@ class _AboutYouPageState extends State<AboutYouPage> {
   void initState() {
     super.initState();
     final profile = context.read<OnboardingBloc>().state.profile;
-    String initialName = profile.name;
-    if (initialName.isEmpty || initialName == 'Friend') {
+    String initialName = profile.name.trim();
+    if (_isPlaceholderName(initialName)) {
+      initialName = '';
       try {
         final cachedUser = sl<AuthRepository>().getCachedUserSync();
-        if (cachedUser?.displayName != null && cachedUser!.displayName.isNotEmpty) {
-          initialName = cachedUser.displayName;
+        final cachedName = cachedUser?.displayName.trim() ?? '';
+        if (cachedName.isNotEmpty && !_isPlaceholderName(cachedName)) {
+          initialName = cachedName;
         }
       } catch (_) {}
     }
     _nameController = TextEditingController(text: initialName);
     _selectedDob = profile.birthDate;
+  }
+
+  bool _isPlaceholderName(String name) {
+    final lower = name.trim().toLowerCase();
+    return lower.isEmpty || lower == 'friend' || lower == 'unknown';
   }
 
   @override
@@ -97,18 +104,15 @@ class _AboutYouPageState extends State<AboutYouPage> {
   }
 
   Future<void> _handleContinue(OnboardingProfileEntity profile) async {
-    final name = _nameController.text.trim();
-    if (name.isEmpty) {
-      BloomiToast.show(context, message: 'Please enter your name');
-      return;
-    }
-    context.read<OnboardingBloc>().add(OnboardingNameUpdated(name));
+    final rawName = _nameController.text.trim();
+    final effectiveName = _isPlaceholderName(rawName) ? '' : rawName;
+    context.read<OnboardingBloc>().add(OnboardingNameUpdated(effectiveName));
 
     if (widget.isStandalone) {
       setState(() => _isSavingStandalone = true);
       try {
         final updatedProfile = profile.copyWith(
-          name: name,
+          name: effectiveName.isNotEmpty ? effectiveName : 'Unknown',
           birthDate: _selectedDob,
         );
         await sl<OnboardingLocalDataSource>().saveProfileAndTargets(
@@ -150,7 +154,9 @@ class _AboutYouPageState extends State<AboutYouPage> {
     return BlocConsumer<OnboardingBloc, OnboardingState>(
       listener: (context, state) {
         final p = state.profile;
-        if (p.name.isNotEmpty && (_nameController.text.isEmpty || _nameController.text == 'Friend')) {
+        if (p.name.isNotEmpty &&
+            !_isPlaceholderName(p.name) &&
+            _isPlaceholderName(_nameController.text)) {
           _nameController.text = p.name;
         }
         if (p.birthDate != null && _selectedDob == null) {
@@ -198,6 +204,8 @@ class _AboutYouPageState extends State<AboutYouPage> {
             ),
             body: SafeArea(
               top: widget.isStandalone,
+              bottom: true,
+              maintainBottomViewPadding: true,
               child: Column(
                 children: [
                   Expanded(
@@ -237,8 +245,17 @@ class _AboutYouPageState extends State<AboutYouPage> {
                                       color: context.appInk,
                                     ),
                                   ),
-                                  const FloatingIllustration(
-                                    child: HealthMetricAnimation(metricType: 'veg', size: 36),
+                                  ClipRRect(
+                                    borderRadius: BorderRadius.circular(12),
+                                    child: Image.asset(
+                                      'assets/images/app_logo_512.png',
+                                      width: 38,
+                                      height: 38,
+                                      fit: BoxFit.cover,
+                                      errorBuilder: (_, _, _) => const FloatingIllustration(
+                                        child: HealthMetricAnimation(metricType: 'veg', size: 36),
+                                      ),
+                                    ),
                                   ),
                                 ],
                               ),
@@ -255,9 +272,9 @@ class _AboutYouPageState extends State<AboutYouPage> {
                               const SizedBox(height: AppSpacing.lg),
                             ],
 
-                            // 1. Name input
+                            // 1. Name input (Optional)
                             Text(
-                              'What should we call you?',
+                              'What should we call you? (Optional)',
                               style: TextStyle(
                                 fontFamily: 'Nunito',
                                 fontWeight: FontWeight.w700,
@@ -271,6 +288,10 @@ class _AboutYouPageState extends State<AboutYouPage> {
                               scrollPadding: const EdgeInsets.only(bottom: AppSpacing.lg),
                               textCapitalization: TextCapitalization.words,
                               textInputAction: TextInputAction.done,
+                              onChanged: (val) {
+                                final cleaned = _isPlaceholderName(val) ? '' : val.trim();
+                                context.read<OnboardingBloc>().add(OnboardingNameUpdated(cleaned));
+                              },
                               onSubmitted: (_) => FocusManager.instance.primaryFocus?.unfocus(),
                               style: TextStyle(
                                 fontFamily: 'Nunito',
@@ -316,9 +337,9 @@ class _AboutYouPageState extends State<AboutYouPage> {
                             ),
                             const SizedBox(height: AppSpacing.lg),
 
-                            // 2. Gender selector
+                            // 2. Gender selector (Optional)
                             Text(
-                              'Biological sex (for metabolic formula)',
+                              'Biological sex (Optional, for metabolic formula)',
                               style: TextStyle(
                                 fontFamily: 'Nunito',
                                 fontWeight: FontWeight.w700,
@@ -328,7 +349,7 @@ class _AboutYouPageState extends State<AboutYouPage> {
                             ),
                             const SizedBox(height: AppSpacing.xs),
                             Text(
-                              'Used for the Mifflin-St Jeor BMR equation to calculate basal calorie burn.',
+                              'Optional. Used for the Mifflin-St Jeor BMR equation to estimate basal calorie burn.',
                               style: TextStyle(
                                 fontFamily: 'Nunito',
                                 fontSize: 12,
@@ -346,7 +367,9 @@ class _AboutYouPageState extends State<AboutYouPage> {
                                   ? 'Female'
                                   : onboardingProfile.gender == Gender.male
                                       ? 'Male'
-                                      : 'Other',
+                                      : onboardingProfile.gender == Gender.other
+                                          ? 'Other'
+                                          : null,
                               onChanged: (String selected) {
                                 Gender g = Gender.other;
                                 if (selected == 'Female') g = Gender.female;
@@ -358,9 +381,9 @@ class _AboutYouPageState extends State<AboutYouPage> {
                             ),
                             const SizedBox(height: AppSpacing.lg),
 
-                            // 3. Date of birth
+                            // 3. Date of birth (Optional)
                             Text(
-                              'Date of birth',
+                              'Date of birth (Optional)',
                               style: TextStyle(
                                 fontFamily: 'Nunito',
                                 fontWeight: FontWeight.w700,

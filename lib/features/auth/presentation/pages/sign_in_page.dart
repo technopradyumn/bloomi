@@ -34,7 +34,7 @@ class _SignInPageState extends State<SignInPage> {
     _isAuthInProgress = true;
 
     context.read<AuthBloc>().add(
-      const AuthSignInRequested(displayName: 'Friend'),
+      const AuthSignInRequested(displayName: ''),
     );
   }
 
@@ -115,6 +115,7 @@ class _SignInPageState extends State<SignInPage> {
               ),
             ),
             SafeArea(
+              maintainBottomViewPadding: true,
               child: LayoutBuilder(
                 builder: (context, constraints) {
                   final content = Center(
@@ -296,13 +297,28 @@ class _BloomiLeafMark extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SizedBox(
+    return Container(
       width: size,
-      height: size * 0.78,
-      child: CustomPaint(
-        painter: _BloomiLeafPainter(
-          primaryColor: primaryColor,
-          deepAccent: deepAccent,
+      height: size,
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(size * 0.28),
+        boxShadow: [
+          BoxShadow(
+            color: primaryColor.withAlpha(75),
+            blurRadius: 24,
+            offset: const Offset(0, 10),
+          ),
+        ],
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Image.asset(
+        'assets/images/app_logo_512.png',
+        fit: BoxFit.cover,
+        errorBuilder: (_, _, _) => CustomPaint(
+          painter: _BloomiLeafPainter(
+            primaryColor: primaryColor,
+            deepAccent: deepAccent,
+          ),
         ),
       ),
     );

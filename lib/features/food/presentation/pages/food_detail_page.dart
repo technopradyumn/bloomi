@@ -13,6 +13,7 @@ import 'package:bloomi/core/widgets/quantity_picker.dart';
 import 'package:bloomi/features/food/data/models/nutrient_snapshot_model.dart';
 import 'package:bloomi/features/food/domain/entities/favourite_food_entity.dart';
 import 'package:bloomi/features/food/domain/repositories/food_repository.dart';
+import 'package:bloomi/features/food/presentation/utils/food_date_helper.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:drift/drift.dart' as drift;
 import 'package:material_ui/material_ui.dart';
@@ -24,6 +25,7 @@ class FoodDetailPage extends StatefulWidget {
     this.mealEntryId,
     this.isEditMode = false,
     this.initialMealType = 'breakfast',
+    this.targetDate,
     this.fallbackName,
     this.fallbackKcal,
     this.fallbackProtein,
@@ -42,6 +44,7 @@ class FoodDetailPage extends StatefulWidget {
   final String? mealEntryId;
   final bool isEditMode;
   final String initialMealType;
+  final DateTime? targetDate;
   final String? fallbackName;
   final double? fallbackKcal;
   final double? fallbackProtein;
@@ -419,6 +422,7 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
         unit: _selectedUnit,
         totalGrams: _totalGrams,
         nutrients: nutrients,
+        timestamp: resolveMealTimestamp(widget.targetDate),
       );
 
       if (mounted) {
@@ -555,12 +559,17 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
         ],
       ),
       body: SafeArea(
-        child: ListView(
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpacing.screenSide,
-            vertical: AppSpacing.md,
-          ),
+        top: false,
+        maintainBottomViewPadding: true,
+        child: Column(
           children: [
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.screenSide,
+                  vertical: AppSpacing.md,
+                ),
+                children: [
             // Mode Banner
             if (isEdit)
               Container(
@@ -589,14 +598,24 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
                 ),
               ),
 
-            // Food Header Card (Solid background)
+            // Home-matched Pastel Food Header Card
             Container(
               padding: const EdgeInsets.all(AppSpacing.lg),
               decoration: BoxDecoration(
-                color: context.appSurface,
-                borderRadius: BorderRadius.circular(AppSpacing.cardRadius),
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                  colors: context.isDarkMode
+                      ? const [Color(0xFF152924), Color(0xFF1C242D)]
+                      : const [Color(0xFFEFFBF6), Color(0xFFFFFFFF)],
+                ),
+                borderRadius: BorderRadius.circular(24),
                 boxShadow: context.appCardShadow,
-                border: Border.all(color: context.appBorderColor),
+                border: Border.all(
+                  color: context.isDarkMode
+                      ? AppColors.darkMint.withAlpha(65)
+                      : AppColors.mint.withAlpha(110),
+                ),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -604,21 +623,26 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                        decoration: BoxDecoration(
-                          color: Color.alphaBlend(AppColors.mint.withAlpha(46), context.appSurface),
-                          borderRadius: BorderRadius.circular(AppSpacing.chipRadius),
-                        ),
-                        child: Text(
-                          category,
-                          style: TextStyle(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w700,
-                            color: context.isDarkMode ? AppColors.darkMint : AppColors.mintDark,
+                      Flexible(
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                          decoration: BoxDecoration(
+                            color: Color.alphaBlend(AppColors.mint.withAlpha(46), context.appSurface),
+                            borderRadius: BorderRadius.circular(AppSpacing.chipRadius),
+                          ),
+                          child: Text(
+                            category,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w700,
+                              color: context.isDarkMode ? AppColors.darkMint : AppColors.mintDark,
+                            ),
                           ),
                         ),
                       ),
+                      const SizedBox(width: 8),
                       Container(
                         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                         decoration: BoxDecoration(
@@ -627,9 +651,10 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
                         ),
                         child: Text(
                           '${nutrients.calories.toInt()} kcal',
+                          maxLines: 1,
                           style: TextStyle(
                             fontFamily: 'Baloo 2',
-                            fontSize: 20,
+                            fontSize: 18,
                             fontWeight: FontWeight.w700,
                             color: context.appInk,
                           ),
@@ -876,16 +901,8 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
             ),
             const SizedBox(height: AppSpacing.lg),
 
-            // Action Buttons
-            PillButton(
-              label: isEdit
-                  ? 'Update in ${_selectedMealType[0].toUpperCase() + _selectedMealType.substring(1)}'
-                  : 'Log Food to ${_selectedMealType[0].toUpperCase() + _selectedMealType.substring(1)}',
-              onPressed: _saveOrUpdateMeal,
-            ),
-
             if (isEdit) ...[
-              const SizedBox(height: AppSpacing.sm),
+              const SizedBox(height: AppSpacing.md),
               OutlinedButton.icon(
                 style: OutlinedButton.styleFrom(
                   foregroundColor: Theme.of(context).colorScheme.error,
@@ -903,7 +920,34 @@ class _FoodDetailPageState extends State<FoodDetailPage> {
                 onPressed: _deleteMeal,
               ),
             ],
-            const SizedBox(height: AppSpacing.xl),
+            const SizedBox(height: AppSpacing.md),
+          ],
+        ),
+      ),
+            // Pinned non-scrollable bottom CTA button
+            Container(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.screenSide,
+                10,
+                AppSpacing.screenSide,
+                12,
+              ),
+              decoration: BoxDecoration(
+                color: context.appBackground,
+                border: Border(
+                  top: BorderSide(color: context.appBorderColor),
+                ),
+                boxShadow: context.appCardShadow,
+              ),
+              child: PillButton(
+                label: isEdit
+                    ? 'Update in ${_selectedMealType[0].toUpperCase() + _selectedMealType.substring(1)}'
+                    : 'Log Food to ${_selectedMealType[0].toUpperCase() + _selectedMealType.substring(1)}',
+                fullWidth: true,
+                height: 52,
+                onPressed: _saveOrUpdateMeal,
+              ),
+            ),
           ],
         ),
       ),

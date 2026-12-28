@@ -38,8 +38,8 @@ class OnboardingLocalDataSourceImpl implements OnboardingLocalDataSource {
         id: effectiveUserId,
         userId: Value(effectiveUserId),
         isDirty: const Value(true),
-        name: profile.name.isNotEmpty ? profile.name : 'Friend',
-        gender: Value(profile.gender.name),
+        name: profile.name.trim().isNotEmpty ? profile.name.trim() : 'Unknown',
+        gender: Value(profile.gender?.name),
         birthDate: Value(profile.birthDate),
         heightCm: Value(profile.heightCm),
         units: Value(profile.isMetric ? 'metric' : 'imperial'),
@@ -141,32 +141,44 @@ class OnboardingLocalDataSourceImpl implements OnboardingLocalDataSource {
 
     // 4. Resolve User Name (from profile, or cached session)
     String resolvedName = userProfile?.name ?? '';
-    if (resolvedName.isEmpty || resolvedName == 'Friend') {
+    if (resolvedName.isEmpty ||
+        resolvedName.toLowerCase() == 'friend' ||
+        resolvedName.toLowerCase() == 'unknown') {
       try {
         final cachedUser = sl<AuthRepository>().getCachedUserSync();
-        if (cachedUser?.displayName != null && cachedUser!.displayName.isNotEmpty) {
+        if (cachedUser?.displayName != null &&
+            cachedUser!.displayName.isNotEmpty &&
+            cachedUser.displayName.toLowerCase() != 'friend' &&
+            cachedUser.displayName.toLowerCase() != 'unknown') {
           resolvedName = cachedUser.displayName;
         }
       } catch (_) {}
 
-      if (resolvedName.isEmpty || resolvedName == 'Friend') {
+      if (resolvedName.isEmpty ||
+          resolvedName.toLowerCase() == 'friend' ||
+          resolvedName.toLowerCase() == 'unknown') {
         try {
           final cachedUser = await sl<AuthLocalDataSource>().getCachedUser();
           final cachedName = cachedUser?.displayName;
-          if (cachedName != null && cachedName.isNotEmpty) {
+          if (cachedName != null &&
+              cachedName.isNotEmpty &&
+              cachedName.toLowerCase() != 'friend' &&
+              cachedName.toLowerCase() != 'unknown') {
             resolvedName = cachedName;
           }
         } catch (_) {}
       }
     }
-    if (resolvedName.isEmpty) resolvedName = 'Friend';
+    if (resolvedName.isEmpty || resolvedName.toLowerCase() == 'friend') {
+      resolvedName = 'Unknown';
+    }
 
-    Gender gender = Gender.female;
-    if (userProfile?.gender != null) {
-      gender = Gender.values.firstWhere(
-        (g) => g.name.toLowerCase() == userProfile!.gender!.toLowerCase(),
-        orElse: () => Gender.female,
+    Gender? gender;
+    if (userProfile?.gender != null && userProfile!.gender!.trim().isNotEmpty) {
+      final matches = Gender.values.where(
+        (g) => g.name.toLowerCase() == userProfile.gender!.trim().toLowerCase(),
       );
+      gender = matches.isNotEmpty ? matches.first : null;
     }
 
     final allergiesSet = userProfile?.allergies != null && userProfile!.allergies!.isNotEmpty

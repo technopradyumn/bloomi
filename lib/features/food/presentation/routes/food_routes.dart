@@ -13,6 +13,7 @@ import 'package:bloomi/features/food/presentation/pages/food_search_page.dart';
 import 'package:bloomi/features/food/presentation/pages/photo_analysing_page.dart';
 import 'package:bloomi/features/food/presentation/pages/scan_result_review_page.dart';
 import 'package:bloomi/features/food/presentation/pages/water_tracker_page.dart';
+import 'package:bloomi/features/food/presentation/utils/food_date_helper.dart';
 import 'package:bloomi/services/food/photo_scan_service.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -36,6 +37,7 @@ final List<RouteBase> foodRoutes = [
           child: AddFoodHubPage(
             initialMealType:
                 state.uri.queryParameters['mealType'] ?? 'lunch',
+            targetDate: parseFoodDateParam(state.uri.queryParameters['date']),
           ),
         ),
       ),
@@ -46,6 +48,7 @@ final List<RouteBase> foodRoutes = [
           child: FoodSearchPage(
             mealType:
                 state.uri.queryParameters['mealType'] ?? 'lunch',
+            targetDate: parseFoodDateParam(state.uri.queryParameters['date']),
           ),
         ),
       ),
@@ -61,6 +64,7 @@ final List<RouteBase> foodRoutes = [
               isEditMode: state.uri.queryParameters['isEdit'] == 'true',
               initialMealType:
                   state.uri.queryParameters['mealType'] ?? 'lunch',
+              targetDate: parseFoodDateParam(state.uri.queryParameters['date']),
               fallbackName: state.uri.queryParameters['name'],
               fallbackKcal: double.tryParse(state.uri.queryParameters['kcal'] ?? ''),
               fallbackProtein: double.tryParse(state.uri.queryParameters['p'] ?? ''),
@@ -88,6 +92,7 @@ final List<RouteBase> foodRoutes = [
               isEditMode: state.uri.queryParameters['isEdit'] == 'true',
               initialMealType:
                   state.uri.queryParameters['mealType'] ?? 'lunch',
+              targetDate: parseFoodDateParam(state.uri.queryParameters['date']),
               fallbackName: state.uri.queryParameters['name'],
               fallbackKcal: double.tryParse(state.uri.queryParameters['kcal'] ?? ''),
               fallbackProtein: double.tryParse(state.uri.queryParameters['p'] ?? ''),

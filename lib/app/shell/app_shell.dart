@@ -157,6 +157,7 @@ class _AppShellState extends State<AppShell>
           ),
           child: SafeArea(
             top: false,
+            maintainBottomViewPadding: true,
             child: SizedBox(
               height: 64,
               child: Row(

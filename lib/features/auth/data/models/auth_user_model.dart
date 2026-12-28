@@ -16,7 +16,7 @@ class AuthUserModel extends AuthUserEntity {
     return AuthUserModel(
       id: json['id'] as String,
       email: json['email'] as String,
-      displayName: json['displayName'] as String? ?? 'Friend',
+      displayName: json['displayName'] as String? ?? 'Unknown',
       photoUrl: json['photoUrl'] as String?,
       hasCompletedOnboarding: json['hasCompletedOnboarding'] as bool? ?? false,
       isUnder18: json['isUnder18'] as bool? ?? false,

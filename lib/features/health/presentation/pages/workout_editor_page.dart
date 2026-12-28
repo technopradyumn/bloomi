@@ -6,6 +6,7 @@ import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/utils/health_calculators.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
+import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/premium_lock_view.dart';
 import 'package:bloomi/features/health/domain/repositories/health_repository.dart';
 import 'package:bloomi/services/billing/billing_service.dart';
@@ -30,12 +31,14 @@ enum WorkoutIntensity {
 class WorkoutEditorPage extends StatefulWidget {
   final WorkoutLog? existingWorkout;
   final String? workoutId;
+  final DateTime? initialDate;
   final VoidCallback? onSaved;
 
   const WorkoutEditorPage({
     super.key,
     this.existingWorkout,
     this.workoutId,
+    this.initialDate,
     this.onSaved,
   });
 
@@ -96,7 +99,15 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
       text: w != null ? HealthCalculators.formatCalories(w.calories) : '120',
     );
     _notesCtrl = TextEditingController();
-    _selectedDateTime = w?.recordedAt ?? DateTime.now();
+    final now = DateTime.now();
+    if (w != null) {
+      _selectedDateTime = w.recordedAt;
+    } else if (widget.initialDate != null) {
+      final d = widget.initialDate!;
+      _selectedDateTime = DateTime(d.year, d.month, d.day, now.hour, now.minute, now.second);
+    } else {
+      _selectedDateTime = now;
+    }
 
     _loadUserWeightAndNotes();
   }
@@ -451,11 +462,31 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
               onUnlock: () => context.push('/settings/premium'),
             )
           : SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(AppSpacing.screenSide),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
+        top: false,
+        maintainBottomViewPadding: true,
+        child: Column(
+          children: [
+            Expanded(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.all(AppSpacing.screenSide),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+              // Home-matched Pastel Workout Hero Banner
+              BloomiPastelHeroBanner(
+                title: isEditing ? 'Update Session' : 'Log Your Movement',
+                subtitle:
+                    'Pick an activity or enter your own — calories auto-calculate from your weight.',
+                icon: CupertinoIcons.flame_fill,
+                accentLight: const Color(0xFFEA580C),
+                accentDark: const Color(0xFFFB923C),
+                bgTopLight: const Color(0xFFFFF2E7),
+                bgBottomLight: const Color(0xFFFFF9F0),
+                bgTopDark: const Color(0xFF352014),
+                bgBottomDark: const Color(0xFF281D16),
+              ),
+              const SizedBox(height: AppSpacing.md),
+
               // Error banner if any
               if (_errorMessage != null) ...[
                 Container(
@@ -746,7 +777,7 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
               ),
               const SizedBox(height: AppSpacing.lg),
 
-              // 4. Date and Time Picker
+              // 4. Date and Time Picker (Home-matched rounded card)
               Text(
                 'Date & Time',
                 style: TextStyle(
@@ -757,32 +788,44 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
                 ),
               ),
               const SizedBox(height: 6),
-              InkWell(
-                onTap: _showCupertinoDatePicker,
-                borderRadius: BorderRadius.circular(12),
-                child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
-                  decoration: BoxDecoration(
-                    color: context.appSurface,
-                    borderRadius: BorderRadius.circular(12),
-                    border: Border.all(color: context.appBorderColor),
-                  ),
-                  child: Row(
-                    children: [
-                      Icon(CupertinoIcons.calendar, color: context.appSlate, size: 20),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(
-                          dateFormat.format(_selectedDateTime),
-                          style: TextStyle(
-                            fontSize: 14,
-                            fontWeight: FontWeight.w600,
-                            color: context.appInk,
+              Material(
+                color: context.appSurface,
+                borderRadius: BorderRadius.circular(18),
+                child: InkWell(
+                  onTap: _showCupertinoDatePicker,
+                  borderRadius: BorderRadius.circular(18),
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(18),
+                      border: Border.all(color: context.appBorderColor),
+                      boxShadow: context.appCardShadow,
+                    ),
+                    child: Row(
+                      children: [
+                        BloomiIconBadge(
+                          icon: CupertinoIcons.calendar,
+                          accent: context.isDarkMode
+                              ? const Color(0xFFFB923C)
+                              : const Color(0xFFEA580C),
+                          size: 34,
+                          iconSize: 16,
+                          borderRadius: 11,
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            dateFormat.format(_selectedDateTime),
+                            style: TextStyle(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w700,
+                              color: context.appInk,
+                            ),
                           ),
                         ),
-                      ),
-                      Icon(CupertinoIcons.chevron_down, color: context.appSlate, size: 16),
-                    ],
+                        Icon(CupertinoIcons.chevron_down, color: context.appSlate, size: 16),
+                      ],
+                    ),
                   ),
                 ),
               ),
@@ -809,79 +852,148 @@ class _WorkoutEditorPageState extends State<WorkoutEditorPage> {
                   fillColor: context.appSurface,
                   contentPadding: const EdgeInsets.all(14),
                   border: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(12),
+                    borderRadius: BorderRadius.circular(18),
                     borderSide: BorderSide(color: context.appBorderColor),
                   ),
                   enabledBorder: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(12),
+                    borderRadius: BorderRadius.circular(18),
                     borderSide: BorderSide(color: context.appBorderColor),
                   ),
                   focusedBorder: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(12),
+                    borderRadius: BorderRadius.circular(18),
                     borderSide: const BorderSide(color: AppColors.mint, width: 2),
                   ),
                 ),
               ),
-              const SizedBox(height: AppSpacing.xl),
-
-              // Action Buttons: Save & Delete
-              SizedBox(
-                width: double.infinity,
-                height: 50,
-                child: ElevatedButton.icon(
-                  style: ElevatedButton.styleFrom(
-                    backgroundColor: AppColors.mint,
-                    foregroundColor: Theme.of(context).colorScheme.onPrimary,
-                    elevation: 0,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(16),
-                    ),
-                  ),
-                  icon: _isSaving
-                      ? const CupertinoActivityIndicator(color: Colors.white)
-                      : Icon(
-                          isEditing ? CupertinoIcons.check_mark_circled_solid : CupertinoIcons.add_circled_solid,
-                          size: 20,
-                        ),
-                  label: Text(
-                    _isSaving
-                        ? 'Saving...'
-                        : (isEditing ? 'Save Changes' : 'Log Workout'),
-                    style: const TextStyle(
-                      fontFamily: 'Baloo 2',
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                  onPressed: _isSaving ? null : _saveWorkout,
+              const SizedBox(height: AppSpacing.lg),
+                  ],
                 ),
               ),
+            ),
 
-              if (isEditing) ...[
-                const SizedBox(height: AppSpacing.md),
-                SizedBox(
-                  width: double.infinity,
-                  height: 48,
-                  child: OutlinedButton.icon(
-                    style: OutlinedButton.styleFrom(
-                      foregroundColor: AppColors.peach,
-                      side: const BorderSide(color: AppColors.peach, width: 1.5),
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(16),
+            // Pinned non-scrollable bottom action bar (Save Changes + Delete Workout)
+            Container(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.screenSide,
+                10,
+                AppSpacing.screenSide,
+                12,
+              ),
+              decoration: BoxDecoration(
+                color: context.appBackground,
+                border: Border(
+                  top: BorderSide(color: context.appBorderColor),
+                ),
+                boxShadow: context.appCardShadow,
+              ),
+              child: isEditing
+                  ? Row(
+                      children: [
+                        Expanded(
+                          flex: 2,
+                          child: SizedBox(
+                            height: 50,
+                            child: OutlinedButton.icon(
+                              style: OutlinedButton.styleFrom(
+                                foregroundColor: const Color(0xFFDC2626),
+                                side: BorderSide(
+                                  color: const Color(0xFFDC2626).withAlpha(
+                                    context.isDarkMode ? 170 : 120,
+                                  ),
+                                  width: 1.5,
+                                ),
+                                backgroundColor: const Color(0xFFDC2626).withAlpha(
+                                  context.isDarkMode ? 28 : 16,
+                                ),
+                                shape: RoundedRectangleBorder(
+                                  borderRadius: BorderRadius.circular(16),
+                                ),
+                              ),
+                              icon: const Icon(CupertinoIcons.trash, size: 17),
+                              label: const Text(
+                                'Delete',
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  fontWeight: FontWeight.w800,
+                                  fontSize: 13.5,
+                                ),
+                              ),
+                              onPressed: _confirmAndDelete,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: 10),
+                        Expanded(
+                          flex: 3,
+                          child: SizedBox(
+                            height: 50,
+                            child: ElevatedButton.icon(
+                              style: ElevatedButton.styleFrom(
+                                backgroundColor: context.isDarkMode
+                                    ? const Color(0xFFFB923C)
+                                    : const Color(0xFFEA580C),
+                                foregroundColor: Colors.white,
+                                elevation: 0,
+                                shape: RoundedRectangleBorder(
+                                  borderRadius: BorderRadius.circular(16),
+                                ),
+                              ),
+                              icon: _isSaving
+                                  ? const CupertinoActivityIndicator(color: Colors.white)
+                                  : const Icon(
+                                      CupertinoIcons.check_mark_circled_solid,
+                                      size: 19,
+                                    ),
+                              label: Text(
+                                _isSaving ? 'Saving...' : 'Save Changes',
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  fontFamily: 'Baloo 2',
+                                  fontSize: 15.5,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                              onPressed: _isSaving ? null : _saveWorkout,
+                            ),
+                          ),
+                        ),
+                      ],
+                    )
+                  : SizedBox(
+                      width: double.infinity,
+                      height: 52,
+                      child: ElevatedButton.icon(
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: context.isDarkMode
+                              ? const Color(0xFFFB923C)
+                              : const Color(0xFFEA580C),
+                          foregroundColor: Colors.white,
+                          elevation: 0,
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(16),
+                          ),
+                        ),
+                        icon: _isSaving
+                            ? const CupertinoActivityIndicator(color: Colors.white)
+                            : const Icon(
+                                CupertinoIcons.add_circled_solid,
+                                size: 20,
+                              ),
+                        label: Text(
+                          _isSaving ? 'Saving...' : 'Log Workout',
+                          style: const TextStyle(
+                            fontFamily: 'Baloo 2',
+                            fontSize: 16,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                        onPressed: _isSaving ? null : _saveWorkout,
                       ),
                     ),
-                    icon: const Icon(CupertinoIcons.trash, size: 18),
-                    label: const Text(
-                      'Delete Workout',
-                      style: TextStyle(fontWeight: FontWeight.w700, fontSize: 14),
-                    ),
-                    onPressed: _confirmAndDelete,
-                  ),
-                ),
-              ],
-              const SizedBox(height: AppSpacing.xxl),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );

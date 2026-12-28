@@ -239,7 +239,7 @@ class _GuidedLibraryPageState extends State<GuidedLibraryPage>
               accentDark: const Color(0xFFFB923C),
               title: context.tr('ex_workout_log_card_title'),
               subtitle: context.tr('ex_workout_log_card_sub'),
-              onTap: () => context.push('/workout'),
+              onTap: () => context.push('/health/workout'),
             ),
           ],
         ),

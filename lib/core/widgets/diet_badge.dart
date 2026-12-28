@@ -94,20 +94,21 @@ FoodDietType classifyFoodDiet({
 }
 
 /// Checks whether a dish passes a user-selected diet filter chip.
-/// Rules:
-/// - `'all'` and `'non-veg'` show ALL dishes (since non-vegetarians also eat veg/vegan/jain).
-/// - `'veg'` shows `veg`, `pureVeg`, `vegan`, and `jain`.
-/// - `'pure_veg'` shows `pureVeg`, `vegan`, and `jain`.
+/// Strict filtering so each chip shows only its matching category:
+/// - `'all'` shows every dish.
+/// - `'veg'` shows `veg`, `pureVeg`, `vegan`, and `jain` (excludes egg & non-veg).
+/// - `'pure_veg'` shows only `pureVeg`.
 /// - `'vegan'` shows only `vegan`.
-/// - `'jain'` shows `jain` and dairy/root-free veg items without onion/garlic/potato.
-/// - `'egg'` shows `veg`, `pureVeg`, `vegan`, `jain`, and `eggetarian`.
+/// - `'jain'` shows only `jain`.
+/// - `'egg'` shows only `eggetarian`.
+/// - `'non-veg'` shows only `nonVeg`.
 bool matchesDietFilter({
   required String filter,
   required FoodDietType dietType,
   required String name,
 }) {
   final f = filter.toLowerCase();
-  if (f == 'all' || f == 'non-veg' || f == 'nonveg') {
+  if (f == 'all') {
     return true;
   }
   switch (f) {
@@ -118,25 +119,17 @@ bool matchesDietFilter({
           dietType == FoodDietType.jain;
     case 'pure_veg':
     case 'pure veg':
-      return dietType == FoodDietType.pureVeg ||
-          dietType == FoodDietType.vegan ||
-          dietType == FoodDietType.jain;
+      return dietType == FoodDietType.pureVeg;
     case 'vegan':
       return dietType == FoodDietType.vegan;
     case 'jain':
-      if (dietType == FoodDietType.nonVeg ||
-          dietType == FoodDietType.eggetarian) {
-        return false;
-      }
-      if (dietType == FoodDietType.jain) return true;
-      final n = name.toLowerCase();
-      return !n.contains('onion') &&
-          !n.contains('garlic') &&
-          !n.contains('potato') &&
-          !n.contains('aloo');
+      return dietType == FoodDietType.jain;
     case 'egg':
     case 'eggetarian':
-      return dietType != FoodDietType.nonVeg;
+      return dietType == FoodDietType.eggetarian;
+    case 'non-veg':
+    case 'nonveg':
+      return dietType == FoodDietType.nonVeg;
     default:
       return true;
   }

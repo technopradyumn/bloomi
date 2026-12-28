@@ -11,6 +11,7 @@ import 'package:bloomi/core/widgets/pill_button.dart';
 import 'package:bloomi/core/widgets/step_target_sheet.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/onboarding/presentation/bloc/onboarding_bloc.dart';
+import 'package:bloomi/features/onboarding/presentation/pages/onboarding_flow_page.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -74,6 +75,7 @@ class _PlanReadyPageState extends State<PlanReadyPage> {
       listener: (context, state) async {
         if (state is OnboardingSuccessState) {
           final authBloc = context.read<AuthBloc>();
+          await OnboardingFlowPage.clearSavedStep(authBloc.state.user?.id);
           authBloc.add(const AuthSetOnboardingCompletedRequested(true));
           try {
             await authBloc.stream
@@ -126,6 +128,7 @@ class _PlanReadyPageState extends State<PlanReadyPage> {
               ),
             ),
             body: SafeArea(
+              maintainBottomViewPadding: true,
               child: Column(
                 children: [
                   Expanded(

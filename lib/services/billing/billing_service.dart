@@ -7,6 +7,7 @@ import 'package:bloomi/services/billing/used_promo_storage.dart';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -75,6 +76,7 @@ class BillingService {
       StreamController<bool>.broadcast();
 
   late final Future<void> _initFuture;
+  Future<bool>? _activeSyncFuture;
   Completer<bool>? _pendingPurchaseCompleter;
   Completer<bool>? _pendingRestoreCompleter;
   GooglePlayPurchaseDetails? _activePlayPurchase;
@@ -84,6 +86,7 @@ class BillingService {
   String? _pendingAppliedCode;
   bool _isPremiumCache = false;
   bool _isAvailable = false;
+  bool _streamSubscribed = false;
   String? _lastError;
   List<ProductDetails> _products = [];
   List<GooglePlayProductDetails> _offerProducts = [];
@@ -107,23 +110,49 @@ class BillingService {
     _isPremiumCache = await _calculateIsPremium(prefs);
     _premiumController.add(_isPremiumCache);
 
-    try {
-      _isAvailable = await _iap.isAvailable().catchError((
-        Object e,
-        StackTrace st,
-      ) {
-        debugPrint('BillingService store availability check: $e');
-        return false;
-      });
-    } catch (e) {
-      _isAvailable = false;
-    }
+    await _ensureStoreReady();
 
     if (_isAvailable) {
       try {
+        await loadProducts(defaultProductIds);
+        if (!kIsWeb &&
+            Platform.isAndroid &&
+            identical(_iap, InAppPurchase.instance)) {
+          // Call internal method directly to avoid deadlocking on _initFuture.
+          await _syncActiveSubscriptionsInternal();
+        }
+      } catch (e) {
+        debugPrint('BillingService subscription init error: $e');
+      }
+    }
+  }
+
+  /// Checks Google Play / App Store availability and attaches the purchase
+  /// stream listener once. Safe to call again when resuming if the store was
+  /// previously unavailable.
+  Future<bool> _ensureStoreReady() async {
+    if (!_isAvailable) {
+      try {
+        _isAvailable = await _iap.isAvailable().catchError((
+          Object e,
+          StackTrace st,
+        ) {
+          debugPrint('BillingService store availability check: $e');
+          return false;
+        });
+      } catch (e) {
+        _isAvailable = false;
+      }
+    }
+
+    if (_isAvailable && !_streamSubscribed) {
+      try {
         _subscription = _iap.purchaseStream.listen(
           _onPurchaseDetailsUpdate,
-          onDone: () => _subscription?.cancel(),
+          onDone: () {
+            _streamSubscribed = false;
+            _subscription?.cancel();
+          },
           onError: (Object error) {
             debugPrint('BillingService purchase stream error: $error');
             _lastError = error.toString();
@@ -132,16 +161,13 @@ class BillingService {
             _completePendingRestore(false);
           },
         );
-        await loadProducts(defaultProductIds);
-        if (!kIsWeb &&
-            Platform.isAndroid &&
-            identical(_iap, InAppPurchase.instance)) {
-          await syncActiveSubscriptions();
-        }
+        _streamSubscribed = true;
       } catch (e) {
-        debugPrint('BillingService subscription error: $e');
+        debugPrint('BillingService stream listen error: $e');
       }
     }
+
+    return _isAvailable;
   }
 
   /// Automatically unlocks Premium in debug/development builds running on a
@@ -183,52 +209,113 @@ class BillingService {
   }
 
   /// Queries Google Play directly for active subscriptions (on startup / resume)
-  /// when internet is available, so Play Store promo codes are detected and
+  /// so reinstalls and new devices using the same Google Play email restore
+  /// premium automatically, Play Store promo codes are detected, and
   /// expired/cancelled subscriptions revoke access automatically.
   Future<bool> syncActiveSubscriptions() async {
     await _initFuture;
-    if (!_isAvailable) {
+    return _syncActiveSubscriptionsInternal();
+  }
+
+  Future<bool> _syncActiveSubscriptionsInternal() {
+    final inFlight = _activeSyncFuture;
+    if (inFlight != null) {
+      return inFlight;
+    }
+
+    final future = _performSyncActiveSubscriptions();
+    _activeSyncFuture = future;
+    future.whenComplete(() {
+      if (identical(_activeSyncFuture, future)) {
+        _activeSyncFuture = null;
+      }
+    });
+    return future;
+  }
+
+  Future<bool> _performSyncActiveSubscriptions() async {
+    if (!await _ensureStoreReady()) {
+      _lastError = 'Google Play Store is not available on this device.';
       return isPremium();
     }
 
     if (!kIsWeb &&
         Platform.isAndroid &&
         identical(_iap, InAppPurchase.instance)) {
-      if (!await _internetChecker()) {
-        return isPremium();
-      }
       try {
+        // Query Google Play directly without gating on a separate DNS check,
+        // because Play Services maintains its own connection and local cache
+        // of active subscriptions for the signed-in Google account.
         final addition = _iap
             .getPlatformAddition<InAppPurchaseAndroidPlatformAddition>();
         final response = await addition.queryPastPurchases();
-        if (response.error == null) {
-          GooglePlayPurchaseDetails? activeSub;
-          for (final purchase in response.pastPurchases) {
-            if (purchase.pendingCompletePurchase) {
+
+        debugPrint(
+          'BillingService queryPastPurchases: count=${response.pastPurchases.length}, '
+          'error=${response.error?.code}:${response.error?.message}',
+        );
+
+        GooglePlayPurchaseDetails? activeSub;
+        for (final purchase in response.pastPurchases) {
+          final isOwned =
+              purchase.status == PurchaseStatus.purchased ||
+              purchase.status == PurchaseStatus.restored ||
+              purchase.billingClientPurchase.purchaseState ==
+                  PurchaseStateWrapper.purchased;
+
+          debugPrint(
+            'BillingService purchase found: productID=${purchase.productID}, '
+            'status=${purchase.status}, '
+            'purchaseState=${purchase.billingClientPurchase.purchaseState}, '
+            'isAcknowledged=${purchase.billingClientPurchase.isAcknowledged}',
+          );
+
+          if (isOwned && purchase.pendingCompletePurchase) {
+            try {
               await _iap.completePurchase(purchase);
-            }
-            if (purchase.status == PurchaseStatus.purchased ||
-                purchase.status == PurchaseStatus.restored) {
-              activeSub ??= purchase;
+            } catch (e) {
+              // Never let an acknowledgment error block unlocking premium.
+              debugPrint('BillingService completePurchase error: $e');
             }
           }
 
+          if (isOwned) {
+            activeSub ??= purchase;
+          }
+        }
+
+        // If Google Play returned an active purchase, ALWAYS unlock it —
+        // even if the companion inapp query reported a non-OK error code.
+        if (activeSub != null) {
+          _lastError = null;
           _activePlayPurchase = activeSub;
-          _activeStorePlanId = activeSub?.productID;
+          _activeStorePlanId = activeSub.productID;
           final prefs = await SharedPreferences.getInstance();
-          if (_activeStorePlanId != null) {
-            await prefs.setString(_activePlanPrefKey, _activeStorePlanId!);
-          } else {
-            await prefs.remove(_activePlanPrefKey);
-          }
+          await prefs.setString(_activePlanPrefKey, activeSub.productID);
+          await setPremium(true);
+          return true;
+        }
 
-          await setPremium(activeSub != null);
+        if (response.error == null) {
+          _activePlayPurchase = null;
+          _activeStorePlanId = null;
+          final prefs = await SharedPreferences.getInstance();
+          await prefs.remove(_activePlanPrefKey);
+          await setPremium(false);
+          return await isPremium();
+        } else {
+          final errMsg =
+              'Google Play error (${response.error!.code}): ${response.error!.message}';
+          debugPrint('BillingService $errMsg');
+          _lastError = errMsg;
+          // Preserve existing local entitlement on transient Play Store error.
           return await isPremium();
         }
       } catch (e) {
         debugPrint('BillingService syncActiveSubscriptions error: $e');
+        _lastError = 'Google Play sync failed: $e';
+        return await isPremium();
       }
-      return isPremium();
     }
 
     return _restoreViaStreamInternal();
@@ -292,7 +379,7 @@ class BillingService {
   Future<List<ProductDetails>> loadProducts([
     Set<String> productIds = defaultProductIds,
   ]) async {
-    if (!_isAvailable) return [];
+    if (!await _ensureStoreReady()) return [];
     try {
       final response = await _iap.queryProductDetails(productIds);
       if (response.error == null) {
@@ -507,11 +594,8 @@ class BillingService {
 
   Future<bool> restorePurchases() async {
     _lastError = null;
-    if (!await _internetChecker()) {
-      _lastError = 'No internet connection.';
-      return isPremium();
-    }
-    if (!_isAvailable) {
+    await _initFuture;
+    if (!await _ensureStoreReady()) {
       _lastError =
           'Google Play Billing is unavailable. Cannot restore Play Store purchases.';
       return isPremium();
@@ -520,7 +604,12 @@ class BillingService {
     if (!kIsWeb &&
         Platform.isAndroid &&
         identical(_iap, InAppPurchase.instance)) {
-      return syncActiveSubscriptions();
+      return _syncActiveSubscriptionsInternal();
+    }
+
+    if (!await _internetChecker()) {
+      _lastError = 'No internet connection.';
+      return isPremium();
     }
 
     return _restoreViaStreamInternal();
@@ -533,10 +622,12 @@ class BillingService {
     try {
       await _iap.restorePurchases();
       final restored = await completer.future.timeout(
-        const Duration(seconds: 2),
+        const Duration(seconds: 3),
         onTimeout: () async {
           _pendingRestoreCompleter = null;
-          await setPremium(false);
+          if (_lastError == null) {
+            await setPremium(false);
+          }
           return isPremium();
         },
       );
@@ -545,7 +636,7 @@ class BillingService {
       debugPrint('BillingService restorePurchases error: $e');
       _lastError = e.toString();
       _pendingRestoreCompleter = null;
-      return false;
+      return isPremium();
     }
   }
 

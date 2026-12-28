@@ -1,5 +1,4 @@
-import 'dart:io';
-import 'dart:ui' as ui;
+import 'package:bloomi/core/assets/xz_pack_loader.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/localization/app_localizations.dart';
 import 'package:bloomi/features/exercise/domain/entities/trainer_types.dart';
@@ -43,12 +42,6 @@ String trainerSpriteAssetPath(
 
 sealed class _LoadedTrainerAsset {
   const _LoadedTrainerAsset();
-}
-
-final class _LoadedSpriteSheet extends _LoadedTrainerAsset {
-  const _LoadedSpriteSheet(this.image, this.frameCount);
-  final ui.Image image;
-  final int frameCount;
 }
 
 final class _LoadedLottie extends _LoadedTrainerAsset {
@@ -102,7 +95,6 @@ class _LottieTrainerViewState extends State<LottieTrainerView>
   late final AnimationController _controller;
   Future<_LoadedTrainerAsset?>? _assetFuture;
   String? _loadedKey;
-  ui.Image? _ownedSpriteImage;
 
   String get _cacheKey =>
       '${widget.gender.name}/${widget.cameraView.name}/${widget.exerciseId}';
@@ -123,13 +115,7 @@ class _LottieTrainerViewState extends State<LottieTrainerView>
     _syncControllerToClock();
   }
 
-  void _disposeOwnedSprite() {
-    _ownedSpriteImage?.dispose();
-    _ownedSpriteImage = null;
-  }
-
   void _loadCurrentAsset() {
-    _disposeOwnedSprite();
     _loadedKey = _cacheKey;
     final spritePath = trainerSpriteAssetPath(
       widget.gender,
@@ -149,29 +135,16 @@ class _LottieTrainerViewState extends State<LottieTrainerView>
     String lottiePath,
     String requestKey,
   ) async {
-    // 1. Prefer photorealistic Blender 3D PBR sprite sheet
+    // Load the crisp vector 3D Lottie illustration directly for all exercises
+    // so every exercise (including jumping_jack, squat, wall_push_up) renders
+    // sharply at any screen resolution instead of blurry raster sprite sheets.
     try {
-      final data = await rootBundle.load(spritePath);
-      final codec = await ui.instantiateImageCodec(data.buffer.asUint8List());
-      final frame = await codec.getNextFrame();
-      final img = frame.image;
-      if (_loadedKey != requestKey || !mounted) {
-        img.dispose();
-        return null;
-      }
-      final frameCount =
-          img.height > 0 ? (img.width ~/ img.height).clamp(1, 32) : 1;
-      _ownedSpriteImage = img;
-      return _LoadedSpriteSheet(img, frameCount);
-    } catch (_) {}
-
-    // 2. Fallback to Rust-generated 3D Lottie
-    try {
-      final data = await rootBundle.load(lottiePath);
-      final rawBytes = data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
-      final bytes = (rawBytes.length >= 2 && rawBytes[0] == 0x1f && rawBytes[1] == 0x8b)
-          ? Uint8List.fromList(gzip.decode(rawBytes))
-          : rawBytes;
+      final bytes = await TrainerPackLoader.loadExerciseBytes(
+        gender: widget.gender.name,
+        cameraView: widget.cameraView.name,
+        exerciseId: widget.exerciseId,
+      );
+      if (bytes == null) return null;
       final comp = await LottieComposition.fromByteData(
         ByteData.sublistView(bytes),
       );
@@ -193,7 +166,6 @@ class _LottieTrainerViewState extends State<LottieTrainerView>
 
   @override
   void dispose() {
-    _disposeOwnedSprite();
     _controller.dispose();
     super.dispose();
   }
@@ -214,23 +186,6 @@ class _LottieTrainerViewState extends State<LottieTrainerView>
             context,
             accent,
             const Center(child: CupertinoActivityIndicator(radius: 12)),
-          );
-        }
-
-        if (loaded is _LoadedSpriteSheet) {
-          final idx = ((_loopProgress * loaded.frameCount).floor())
-              .clamp(0, loaded.frameCount - 1);
-          return _container(
-            context,
-            accent,
-            CustomPaint(
-              painter: _SpriteFramePainter(
-                image: loaded.image,
-                frameIndex: idx,
-                frameCount: loaded.frameCount,
-              ),
-              child: const SizedBox.expand(),
-            ),
           );
         }
 
@@ -282,50 +237,6 @@ class _LottieTrainerViewState extends State<LottieTrainerView>
         child: child,
       ),
     );
-  }
-}
-
-class _SpriteFramePainter extends CustomPainter {
-  const _SpriteFramePainter({
-    required this.image,
-    required this.frameIndex,
-    required this.frameCount,
-  });
-
-  final ui.Image image;
-  final int frameIndex;
-  final int frameCount;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final frameW = image.width / frameCount;
-    final frameH = image.height.toDouble();
-    final src = Rect.fromLTWH(frameIndex * frameW, 0, frameW, frameH);
-
-    // Contain fit preserving aspect ratio
-    final scale = (size.width / frameW).clamp(0.0, size.height / frameH);
-    final dstW = frameW * scale;
-    final dstH = frameH * scale;
-    final dst = Rect.fromLTWH(
-      (size.width - dstW) * 0.5,
-      (size.height - dstH) * 0.5,
-      dstW,
-      dstH,
-    );
-
-    canvas.drawImageRect(
-      image,
-      src,
-      dst,
-      Paint()..filterQuality = FilterQuality.medium,
-    );
-  }
-
-  @override
-  bool shouldRepaint(covariant _SpriteFramePainter oldDelegate) {
-    return oldDelegate.image != image ||
-        oldDelegate.frameIndex != frameIndex ||
-        oldDelegate.frameCount != frameCount;
   }
 }
 

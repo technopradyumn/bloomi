@@ -7,6 +7,7 @@ import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_state.dart';
 import 'package:bloomi/core/widgets/mascot/mascot_widget.dart';
+import 'package:bloomi/features/auth/domain/repositories/auth_repository.dart';
 import 'package:bloomi/features/auth/presentation/bloc/auth_bloc.dart';
 import 'package:bloomi/features/plan/domain/repositories/plan_repository.dart';
 import 'package:bloomi/features/profile/domain/repositories/profile_repository.dart';
@@ -74,8 +75,12 @@ class _ProfilePageState extends State<ProfilePage> {
   Future<void> _loadHealthStats() async {
     try {
       final db = sl<AppDatabase>();
+      final uid = sl<AuthRepository>().currentUserId;
       final weightEntry = await (db.select(db.bodyEntries)
-            ..where((b) => b.type.equals('weight') & b.deleted.equals(false))
+            ..where((b) =>
+                b.userId.equals(uid) &
+                b.type.equals('weight') &
+                b.deleted.equals(false))
             ..orderBy([(b) => drift.OrderingTerm.desc(b.measuredAt)])
             ..limit(1))
           .getSingleOrNull();
@@ -148,15 +153,19 @@ class _ProfilePageState extends State<ProfilePage> {
                         stream: _hipStream,
                         builder: (context, hipSnapshot) {
                           final hipEntry = hipSnapshot.data;
-                          final displayName =
-                              profile?.name ?? user?.displayName ?? 'Bloomi Friend';
+                          final rawName = (profile?.name ?? user?.displayName ?? '').trim();
+                          final displayName = (rawName.isEmpty || rawName.toLowerCase() == 'friend')
+                              ? 'Unknown'
+                              : rawName;
                           final email = user?.email ?? 'Offline Account';
 
-                          final heightCm = profile?.heightCm ?? 165.0;
-                          final weight = latestWeightEntry?.value ??
+                          final rawHeightCm = profile?.heightCm ?? 165.0;
+                          final heightCm = (rawHeightCm.isFinite && rawHeightCm > 0) ? rawHeightCm : 165.0;
+                          final rawWeight = latestWeightEntry?.value ??
                               _latestWeight ??
                               target?.targetWeightKg ??
                               65.0;
+                          final weight = (rawWeight.isFinite && rawWeight > 0) ? rawWeight : 65.0;
                           final targetWeight = target?.targetWeightKg ?? 60.0;
                           final isMale = (profile?.gender?.toLowerCase() ?? '') == 'male';
                           final defaultCalories = isMale ? 2000.0 : 1700.0;
@@ -164,7 +173,8 @@ class _ProfilePageState extends State<ProfilePage> {
                           final dietType = profile?.dietType ?? 'Vegetarian';
 
                           final heightM = heightCm / 100.0;
-                          final bmi = heightM > 0 ? (weight / (heightM * heightM)) : 22.0;
+                          final rawBmi = heightM > 0 ? (weight / (heightM * heightM)) : 22.0;
+                          final bmi = (rawBmi.isFinite && rawBmi > 0) ? rawBmi : 22.0;
 
                           String bmiCategory;
                           Color bmiColor;
@@ -380,19 +390,23 @@ class _ProfilePageState extends State<ProfilePage> {
                                                     ),
                                                   ),
                                                   const SizedBox(width: 8),
-                                                  Container(
-                                                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                                                    decoration: BoxDecoration(
-                                                      color: whrColor?.withAlpha(50) ?? Colors.transparent,
-                                                      borderRadius: BorderRadius.circular(6),
-                                                      border: Border.all(color: whrColor ?? Colors.transparent),
-                                                    ),
-                                                    child: Text(
-                                                      whrCategory ?? '',
-                                                      style: TextStyle(
-                                                        fontSize: 11,
-                                                        fontWeight: FontWeight.w700,
-                                                        color: whrColor ?? context.appInk,
+                                                  Flexible(
+                                                    child: Container(
+                                                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                                                      decoration: BoxDecoration(
+                                                        color: whrColor?.withAlpha(50) ?? Colors.transparent,
+                                                        borderRadius: BorderRadius.circular(6),
+                                                        border: Border.all(color: whrColor ?? Colors.transparent),
+                                                      ),
+                                                      child: Text(
+                                                        whrCategory ?? '',
+                                                        maxLines: 1,
+                                                        overflow: TextOverflow.ellipsis,
+                                                        style: TextStyle(
+                                                          fontSize: 11,
+                                                          fontWeight: FontWeight.w700,
+                                                          color: whrColor ?? context.appInk,
+                                                        ),
                                                       ),
                                                     ),
                                                   ),
@@ -457,7 +471,7 @@ class _ProfilePageState extends State<ProfilePage> {
                                 title: 'Food & Meals Log',
                                 subtitle: 'Breakfast, lunch, dinner & daily macro nutrition',
                                 trailingLabel: 'Food Diary',
-                                onTap: () => context.push('/food'),
+                                onTap: () => context.go('/food'),
                               ),
 
                               // 2. Water Log
@@ -467,7 +481,7 @@ class _ProfilePageState extends State<ProfilePage> {
                                 title: 'Water & Hydration Tracker',
                                 subtitle: 'Logged water glasses, volume & daily target',
                                 trailingLabel: 'Water Log',
-                                onTap: () => context.push('/food/water'),
+                                onTap: () => context.go('/food/water'),
                               ),
 
                               // 3. Weight & Body Metrics Log
@@ -478,7 +492,9 @@ class _ProfilePageState extends State<ProfilePage> {
                                 subtitle: 'Weigh-in logs, BMI timeline & progress charts',
                                 trailingLabel: 'Weight Log',
                                 isLocked: !_isPremium,
-                                onTap: () => context.push(_isPremium ? '/health/weight' : '/settings/premium'),
+                                onTap: () => _isPremium
+                                    ? context.go('/health/weight')
+                                    : context.push('/settings/premium'),
                               ),
 
                               // 4. Waist, Hip & Body Measurements Log
@@ -489,11 +505,9 @@ class _ProfilePageState extends State<ProfilePage> {
                                 subtitle: 'Circumference, blood pressure, glucose & temperature',
                                 trailingLabel: 'Body Log',
                                 isLocked: !_isPremium,
-                                onTap: () => context.push(
-                                  _isPremium
-                                      ? '/health/manual-body?type=circumference'
-                                      : '/settings/premium',
-                                ),
+                                onTap: () => _isPremium
+                                    ? context.go('/health/manual-body?type=circumference')
+                                    : context.push('/settings/premium'),
                               ),
 
                               // 5. Sleep Log
@@ -504,7 +518,9 @@ class _ProfilePageState extends State<ProfilePage> {
                                 subtitle: 'Sleep duration, quality score & rest metrics',
                                 trailingLabel: 'Sleep Log',
                                 isLocked: !_isPremium,
-                                onTap: () => context.push(_isPremium ? '/health/sleep' : '/settings/premium'),
+                                onTap: () => _isPremium
+                                    ? context.go('/health/sleep')
+                                    : context.push('/settings/premium'),
                               ),
 
                               // 6. Activity & Workouts Log
@@ -525,7 +541,7 @@ class _ProfilePageState extends State<ProfilePage> {
                                 title: 'Surroundings & Air Quality',
                                 subtitle: 'Local AQI, UV index & weather hydration tips',
                                 trailingLabel: 'Environment',
-                                onTap: () => context.push('/surroundings'),
+                                onTap: () => context.go('/surroundings'),
                               ),
 
                               const SizedBox(height: AppSpacing.xxl),

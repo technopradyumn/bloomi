@@ -4,7 +4,7 @@ import 'package:equatable/equatable.dart';
 class OnboardingProfileEntity extends Equatable {
   const OnboardingProfileEntity({
     this.name = '',
-    this.gender = Gender.female,
+    this.gender,
     this.birthDate,
     this.heightCm = 165.0,
     this.weightKg = 65.0,
@@ -19,7 +19,7 @@ class OnboardingProfileEntity extends Equatable {
   });
 
   final String name;
-  final Gender gender;
+  final Gender? gender;
   final DateTime? birthDate;
   final double heightCm;
   final double weightKg;
@@ -38,7 +38,7 @@ class OnboardingProfileEntity extends Equatable {
         weightKg: weightKg,
         heightCm: heightCm,
         age: age,
-        gender: gender,
+        gender: gender ?? Gender.other,
         activityLevel: activityLevel,
         goal: goal,
         stepTarget: stepTarget,
@@ -47,6 +47,7 @@ class OnboardingProfileEntity extends Equatable {
   OnboardingProfileEntity copyWith({
     String? name,
     Gender? gender,
+    bool clearGender = false,
     DateTime? birthDate,
     double? heightCm,
     double? weightKg,
@@ -61,7 +62,7 @@ class OnboardingProfileEntity extends Equatable {
   }) {
     return OnboardingProfileEntity(
       name: name ?? this.name,
-      gender: gender ?? this.gender,
+      gender: clearGender ? null : (gender ?? this.gender),
       birthDate: birthDate ?? this.birthDate,
       heightCm: heightCm ?? this.heightCm,
       weightKg: weightKg ?? this.weightKg,

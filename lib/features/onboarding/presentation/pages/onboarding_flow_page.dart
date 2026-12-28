@@ -14,6 +14,7 @@ import 'package:bloomi/features/onboarding/presentation/pages/plan_ready_page.da
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class OnboardingFlowPage extends StatefulWidget {
   const OnboardingFlowPage({
@@ -25,6 +26,36 @@ class OnboardingFlowPage extends StatefulWidget {
   final int initialStep;
   final bool isReinstall;
 
+  static String stepPrefKey(String userId, {bool isReinstall = false}) =>
+      'bloomi_onboarding_step_${isReinstall ? "reinstall_" : ""}$userId';
+
+  static int readSavedStep(String? userId, {bool isReinstall = false}) {
+    if (userId == null || userId.isEmpty) return 0;
+    try {
+      final prefs = sl<SharedPreferences>();
+      return prefs.getInt(stepPrefKey(userId, isReinstall: isReinstall)) ?? 0;
+    } catch (_) {
+      return 0;
+    }
+  }
+
+  static Future<void> saveStep(String? userId, int step, {bool isReinstall = false}) async {
+    if (userId == null || userId.isEmpty) return;
+    try {
+      final prefs = sl<SharedPreferences>();
+      await prefs.setInt(stepPrefKey(userId, isReinstall: isReinstall), step);
+    } catch (_) {}
+  }
+
+  static Future<void> clearSavedStep(String? userId) async {
+    if (userId == null || userId.isEmpty) return;
+    try {
+      final prefs = sl<SharedPreferences>();
+      await prefs.remove(stepPrefKey(userId, isReinstall: false));
+      await prefs.remove(stepPrefKey(userId, isReinstall: true));
+    } catch (_) {}
+  }
+
   @override
   State<OnboardingFlowPage> createState() => _OnboardingFlowPageState();
 }
@@ -32,6 +63,7 @@ class OnboardingFlowPage extends StatefulWidget {
 class _OnboardingFlowPageState extends State<OnboardingFlowPage> {
   late final PageController _pageController;
   late int _currentIndex;
+  String? _userId;
 
   int get _maxPageCount => widget.isReinstall ? 3 : 8;
 
@@ -39,8 +71,24 @@ class _OnboardingFlowPageState extends State<OnboardingFlowPage> {
   void initState() {
     super.initState();
     final maxIdx = _maxPageCount - 1;
-    _currentIndex = widget.initialStep.clamp(0, maxIdx);
+    _userId = context.read<AuthBloc>().state.user?.id;
+    int startStep = widget.initialStep;
+    if (startStep == 0) {
+      final saved = OnboardingFlowPage.readSavedStep(
+        _userId,
+        isReinstall: widget.isReinstall,
+      );
+      if (saved > 0) {
+        startStep = saved;
+      }
+    }
+    _currentIndex = startStep.clamp(0, maxIdx);
     _pageController = PageController(initialPage: _currentIndex);
+    OnboardingFlowPage.saveStep(
+      _userId,
+      _currentIndex,
+      isReinstall: widget.isReinstall,
+    );
   }
 
   @override
@@ -68,6 +116,7 @@ class _OnboardingFlowPageState extends State<OnboardingFlowPage> {
         _goToPage(2);
         return;
       } else {
+        OnboardingFlowPage.clearSavedStep(_userId);
         context.read<AuthBloc>().add(const AuthSetOnboardingCompletedRequested(true));
         context.go('/home');
         return;
@@ -147,6 +196,11 @@ class _OnboardingFlowPageState extends State<OnboardingFlowPage> {
                   physics: const NeverScrollableScrollPhysics(),
                   onPageChanged: (index) {
                     setState(() => _currentIndex = index);
+                    OnboardingFlowPage.saveStep(
+                      _userId ?? context.read<AuthBloc>().state.user?.id,
+                      index,
+                      isReinstall: widget.isReinstall,
+                    );
                   },
                   children: widget.isReinstall
                 ? [

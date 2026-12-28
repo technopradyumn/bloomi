@@ -8,10 +8,12 @@ import 'package:bloomi/features/health/presentation/pages/sleep_detail_page.dart
 import 'package:bloomi/features/health/presentation/pages/weight_body_page.dart';
 import 'package:bloomi/core/database/app_database.dart';
 import 'package:bloomi/features/health/presentation/pages/workout_editor_page.dart';
+import 'package:bloomi/features/health/presentation/pages/workout_log_page.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
-final List<RouteBase> healthRoutes = [
+List<RouteBase> buildHealthRoutes(GlobalKey<NavigatorState> rootKey) => [
   GoRoute(
     path: '/health',
     builder: (context, state) => BlocProvider<HealthBloc>(
@@ -21,6 +23,7 @@ final List<RouteBase> healthRoutes = [
     routes: [
       GoRoute(
         path: 'workout-editor',
+        parentNavigatorKey: rootKey,
         builder: (context, state) {
           final workout = state.extra as WorkoutLog?;
           return WorkoutEditorPage(existingWorkout: workout);
@@ -86,12 +89,12 @@ final List<RouteBase> healthRoutes = [
         },
       ),
       GoRoute(
-        path: 'sleep',
-        redirect: (context, state) => '/health/sleep-detail',
-      ),
-      GoRoute(
         path: 'workout',
-        redirect: (context, state) => '/workout',
+        parentNavigatorKey: rootKey,
+        builder: (context, state) => BlocProvider<HealthBloc>(
+          create: (_) => sl<HealthBloc>(),
+          child: const WorkoutLogPage(),
+        ),
       ),
       GoRoute(
         path: 'devices',

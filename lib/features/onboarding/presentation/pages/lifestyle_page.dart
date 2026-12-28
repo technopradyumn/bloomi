@@ -110,6 +110,8 @@ class _LifestylePageState extends State<LifestylePage> {
             ),
             body: SafeArea(
               top: widget.isStandalone,
+              bottom: true,
+              maintainBottomViewPadding: true,
               child: Column(
                 children: [
                   Expanded(
@@ -166,10 +168,16 @@ class _LifestylePageState extends State<LifestylePage> {
                                     ),
                                   ),
                                   const SizedBox(width: 8),
-                                  const FloatingIllustration(
-                                    child: HealthMetricAnimation(
-                                      metricType: 'vegetarian',
-                                      size: 38,
+                                  ClipRRect(
+                                    borderRadius: BorderRadius.circular(12),
+                                    child: Image.asset(
+                                      'assets/images/app_logo_512.png',
+                                      width: 38,
+                                      height: 38,
+                                      fit: BoxFit.cover,
+                                      errorBuilder: (_, _, _) => const FloatingIllustration(
+                                        child: HealthMetricAnimation(metricType: 'vegetarian', size: 38),
+                                      ),
                                     ),
                                   ),
                                 ],

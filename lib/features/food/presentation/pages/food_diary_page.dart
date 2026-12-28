@@ -6,7 +6,7 @@ import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:bloomi/core/constants/app_colors.dart';
 import 'package:bloomi/core/constants/app_spacing.dart';
 import 'package:bloomi/core/database/app_database.dart';
-import 'package:bloomi/core/widgets/bloomi_cupertino_picker.dart';
+import 'package:bloomi/core/widgets/bloomi_date_selector.dart';
 import 'package:bloomi/core/widgets/bloomi_overlays.dart';
 import 'package:bloomi/core/widgets/bloomi_pastel_ui.dart';
 import 'package:bloomi/core/widgets/meal_section_header.dart';
@@ -15,12 +15,14 @@ import 'package:bloomi/core/widgets/skeleton_loader.dart';
 import 'package:bloomi/features/food/data/models/nutrient_snapshot_model.dart';
 import 'package:bloomi/features/food/domain/entities/food_diary_state_entity.dart';
 import 'package:bloomi/features/food/presentation/bloc/food_bloc.dart';
+import 'package:bloomi/features/food/presentation/utils/food_date_helper.dart';
+import 'package:bloomi/features/auth/domain/repositories/auth_repository.dart';
 import 'package:bloomi/features/profile/domain/repositories/profile_repository.dart';
+import 'package:drift/drift.dart' as drift;
 import 'package:bloomi/services/billing/billing_service.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-import 'package:intl/intl.dart';
 
 class FoodDiaryPage extends StatefulWidget {
   const FoodDiaryPage({super.key});
@@ -202,7 +204,9 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
 
                               // Meal Suggestions Section (Premium)
                               if (_isPremium)
-                                const _DiaryMealSuggestionsSection()
+                                _DiaryMealSuggestionsSection(
+                                  selectedDate: selectedDate,
+                                )
                               else
                                 PremiumLockedTile(
                                   title: context.tr('plan_meal_suggestions'),
@@ -226,96 +230,34 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
   }
 
   Widget _buildDateStrip(BuildContext context, DateTime selectedDate) {
-    final now = DateTime.now();
-    final isToday =
-        selectedDate.year == now.year &&
-        selectedDate.month == now.month &&
-        selectedDate.day == now.day;
+    final db = sl<AppDatabase>();
+    final uid = sl<AuthRepository>().currentUserId;
+    final activeDatesStream = (db.select(db.mealLogs)
+          ..where((t) => t.userId.equals(uid) & t.deleted.equals(false)))
+        .watch();
 
-    final dateLabel = isToday
-        ? 'Today'
-        : DateFormat('EEE, d MMM').format(selectedDate);
-    final isDark = context.isDarkMode;
-    final accent = isDark ? const Color(0xFF34D399) : const Color(0xFF059669);
-
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(
-        AppSpacing.lg,
-        4,
-        AppSpacing.lg,
-        4,
-      ),
-      child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 4),
-        decoration: BoxDecoration(
-          color: context.appSurface,
-          borderRadius: BorderRadius.circular(20),
-          border: Border.all(
-            color: accent.withAlpha(isDark ? 55 : 65),
+    return StreamBuilder<List<MealLog>>(
+      stream: activeDatesStream,
+      builder: (context, snapshot) {
+        final activeDates = (snapshot.data ?? const <MealLog>[])
+            .map((m) => DateTime(m.date.year, m.date.month, m.date.day))
+            .toSet();
+        return BloomiDateSelector(
+          selectedDate: selectedDate,
+          activeDates: activeDates,
+          accentLight: const Color(0xFF059669),
+          accentDark: const Color(0xFF34D399),
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.lg,
+            4,
+            AppSpacing.lg,
+            6,
           ),
-          boxShadow: context.appCardShadow,
-        ),
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            IconButton(
-              icon: Icon(CupertinoIcons.chevron_left, color: context.appInk, size: 19),
-              onPressed: () {
-                context.read<FoodBloc>().add(
-                  const FoodDiaryPreviousDayRequested(),
-                );
-              },
-            ),
-            InkWell(
-              onTap: () async {
-                final picked = await BloomiCupertinoPicker.showDatePicker(
-                  context,
-                  initialDate: selectedDate,
-                  firstDate: DateTime(2020),
-                  lastDate: DateTime.now().add(const Duration(days: 365)),
-                  title: 'Select Diary Date',
-                );
-                if (picked != null && context.mounted) {
-                  context.read<FoodBloc>().add(FoodDiaryDateChanged(picked));
-                }
-              },
-              borderRadius: BorderRadius.circular(16),
-              child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-                decoration: BoxDecoration(
-                  color: accent.withAlpha(isDark ? 36 : 22),
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Row(
-                  children: [
-                    Icon(
-                      CupertinoIcons.calendar_today,
-                      size: 15,
-                      color: accent,
-                    ),
-                    const SizedBox(width: 7),
-                    Text(
-                      dateLabel,
-                      style: TextStyle(
-                        fontFamily: 'Baloo 2',
-                        fontWeight: FontWeight.w700,
-                        fontSize: 16,
-                        color: context.appInk,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-            IconButton(
-              icon: Icon(CupertinoIcons.chevron_right, color: context.appInk, size: 19),
-              onPressed: () {
-                context.read<FoodBloc>().add(const FoodDiaryNextDayRequested());
-              },
-            ),
-          ],
-        ),
-      ),
+          onDateSelected: (picked) {
+            context.read<FoodBloc>().add(FoodDiaryDateChanged(picked));
+          },
+        );
+      },
     );
   }
 
@@ -532,7 +474,10 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
             caloriesKcal: totals.calories,
             icon: icon,
             onAddPressed: () {
-              context.push('/food/add?mealType=$mealType');
+              final targetDate = context.read<FoodBloc>().state.selectedDate;
+              context.push(
+                '/food/add?mealType=$mealType${appendFoodDateQuery(targetDate)}',
+              );
             },
           ),
           if (meals.isEmpty) ...[
@@ -666,7 +611,7 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
                           ),
                           PopupMenuItem(
                             value: 'copy_tomorrow',
-                            child: Text(context.tr('food_edit_food')),
+                            child: Text(context.tr('food_copy_tomorrow')),
                           ),
                           PopupMenuItem(value: 'delete', child: Text(context.tr('delete'))),
                         ],
@@ -686,7 +631,9 @@ class _FoodDiaryPageState extends State<FoodDiaryPage> {
 /// Dedicated Meal Suggestions Widget shown exclusively on Food Diary screen.
 /// Randomizes food suggestions matching the user's saved dietary preference (veg, non-veg, vegan, etc.).
 class _DiaryMealSuggestionsSection extends StatefulWidget {
-  const _DiaryMealSuggestionsSection();
+  const _DiaryMealSuggestionsSection({required this.selectedDate});
+
+  final DateTime selectedDate;
 
   @override
   State<_DiaryMealSuggestionsSection> createState() =>
@@ -866,7 +813,7 @@ class _DiaryMealSuggestionsSectionState
                 onTap: () {
                   // Opens Food Detail in ADD mode with real accurate nutritional values
                   context.push(
-                    '/food/detail/${food.id}?mealType=lunch&name=${Uri.encodeComponent(food.name)}&kcal=${food.kcalPer100g}&p=${food.proteinPer100g}&c=${food.carbsPer100g}&f=${food.fatPer100g}&fib=${food.fibrePer100g}',
+                    '/food/detail/${food.id}?mealType=lunch${appendFoodDateQuery(widget.selectedDate)}&name=${Uri.encodeComponent(food.name)}&kcal=${food.kcalPer100g}&p=${food.proteinPer100g}&c=${food.carbsPer100g}&f=${food.fatPer100g}&fib=${food.fibrePer100g}',
                   );
                 },
                 leading: Container(
@@ -924,7 +871,7 @@ class _DiaryMealSuggestionsSectionState
                   ),
                   onPressed: () {
                     context.push(
-                      '/food/detail/${food.id}?mealType=lunch&name=${Uri.encodeComponent(food.name)}&kcal=${food.kcalPer100g}&p=${food.proteinPer100g}&c=${food.carbsPer100g}&f=${food.fatPer100g}&fib=${food.fibrePer100g}',
+                      '/food/detail/${food.id}?mealType=lunch${appendFoodDateQuery(widget.selectedDate)}&name=${Uri.encodeComponent(food.name)}&kcal=${food.kcalPer100g}&p=${food.proteinPer100g}&c=${food.carbsPer100g}&f=${food.fatPer100g}&fib=${food.fibrePer100g}',
                     );
                   },
                   child: Text(

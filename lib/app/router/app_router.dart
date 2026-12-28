@@ -168,7 +168,7 @@ GoRouter createRouter(AuthBloc authBloc) {
           // Tab 3: Health & Surroundings (Peach / Rose)
           StatefulShellBranch(
             routes: [
-              ...healthRoutes,
+              ...buildHealthRoutes(rootNavigatorKey),
               ...surroundingsRoutes,
             ],
           ),
