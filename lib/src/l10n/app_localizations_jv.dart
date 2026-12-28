@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get offline => 'Mode Offline';
 
   @override
-  String get offline_sub => 'Owah-owahan bakal diselarasake yen disambungake maneh';
+  String get offline_sub =>
+      'Owah-owahan bakal diselarasake yen disambungake maneh';
 
   @override
   String get undo => 'batalaken';
@@ -355,13 +357,16 @@ class AppLocalizationsJv extends AppLocalizations {
   String get food_total_calories => 'Total Kalori';
 
   @override
-  String get food_empty_meal => 'Durung ana panganan sing dicathet kanggo panganan iki';
+  String get food_empty_meal =>
+      'Durung ana panganan sing dicathet kanggo panganan iki';
 
   @override
-  String get food_empty_diary => 'Ora ana panganan sing dicathet kanggo dina iki';
+  String get food_empty_diary =>
+      'Ora ana panganan sing dicathet kanggo dina iki';
 
   @override
-  String get food_log_first_meal => 'Tutul + kanggo mlebu panganan sing enak pertama';
+  String get food_log_first_meal =>
+      'Tutul + kanggo mlebu panganan sing enak pertama';
 
   @override
   String get food_quick_add => 'Tambah cepet';
@@ -388,7 +393,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get food_macro_summary => 'Risak Macronutrient';
 
   @override
-  String get food_delete_meal_confirm => 'Apa sampeyan yakin pengin mbusak item iki?';
+  String get food_delete_meal_confirm =>
+      'Apa sampeyan yakin pengin mbusak item iki?';
 
   @override
   String get food_item_deleted => 'Item panganan dibusak';
@@ -423,7 +429,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get foodSearch_popular => 'Masakan Popular';
 
   @override
-  String get foodSearch_no_results => 'Ora ana panganan sing cocog karo telusuran sampeyan';
+  String get foodSearch_no_results =>
+      'Ora ana panganan sing cocog karo telusuran sampeyan';
 
   @override
   String get barcode_title => 'Barcode Scanner';
@@ -435,7 +442,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get barcode_not_found => 'Produk ora ditemokake ing database';
 
   @override
-  String get barcode_premium_feature => 'Pemindaian barcode kasedhiya karo Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Pemindaian barcode kasedhiya karo Bloomi Pro';
 
   @override
   String get camera_title => 'Scanner Pangan AI';
@@ -498,7 +506,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get water_custom_amount => 'Jumlah Custom';
 
   @override
-  String get water_reminder_tip => 'Ngombe banyu kanthi rutin sedina muput kanggo energi sing tetep.';
+  String get water_reminder_tip =>
+      'Ngombe banyu kanthi rutin sedina muput kanggo energi sing tetep.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +676,50 @@ class AppLocalizationsJv extends AppLocalizations {
   String get appearance_theme => 'Penampilan & Tema';
 
   @override
-  String get appearance_theme_sub => 'Peteng, Cahya, Mode Sistem & Pilihan Latar Belakang Aplikasi';
+  String get appearance_theme_sub =>
+      'Peteng, Cahya, Mode Sistem & Pilihan Latar Belakang Aplikasi';
 
   @override
   String get permissions => 'Idin & Akses Sistem';
 
   @override
-  String get permissions_sub => 'Health Connect, Step Sensors, GPS, Notifikasi & Kamera';
+  String get permissions_sub =>
+      'Health Connect, Step Sensors, GPS, Notifikasi & Kamera';
 
   @override
   String get reminders_notifications => 'Pangeling & Kabar';
 
   @override
-  String get reminders_sub => 'Wektu mangan, banyu, check-in bobot & pangeling wektu turu';
+  String get reminders_sub =>
+      'Wektu mangan, banyu, check-in bobot & pangeling wektu turu';
 
   @override
   String get units_of_measurement => 'Unit pangukuran';
 
   @override
-  String get units_sub => 'Metrik (kg, cm, ml, km) utawa Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrik (kg, cm, ml, km) utawa Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Basa App';
 
   @override
-  String get language_sub => 'Inggris, हिन्दी (Hindi), Hinglish & 195+ basa global';
+  String get language_sub =>
+      'Inggris, हिन्दी (Hindi), Hinglish & 195+ basa global';
 
   @override
   String get home_screen_widgets => 'Widget Layar Ngarep';
 
   @override
-  String get widgets_sub => 'Widget Android Langsung: Hub, Langkah, Banyu, Nutrisi & Maskot';
+  String get widgets_sub =>
+      'Widget Android Langsung: Hub, Langkah, Banyu, Nutrisi & Maskot';
 
   @override
   String get wear_os_watch_app => 'Aplikasi Watch OS Wear';
 
   @override
-  String get wear_os_sub => 'Pendamping Smartwatch, ubin, komplikasi & vital langsung';
+  String get wear_os_sub =>
+      'Pendamping Smartwatch, ubin, komplikasi & vital langsung';
 
   @override
   String get goals_wellness => 'TUJUAN & KESEHATAN';
@@ -712,13 +728,15 @@ class AppLocalizationsJv extends AppLocalizations {
   String get nutrition_targets => 'Sasaran Nutrisi & Split Makro';
 
   @override
-  String get nutrition_targets_sub => 'Target kalori, protein, karbohidrat, lemak & banyu';
+  String get nutrition_targets_sub =>
+      'Target kalori, protein, karbohidrat, lemak & banyu';
 
   @override
   String get weekly_recap => 'Rekap Kesehatan Mingguan';
 
   @override
-  String get weekly_recap_sub => 'Rata-rata kalori 7 dina, rasio makro & dina paling apik';
+  String get weekly_recap_sub =>
+      'Rata-rata kalori 7 dina, rasio makro & dina paling apik';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones';
@@ -733,19 +751,22 @@ class AppLocalizationsJv extends AppLocalizations {
   String get devices_hub => 'Piranti & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Lingkungan & Cuaca';
 
   @override
-  String get surroundings_sub => 'Kualitas udara (AQI), indeks UV & tips hidrasi cuaca';
+  String get surroundings_sub =>
+      'Kualitas udara (AQI), indeks UV & tips hidrasi cuaca';
 
   @override
   String get bloomi_pro => 'Langganan Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Pelatih Rencana AI, 5 widget layar ngarep & pelacakan vital';
+  String get bloomi_pro_sub =>
+      'Pelatih Rencana AI, 5 widget layar ngarep & pelacakan vital';
 
   @override
   String get about_security => 'Babagan & KEAMANAN';
@@ -772,10 +793,12 @@ class AppLocalizationsJv extends AppLocalizations {
   String get delete_account => 'Mbusak Akun & Data';
 
   @override
-  String get delete_account_sub => 'Mbusak data SQLite lokal lan serep awan sing ora bisa dibatalake';
+  String get delete_account_sub =>
+      'Mbusak data SQLite lokal lan serep awan sing ora bisa dibatalake';
 
   @override
-  String get healthy_habits => 'Mbangun kabiasaan sehat sing lembut lan langgeng';
+  String get healthy_habits =>
+      'Mbangun kabiasaan sehat sing lembut lan langgeng';
 
   @override
   String get all_logs => 'Data & Log sing Dilacak';
@@ -790,7 +813,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get no_matching_languages => 'Ora ditemokake basa sing cocog';
 
   @override
-  String get try_searching => 'Coba goleki nganggo aksara asli utawa ejaan Inggris';
+  String get try_searching =>
+      'Coba goleki nganggo aksara asli utawa ejaan Inggris';
 
   @override
   String get partially_translated => 'Diterjemahake sebagian';
@@ -819,7 +843,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get surroundings_humidity => 'Kelembapan';
 
   @override
-  String get surroundings_hydration_advice => 'Tetep terhidrasi kanthi apik ing kahanan cuaca saiki.';
+  String get surroundings_hydration_advice =>
+      'Tetep terhidrasi kanthi apik ing kahanan cuaca saiki.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +940,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get onboard_welcome => 'Sugeng rawuh ing Bloomi';
 
   @override
-  String get onboard_sub => 'Rekan kesehatan lan nutrisi sing grapyak lan offline.';
+  String get onboard_sub =>
+      'Rekan kesehatan lan nutrisi sing grapyak lan offline.';
 
   @override
   String get onboard_get_started => 'Miwiti';
@@ -951,13 +977,15 @@ class AppLocalizationsJv extends AppLocalizations {
   String get onboard_permissions_title => 'Idin & Akses Sistem';
 
   @override
-  String get onboard_permissions_sub => 'Menehi akses menyang sinkronisasi langkah, latihan, lan pangeling.';
+  String get onboard_permissions_sub =>
+      'Menehi akses menyang sinkronisasi langkah, latihan, lan pangeling.';
 
   @override
   String get onboard_plan_ready_title => 'Rencana Khusus Sampeyan Siap!';
 
   @override
-  String get onboard_plan_ready_sub => 'Kita nggawe peta dalan nutrisi lan kesehatan sing lembut, khusus kanggo sampeyan.';
+  String get onboard_plan_ready_sub =>
+      'Kita nggawe peta dalan nutrisi lan kesehatan sing lembut, khusus kanggo sampeyan.';
 
   @override
   String get onboard_enter_bloomi => 'Mlebu Bloomi';
@@ -1044,7 +1072,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get home_health_permission_req => 'Health Connect Idin dibutuhake';
 
   @override
-  String get home_health_permission_desc => 'Bloomi mbutuhake ijin Health Connect kanggo narik langkah nyata, detak jantung, lan nyelarasake widget omah seluler ing wektu nyata.';
+  String get home_health_permission_desc =>
+      'Bloomi mbutuhake ijin Health Connect kanggo narik langkah nyata, detak jantung, lan nyelarasake widget omah seluler ing wektu nyata.';
 
   @override
   String get home_allow_health => 'Allow Health Connect';
@@ -1081,7 +1110,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get home_details => 'Rincian';
 
   @override
-  String get home_upgrade_plan_desc => 'Nganyarke kanggo mbukak kunci target saben dina sing dipersonalisasi & rencana AI';
+  String get home_upgrade_plan_desc =>
+      'Nganyarke kanggo mbukak kunci target saben dina sing dipersonalisasi & rencana AI';
 
   @override
   String get home_unlock => 'Mbukak kunci 👑';
@@ -1117,13 +1147,15 @@ class AppLocalizationsJv extends AppLocalizations {
   String get food_recipe_per_serving => 'Per porsi Nutrisi';
 
   @override
-  String get food_recipe_saved_toast => 'Panganan khusus disimpen kanthi sukses!';
+  String get food_recipe_saved_toast =>
+      'Panganan khusus disimpen kanthi sukses!';
 
   @override
   String get food_barcode_found => 'Produk Ditemokake!';
 
   @override
-  String get food_barcode_not_found_desc => 'Kita ora bisa nemokake barcode iki ing database mbukak. Sampeyan bisa nambah minangka panganan adat.';
+  String get food_barcode_not_found_desc =>
+      'Kita ora bisa nemokake barcode iki ing database mbukak. Sampeyan bisa nambah minangka panganan adat.';
 
   @override
   String get food_add_custom_btn => 'Tambah Panganan Custom';
@@ -1135,7 +1167,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get food_review_items => 'Deleng Panganan sing Dideteksi';
 
   @override
-  String get food_review_hint => 'Nyetel jumlah utawa mbusak item sing ora dingerteni';
+  String get food_review_hint =>
+      'Nyetel jumlah utawa mbusak item sing ora dingerteni';
 
   @override
   String get food_log_selected => 'Log Panganan sing Dipilih';
@@ -1147,7 +1180,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get food_recent_title => 'Panganan Anyar';
 
   @override
-  String get food_no_favourites => 'Durung ana panganan favorit. Tutul ati ing panganan apa wae kanggo disimpen ing kene.';
+  String get food_no_favourites =>
+      'Durung ana panganan favorit. Tutul ati ing panganan apa wae kanggo disimpen ing kene.';
 
   @override
   String get food_no_recents => 'Ora ana panganan sing bubar mlebu.';
@@ -1200,7 +1234,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get water_intake_history => 'Banyu Log Dina iki';
 
   @override
-  String get water_no_logs_today => 'Dina iki durung ana banyu. Hydrate lan tutul tombol nambah cepet!';
+  String get water_no_logs_today =>
+      'Dina iki durung ana banyu. Hydrate lan tutul tombol nambah cepet!';
 
   @override
   String get water_adjust_goal => 'Nyetel Sasaran Saben';
@@ -1236,7 +1271,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get health_history_trends => 'Trends Sajarah';
 
   @override
-  String get health_sync_success => 'Data kesehatan disinkronake kanthi sukses!';
+  String get health_sync_success =>
+      'Data kesehatan disinkronake kanthi sukses!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1308,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get health_devices_title => 'Piranti sing disambungake & Wearables';
 
   @override
-  String get health_devices_desc => 'Ngatur jam tangan pinter sing dipasangake, pelacak fitness, lan sensor kesehatan.';
+  String get health_devices_desc =>
+      'Ngatur jam tangan pinter sing dipasangake, pelacak fitness, lan sensor kesehatan.';
 
   @override
   String get health_workout_editor_title => 'Sunting Latihan';
@@ -1357,7 +1394,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get profile_gender_other => 'Liyane / Luwih seneng ora ngomong';
 
   @override
-  String get profile_activity_sedentary => 'Sedentary (Sedikit utawa ora olahraga)';
+  String get profile_activity_sedentary =>
+      'Sedentary (Sedikit utawa ora olahraga)';
 
   @override
   String get profile_activity_light => 'Aktif entheng (1-3 dina / minggu)';
@@ -1372,13 +1410,15 @@ class AppLocalizationsJv extends AppLocalizations {
   String get settings_wear_os_header => 'Aplikasi Wear OS Companion';
 
   @override
-  String get settings_wear_os_desc => 'Pasang kothak Bloomi lan komplikasi ing jam tangan Wear OS kanggo ndeleng kalori, banyu, lan langkah.';
+  String get settings_wear_os_desc =>
+      'Pasang kothak Bloomi lan komplikasi ing jam tangan Wear OS kanggo ndeleng kalori, banyu, lan langkah.';
 
   @override
   String get settings_widgets_header => 'Widget Android Interaktif';
 
   @override
-  String get settings_widgets_desc => 'Pin widget wektu nyata ing layar ngarep piranti kanggo nganyari cepet.';
+  String get settings_widgets_desc =>
+      'Pin widget wektu nyata ing layar ngarep piranti kanggo nganyari cepet.';
 
   @override
   String get settings_about_header => 'Babagan Bloomi';
@@ -1402,7 +1442,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get settings_delete_header => 'Mbusak Akun & Data';
 
   @override
-  String get settings_delete_warning => 'Tumindak iki ora bisa dibatalake. Kabeh dhaharan, latian, vital, lan profil bakal dibusak kanthi permanen.';
+  String get settings_delete_warning =>
+      'Tumindak iki ora bisa dibatalake. Kabeh dhaharan, latian, vital, lan profil bakal dibusak kanthi permanen.';
 
   @override
   String get settings_delete_confirm_btn => 'Mbusak permanen';
@@ -1411,7 +1452,8 @@ class AppLocalizationsJv extends AppLocalizations {
   String get onboard_welcome_headline => 'Sugeng rawuh ing Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Pelacakan kesehatan sing lembut lan eling sing dirancang kanggo urip sampeyan.';
+  String get onboard_welcome_tagline =>
+      'Pelacakan kesehatan sing lembut lan eling sing dirancang kanggo urip sampeyan.';
 
   @override
   String get onboard_step_about => 'Babagan Sampeyan';
@@ -1450,25 +1492,29 @@ class AppLocalizationsJv extends AppLocalizations {
   String get notif_channel_hydration_name => 'Nudges Hidrasi';
 
   @override
-  String get notif_channel_hydration_desc => 'Pangeling banyu sing lembut sedina muput';
+  String get notif_channel_hydration_desc =>
+      'Pangeling banyu sing lembut sedina muput';
 
   @override
   String get notif_channel_nutrition_name => 'Pangeling-eling Pangan & Nutrisi';
 
   @override
-  String get notif_channel_nutrition_desc => 'Tandha pangeling sarapan, nedha awan lan nedha bengi';
+  String get notif_channel_nutrition_desc =>
+      'Tandha pangeling sarapan, nedha awan lan nedha bengi';
 
   @override
   String get notif_channel_steps_name => 'Langkah Milestones';
 
   @override
-  String get notif_channel_steps_desc => 'Perayaan nalika nggayuh target langkah saben dina';
+  String get notif_channel_steps_desc =>
+      'Perayaan nalika nggayuh target langkah saben dina';
 
   @override
   String get notif_channel_vitals_name => 'Pemeriksaan Kesehatan & Vital';
 
   @override
-  String get notif_channel_vitals_desc => 'Pangeling-eling bobot lan wektu turu';
+  String get notif_channel_vitals_desc =>
+      'Pangeling-eling bobot lan wektu turu';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

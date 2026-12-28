@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get offline => 'Офлајн режим';
 
   @override
-  String get offline_sub => 'Промените ќе се синхронизираат откако повторно ќе се поврзат';
+  String get offline_sub =>
+      'Промените ќе се синхронизираат откако повторно ќе се поврзат';
 
   @override
   String get undo => 'Врати';
@@ -301,7 +303,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get home_insights_title => 'Денешни увиди';
 
   @override
-  String get home_quote => 'Малите здрави избори создаваат расцутени трансформации.';
+  String get home_quote =>
+      'Малите здрави избори создаваат расцутени трансформации.';
 
   @override
   String get home_ai_coach_tip => 'Тренер за вештачка интелигенција на Блуми';
@@ -361,7 +364,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get food_empty_diary => 'Нема пријавени оброци за овој ден';
 
   @override
-  String get food_log_first_meal => 'Допрете + за да го најавите вашиот прв вкусен оброк';
+  String get food_log_first_meal =>
+      'Допрете + за да го најавите вашиот прв вкусен оброк';
 
   @override
   String get food_quick_add => 'Брзо додавање';
@@ -388,7 +392,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get food_macro_summary => 'Распаѓање на макронутриенти';
 
   @override
-  String get food_delete_meal_confirm => 'Дали сте сигурни дека сакате да ја отстраните оваа ставка?';
+  String get food_delete_meal_confirm =>
+      'Дали сте сигурни дека сакате да ја отстраните оваа ставка?';
 
   @override
   String get food_item_deleted => 'Прехранбениот производ е отстранет';
@@ -423,7 +428,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get foodSearch_popular => 'Популарни јадења';
 
   @override
-  String get foodSearch_no_results => 'Нема храна што одговара на вашето пребарување';
+  String get foodSearch_no_results =>
+      'Нема храна што одговара на вашето пребарување';
 
   @override
   String get barcode_title => 'Баркод скенер';
@@ -432,10 +438,12 @@ class AppLocalizationsMk extends AppLocalizations {
   String get barcode_align => 'Порамнете го бар-кодот во рамката на камерата';
 
   @override
-  String get barcode_not_found => 'Производот не е пронајден во базата на податоци';
+  String get barcode_not_found =>
+      'Производот не е пронајден во базата на податоци';
 
   @override
-  String get barcode_premium_feature => 'Скенирањето баркод е достапно со Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Скенирањето баркод е достапно со Bloomi Pro';
 
   @override
   String get camera_title => 'Скенер за храна со вештачка интелигенција';
@@ -498,7 +506,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get water_custom_amount => 'Прилагодена сума';
 
   @override
-  String get water_reminder_tip => 'Пијте вода редовно во текот на денот за стабилна енергија.';
+  String get water_reminder_tip =>
+      'Пијте вода редовно во текот на денот за стабилна енергија.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -613,7 +622,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get plan_healthy_habits => 'Здрави навики и совети';
 
   @override
-  String get plan_coach_advice => 'Препораки за тренер на Блуми со вештачка интелигенција';
+  String get plan_coach_advice =>
+      'Препораки за тренер на Блуми со вештачка интелигенција';
 
   @override
   String get plan_generated_title => 'Персонализиран дневен распоред';
@@ -667,43 +677,50 @@ class AppLocalizationsMk extends AppLocalizations {
   String get appearance_theme => 'Изглед и тема';
 
   @override
-  String get appearance_theme_sub => 'Темно, светло, системски режим и опции за заднина на апликации';
+  String get appearance_theme_sub =>
+      'Темно, светло, системски режим и опции за заднина на апликации';
 
   @override
   String get permissions => 'Дозволи и пристап до системот';
 
   @override
-  String get permissions_sub => 'Health Connect, сензори за чекори, GPS, известувања и камера';
+  String get permissions_sub =>
+      'Health Connect, сензори за чекори, GPS, известувања и камера';
 
   @override
   String get reminders_notifications => 'Потсетници и известувања';
 
   @override
-  String get reminders_sub => 'Време на оброци, вода, проверка на тежината и потсетници пред спиење';
+  String get reminders_sub =>
+      'Време на оброци, вода, проверка на тежината и потсетници пред спиење';
 
   @override
   String get units_of_measurement => 'Мерни единици';
 
   @override
-  String get units_sub => 'Метрички (kg, cm, ml, km) или Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Метрички (kg, cm, ml, km) или Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Јазик на апликацијата';
 
   @override
-  String get language_sub => 'англиски, हिन्दी (хинди), хинглишки и над 195 глобални јазици';
+  String get language_sub =>
+      'англиски, हिन्दी (хинди), хинглишки и над 195 глобални јазици';
 
   @override
   String get home_screen_widgets => 'Додатоци на почетниот екран';
 
   @override
-  String get widgets_sub => 'Виџети за Android во живо: Hub, Steps, Water, Nutrition и Mascot';
+  String get widgets_sub =>
+      'Виџети за Android во живо: Hub, Steps, Water, Nutrition и Mascot';
 
   @override
   String get wear_os_watch_app => 'Носете OS Watch App';
 
   @override
-  String get wear_os_sub => 'Придружник на паметен часовник, плочки, компликации и витални елементи во живо';
+  String get wear_os_sub =>
+      'Придружник на паметен часовник, плочки, компликации и витални елементи во живо';
 
   @override
   String get goals_wellness => 'Увиди за ЦЕЛИ И ВЕЛНЕС';
@@ -712,13 +729,15 @@ class AppLocalizationsMk extends AppLocalizations {
   String get nutrition_targets => 'Цели за исхрана и макро поделба';
 
   @override
-  String get nutrition_targets_sub => 'Цел на калории, протеини, јаглехидрати, масти и вода';
+  String get nutrition_targets_sub =>
+      'Цел на калории, протеини, јаглехидрати, масти и вода';
 
   @override
   String get weekly_recap => 'Неделен Wellness Recap';
 
   @override
-  String get weekly_recap_sub => '7-дневен просек на калории, макро сооднос и најдобар ден';
+  String get weekly_recap_sub =>
+      '7-дневен просек на калории, макро сооднос и најдобар ден';
 
   @override
   String get streaks_milestones => 'Низи и пресвртници';
@@ -733,19 +752,22 @@ class AppLocalizationsMk extends AppLocalizations {
   String get devices_hub => 'Уреди и центар за паметни часовници';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Околината и времето';
 
   @override
-  String get surroundings_sub => 'Квалитет на воздухот (AQI), УВ индекс и совети за хидратација на времето';
+  String get surroundings_sub =>
+      'Квалитет на воздухот (AQI), УВ индекс и совети за хидратација на времето';
 
   @override
   String get bloomi_pro => 'Претплата на Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Тренер за план за вештачка интелигенција, 5 графички контроли за почетниот екран и следење на витални елементи';
+  String get bloomi_pro_sub =>
+      'Тренер за план за вештачка интелигенција, 5 графички контроли за почетниот екран и следење на витални елементи';
 
   @override
   String get about_security => 'ЗА И БЕЗБЕДНОСТ';
@@ -760,19 +782,22 @@ class AppLocalizationsMk extends AppLocalizations {
   String get privacy_policy => 'Политика за приватност';
 
   @override
-  String get privacy_policy_sub => 'Офлајн-прво, архитектура на податоци на уредот';
+  String get privacy_policy_sub =>
+      'Офлајн-прво, архитектура на податоци на уредот';
 
   @override
   String get terms_conditions => 'Услови и правила';
 
   @override
-  String get terms_conditions_sub => 'Услови за користење и упатства за здравје';
+  String get terms_conditions_sub =>
+      'Услови за користење и упатства за здравје';
 
   @override
   String get delete_account => 'Избришете сметка и податоци';
 
   @override
-  String get delete_account_sub => 'Неповратно избришете ги локалните SQLite податоци и резервните копии на облакот';
+  String get delete_account_sub =>
+      'Неповратно избришете ги локалните SQLite податоци и резервните копии на облакот';
 
   @override
   String get healthy_habits => 'Изградете нежни, трајни велнес навики';
@@ -790,7 +815,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get no_matching_languages => 'Не се најдени јазици што се совпаѓаат';
 
   @override
-  String get try_searching => 'Обидете се да пребарувате по мајчин или англиски правопис';
+  String get try_searching =>
+      'Обидете се да пребарувате по мајчин или англиски правопис';
 
   @override
   String get partially_translated => 'Делумно преведено';
@@ -819,7 +845,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get surroundings_humidity => 'Влажност';
 
   @override
-  String get surroundings_hydration_advice => 'Останете добро хидрирани во моменталните временски услови.';
+  String get surroundings_hydration_advice =>
+      'Останете добро хидрирани во моменталните временски услови.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +942,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get onboard_welcome => 'Добредојдовте во Bloomi';
 
   @override
-  String get onboard_sub => 'Ваш пријателски, офлајн придружник за здравје и исхрана.';
+  String get onboard_sub =>
+      'Ваш пријателски, офлајн придружник за здравје и исхрана.';
 
   @override
   String get onboard_get_started => 'Започнете';
@@ -951,13 +979,15 @@ class AppLocalizationsMk extends AppLocalizations {
   String get onboard_permissions_title => 'Дозволи и пристап до системот';
 
   @override
-  String get onboard_permissions_sub => 'Дозволете пристап до чекори за синхронизација, вежбање и потсетници.';
+  String get onboard_permissions_sub =>
+      'Дозволете пристап до чекори за синхронизација, вежбање и потсетници.';
 
   @override
   String get onboard_plan_ready_title => 'Вашиот сопствен план е подготвен!';
 
   @override
-  String get onboard_plan_ready_sub => 'Направивме нежен, персонализиран патоказ за исхрана и здравје само за вас.';
+  String get onboard_plan_ready_sub =>
+      'Направивме нежен, персонализиран патоказ за исхрана и здравје само за вас.';
 
   @override
   String get onboard_enter_bloomi => 'Влезете во Bloomi';
@@ -1041,10 +1071,12 @@ class AppLocalizationsMk extends AppLocalizations {
   String get home_unable_load => 'Не може да се вчита контролната табла';
 
   @override
-  String get home_health_permission_req => 'Потребна е дозвола за Health Connect';
+  String get home_health_permission_req =>
+      'Потребна е дозвола за Health Connect';
 
   @override
-  String get home_health_permission_desc => 'Bloomi бара дозвола за Health Connect за да повлече вистински чекори, отчукувањата на срцето и да ги синхронизира виџетите од мобилниот дом во реално време.';
+  String get home_health_permission_desc =>
+      'Bloomi бара дозвола за Health Connect за да повлече вистински чекори, отчукувањата на срцето и да ги синхронизира виџетите од мобилниот дом во реално време.';
 
   @override
   String get home_allow_health => 'Дозволете Health Connect';
@@ -1081,7 +1113,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get home_details => 'Детали';
 
   @override
-  String get home_upgrade_plan_desc => 'Надградете за да отклучите персонализирани дневни цели и план за вештачка интелигенција';
+  String get home_upgrade_plan_desc =>
+      'Надградете за да отклучите персонализирани дневни цели и план за вештачка интелигенција';
 
   @override
   String get home_unlock => 'Отклучи 👑';
@@ -1117,13 +1150,15 @@ class AppLocalizationsMk extends AppLocalizations {
   String get food_recipe_per_serving => 'Исхрана по порција';
 
   @override
-  String get food_recipe_saved_toast => 'Прилагодената храна е успешно зачувана!';
+  String get food_recipe_saved_toast =>
+      'Прилагодената храна е успешно зачувана!';
 
   @override
   String get food_barcode_found => 'Пронајден производ!';
 
   @override
-  String get food_barcode_not_found_desc => 'Не можевме да го најдеме овој баркод во отворената база на податоци. Можете да го додадете како прилагодена храна.';
+  String get food_barcode_not_found_desc =>
+      'Не можевме да го најдеме овој баркод во отворената база на податоци. Можете да го додадете како прилагодена храна.';
 
   @override
   String get food_add_custom_btn => 'Додадете прилагодена храна';
@@ -1135,7 +1170,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get food_review_items => 'Прегледајте ја откриената храна';
 
   @override
-  String get food_review_hint => 'Прилагодете ги количините или отстранете ги сите непризнаени ставки';
+  String get food_review_hint =>
+      'Прилагодете ги количините или отстранете ги сите непризнаени ставки';
 
   @override
   String get food_log_selected => 'Пријавете ја избраната храна';
@@ -1147,7 +1183,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get food_recent_title => 'Неодамнешна храна';
 
   @override
-  String get food_no_favourites => 'Сè уште нема омилена храна. Допрете го срцето на која било храна за да заштедите овде.';
+  String get food_no_favourites =>
+      'Сè уште нема омилена храна. Допрете го срцето на која било храна за да заштедите овде.';
 
   @override
   String get food_no_recents => 'Не е пронајдена неодамна евидентирана храна.';
@@ -1200,7 +1237,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get water_intake_history => 'Денешни водни трупци';
 
   @override
-  String get water_no_logs_today => 'Денеска сè уште нема најавена вода. Хидрирајте и допрете копче за брзо додавање!';
+  String get water_no_logs_today =>
+      'Денеска сè уште нема најавена вода. Хидрирајте и допрете копче за брзо додавање!';
 
   @override
   String get water_adjust_goal => 'Прилагодете ја дневната цел';
@@ -1236,7 +1274,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get health_history_trends => 'Историски трендови';
 
   @override
-  String get health_sync_success => 'Здравствените податоци успешно се синхронизираат!';
+  String get health_sync_success =>
+      'Здравствените податоци успешно се синхронизираат!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1311,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get health_devices_title => 'Поврзани уреди и уреди за носење';
 
   @override
-  String get health_devices_desc => 'Управувајте со спарени паметни часовници, фитнес тракери и здравствени сензори.';
+  String get health_devices_desc =>
+      'Управувајте со спарени паметни часовници, фитнес тракери и здравствени сензори.';
 
   @override
   String get health_workout_editor_title => 'Уреди вежбање';
@@ -1372,13 +1412,15 @@ class AppLocalizationsMk extends AppLocalizations {
   String get settings_wear_os_header => 'Носете OS Companion апликација';
 
   @override
-  String get settings_wear_os_desc => 'Инсталирајте ја плочката и компликацијата Bloomi на вашиот часовник Wear OS за да погледнете во калориите, водата и чекорите.';
+  String get settings_wear_os_desc =>
+      'Инсталирајте ја плочката и компликацијата Bloomi на вашиот часовник Wear OS за да погледнете во калориите, водата и чекорите.';
 
   @override
   String get settings_widgets_header => 'Интерактивни додатоци за Android';
 
   @override
-  String get settings_widgets_desc => 'Закачете виџети во реално време на почетниот екран на вашиот уред за инстант ажурирања.';
+  String get settings_widgets_desc =>
+      'Закачете виџети во реално време на почетниот екран на вашиот уред за инстант ажурирања.';
 
   @override
   String get settings_about_header => 'За Блуми';
@@ -1390,7 +1432,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get settings_about_build => 'Изградба на 100';
 
   @override
-  String get settings_about_credits => 'Создаден со грижа за внимателен, здрав живот.';
+  String get settings_about_credits =>
+      'Создаден со грижа за внимателен, здрав живот.';
 
   @override
   String get settings_terms_header => 'Услови и правила';
@@ -1402,7 +1445,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get settings_delete_header => 'Избришете сметка и податоци';
 
   @override
-  String get settings_delete_warning => 'Ова дејство не може да се врати. Сите ваши оброци, тренинзи, витални елементи и профил ќе бидат трајно избришани.';
+  String get settings_delete_warning =>
+      'Ова дејство не може да се врати. Сите ваши оброци, тренинзи, витални елементи и профил ќе бидат трајно избришани.';
 
   @override
   String get settings_delete_confirm_btn => 'Избриши трајно';
@@ -1411,7 +1455,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get onboard_welcome_headline => 'Добредојдовте во Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Нежно, внимателно следење на здравјето дизајнирано околу вашиот живот.';
+  String get onboard_welcome_tagline =>
+      'Нежно, внимателно следење на здравјето дизајнирано околу вашиот живот.';
 
   @override
   String get onboard_step_about => 'За тебе';
@@ -1450,25 +1495,29 @@ class AppLocalizationsMk extends AppLocalizations {
   String get notif_channel_hydration_name => 'Напојувања за хидратација';
 
   @override
-  String get notif_channel_hydration_desc => 'Нежни потсетници за вода во текот на денот';
+  String get notif_channel_hydration_desc =>
+      'Нежни потсетници за вода во текот на денот';
 
   @override
   String get notif_channel_nutrition_name => 'Потсетници за оброци и исхрана';
 
   @override
-  String get notif_channel_nutrition_desc => 'Предупредувања за потсетник за појадок, ручек и вечера';
+  String get notif_channel_nutrition_desc =>
+      'Предупредувања за потсетник за појадок, ручек и вечера';
 
   @override
   String get notif_channel_steps_name => 'Чекор пресвртници';
 
   @override
-  String get notif_channel_steps_desc => 'Прослави кога се постигнуваат дневни цели';
+  String get notif_channel_steps_desc =>
+      'Прослави кога се постигнуваат дневни цели';
 
   @override
   String get notif_channel_vitals_name => 'Здравствени и витални проверки';
 
   @override
-  String get notif_channel_vitals_desc => 'Потсетници за намалување на тежината и пред спиење';
+  String get notif_channel_vitals_desc =>
+      'Потсетници за намалување на тежината и пред спиење';
 
   @override
   String get notif_action_log_water => '💧 Дневник +250мл';

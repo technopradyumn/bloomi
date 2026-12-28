@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get home_insights_title => 'Faandaare hannde';
 
   @override
-  String get home_quote => 'Suɓngooji celluɗi tokoosi ina ngadda waylooji ɓuuɓɗi.';
+  String get home_quote =>
+      'Suɓngooji celluɗi tokoosi ina ngadda waylooji ɓuuɓɗi.';
 
   @override
   String get home_ai_coach_tip => 'Koolaaɗo kuuɓal AI Bloomi';
@@ -361,7 +363,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get food_empty_diary => 'Alaa nyaamdu logginaa ngam ñalngu nguu';
 
   @override
-  String get food_log_first_meal => 'Tappu + ngam winndude ñaamdu maa adanndu welndu';
+  String get food_log_first_meal =>
+      'Tappu + ngam winndude ñaamdu maa adanndu welndu';
 
   @override
   String get food_quick_add => 'Ɓeydu Jaawndu';
@@ -388,7 +391,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get food_macro_summary => 'Feccere e ñamri makro';
 
   @override
-  String get food_delete_meal_confirm => 'Aɗa sikki aɗa yiɗi ittude ndee huunde?';
+  String get food_delete_meal_confirm =>
+      'Aɗa sikki aɗa yiɗi ittude ndee huunde?';
 
   @override
   String get food_item_deleted => 'Geɗel nguura ittaama';
@@ -498,7 +502,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get water_custom_amount => 'Limre Aada';
 
   @override
-  String get water_reminder_tip => 'Yar ndiyam e kala sahaa e nder ñalawma ngam heɓde semmbe tiiɗɗo.';
+  String get water_reminder_tip =>
+      'Yar ndiyam e kala sahaa e nder ñalawma ngam heɓde semmbe tiiɗɗo.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +672,50 @@ class AppLocalizationsFf extends AppLocalizations {
   String get appearance_theme => 'Feere & Tiitoonde';
 
   @override
-  String get appearance_theme_sub => 'Niɓɓere, Annoore, Mode Siistem & Cuɓe Baɗte App';
+  String get appearance_theme_sub =>
+      'Niɓɓere, Annoore, Mode Siistem & Cuɓe Baɗte App';
 
   @override
   String get permissions => 'Jaɓɗe & Naatgol Siistem';
 
   @override
-  String get permissions_sub => 'Jokkondiral Cellal, Sensoruuji Ɗatal, GPS, Notifikaaji & Kamera';
+  String get permissions_sub =>
+      'Jokkondiral Cellal, Sensoruuji Ɗatal, GPS, Notifikaaji & Kamera';
 
   @override
   String get reminders_notifications => 'Siftorde & Notifikaaji';
 
   @override
-  String get reminders_sub => 'Wakkatiiji nyaamdu, ndiyam, teddeendi ƴeewndo & siftorde wakkati lelnde';
+  String get reminders_sub =>
+      'Wakkatiiji nyaamdu, ndiyam, teddeendi ƴeewndo & siftorde wakkati lelnde';
 
   @override
   String get units_of_measurement => 'Yunituuji fotdeeji';
 
   @override
-  String get units_sub => 'Metirik (kg, cm, ml, km) walla laamɗo (kilo, ft/in, fl oz)';
+  String get units_sub =>
+      'Metirik (kg, cm, ml, km) walla laamɗo (kilo, ft/in, fl oz)';
 
   @override
   String get app_language => 'Ɗemngal App';
 
   @override
-  String get language_sub => 'Engele, हिन्दी (Hindi), Engele & 195+ ɗemɗe aduna';
+  String get language_sub =>
+      'Engele, हिन्दी (Hindi), Engele & 195+ ɗemɗe aduna';
 
   @override
   String get home_screen_widgets => 'Widgetuuji ekran galle';
 
   @override
-  String get widgets_sub => 'Widgetuuji Android guurɗi: Hub, Ɗaɗi, Ndiyam, Nyaamdu & Maskot';
+  String get widgets_sub =>
+      'Widgetuuji Android guurɗi: Hub, Ɗaɗi, Ndiyam, Nyaamdu & Maskot';
 
   @override
   String get wear_os_watch_app => 'Ɓorno App OS Waɗde';
 
   @override
-  String get wear_os_sub => 'Smartwatch sehil, kaɓirɗe, caɗeele & nguurndam nguurndam';
+  String get wear_os_sub =>
+      'Smartwatch sehil, kaɓirɗe, caɗeele & nguurndam nguurndam';
 
   @override
   String get goals_wellness => 'PAANDAARE & ANNDE WELLITAARE';
@@ -712,13 +724,15 @@ class AppLocalizationsFf extends AppLocalizations {
   String get nutrition_targets => 'Paandaale ñamri & Feccere Makro';
 
   @override
-  String get nutrition_targets_sub => 'Paandaale kaloriiji, poroteyiin, karbohidrat, fat & paandaale ndiyam';
+  String get nutrition_targets_sub =>
+      'Paandaale kaloriiji, poroteyiin, karbohidrat, fat & paandaale ndiyam';
 
   @override
   String get weekly_recap => 'Recap Wellitaare Yontere';
 
   @override
-  String get weekly_recap_sub => '7-balɗe kaloriiji hakkundeeji, makro ratio & ñalawma ɓurɗo moƴƴude';
+  String get weekly_recap_sub =>
+      '7-balɗe kaloriiji hakkundeeji, makro ratio & ñalawma ɓurɗo moƴƴude';
 
   @override
   String get streaks_milestones => 'Streaks & Kaaƴe';
@@ -733,19 +747,22 @@ class AppLocalizationsFf extends AppLocalizations {
   String get devices_hub => 'Kaɓirɗe & Hub Smartwatch';
 
   @override
-  String get devices_hub_sub => 'Jokkondiral cellal, Waɗde Galaksi, Waɗde Pixel, Garmin';
+  String get devices_hub_sub =>
+      'Jokkondiral cellal, Waɗde Galaksi, Waɗde Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Koɗki & Wejo';
 
   @override
-  String get surroundings_sub => 'Kalite henndu (AQI), indeks UV & wasiyaaji ɓuuɓgol weeyo';
+  String get surroundings_sub =>
+      'Kalite henndu (AQI), indeks UV & wasiyaaji ɓuuɓgol weeyo';
 
   @override
   String get bloomi_pro => 'Abonaade Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 wideyooji ekran galle & rewindaade ko ɓuri teeŋtude';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 wideyooji ekran galle & rewindaade ko ɓuri teeŋtude';
 
   @override
   String get about_security => 'KO WONI E & KISAL';
@@ -760,7 +777,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get privacy_policy => 'Politik sirlu';
 
   @override
-  String get privacy_policy_sub => 'Arsitektuur dokke ɗe ngonaa e laylaytol, e nder kaɓirgol';
+  String get privacy_policy_sub =>
+      'Arsitektuur dokke ɗe ngonaa e laylaytol, e nder kaɓirgol';
 
   @override
   String get terms_conditions => 'Sarɗiiji e sarɗiiji';
@@ -772,7 +790,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get delete_account => 'Mumtu Konte e Dowlaaji';
 
   @override
-  String get delete_account_sub => 'Mumtude dokke SQLite nokkuuje e backups ruulde tawa mbaylaaka';
+  String get delete_account_sub =>
+      'Mumtude dokke SQLite nokkuuje e backups ruulde tawa mbaylaaka';
 
   @override
   String get healthy_habits => 'Mahde jikkuuji wellitaare leefɗi, duumotooɗi';
@@ -790,7 +809,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get no_matching_languages => 'Alaa ɗemɗe nannduɗe tawaa';
 
   @override
-  String get try_searching => 'Enndu njiylawu e binndol ngenndiwal walla e binndol Engele';
+  String get try_searching =>
+      'Enndu njiylawu e binndol ngenndiwal walla e binndol Engele';
 
   @override
   String get partially_translated => 'Feccere e firo';
@@ -819,7 +839,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get surroundings_humidity => 'Humpito';
 
   @override
-  String get surroundings_hydration_advice => 'Heddo e ndiyam no moƴƴi e ngonka weeyo hannde.';
+  String get surroundings_hydration_advice =>
+      'Heddo e ndiyam no moƴƴi e ngonka weeyo hannde.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -927,7 +948,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get onboard_skip => 'Juppu';
 
   @override
-  String get onboard_choose_goal => 'Hol ko woni faandaare maa wellitaare adannde?';
+  String get onboard_choose_goal =>
+      'Hol ko woni faandaare maa wellitaare adannde?';
 
   @override
   String get onboard_goal_weight_loss => 'Teddeendi Leefndi';
@@ -951,13 +973,15 @@ class AppLocalizationsFf extends AppLocalizations {
   String get onboard_permissions_title => 'Jaɓɗe & Naatgol Siistem';
 
   @override
-  String get onboard_permissions_sub => 'Hokku naatde e laabi sinkronisaasiyoŋ, golle, e siftorde.';
+  String get onboard_permissions_sub =>
+      'Hokku naatde e laabi sinkronisaasiyoŋ, golle, e siftorde.';
 
   @override
   String get onboard_plan_ready_title => 'Feere maa Custom ina hesɗi!';
 
   @override
-  String get onboard_plan_ready_sub => 'Min mbaɗii kartal laawol ñamri e wellitaare leefndi, keeriindi ngam mon tan.';
+  String get onboard_plan_ready_sub =>
+      'Min mbaɗii kartal laawol ñamri e wellitaare leefndi, keeriindi ngam mon tan.';
 
   @override
   String get onboard_enter_bloomi => 'Naatde e Bloomi';
@@ -1041,10 +1065,12 @@ class AppLocalizationsFf extends AppLocalizations {
   String get home_unable_load => 'Waawaa loowde daasboor';
 
   @override
-  String get home_health_permission_req => 'Jaɓde jokkondirde e cellal ina ɗaɓɓiree';
+  String get home_health_permission_req =>
+      'Jaɓde jokkondirde e cellal ina ɗaɓɓiree';
 
   @override
-  String get home_health_permission_desc => 'Bloomi ina ɗaɓɓi yamiroore Health Connect ngam ƴettude paɗe goonga, njuuteendi ɓernde, e sinkronisaade wideyooji galleeji mooftaaɗi e sahaa goonga.';
+  String get home_health_permission_desc =>
+      'Bloomi ina ɗaɓɓi yamiroore Health Connect ngam ƴettude paɗe goonga, njuuteendi ɓernde, e sinkronisaade wideyooji galleeji mooftaaɗi e sahaa goonga.';
 
   @override
   String get home_allow_health => 'Jaɓ Jokkondire Cellal';
@@ -1081,7 +1107,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get home_details => 'Detaayuuji';
 
   @override
-  String get home_upgrade_plan_desc => 'Ɓeydu ngam udditude paandaale keertiiɗe ñalnde kala & peeje AI';
+  String get home_upgrade_plan_desc =>
+      'Ɓeydu ngam udditude paandaale keertiiɗe ñalnde kala & peeje AI';
 
   @override
   String get home_unlock => 'Uddit 👑';
@@ -1123,7 +1150,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get food_barcode_found => 'Geɗel ngel tawaama!';
 
   @override
-  String get food_barcode_not_found_desc => 'En mbaawaano yiytude ndeeɗoo kod bar e nder lowre udditiinde. Aɗa waawi ɓeydude ɗum e ñaamdu aada.';
+  String get food_barcode_not_found_desc =>
+      'En mbaawaano yiytude ndeeɗoo kod bar e nder lowre udditiinde. Aɗa waawi ɓeydude ɗum e ñaamdu aada.';
 
   @override
   String get food_add_custom_btn => 'Ɓeydu heen Ñaamdu Aada';
@@ -1147,7 +1175,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get food_recent_title => 'Ñaamduuji ɓooyɗi';
 
   @override
-  String get food_no_favourites => 'Alaa ñaamdu ɓurndu yiɗeede tawo. Tap ɓernde e kala ñaamdu ngam hisnude ɗoo.';
+  String get food_no_favourites =>
+      'Alaa ñaamdu ɓurndu yiɗeede tawo. Tap ɓernde e kala ñaamdu ngam hisnude ɗoo.';
 
   @override
   String get food_no_recents => 'Alaa ñaamduuji limtaaɗi ko ɓooyaani tawaa.';
@@ -1200,7 +1229,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get water_intake_history => 'Hannde Loggi Ndiyam';
 
   @override
-  String get water_no_logs_today => 'Alaa ndiyam ɓuuɓɗam haa hannde. Hidrate e tappude butoŋ ɓeydugol yaawngol!';
+  String get water_no_logs_today =>
+      'Alaa ndiyam ɓuuɓɗam haa hannde. Hidrate e tappude butoŋ ɓeydugol yaawngol!';
 
   @override
   String get water_adjust_goal => 'Njuɓɓin Golle Ñalawma kala';
@@ -1272,7 +1302,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get health_devices_title => 'Kaɓirɗe jokkondirɗe e ɓoorneteeɗe';
 
   @override
-  String get health_devices_desc => 'Njuɓɓudi waktuuji smartwatches, rewindaade fitinaaji, e sensorji cellal.';
+  String get health_devices_desc =>
+      'Njuɓɓudi waktuuji smartwatches, rewindaade fitinaaji, e sensorji cellal.';
 
   @override
   String get health_workout_editor_title => 'Waylu golle';
@@ -1357,13 +1388,15 @@ class AppLocalizationsFf extends AppLocalizations {
   String get profile_gender_other => 'Goɗɗum / Yiɗde waasde wiyde';
 
   @override
-  String get profile_activity_sedentary => 'Sedentary (Seɗɗa walla alaa ekkorse)';
+  String get profile_activity_sedentary =>
+      'Sedentary (Seɗɗa walla alaa ekkorse)';
 
   @override
   String get profile_activity_light => 'Ko famɗi fof (balɗe 1-3/aset)';
 
   @override
-  String get profile_activity_moderate => 'Ko ɓuri heewde e golle (balɗe 3-5/aset)';
+  String get profile_activity_moderate =>
+      'Ko ɓuri heewde e golle (balɗe 3-5/aset)';
 
   @override
   String get profile_activity_very => 'Ina golloo no feewi (balɗe 6-7/yontere)';
@@ -1372,13 +1405,15 @@ class AppLocalizationsFf extends AppLocalizations {
   String get settings_wear_os_header => 'Ɓorno OS App Sehil';
 
   @override
-  String get settings_wear_os_desc => 'Sos tile Bloomi e caɗeele e waktu maa Wear OS ngam ƴeewde kaloriiji, ndiyam, e paɗe.';
+  String get settings_wear_os_desc =>
+      'Sos tile Bloomi e caɗeele e waktu maa Wear OS ngam ƴeewde kaloriiji, ndiyam, e paɗe.';
 
   @override
   String get settings_widgets_header => 'Widgetuuji Android jokkondirɗi';
 
   @override
-  String get settings_widgets_desc => 'Pin wideyooji sahaa goonga e ekran jaɓɓorgal kaɓirgol maa ngam kesɗitinde ɗoon e ɗoon.';
+  String get settings_widgets_desc =>
+      'Pin wideyooji sahaa goonga e ekran jaɓɓorgal kaɓirgol maa ngam kesɗitinde ɗoon e ɗoon.';
 
   @override
   String get settings_about_header => 'Ko fayti e Bloomi';
@@ -1390,7 +1425,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get settings_about_build => 'Mahi 100';
 
   @override
-  String get settings_about_credits => 'Feewnaa ko e hakkille ngam nguurndam hakkille, celluɗam.';
+  String get settings_about_credits =>
+      'Feewnaa ko e hakkille ngam nguurndam hakkille, celluɗam.';
 
   @override
   String get settings_terms_header => 'Sarɗiiji e sarɗiiji';
@@ -1402,7 +1438,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get settings_delete_header => 'Mumtu Konte e Dowlaaji';
 
   @override
-  String get settings_delete_warning => 'Ngolɗoo gollal waawaa ustaade. Denndaangal nyaamdu maa, golle maa, vitals maa, e profil maa fof maa momte haa abada.';
+  String get settings_delete_warning =>
+      'Ngolɗoo gollal waawaa ustaade. Denndaangal nyaamdu maa, golle maa, vitals maa, e profil maa fof maa momte haa abada.';
 
   @override
   String get settings_delete_confirm_btn => 'Mumtu haa abada';
@@ -1411,7 +1448,8 @@ class AppLocalizationsFf extends AppLocalizations {
   String get onboard_welcome_headline => 'On njaaraama e Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Leefɗi, hakkille wellitaare rewindaade fawaade e nguurndam maa.';
+  String get onboard_welcome_tagline =>
+      'Leefɗi, hakkille wellitaare rewindaade fawaade e nguurndam maa.';
 
   @override
   String get onboard_step_about => 'Ko fayti e Ma';
@@ -1450,25 +1488,29 @@ class AppLocalizationsFf extends AppLocalizations {
   String get notif_channel_hydration_name => 'Nudges Hidraasiyoŋ';
 
   @override
-  String get notif_channel_hydration_desc => 'Siftorde ndiyam ɓuuɓɗam e nder ñalawma hee fof';
+  String get notif_channel_hydration_desc =>
+      'Siftorde ndiyam ɓuuɓɗam e nder ñalawma hee fof';
 
   @override
   String get notif_channel_nutrition_name => 'Siftorde Nyaamdu & Nyaamdu';
 
   @override
-  String get notif_channel_nutrition_desc => 'Jeertinaango siftorde ñaamde subaka, ñaamde kikiiɗe, e kikiiɗe';
+  String get notif_channel_nutrition_desc =>
+      'Jeertinaango siftorde ñaamde subaka, ñaamde kikiiɗe, e kikiiɗe';
 
   @override
   String get notif_channel_steps_name => 'Ɗatal Mile';
 
   @override
-  String get notif_channel_steps_desc => 'Mawningol nde yettii paandaale step ñalnde kala';
+  String get notif_channel_steps_desc =>
+      'Mawningol nde yettii paandaale step ñalnde kala';
 
   @override
   String get notif_channel_vitals_name => 'Cellal & Ƴeewndorɗe Nguurndam';
 
   @override
-  String get notif_channel_vitals_desc => 'Teddeendi e lelnde henndu-dow siftorde';
+  String get notif_channel_vitals_desc =>
+      'Teddeendi e lelnde henndu-dow siftorde';
 
   @override
   String get notif_action_log_water => '💧 Ko +250ml';

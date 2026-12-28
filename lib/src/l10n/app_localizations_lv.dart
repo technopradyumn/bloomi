@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get offline => 'Bezsaistes režīms';
 
   @override
-  String get offline_sub => 'Izmaiņas tiks sinhronizētas pēc atkārtota savienojuma izveides';
+  String get offline_sub =>
+      'Izmaiņas tiks sinhronizētas pēc atkārtota savienojuma izveides';
 
   @override
   String get undo => 'Atsaukt';
@@ -355,13 +357,15 @@ class AppLocalizationsLv extends AppLocalizations {
   String get food_total_calories => 'Kopējās kalorijas';
 
   @override
-  String get food_empty_meal => 'Šai maltītei vēl nav reģistrēts neviens ēdiens';
+  String get food_empty_meal =>
+      'Šai maltītei vēl nav reģistrēts neviens ēdiens';
 
   @override
   String get food_empty_diary => 'Šai dienai nav reģistrēta neviena ēdienreize';
 
   @override
-  String get food_log_first_meal => 'Pieskarieties +, lai reģistrētu savu pirmo gardo maltīti';
+  String get food_log_first_meal =>
+      'Pieskarieties +, lai reģistrētu savu pirmo gardo maltīti';
 
   @override
   String get food_quick_add => 'Ātrā pievienošana';
@@ -388,7 +392,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get food_macro_summary => 'Makroelementu sadalījums';
 
   @override
-  String get food_delete_meal_confirm => 'Vai tiešām vēlaties noņemt šo vienumu?';
+  String get food_delete_meal_confirm =>
+      'Vai tiešām vēlaties noņemt šo vienumu?';
 
   @override
   String get food_item_deleted => 'Pārtikas prece izņemta';
@@ -423,7 +428,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get foodSearch_popular => 'Populāri ēdieni';
 
   @override
-  String get foodSearch_no_results => 'Jūsu meklējumam neatbilst neviens ēdiens';
+  String get foodSearch_no_results =>
+      'Jūsu meklējumam neatbilst neviens ēdiens';
 
   @override
   String get barcode_title => 'Svītrkoda skeneris';
@@ -435,7 +441,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get barcode_not_found => 'Produkts datubāzē nav atrasts';
 
   @override
-  String get barcode_premium_feature => 'Svītrkoda skenēšana ir pieejama ar Boomi Pro';
+  String get barcode_premium_feature =>
+      'Svītrkoda skenēšana ir pieejama ar Boomi Pro';
 
   @override
   String get camera_title => 'AI pārtikas skeneris';
@@ -498,7 +505,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get water_custom_amount => 'Pielāgota summa';
 
   @override
-  String get water_reminder_tip => 'Regulāri dzeriet ūdeni visas dienas garumā, lai iegūtu vienmērīgu enerģiju.';
+  String get water_reminder_tip =>
+      'Regulāri dzeriet ūdeni visas dienas garumā, lai iegūtu vienmērīgu enerģiju.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +675,50 @@ class AppLocalizationsLv extends AppLocalizations {
   String get appearance_theme => 'Izskats un tēma';
 
   @override
-  String get appearance_theme_sub => 'Tumšā, gaišā, sistēmas režīma un lietotņu fona opcijas';
+  String get appearance_theme_sub =>
+      'Tumšā, gaišā, sistēmas režīma un lietotņu fona opcijas';
 
   @override
   String get permissions => 'Atļaujas un piekļuve sistēmai';
 
   @override
-  String get permissions_sub => 'Health Connect, soļu sensori, GPS, paziņojumi un kamera';
+  String get permissions_sub =>
+      'Health Connect, soļu sensori, GPS, paziņojumi un kamera';
 
   @override
   String get reminders_notifications => 'Atgādinājumi un paziņojumi';
 
   @override
-  String get reminders_sub => 'Ēdināšanas laiki, ūdens, svara reģistrēšanās un atgādinājumi par gulētiešanu';
+  String get reminders_sub =>
+      'Ēdināšanas laiki, ūdens, svara reģistrēšanās un atgādinājumi par gulētiešanu';
 
   @override
   String get units_of_measurement => 'Mērvienības';
 
   @override
-  String get units_sub => 'Metriskā (kg, cm, ml, km) vai imperatora (mārciņas, pēda/in, fl unce)';
+  String get units_sub =>
+      'Metriskā (kg, cm, ml, km) vai imperatora (mārciņas, pēda/in, fl unce)';
 
   @override
   String get app_language => 'Lietotnes valoda';
 
   @override
-  String get language_sub => 'Angļu, हिन्दी (hindi), hingu un 195+ globālās valodas';
+  String get language_sub =>
+      'Angļu, हिन्दी (hindi), hingu un 195+ globālās valodas';
 
   @override
   String get home_screen_widgets => 'Sākuma ekrāna logrīki';
 
   @override
-  String get widgets_sub => 'Tiešraides Android logrīki: centrmezgls, soļi, ūdens, uzturs un talismans';
+  String get widgets_sub =>
+      'Tiešraides Android logrīki: centrmezgls, soļi, ūdens, uzturs un talismans';
 
   @override
   String get wear_os_watch_app => 'Wear OS pulksteņu lietotne';
 
   @override
-  String get wear_os_sub => 'Viedpulksteņa pavadonis, flīzes, sarežģījumi un dzīvā dzīvā informācija';
+  String get wear_os_sub =>
+      'Viedpulksteņa pavadonis, flīzes, sarežģījumi un dzīvā dzīvā informācija';
 
   @override
   String get goals_wellness => 'MĒRĶI UN LABS IZSKATS';
@@ -712,13 +727,15 @@ class AppLocalizationsLv extends AppLocalizations {
   String get nutrition_targets => 'Uztura mērķi un makro sadalījums';
 
   @override
-  String get nutrition_targets_sub => 'Kaloriju mērķis, olbaltumvielu, ogļhidrātu, tauku un ūdens mērķis';
+  String get nutrition_targets_sub =>
+      'Kaloriju mērķis, olbaltumvielu, ogļhidrātu, tauku un ūdens mērķis';
 
   @override
   String get weekly_recap => 'Iknedēļas labsajūtas kopsavilkums';
 
   @override
-  String get weekly_recap_sub => '7 dienu vidējais kaloriju daudzums, makro attiecība un labākā diena';
+  String get weekly_recap_sub =>
+      '7 dienu vidējais kaloriju daudzums, makro attiecība un labākā diena';
 
   @override
   String get streaks_milestones => 'Svītras un pagrieziena punkti';
@@ -733,19 +750,22 @@ class AppLocalizationsLv extends AppLocalizations {
   String get devices_hub => 'Ierīces un viedpulksteņu centrs';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Apkārtne un laikapstākļi';
 
   @override
-  String get surroundings_sub => 'Gaisa kvalitātes (AQI), UV indeksa un laikapstākļu hidratācijas padomi';
+  String get surroundings_sub =>
+      'Gaisa kvalitātes (AQI), UV indeksa un laikapstākļu hidratācijas padomi';
 
   @override
   String get bloomi_pro => 'Bloom Pro abonements';
 
   @override
-  String get bloomi_pro_sub => 'AI plāna treneris, 5 sākuma ekrāna logrīki un dzīvībai svarīgo datu izsekošana';
+  String get bloomi_pro_sub =>
+      'AI plāna treneris, 5 sākuma ekrāna logrīki un dzīvībai svarīgo datu izsekošana';
 
   @override
   String get about_security => 'PAR UN DROŠĪBU';
@@ -754,28 +774,33 @@ class AppLocalizationsLv extends AppLocalizations {
   String get about_bloomi => 'Par Blūmi';
 
   @override
-  String get about_bloomi_sub => 'Būvējuma specifikācijas, versija, attiecinājumi';
+  String get about_bloomi_sub =>
+      'Būvējuma specifikācijas, versija, attiecinājumi';
 
   @override
   String get privacy_policy => 'Privātuma politika';
 
   @override
-  String get privacy_policy_sub => 'Vispirms bezsaistes datu arhitektūra ierīcē';
+  String get privacy_policy_sub =>
+      'Vispirms bezsaistes datu arhitektūra ierīcē';
 
   @override
   String get terms_conditions => 'Noteikumi un nosacījumi';
 
   @override
-  String get terms_conditions_sub => 'Pakalpojumu sniegšanas noteikumi un labsajūtas vadlīnijas';
+  String get terms_conditions_sub =>
+      'Pakalpojumu sniegšanas noteikumi un labsajūtas vadlīnijas';
 
   @override
   String get delete_account => 'Dzēst kontu un datus';
 
   @override
-  String get delete_account_sub => 'Neatgriezeniski dzēsiet vietējos SQLite datus un mākoņa dublējumus';
+  String get delete_account_sub =>
+      'Neatgriezeniski dzēsiet vietējos SQLite datus un mākoņa dublējumus';
 
   @override
-  String get healthy_habits => 'Veidojiet maigus, noturīgus labsajūtas ieradumus';
+  String get healthy_habits =>
+      'Veidojiet maigus, noturīgus labsajūtas ieradumus';
 
   @override
   String get all_logs => 'Mani izsekotie dati un žurnāli';
@@ -790,7 +815,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get no_matching_languages => 'Nav atrasta neviena atbilstoša valoda';
 
   @override
-  String get try_searching => 'Mēģiniet meklēt pēc dzimtās rakstības vai angļu valodas pareizrakstības';
+  String get try_searching =>
+      'Mēģiniet meklēt pēc dzimtās rakstības vai angļu valodas pareizrakstības';
 
   @override
   String get partially_translated => 'Daļēji tulkots';
@@ -819,7 +845,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get surroundings_humidity => 'Mitrums';
 
   @override
-  String get surroundings_hydration_advice => 'Palieciet labi hidratēti pašreizējos laika apstākļos.';
+  String get surroundings_hydration_advice =>
+      'Palieciet labi hidratēti pašreizējos laika apstākļos.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +942,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get onboard_welcome => 'Laipni lūdzam Blūmā';
 
   @override
-  String get onboard_sub => 'Jūsu draudzīgais, bezsaistē pirmais veselības un uztura pavadonis.';
+  String get onboard_sub =>
+      'Jūsu draudzīgais, bezsaistē pirmais veselības un uztura pavadonis.';
 
   @override
   String get onboard_get_started => 'Sāciet darbu';
@@ -951,13 +979,15 @@ class AppLocalizationsLv extends AppLocalizations {
   String get onboard_permissions_title => 'Atļaujas un piekļuve sistēmai';
 
   @override
-  String get onboard_permissions_sub => 'Piešķiriet piekļuvi sinhronizācijas darbībām, treniņiem un atgādinājumiem.';
+  String get onboard_permissions_sub =>
+      'Piešķiriet piekļuvi sinhronizācijas darbībām, treniņiem un atgādinājumiem.';
 
   @override
   String get onboard_plan_ready_title => 'Jūsu pielāgotais plāns ir gatavs!';
 
   @override
-  String get onboard_plan_ready_sub => 'Mēs izstrādājām maigu, personalizētu uztura un labsajūtas plānu tieši jums.';
+  String get onboard_plan_ready_sub =>
+      'Mēs izstrādājām maigu, personalizētu uztura un labsajūtas plānu tieši jums.';
 
   @override
   String get onboard_enter_bloomi => 'Ienāc Blūmi';
@@ -1041,10 +1071,12 @@ class AppLocalizationsLv extends AppLocalizations {
   String get home_unable_load => 'Nevar ielādēt informācijas paneli';
 
   @override
-  String get home_health_permission_req => 'Nepieciešama Health Connect atļauja';
+  String get home_health_permission_req =>
+      'Nepieciešama Health Connect atļauja';
 
   @override
-  String get home_health_permission_desc => 'Bloom ir nepieciešama Health Connect atļauja, lai veiktu reālus soļus, pulsu un sinhronizētu mobilās mājas logrīkus reāllaikā.';
+  String get home_health_permission_desc =>
+      'Bloom ir nepieciešama Health Connect atļauja, lai veiktu reālus soļus, pulsu un sinhronizētu mobilās mājas logrīkus reāllaikā.';
 
   @override
   String get home_allow_health => 'Atļaut Health Connect';
@@ -1081,7 +1113,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get home_details => 'Sīkāka informācija';
 
   @override
-  String get home_upgrade_plan_desc => 'Jauniniet, lai atbloķētu personalizētus ikdienas mērķus un AI plānu';
+  String get home_upgrade_plan_desc =>
+      'Jauniniet, lai atbloķētu personalizētus ikdienas mērķus un AI plānu';
 
   @override
   String get home_unlock => 'Atbloķēt 👑';
@@ -1123,7 +1156,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get food_barcode_found => 'Produkts atrasts!';
 
   @override
-  String get food_barcode_not_found_desc => 'Mēs nevarējām atrast šo svītrkodu atvērtajā datu bāzē. Varat to pievienot kā pielāgotu ēdienu.';
+  String get food_barcode_not_found_desc =>
+      'Mēs nevarējām atrast šo svītrkodu atvērtajā datu bāzē. Varat to pievienot kā pielāgotu ēdienu.';
 
   @override
   String get food_add_custom_btn => 'Pievienojiet pielāgotu ēdienu';
@@ -1135,7 +1169,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get food_review_items => 'Pārskatiet atklātos pārtikas produktus';
 
   @override
-  String get food_review_hint => 'Pielāgojiet daudzumus vai noņemiet neatpazītu vienumu';
+  String get food_review_hint =>
+      'Pielāgojiet daudzumus vai noņemiet neatpazītu vienumu';
 
   @override
   String get food_log_selected => 'Log Selected Foods';
@@ -1147,13 +1182,16 @@ class AppLocalizationsLv extends AppLocalizations {
   String get food_recent_title => 'Jaunākie ēdieni';
 
   @override
-  String get food_no_favourites => 'Vēl nav iecienītāko ēdienu. Pieskarieties jebkuram ēdienam, lai saglabātu šeit.';
+  String get food_no_favourites =>
+      'Vēl nav iecienītāko ēdienu. Pieskarieties jebkuram ēdienam, lai saglabātu šeit.';
 
   @override
-  String get food_no_recents => 'Netika atrasts neviens nesen reģistrēts ēdiens.';
+  String get food_no_recents =>
+      'Netika atrasts neviens nesen reģistrēts ēdiens.';
 
   @override
-  String get food_nutrition_details_title => 'Sīkāka informācija par ikdienas uzturu';
+  String get food_nutrition_details_title =>
+      'Sīkāka informācija par ikdienas uzturu';
 
   @override
   String get food_macro_protein_label => 'Olbaltumvielu sadalīšanās';
@@ -1200,7 +1238,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get water_intake_history => 'Šodienas ūdens žurnāli';
 
   @override
-  String get water_no_logs_today => 'Šodien vēl nav reģistrēts ūdens. Mitriniet un pieskarieties ātrās pievienošanas pogai!';
+  String get water_no_logs_today =>
+      'Šodien vēl nav reģistrēts ūdens. Mitriniet un pieskarieties ātrās pievienošanas pogai!';
 
   @override
   String get water_adjust_goal => 'Pielāgojiet ikdienas mērķi';
@@ -1272,7 +1311,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get health_devices_title => 'Savienotās ierīces un valkājamas ierīces';
 
   @override
-  String get health_devices_desc => 'Pārvaldiet pārī savienotus viedpulksteņus, fitnesa izsekotājus un veselības sensorus.';
+  String get health_devices_desc =>
+      'Pārvaldiet pārī savienotus viedpulksteņus, fitnesa izsekotājus un veselības sensorus.';
 
   @override
   String get health_workout_editor_title => 'Rediģēt treniņu';
@@ -1357,7 +1397,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get profile_gender_other => 'Cits / Nevēlos teikt';
 
   @override
-  String get profile_activity_sedentary => 'Mazkustīgs (maz vai bez fiziskas slodzes)';
+  String get profile_activity_sedentary =>
+      'Mazkustīgs (maz vai bez fiziskas slodzes)';
 
   @override
   String get profile_activity_light => 'Viegli aktīvs (1-3 dienas nedēļā)';
@@ -1372,13 +1413,15 @@ class AppLocalizationsLv extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion lietotne';
 
   @override
-  String get settings_wear_os_desc => 'Uzstādiet Boomi elementu un sarežģījumus savā Wear OS pulkstenī, lai apskatītu kalorijas, ūdeni un soļus.';
+  String get settings_wear_os_desc =>
+      'Uzstādiet Boomi elementu un sarežģījumus savā Wear OS pulkstenī, lai apskatītu kalorijas, ūdeni un soļus.';
 
   @override
   String get settings_widgets_header => 'Interaktīvie Android logrīki';
 
   @override
-  String get settings_widgets_desc => 'Piespraudiet reāllaika logrīkus ierīces sākuma ekrānā, lai saņemtu tūlītējus atjauninājumus.';
+  String get settings_widgets_desc =>
+      'Piespraudiet reāllaika logrīkus ierīces sākuma ekrānā, lai saņemtu tūlītējus atjauninājumus.';
 
   @override
   String get settings_about_header => 'Par Blūmi';
@@ -1390,7 +1433,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get settings_about_build => 'Būvēt 100';
 
   @override
-  String get settings_about_credits => 'Izstrādāts, rūpējoties par apdomīgu un veselīgu dzīvesveidu.';
+  String get settings_about_credits =>
+      'Izstrādāts, rūpējoties par apdomīgu un veselīgu dzīvesveidu.';
 
   @override
   String get settings_terms_header => 'Noteikumi un nosacījumi';
@@ -1402,7 +1446,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get settings_delete_header => 'Dzēst kontu un datus';
 
   @override
-  String get settings_delete_warning => 'Šo darbību nevar atsaukt. Visas jūsu ēdienreizes, treniņi, svarīgākie dati un profils tiks neatgriezeniski dzēsti.';
+  String get settings_delete_warning =>
+      'Šo darbību nevar atsaukt. Visas jūsu ēdienreizes, treniņi, svarīgākie dati un profils tiks neatgriezeniski dzēsti.';
 
   @override
   String get settings_delete_confirm_btn => 'Neatgriezeniski dzēst';
@@ -1411,7 +1456,8 @@ class AppLocalizationsLv extends AppLocalizations {
   String get onboard_welcome_headline => 'Laipni lūdzam Blūmā ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Maiga, uzmanīga labsajūtas izsekošana, kas izstrādāta jūsu dzīvei.';
+  String get onboard_welcome_tagline =>
+      'Maiga, uzmanīga labsajūtas izsekošana, kas izstrādāta jūsu dzīvei.';
 
   @override
   String get onboard_step_about => 'Par Tevi';
@@ -1450,19 +1496,22 @@ class AppLocalizationsLv extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hidratācijas stimuli';
 
   @override
-  String get notif_channel_hydration_desc => 'Maigi ūdens atgādinājumi visas dienas garumā';
+  String get notif_channel_hydration_desc =>
+      'Maigi ūdens atgādinājumi visas dienas garumā';
 
   @override
   String get notif_channel_nutrition_name => 'Ēdienu un uztura atgādinājumi';
 
   @override
-  String get notif_channel_nutrition_desc => 'Brokastu, pusdienu un vakariņu atgādinājuma brīdinājumi';
+  String get notif_channel_nutrition_desc =>
+      'Brokastu, pusdienu un vakariņu atgādinājuma brīdinājumi';
 
   @override
   String get notif_channel_steps_name => 'Soli Pagrieziena punkti';
 
   @override
-  String get notif_channel_steps_desc => 'Svinības, sasniedzot ikdienas soļu mērķus';
+  String get notif_channel_steps_desc =>
+      'Svinības, sasniedzot ikdienas soļu mērķus';
 
   @override
   String get notif_channel_vitals_name => 'Veselības un Vitals pārbaudes';

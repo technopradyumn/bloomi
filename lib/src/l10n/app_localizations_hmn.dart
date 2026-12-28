@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get offline => 'Offline hom';
 
   @override
-  String get offline_sub => 'Cov kev hloov pauv yuav sync ib zaug rov txuas dua';
+  String get offline_sub =>
+      'Cov kev hloov pauv yuav sync ib zaug rov txuas dua';
 
   @override
   String get undo => 'Tshem tawm';
@@ -301,7 +303,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get home_insights_title => 'Niaj hnub no kev nkag siab';
 
   @override
-  String get home_quote => 'Cov kev xaiv noj qab haus huv me me tsim kev hloov pauv hloov pauv.';
+  String get home_quote =>
+      'Cov kev xaiv noj qab haus huv me me tsim kev hloov pauv hloov pauv.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -355,19 +358,22 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get food_total_calories => 'Cov calories tag nrho';
 
   @override
-  String get food_empty_meal => 'Tseem tsis tau muaj zaub mov nkag rau pluas mov no';
+  String get food_empty_meal =>
+      'Tseem tsis tau muaj zaub mov nkag rau pluas mov no';
 
   @override
   String get food_empty_diary => 'Tsis muaj zaub mov nkag rau hnub no';
 
   @override
-  String get food_log_first_meal => 'Coj mus rhaub + txhawm rau sau koj thawj pluas noj qab';
+  String get food_log_first_meal =>
+      'Coj mus rhaub + txhawm rau sau koj thawj pluas noj qab';
 
   @override
   String get food_quick_add => 'Ntxiv ceev';
 
   @override
-  String get food_search_hint => 'Nrhiav zaub mov, txiv hmab txiv ntoo, dal, roti ...';
+  String get food_search_hint =>
+      'Nrhiav zaub mov, txiv hmab txiv ntoo, dal, roti ...';
 
   @override
   String get food_custom_recipe => 'Custom Food & Recipe';
@@ -388,7 +394,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get food_macro_summary => 'Macronutrient tawg';
 
   @override
-  String get food_delete_meal_confirm => 'Koj puas paub tseeb tias koj xav tshem cov khoom no?';
+  String get food_delete_meal_confirm =>
+      'Koj puas paub tseeb tias koj xav tshem cov khoom no?';
 
   @override
   String get food_item_deleted => 'Cov khoom noj raug tshem tawm';
@@ -423,7 +430,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get foodSearch_popular => 'Nrov tais';
 
   @override
-  String get foodSearch_no_results => 'Tsis muaj khoom noj uas phim koj qhov kev tshawb nrhiav';
+  String get foodSearch_no_results =>
+      'Tsis muaj khoom noj uas phim koj qhov kev tshawb nrhiav';
 
   @override
   String get barcode_title => 'Barcode Scanner';
@@ -435,7 +443,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get barcode_not_found => 'Cov khoom tsis pom nyob rau hauv database';
 
   @override
-  String get barcode_premium_feature => 'Barcode scanning muaj nyob nrog Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Barcode scanning muaj nyob nrog Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -462,7 +471,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get customFood_title => 'Custom Food & Recipe';
 
   @override
-  String get customFood_name_hint => 'Lub npe ntawm lub tais los yog cov khoom xyaw';
+  String get customFood_name_hint =>
+      'Lub npe ntawm lub tais los yog cov khoom xyaw';
 
   @override
   String get customFood_calories_hint => 'Cov calories (kcal)';
@@ -498,7 +508,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get water_custom_amount => 'Custom Awm';
 
   @override
-  String get water_reminder_tip => 'Haus dej tsis tu ncua txhua hnub kom lub zog khov kho.';
+  String get water_reminder_tip =>
+      'Haus dej tsis tu ncua txhua hnub kom lub zog khov kho.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +678,50 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get appearance_theme => 'Tsom & Ntsiab Lus';
 
   @override
-  String get appearance_theme_sub => 'Tsaus, Teeb, System Hom & App Background Options';
+  String get appearance_theme_sub =>
+      'Tsaus, Teeb, System Hom & App Background Options';
 
   @override
   String get permissions => 'Permissions & System Access';
 
   @override
-  String get permissions_sub => 'Health Txuas, Kauj Ruam Sensors, GPS, Kev Ceeb Toom & Lub Koob Yees Duab';
+  String get permissions_sub =>
+      'Health Txuas, Kauj Ruam Sensors, GPS, Kev Ceeb Toom & Lub Koob Yees Duab';
 
   @override
   String get reminders_notifications => 'Ceeb toom & Ceeb toom';
 
   @override
-  String get reminders_sub => 'Lub sij hawm noj mov, dej, qhov hnyav check-in & ceeb toom thaum pw';
+  String get reminders_sub =>
+      'Lub sij hawm noj mov, dej, qhov hnyav check-in & ceeb toom thaum pw';
 
   @override
   String get units_of_measurement => 'Chav ntsuas ntsuas';
 
   @override
-  String get units_sub => 'Metric (kg, cm, ml, km) los yog Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metric (kg, cm, ml, km) los yog Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'App Lus';
 
   @override
-  String get language_sub => 'Lus Askiv, हिन्दी (Hindi), Hinglish & 195+ hom lus thoob ntiaj teb';
+  String get language_sub =>
+      'Lus Askiv, हिन्दी (Hindi), Hinglish & 195+ hom lus thoob ntiaj teb';
 
   @override
   String get home_screen_widgets => 'Tsev Screen Widgets';
 
   @override
-  String get widgets_sub => 'Nyob Android widget: Hub, Cov kauj ruam, Dej, Khoom noj khoom haus & Mascot';
+  String get widgets_sub =>
+      'Nyob Android widget: Hub, Cov kauj ruam, Dej, Khoom noj khoom haus & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub => 'Smartwatch tus khub, pobzeb, teeb meem & nyob qhov tseem ceeb';
+  String get wear_os_sub =>
+      'Smartwatch tus khub, pobzeb, teeb meem & nyob qhov tseem ceeb';
 
   @override
   String get goals_wellness => 'COV PHOOJ YWG & KEV SAIB XYUAS';
@@ -712,13 +730,15 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get nutrition_targets => 'Nutrition Targets & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Calorie phiaj, protein, carbs, rog & dej lub hom phiaj';
+  String get nutrition_targets_sub =>
+      'Calorie phiaj, protein, carbs, rog & dej lub hom phiaj';
 
   @override
   String get weekly_recap => 'Lub Limtiam Kev Noj Qab Haus Huv Recap';
 
   @override
-  String get weekly_recap_sub => '7-hnub calorie nruab nrab, macro piv & hnub zoo tshaj plaws';
+  String get weekly_recap_sub =>
+      '7-hnub calorie nruab nrab, macro piv & hnub zoo tshaj plaws';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones';
@@ -739,13 +759,15 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get surroundings_weather => 'Ib puag ncig & Huab cua';
 
   @override
-  String get surroundings_sub => 'Huab cua zoo (AQI), UV index & huab cua hydration tswv yim';
+  String get surroundings_sub =>
+      'Huab cua zoo (AQI), UV index & huab cua hydration tswv yim';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Subscription';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 lub vijtsam hauv tsev widgets & nrhiav qhov tseem ceeb';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 lub vijtsam hauv tsev widgets & nrhiav qhov tseem ceeb';
 
   @override
   String get about_security => 'QHOV CHAW & SECURITY';
@@ -754,7 +776,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get about_bloomi => 'Hais txog Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Tsim cov specifications, version, attributions';
+  String get about_bloomi_sub =>
+      'Tsim cov specifications, version, attributions';
 
   @override
   String get privacy_policy => 'Txoj Cai Tswjfwm Ntiag Tug';
@@ -766,22 +789,26 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get terms_conditions => 'Cov Cai & Cov Cai';
 
   @override
-  String get terms_conditions_sub => 'Cov ntsiab lus ntawm kev pabcuam thiab cov txheej txheem kev noj qab haus huv';
+  String get terms_conditions_sub =>
+      'Cov ntsiab lus ntawm kev pabcuam thiab cov txheej txheem kev noj qab haus huv';
 
   @override
   String get delete_account => 'Rho tawm Account & Cov ntaub ntawv';
 
   @override
-  String get delete_account_sub => 'Irreversibly lwv cov ntaub ntawv SQLite hauv zos thiab huab thaub qab';
+  String get delete_account_sub =>
+      'Irreversibly lwv cov ntaub ntawv SQLite hauv zos thiab huab thaub qab';
 
   @override
-  String get healthy_habits => 'Tsim kom muaj tus cwj pwm zoo, ua kom lub neej ntev';
+  String get healthy_habits =>
+      'Tsim kom muaj tus cwj pwm zoo, ua kom lub neej ntev';
 
   @override
   String get all_logs => 'Kuv Tracked Data & Logs';
 
   @override
-  String get search_language => 'Nrhiav los ntawm hom lus lossis cov ntawv ib txwm ...';
+  String get search_language =>
+      'Nrhiav los ntawm hom lus lossis cov ntawv ib txwm ...';
 
   @override
   String get languages_available => 'Lus muaj';
@@ -790,7 +817,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get no_matching_languages => 'Tsis pom muaj hom lus zoo sib xws';
 
   @override
-  String get try_searching => 'Sim nrhiav los ntawm cov ntawv sau ib txwm muaj lossis kev sau ntawv Askiv';
+  String get try_searching =>
+      'Sim nrhiav los ntawm cov ntawv sau ib txwm muaj lossis kev sau ntawv Askiv';
 
   @override
   String get partially_translated => 'Txhais ib nrab';
@@ -819,7 +847,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get surroundings_humidity => 'Cov av noo';
 
   @override
-  String get surroundings_hydration_advice => 'Nyob zoo hydrated nyob rau hauv cov huab cua tam sim no.';
+  String get surroundings_hydration_advice =>
+      'Nyob zoo hydrated nyob rau hauv cov huab cua tam sim no.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +944,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get onboard_welcome => 'Txais tos rau Bloomi';
 
   @override
-  String get onboard_sub => 'Koj tus phooj ywg, offline-thawj kev noj qab haus huv thiab khoom noj khoom haus tus khub.';
+  String get onboard_sub =>
+      'Koj tus phooj ywg, offline-thawj kev noj qab haus huv thiab khoom noj khoom haus tus khub.';
 
   @override
   String get onboard_get_started => 'Pib pib';
@@ -927,7 +957,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get onboard_skip => 'Hla';
 
   @override
-  String get onboard_choose_goal => 'Koj lub hom phiaj kev noj qab haus huv yog dab tsi?';
+  String get onboard_choose_goal =>
+      'Koj lub hom phiaj kev noj qab haus huv yog dab tsi?';
 
   @override
   String get onboard_goal_weight_loss => 'Maj mam poob phaus';
@@ -951,13 +982,16 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get onboard_permissions_title => 'Permissions & System Access';
 
   @override
-  String get onboard_permissions_sub => 'Muab kev nkag mus rau sync cov kauj ruam, workouts, thiab ceeb toom.';
+  String get onboard_permissions_sub =>
+      'Muab kev nkag mus rau sync cov kauj ruam, workouts, thiab ceeb toom.';
 
   @override
-  String get onboard_plan_ready_title => 'Koj Txoj Kev Npaj Kho Mob tau npaj txhij!';
+  String get onboard_plan_ready_title =>
+      'Koj Txoj Kev Npaj Kho Mob tau npaj txhij!';
 
   @override
-  String get onboard_plan_ready_sub => 'Peb crafted ib tug maj mam, tus kheej kev noj haus thiab noj qab haus huv roadmap rau koj.';
+  String get onboard_plan_ready_sub =>
+      'Peb crafted ib tug maj mam, tus kheej kev noj haus thiab noj qab haus huv roadmap rau koj.';
 
   @override
   String get onboard_enter_bloomi => 'Nkag mus rau Bloomi';
@@ -1041,16 +1075,19 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get home_unable_load => 'Tsis tuaj yeem thauj khoom dashboard';
 
   @override
-  String get home_health_permission_req => 'Yuav tsum muaj daim ntawv tso cai Health Connect';
+  String get home_health_permission_req =>
+      'Yuav tsum muaj daim ntawv tso cai Health Connect';
 
   @override
-  String get home_health_permission_desc => 'Bloomi xav kom Health Connect tso cai rub cov kauj ruam tiag tiag, lub plawv dhia, thiab synchronize mobile widget hauv lub sijhawm.';
+  String get home_health_permission_desc =>
+      'Bloomi xav kom Health Connect tso cai rub cov kauj ruam tiag tiag, lub plawv dhia, thiab synchronize mobile widget hauv lub sijhawm.';
 
   @override
   String get home_allow_health => 'Tso cai rau Health Connect';
 
   @override
-  String get home_ready_mindful_day => 'Npaj txhij rau ib hnub nco ntsoov? ✨ ib';
+  String get home_ready_mindful_day =>
+      'Npaj txhij rau ib hnub nco ntsoov? ✨ ib';
 
   @override
   String get home_quick_add => 'Ntxiv ceev';
@@ -1081,13 +1118,15 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get home_details => 'Paub meej';
 
   @override
-  String get home_upgrade_plan_desc => 'Hloov kho kom qhib lub hom phiaj ntawm tus kheej txhua hnub & AI txoj kev npaj';
+  String get home_upgrade_plan_desc =>
+      'Hloov kho kom qhib lub hom phiaj ntawm tus kheej txhua hnub & AI txoj kev npaj';
 
   @override
   String get home_unlock => 'Xauv 👑';
 
   @override
-  String get home_quick_log_hint => 'Ceev ceev sau ib qho kev noj qab haus huv nkag';
+  String get home_quick_log_hint =>
+      'Ceev ceev sau ib qho kev noj qab haus huv nkag';
 
   @override
   String get food_serving_size => 'Kev Pab Cuam Loj';
@@ -1117,13 +1156,15 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get food_recipe_per_serving => 'Rau Kev Pab Khoom Noj';
 
   @override
-  String get food_recipe_saved_toast => 'Cov zaub mov kev cai khaws tseg ua tiav!';
+  String get food_recipe_saved_toast =>
+      'Cov zaub mov kev cai khaws tseg ua tiav!';
 
   @override
   String get food_barcode_found => 'Khoom Pom!';
 
   @override
-  String get food_barcode_not_found_desc => 'Peb nrhiav tsis tau qhov barcode no hauv cov ntaub ntawv qhib. Koj tuaj yeem ntxiv nws ua zaub mov kev cai.';
+  String get food_barcode_not_found_desc =>
+      'Peb nrhiav tsis tau qhov barcode no hauv cov ntaub ntawv qhib. Koj tuaj yeem ntxiv nws ua zaub mov kev cai.';
 
   @override
   String get food_add_custom_btn => 'Ntxiv Custom Food';
@@ -1135,7 +1176,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get food_review_items => 'Saib xyuas cov zaub mov pom';
 
   @override
-  String get food_review_hint => 'Kho kom muaj nuj nqis lossis tshem tawm ib qho khoom tsis paub';
+  String get food_review_hint =>
+      'Kho kom muaj nuj nqis lossis tshem tawm ib qho khoom tsis paub';
 
   @override
   String get food_log_selected => 'Log Xaiv cov zaub mov';
@@ -1147,7 +1189,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get food_recent_title => 'Cov zaub mov tsis ntev los no';
 
   @override
-  String get food_no_favourites => 'Tseem tsis tau muaj zaub mov nyiam. Coj mus rhaub lub plawv ntawm tej zaub mov kom txuag tau ntawm no.';
+  String get food_no_favourites =>
+      'Tseem tsis tau muaj zaub mov nyiam. Coj mus rhaub lub plawv ntawm tej zaub mov kom txuag tau ntawm no.';
 
   @override
   String get food_no_recents => 'Tsis pom cov khoom noj uas tsis ntev los no.';
@@ -1200,7 +1243,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get water_intake_history => 'Niaj hnub no cov ntaub ntawv dej';
 
   @override
-  String get water_no_logs_today => 'Tsis muaj dej nkag los hnub no. Hydrate thiab coj mus rhaub khawm ntxiv nrawm!';
+  String get water_no_logs_today =>
+      'Tsis muaj dej nkag los hnub no. Hydrate thiab coj mus rhaub khawm ntxiv nrawm!';
 
   @override
   String get water_adjust_goal => 'Kho Lub Hom Phiaj Txhua Hnub';
@@ -1236,7 +1280,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get health_history_trends => 'Keeb kwm Trends';
 
   @override
-  String get health_sync_success => 'Cov ntaub ntawv kev noj qab haus huv synced tiav!';
+  String get health_sync_success =>
+      'Cov ntaub ntawv kev noj qab haus huv synced tiav!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1317,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get health_devices_title => 'Txuas Devices & Wearables';
 
   @override
-  String get health_devices_desc => 'Tswj cov smartwatches ua ke, lub zog trackers, thiab kev noj qab haus huv sensors.';
+  String get health_devices_desc =>
+      'Tswj cov smartwatches ua ke, lub zog trackers, thiab kev noj qab haus huv sensors.';
 
   @override
   String get health_workout_editor_title => 'Kho kom raug Workout';
@@ -1308,7 +1354,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get plan_weekly_overview => '7-Hnub Kev Noj Qab Haus Huv Focus';
 
   @override
-  String get plan_targets_title => 'Kev Noj Qab Haus Huv Lub Hom Phiaj & Lub Hom Phiaj';
+  String get plan_targets_title =>
+      'Kev Noj Qab Haus Huv Lub Hom Phiaj & Lub Hom Phiaj';
 
   @override
   String get plan_calorie_budget_label => 'Calorie Budget txhua hnub';
@@ -1357,13 +1404,16 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get profile_gender_other => 'Lwm yam / Tsis nyiam hais';
 
   @override
-  String get profile_activity_sedentary => 'Sedentary (Me ntsis rau tsis muaj kev tawm dag zog)';
+  String get profile_activity_sedentary =>
+      'Sedentary (Me ntsis rau tsis muaj kev tawm dag zog)';
 
   @override
-  String get profile_activity_light => 'Yooj Yim Yooj Yim (1-3 hnub / lub lis piam)';
+  String get profile_activity_light =>
+      'Yooj Yim Yooj Yim (1-3 hnub / lub lis piam)';
 
   @override
-  String get profile_activity_moderate => 'Kev nquag nquag (3-5 hnub / lub lis piam)';
+  String get profile_activity_moderate =>
+      'Kev nquag nquag (3-5 hnub / lub lis piam)';
 
   @override
   String get profile_activity_very => 'Active heev (6-7 hnub / lub lis piam)';
@@ -1372,13 +1422,15 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Nruab Bloomi pobzeb thiab teeb meem ntawm koj lub Wear OS saib kom pom cov calories, dej, thiab cov kauj ruam.';
+  String get settings_wear_os_desc =>
+      'Nruab Bloomi pobzeb thiab teeb meem ntawm koj lub Wear OS saib kom pom cov calories, dej, thiab cov kauj ruam.';
 
   @override
   String get settings_widgets_header => 'Sib tham sib Android Widgets';
 
   @override
-  String get settings_widgets_desc => 'Pin widgets real-time ntawm koj lub vijtsam hauv tsev rau kev hloov tshiab tam sim.';
+  String get settings_widgets_desc =>
+      'Pin widgets real-time ntawm koj lub vijtsam hauv tsev rau kev hloov tshiab tam sim.';
 
   @override
   String get settings_about_header => 'Hais txog Bloomi';
@@ -1390,7 +1442,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get settings_about_build => 'Tsim 100';
 
   @override
-  String get settings_about_credits => 'Crafted nrog kev saib xyuas rau lub siab, noj qab nyob zoo nyob.';
+  String get settings_about_credits =>
+      'Crafted nrog kev saib xyuas rau lub siab, noj qab nyob zoo nyob.';
 
   @override
   String get settings_terms_header => 'Cov Cai thiab Cov Cai';
@@ -1402,7 +1455,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get settings_delete_header => 'Rho tawm Account & Cov ntaub ntawv';
 
   @override
-  String get settings_delete_warning => 'Qhov kev txiav txim no tsis tuaj yeem thim rov qab. Tag nrho koj cov pluas noj, kev tawm dag zog, qhov tseem ceeb, thiab qhov profile yuav raug tshem tawm mus tas li.';
+  String get settings_delete_warning =>
+      'Qhov kev txiav txim no tsis tuaj yeem thim rov qab. Tag nrho koj cov pluas noj, kev tawm dag zog, qhov tseem ceeb, thiab qhov profile yuav raug tshem tawm mus tas li.';
 
   @override
   String get settings_delete_confirm_btn => 'Rho tawm mus tas li';
@@ -1411,7 +1465,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get onboard_welcome_headline => 'Txais tos rau Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Yooj yim, nco qab kev noj qab haus huv taug qab tsim nyob ib puag ncig koj lub neej.';
+  String get onboard_welcome_tagline =>
+      'Yooj yim, nco qab kev noj qab haus huv taug qab tsim nyob ib puag ncig koj lub neej.';
 
   @override
   String get onboard_step_about => 'Txog Koj';
@@ -1438,7 +1493,8 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get onboard_notif_perm => 'Nco Ntsoov & Ceeb Toom';
 
   @override
-  String get onboard_camera_perm => 'Lub koob yees duab (Barcode & Food Scanner)';
+  String get onboard_camera_perm =>
+      'Lub koob yees duab (Barcode & Food Scanner)';
 
   @override
   String get onboard_grant_permissions => 'Muab Kev Tso Cai';
@@ -1450,25 +1506,30 @@ class AppLocalizationsHmn extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydration Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Cov lus ceeb toom maj mam dej txhua hnub';
+  String get notif_channel_hydration_desc =>
+      'Cov lus ceeb toom maj mam dej txhua hnub';
 
   @override
-  String get notif_channel_nutrition_name => 'Kev ceeb toom zaub mov & Khoom noj khoom haus';
+  String get notif_channel_nutrition_name =>
+      'Kev ceeb toom zaub mov & Khoom noj khoom haus';
 
   @override
-  String get notif_channel_nutrition_desc => 'Noj tshais, pluas su, thiab noj hmo ceeb toom ceeb toom';
+  String get notif_channel_nutrition_desc =>
+      'Noj tshais, pluas su, thiab noj hmo ceeb toom ceeb toom';
 
   @override
   String get notif_channel_steps_name => 'Kauj ruam Milestones';
 
   @override
-  String get notif_channel_steps_desc => 'Kev ua koob tsheej thaum ncav cuag cov hom phiaj txhua hnub';
+  String get notif_channel_steps_desc =>
+      'Kev ua koob tsheej thaum ncav cuag cov hom phiaj txhua hnub';
 
   @override
   String get notif_channel_vitals_name => 'Health & Vitals Checks';
 
   @override
-  String get notif_channel_vitals_desc => 'Qhov hnyav thiab lub sijhawm pw tsaug zog cua-down ceeb toom';
+  String get notif_channel_vitals_desc =>
+      'Qhov hnyav thiab lub sijhawm pw tsaug zog cua-down ceeb toom';
 
   @override
   String get notif_action_log_water => '💧 Log + 250ml';

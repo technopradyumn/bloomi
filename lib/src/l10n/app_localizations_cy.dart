@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get home_insights_title => 'Insights Heddiw';
 
   @override
-  String get home_quote => 'Mae dewisiadau iach bach yn creu trawsnewidiadau blodeuol.';
+  String get home_quote =>
+      'Mae dewisiadau iach bach yn creu trawsnewidiadau blodeuol.';
 
   @override
   String get home_ai_coach_tip => 'Hyfforddwr Bloomi AI';
@@ -355,10 +357,12 @@ class AppLocalizationsCy extends AppLocalizations {
   String get food_total_calories => 'Cyfanswm Calorïau';
 
   @override
-  String get food_empty_meal => 'Nid oes unrhyw fwydydd wedi\'u cofnodi ar gyfer y pryd hwn eto';
+  String get food_empty_meal =>
+      'Nid oes unrhyw fwydydd wedi\'u cofnodi ar gyfer y pryd hwn eto';
 
   @override
-  String get food_empty_diary => 'Nid oes unrhyw brydau wedi\'u cofnodi ar gyfer y diwrnod hwn';
+  String get food_empty_diary =>
+      'Nid oes unrhyw brydau wedi\'u cofnodi ar gyfer y diwrnod hwn';
 
   @override
   String get food_log_first_meal => 'Tap + i gofnodi\'ch pryd blasus cyntaf';
@@ -388,7 +392,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get food_macro_summary => 'Dadansoddiad Macronutrient';
 
   @override
-  String get food_delete_meal_confirm => 'Ydych chi\'n siŵr eich bod am ddileu\'r eitem hon?';
+  String get food_delete_meal_confirm =>
+      'Ydych chi\'n siŵr eich bod am ddileu\'r eitem hon?';
 
   @override
   String get food_item_deleted => 'Eitem bwyd wedi\'i thynnu';
@@ -423,7 +428,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get foodSearch_popular => 'Seigiau Poblogaidd';
 
   @override
-  String get foodSearch_no_results => 'Dim bwydydd sy\'n cyfateb i\'ch chwiliad';
+  String get foodSearch_no_results =>
+      'Dim bwydydd sy\'n cyfateb i\'ch chwiliad';
 
   @override
   String get barcode_title => 'Sganiwr Cod Bar';
@@ -435,7 +441,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get barcode_not_found => 'Ni chanfuwyd y cynnyrch yn y gronfa ddata';
 
   @override
-  String get barcode_premium_feature => 'Mae sganio cod bar ar gael gyda Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Mae sganio cod bar ar gael gyda Bloomi Pro';
 
   @override
   String get camera_title => 'Sganiwr Bwyd AI';
@@ -498,7 +505,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get water_custom_amount => 'Swm Custom';
 
   @override
-  String get water_reminder_tip => 'Yfwch ddŵr yn rheolaidd trwy gydol y dydd i gael egni cyson.';
+  String get water_reminder_tip =>
+      'Yfwch ddŵr yn rheolaidd trwy gydol y dydd i gael egni cyson.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +675,50 @@ class AppLocalizationsCy extends AppLocalizations {
   String get appearance_theme => 'Ymddangosiad a Thema';
 
   @override
-  String get appearance_theme_sub => 'Tywyll, Golau, Modd System ac Opsiynau Cefndir Ap';
+  String get appearance_theme_sub =>
+      'Tywyll, Golau, Modd System ac Opsiynau Cefndir Ap';
 
   @override
   String get permissions => 'Caniatâd a Mynediad i\'r System';
 
   @override
-  String get permissions_sub => 'Cyswllt Iechyd, Synwyryddion Cam, GPS, Hysbysiadau a Chamerâu';
+  String get permissions_sub =>
+      'Cyswllt Iechyd, Synwyryddion Cam, GPS, Hysbysiadau a Chamerâu';
 
   @override
   String get reminders_notifications => 'Nodiadau Atgoffa a Hysbysiadau';
 
   @override
-  String get reminders_sub => 'Amserau bwyd, dŵr, gwirio pwysau a nodiadau atgoffa amser gwely';
+  String get reminders_sub =>
+      'Amserau bwyd, dŵr, gwirio pwysau a nodiadau atgoffa amser gwely';
 
   @override
   String get units_of_measurement => 'Unedau Mesur';
 
   @override
-  String get units_sub => 'Metrig (kg, cm, ml, km) neu Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrig (kg, cm, ml, km) neu Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Iaith Ap';
 
   @override
-  String get language_sub => 'Saesneg, हिन्दी (Hindi), Hinglish a 195+ o ieithoedd byd-eang';
+  String get language_sub =>
+      'Saesneg, हिन्दी (Hindi), Hinglish a 195+ o ieithoedd byd-eang';
 
   @override
   String get home_screen_widgets => 'Widgets Sgrin Cartref';
 
   @override
-  String get widgets_sub => 'Teclynnau Android byw: Hyb, Camau, Dŵr, Maeth a Mascot';
+  String get widgets_sub =>
+      'Teclynnau Android byw: Hyb, Camau, Dŵr, Maeth a Mascot';
 
   @override
   String get wear_os_watch_app => 'Gwisgwch Ap Gwylio OS';
 
   @override
-  String get wear_os_sub => 'Cydymaith Smartwatch, teils, cymhlethdodau a hanfodion byw';
+  String get wear_os_sub =>
+      'Cydymaith Smartwatch, teils, cymhlethdodau a hanfodion byw';
 
   @override
   String get goals_wellness => 'NODAU & INSIGHTS WELL';
@@ -712,19 +727,22 @@ class AppLocalizationsCy extends AppLocalizations {
   String get nutrition_targets => 'Targedau Maeth a Macro Hollt';
 
   @override
-  String get nutrition_targets_sub => 'Targed calorïau, protein, carbohydradau, braster a dŵr';
+  String get nutrition_targets_sub =>
+      'Targed calorïau, protein, carbohydradau, braster a dŵr';
 
   @override
   String get weekly_recap => 'Crynodeb Lles Wythnosol';
 
   @override
-  String get weekly_recap_sub => 'Cyfartaledd calorïau 7 diwrnod, cymhareb macro a diwrnod gorau';
+  String get weekly_recap_sub =>
+      'Cyfartaledd calorïau 7 diwrnod, cymhareb macro a diwrnod gorau';
 
   @override
   String get streaks_milestones => 'Rhediadau a Cherrig Milltir';
 
   @override
-  String get streaks_sub => 'Rhediadau blodau gweithredol, bathodynnau a chyflawniadau';
+  String get streaks_sub =>
+      'Rhediadau blodau gweithredol, bathodynnau a chyflawniadau';
 
   @override
   String get connected_devices => 'DYFEISIAU CYSYLLTIEDIG & ECOSYSTEM';
@@ -733,19 +751,22 @@ class AppLocalizationsCy extends AppLocalizations {
   String get devices_hub => 'Dyfeisiau a Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Cyswllt Iechyd, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Cyswllt Iechyd, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Amgylchoedd a Thywydd';
 
   @override
-  String get surroundings_sub => 'Ansawdd aer (AQI), mynegai UV ac awgrymiadau hydradu tywydd';
+  String get surroundings_sub =>
+      'Ansawdd aer (AQI), mynegai UV ac awgrymiadau hydradu tywydd';
 
   @override
   String get bloomi_pro => 'Tanysgrifiad Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Hyfforddwr Cynllun AI, 5 teclyn sgrin gartref ac olrhain hanfodion';
+  String get bloomi_pro_sub =>
+      'Hyfforddwr Cynllun AI, 5 teclyn sgrin gartref ac olrhain hanfodion';
 
   @override
   String get about_security => 'AWDL & DIOGELWCH';
@@ -760,7 +781,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get privacy_policy => 'Polisi Preifatrwydd';
 
   @override
-  String get privacy_policy_sub => 'Pensaernïaeth data ar y ddyfais all-lein-gyntaf';
+  String get privacy_policy_sub =>
+      'Pensaernïaeth data ar y ddyfais all-lein-gyntaf';
 
   @override
   String get terms_conditions => 'Telerau ac Amodau';
@@ -772,7 +794,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get delete_account => 'Dileu Cyfrif a Data';
 
   @override
-  String get delete_account_sub => 'Dileu data SQLite lleol a chopïau wrth gefn cwmwl yn ddiwrthdro';
+  String get delete_account_sub =>
+      'Dileu data SQLite lleol a chopïau wrth gefn cwmwl yn ddiwrthdro';
 
   @override
   String get healthy_habits => 'Adeiladu arferion lles ysgafn, parhaol';
@@ -790,7 +813,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get no_matching_languages => 'Heb ganfod ieithoedd sy\'n cyfateb';
 
   @override
-  String get try_searching => 'Ceisiwch chwilio yn ôl sgript brodorol neu sillafu Saesneg';
+  String get try_searching =>
+      'Ceisiwch chwilio yn ôl sgript brodorol neu sillafu Saesneg';
 
   @override
   String get partially_translated => 'Wedi\'i gyfieithu\'n rhannol';
@@ -819,7 +843,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get surroundings_humidity => 'Lleithder';
 
   @override
-  String get surroundings_hydration_advice => 'Cadwch hydradiad da yn y tywydd presennol.';
+  String get surroundings_hydration_advice =>
+      'Cadwch hydradiad da yn y tywydd presennol.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +940,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get onboard_welcome => 'Croeso i Bloomi';
 
   @override
-  String get onboard_sub => 'Eich cydymaith iechyd a maeth cyfeillgar, all-lein-gyntaf.';
+  String get onboard_sub =>
+      'Eich cydymaith iechyd a maeth cyfeillgar, all-lein-gyntaf.';
 
   @override
   String get onboard_get_started => 'Cychwyn Arni';
@@ -951,13 +977,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get onboard_permissions_title => 'Caniatâd a Mynediad i\'r System';
 
   @override
-  String get onboard_permissions_sub => 'Caniatáu mynediad i gamau cysoni, sesiynau ymarfer, a nodiadau atgoffa.';
+  String get onboard_permissions_sub =>
+      'Caniatáu mynediad i gamau cysoni, sesiynau ymarfer, a nodiadau atgoffa.';
 
   @override
   String get onboard_plan_ready_title => 'Mae Eich Cynllun Personol yn Barod!';
 
   @override
-  String get onboard_plan_ready_sub => 'Fe wnaethon ni lunio map ffordd maeth a lles ysgafn, personol ar eich cyfer chi yn unig.';
+  String get onboard_plan_ready_sub =>
+      'Fe wnaethon ni lunio map ffordd maeth a lles ysgafn, personol ar eich cyfer chi yn unig.';
 
   @override
   String get onboard_enter_bloomi => 'Ewch i mewn i Bloomi';
@@ -1044,7 +1072,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get home_health_permission_req => 'Angen Caniatâd Cyswllt Iechyd';
 
   @override
-  String get home_health_permission_desc => 'Mae Bloomi angen caniatâd Cyswllt Iechyd i dynnu camau go iawn, cyfradd curiad y galon, a chysoni teclynnau cartref symudol mewn amser real.';
+  String get home_health_permission_desc =>
+      'Mae Bloomi angen caniatâd Cyswllt Iechyd i dynnu camau go iawn, cyfradd curiad y galon, a chysoni teclynnau cartref symudol mewn amser real.';
 
   @override
   String get home_allow_health => 'Caniatáu Cyswllt Iechyd';
@@ -1081,7 +1110,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get home_details => 'Manylion';
 
   @override
-  String get home_upgrade_plan_desc => 'Uwchraddio i ddatgloi targedau dyddiol personol a chynllun AI';
+  String get home_upgrade_plan_desc =>
+      'Uwchraddio i ddatgloi targedau dyddiol personol a chynllun AI';
 
   @override
   String get home_unlock => 'Datgloi 👑';
@@ -1117,13 +1147,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get food_recipe_per_serving => 'Maeth Fesul Gwasanaeth';
 
   @override
-  String get food_recipe_saved_toast => 'Bwyd personol wedi\'i arbed yn llwyddiannus!';
+  String get food_recipe_saved_toast =>
+      'Bwyd personol wedi\'i arbed yn llwyddiannus!';
 
   @override
   String get food_barcode_found => 'Cynnyrch Wedi\'i Ddarganfod!';
 
   @override
-  String get food_barcode_not_found_desc => 'Ni allem ddod o hyd i\'r cod bar hwn yn y gronfa ddata agored. Gallwch ei ychwanegu fel bwyd wedi\'i deilwra.';
+  String get food_barcode_not_found_desc =>
+      'Ni allem ddod o hyd i\'r cod bar hwn yn y gronfa ddata agored. Gallwch ei ychwanegu fel bwyd wedi\'i deilwra.';
 
   @override
   String get food_add_custom_btn => 'Ychwanegu Bwyd Personol';
@@ -1135,7 +1167,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get food_review_items => 'Adolygu Bwydydd Canfod';
 
   @override
-  String get food_review_hint => 'Addasu meintiau neu ddileu unrhyw eitem nad yw\'n cael ei chydnabod';
+  String get food_review_hint =>
+      'Addasu meintiau neu ddileu unrhyw eitem nad yw\'n cael ei chydnabod';
 
   @override
   String get food_log_selected => 'Logiwch Fwydydd a Ddewiswyd';
@@ -1147,10 +1180,12 @@ class AppLocalizationsCy extends AppLocalizations {
   String get food_recent_title => 'Bwydydd Diweddar';
 
   @override
-  String get food_no_favourites => 'Dim hoff fwydydd eto. Tapiwch eich calon ar unrhyw fwyd i\'w arbed yma.';
+  String get food_no_favourites =>
+      'Dim hoff fwydydd eto. Tapiwch eich calon ar unrhyw fwyd i\'w arbed yma.';
 
   @override
-  String get food_no_recents => 'Ni ddaethpwyd o hyd i unrhyw fwydydd a gofnodwyd yn ddiweddar.';
+  String get food_no_recents =>
+      'Ni ddaethpwyd o hyd i unrhyw fwydydd a gofnodwyd yn ddiweddar.';
 
   @override
   String get food_nutrition_details_title => 'Manylion Maeth Dyddiol';
@@ -1200,7 +1235,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get water_intake_history => 'Boncyffion Dŵr Heddiw';
 
   @override
-  String get water_no_logs_today => 'Dim dŵr wedi\'i logio eto heddiw. Hydrate a thapio botwm ychwanegu cyflym!';
+  String get water_no_logs_today =>
+      'Dim dŵr wedi\'i logio eto heddiw. Hydrate a thapio botwm ychwanegu cyflym!';
 
   @override
   String get water_adjust_goal => 'Addasu Nod Dyddiol';
@@ -1236,7 +1272,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get health_history_trends => 'Tueddiadau Hanesyddol';
 
   @override
-  String get health_sync_success => 'Data iechyd wedi\'i gysoni\'n llwyddiannus!';
+  String get health_sync_success =>
+      'Data iechyd wedi\'i gysoni\'n llwyddiannus!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1306,12 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Dyfeisiau a Nwyddau Gwisgadwy Cysylltiedig';
+  String get health_devices_title =>
+      'Dyfeisiau a Nwyddau Gwisgadwy Cysylltiedig';
 
   @override
-  String get health_devices_desc => 'Rheoli smartwatches pâr, tracwyr ffitrwydd, a synwyryddion iechyd.';
+  String get health_devices_desc =>
+      'Rheoli smartwatches pâr, tracwyr ffitrwydd, a synwyryddion iechyd.';
 
   @override
   String get health_workout_editor_title => 'Golygu Workout';
@@ -1357,13 +1396,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get profile_gender_other => 'Arall / Gwell gennyf beidio â dweud';
 
   @override
-  String get profile_activity_sedentary => 'Eisteddog (Ychydig i ddim ymarfer corff)';
+  String get profile_activity_sedentary =>
+      'Eisteddog (Ychydig i ddim ymarfer corff)';
 
   @override
   String get profile_activity_light => 'Ysgafn Egnïol (1-3 diwrnod yr wythnos)';
 
   @override
-  String get profile_activity_moderate => 'Cymedrol Egnïol (3-5 diwrnod yr wythnos)';
+  String get profile_activity_moderate =>
+      'Cymedrol Egnïol (3-5 diwrnod yr wythnos)';
 
   @override
   String get profile_activity_very => 'Actif iawn (6-7 diwrnod yr wythnos)';
@@ -1372,13 +1413,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get settings_wear_os_header => 'Gwisgwch Ap Companion OS';
 
   @override
-  String get settings_wear_os_desc => 'Gosodwch y deilsen Bloomi a\'r cymhlethdod ar eich oriawr Wear OS i edrych ar galorïau, dŵr a grisiau.';
+  String get settings_wear_os_desc =>
+      'Gosodwch y deilsen Bloomi a\'r cymhlethdod ar eich oriawr Wear OS i edrych ar galorïau, dŵr a grisiau.';
 
   @override
   String get settings_widgets_header => 'Widgets Android Rhyngweithiol';
 
   @override
-  String get settings_widgets_desc => 'Piniwch widgets amser real ar sgrin gartref eich dyfais i gael diweddariadau ar unwaith.';
+  String get settings_widgets_desc =>
+      'Piniwch widgets amser real ar sgrin gartref eich dyfais i gael diweddariadau ar unwaith.';
 
   @override
   String get settings_about_header => 'Am Bloomi';
@@ -1390,7 +1433,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get settings_about_build => 'Adeiladu 100';
 
   @override
-  String get settings_about_credits => 'Wedi\'i saernïo â gofal ar gyfer byw\'n ystyriol, iach.';
+  String get settings_about_credits =>
+      'Wedi\'i saernïo â gofal ar gyfer byw\'n ystyriol, iach.';
 
   @override
   String get settings_terms_header => 'Telerau ac Amodau';
@@ -1402,7 +1446,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get settings_delete_header => 'Dileu Cyfrif a Data';
 
   @override
-  String get settings_delete_warning => 'Ni ellir dadwneud y weithred hon. Bydd eich holl brydau, sesiynau ymarfer, hanfodion a phroffil yn cael eu dileu\'n barhaol.';
+  String get settings_delete_warning =>
+      'Ni ellir dadwneud y weithred hon. Bydd eich holl brydau, sesiynau ymarfer, hanfodion a phroffil yn cael eu dileu\'n barhaol.';
 
   @override
   String get settings_delete_confirm_btn => 'Dileu yn Barhaol';
@@ -1411,7 +1456,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get onboard_welcome_headline => 'Croeso i Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Olrhain lles ysgafn, ystyriol wedi\'i gynllunio o amgylch eich bywyd.';
+  String get onboard_welcome_tagline =>
+      'Olrhain lles ysgafn, ystyriol wedi\'i gynllunio o amgylch eich bywyd.';
 
   @override
   String get onboard_step_about => 'Amdanoch Chi';
@@ -1450,25 +1496,30 @@ class AppLocalizationsCy extends AppLocalizations {
   String get notif_channel_hydration_name => 'Nudges Hydradiad';
 
   @override
-  String get notif_channel_hydration_desc => 'Nodiadau atgoffa dŵr ysgafn trwy gydol y dydd';
+  String get notif_channel_hydration_desc =>
+      'Nodiadau atgoffa dŵr ysgafn trwy gydol y dydd';
 
   @override
-  String get notif_channel_nutrition_name => 'Nodiadau Atgoffa Prydau Bwyd a Maeth';
+  String get notif_channel_nutrition_name =>
+      'Nodiadau Atgoffa Prydau Bwyd a Maeth';
 
   @override
-  String get notif_channel_nutrition_desc => 'Rhybuddion atgoffa brecwast, cinio a chinio';
+  String get notif_channel_nutrition_desc =>
+      'Rhybuddion atgoffa brecwast, cinio a chinio';
 
   @override
   String get notif_channel_steps_name => 'Cerrig Milltir Cam';
 
   @override
-  String get notif_channel_steps_desc => 'Dathliadau wrth gyrraedd targedau cam dyddiol';
+  String get notif_channel_steps_desc =>
+      'Dathliadau wrth gyrraedd targedau cam dyddiol';
 
   @override
   String get notif_channel_vitals_name => 'Gwiriadau Iechyd a Bywyd';
 
   @override
-  String get notif_channel_vitals_desc => 'Nodiadau atgoffa pwysau ac amser gwely i ddod i ben';
+  String get notif_channel_vitals_desc =>
+      'Nodiadau atgoffa pwysau ac amser gwely i ddod i ben';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

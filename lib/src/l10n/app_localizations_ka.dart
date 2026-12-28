@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get offline => 'ხაზგარეშე რეჟიმი';
 
   @override
-  String get offline_sub => 'ცვლილებები სინქრონიზდება ხელახლა დაკავშირების შემდეგ';
+  String get offline_sub =>
+      'ცვლილებები სინქრონიზდება ხელახლა დაკავშირების შემდეგ';
 
   @override
   String get undo => 'დაბრუნება';
@@ -301,7 +303,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get home_insights_title => 'დღევანდელი Insights';
 
   @override
-  String get home_quote => 'მცირე ჯანსაღი არჩევანი ქმნის აყვავებულ გარდაქმნებს.';
+  String get home_quote =>
+      'მცირე ჯანსაღი არჩევანი ქმნის აყვავებულ გარდაქმნებს.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI მწვრთნელი';
@@ -358,10 +361,12 @@ class AppLocalizationsKa extends AppLocalizations {
   String get food_empty_meal => 'ამ კერძისთვის ჯერ არ არის შესული საკვები';
 
   @override
-  String get food_empty_diary => 'ამ დღისთვის არანაირი კვება არ არის დარეგისტრირებული';
+  String get food_empty_diary =>
+      'ამ დღისთვის არანაირი კვება არ არის დარეგისტრირებული';
 
   @override
-  String get food_log_first_meal => 'შეეხეთ +-ს თქვენი პირველი გემრიელი კერძის დასაწერად';
+  String get food_log_first_meal =>
+      'შეეხეთ +-ს თქვენი პირველი გემრიელი კერძის დასაწერად';
 
   @override
   String get food_quick_add => 'სწრაფი დამატება';
@@ -388,7 +393,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get food_macro_summary => 'მაკროელემენტების დაშლა';
 
   @override
-  String get food_delete_meal_confirm => 'დარწმუნებული ხართ, რომ გსურთ ამ ელემენტის წაშლა?';
+  String get food_delete_meal_confirm =>
+      'დარწმუნებული ხართ, რომ გსურთ ამ ელემენტის წაშლა?';
 
   @override
   String get food_item_deleted => 'საკვები ნივთი ამოღებულია';
@@ -423,7 +429,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get foodSearch_popular => 'პოპულარული კერძები';
 
   @override
-  String get foodSearch_no_results => 'არ არის საკვები, რომელიც შეესაბამება თქვენს ძიებას';
+  String get foodSearch_no_results =>
+      'არ არის საკვები, რომელიც შეესაბამება თქვენს ძიებას';
 
   @override
   String get barcode_title => 'შტრიხკოდების სკანერი';
@@ -435,7 +442,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get barcode_not_found => 'პროდუქტი არ მოიძებნა მონაცემთა ბაზაში';
 
   @override
-  String get barcode_premium_feature => 'შტრიხკოდების სკანირება ხელმისაწვდომია Bloomi Pro-ით';
+  String get barcode_premium_feature =>
+      'შტრიხკოდების სკანირება ხელმისაწვდომია Bloomi Pro-ით';
 
   @override
   String get camera_title => 'AI საკვების სკანერი';
@@ -498,7 +506,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get water_custom_amount => 'მორგებული თანხა';
 
   @override
-  String get water_reminder_tip => 'დალიეთ წყალი რეგულარულად მთელი დღის განმავლობაში სტაბილური ენერგიისთვის.';
+  String get water_reminder_tip =>
+      'დალიეთ წყალი რეგულარულად მთელი დღის განმავლობაში სტაბილური ენერგიისთვის.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +676,50 @@ class AppLocalizationsKa extends AppLocalizations {
   String get appearance_theme => 'გარეგნობა და თემა';
 
   @override
-  String get appearance_theme_sub => 'მუქი, მსუბუქი, სისტემის რეჟიმი და აპლიკაციის ფონის პარამეტრები';
+  String get appearance_theme_sub =>
+      'მუქი, მსუბუქი, სისტემის რეჟიმი და აპლიკაციის ფონის პარამეტრები';
 
   @override
   String get permissions => 'ნებართვები და სისტემაში წვდომა';
 
   @override
-  String get permissions_sub => 'Health Connect, ნაბიჯის სენსორები, GPS, შეტყობინებები და კამერა';
+  String get permissions_sub =>
+      'Health Connect, ნაბიჯის სენსორები, GPS, შეტყობინებები და კამერა';
 
   @override
   String get reminders_notifications => 'შეხსენებები და შეტყობინებები';
 
   @override
-  String get reminders_sub => 'კვების დრო, წყალი, წონის შემოწმება და ძილის წინ შეხსენებები';
+  String get reminders_sub =>
+      'კვების დრო, წყალი, წონის შემოწმება და ძილის წინ შეხსენებები';
 
   @override
   String get units_of_measurement => 'საზომი ერთეულები';
 
   @override
-  String get units_sub => 'მეტრული (კგ, სმ, მლ, კმ) ან იმპერიული (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'მეტრული (კგ, სმ, მლ, კმ) ან იმპერიული (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'აპლიკაციის ენა';
 
   @override
-  String get language_sub => 'ინგლისური, हिन्दी (ჰინდი), ჰინგლიში და 195+ გლობალური ენა';
+  String get language_sub =>
+      'ინგლისური, हिन्दी (ჰინდი), ჰინგლიში და 195+ გლობალური ენა';
 
   @override
   String get home_screen_widgets => 'მთავარი ეკრანის ვიჯეტები';
 
   @override
-  String get widgets_sub => 'ცოცხალი Android ვიჯეტები: Hub, Steps, Water, Nutrition & Mascot';
+  String get widgets_sub =>
+      'ცოცხალი Android ვიჯეტები: Hub, Steps, Water, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'ატარეთ OS Watch აპი';
 
   @override
-  String get wear_os_sub => 'Smartwatch კომპანიონი, ფილები, გართულებები და ცოცხალი ელემენტები';
+  String get wear_os_sub =>
+      'Smartwatch კომპანიონი, ფილები, გართულებები და ცოცხალი ელემენტები';
 
   @override
   String get goals_wellness => 'მიზნები და კეთილდღეობა';
@@ -712,19 +728,22 @@ class AppLocalizationsKa extends AppLocalizations {
   String get nutrition_targets => 'კვების მიზნები და მაკრო გაყოფა';
 
   @override
-  String get nutrition_targets_sub => 'კალორიული სამიზნე, ცილები, ნახშირწყლები, ცხიმები და წყალი';
+  String get nutrition_targets_sub =>
+      'კალორიული სამიზნე, ცილები, ნახშირწყლები, ცხიმები და წყალი';
 
   @override
   String get weekly_recap => 'ყოველკვირეული ველნესის მიმოხილვა';
 
   @override
-  String get weekly_recap_sub => '7 დღის საშუალო კალორიული შემცველობა, მაკრო თანაფარდობა და საუკეთესო დღე';
+  String get weekly_recap_sub =>
+      '7 დღის საშუალო კალორიული შემცველობა, მაკრო თანაფარდობა და საუკეთესო დღე';
 
   @override
   String get streaks_milestones => 'ზოლები და ეტაპები';
 
   @override
-  String get streaks_sub => 'აქტიური ყვავილობის ზოლები, სამკერდე ნიშნები და მიღწევები';
+  String get streaks_sub =>
+      'აქტიური ყვავილობის ზოლები, სამკერდე ნიშნები და მიღწევები';
 
   @override
   String get connected_devices => 'დაკავშირებული მოწყობილობები და ეკოსისტემა';
@@ -733,19 +752,22 @@ class AppLocalizationsKa extends AppLocalizations {
   String get devices_hub => 'მოწყობილობები და Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'შემოგარენი და ამინდი';
 
   @override
-  String get surroundings_sub => 'ჰაერის ხარისხი (AQI), UV ინდექსი და ამინდის დამატენიანებელი რჩევები';
+  String get surroundings_sub =>
+      'ჰაერის ხარისხი (AQI), UV ინდექსი და ამინდის დამატენიანებელი რჩევები';
 
   @override
   String get bloomi_pro => 'Bloomi Pro გამოწერა';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, საწყისი ეკრანის 5 ვიჯეტი და სასიცოცხლო მნიშვნელობის თვალთვალი';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, საწყისი ეკრანის 5 ვიჯეტი და სასიცოცხლო მნიშვნელობის თვალთვალი';
 
   @override
   String get about_security => 'და უსაფრთხოების შესახებ';
@@ -760,19 +782,22 @@ class AppLocalizationsKa extends AppLocalizations {
   String get privacy_policy => 'კონფიდენციალურობის პოლიტიკა';
 
   @override
-  String get privacy_policy_sub => 'ოფლაინ-პირველი, მოწყობილობაზე მონაცემთა არქიტექტურა';
+  String get privacy_policy_sub =>
+      'ოფლაინ-პირველი, მოწყობილობაზე მონაცემთა არქიტექტურა';
 
   @override
   String get terms_conditions => 'წესები და პირობები';
 
   @override
-  String get terms_conditions_sub => 'მომსახურების პირობები და ველნესი მითითებები';
+  String get terms_conditions_sub =>
+      'მომსახურების პირობები და ველნესი მითითებები';
 
   @override
   String get delete_account => 'ანგარიშისა და მონაცემების წაშლა';
 
   @override
-  String get delete_account_sub => 'შეუქცევადად წაშალეთ ადგილობრივი SQLite მონაცემები და ღრუბლოვანი სარეზერვო ასლები';
+  String get delete_account_sub =>
+      'შეუქცევადად წაშალეთ ადგილობრივი SQLite მონაცემები და ღრუბლოვანი სარეზერვო ასლები';
 
   @override
   String get healthy_habits => 'შექმენით ნაზი, ხანგრძლივი ჯანმრთელობის ჩვევები';
@@ -781,7 +806,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get all_logs => 'ჩემი თვალთვალის მონაცემები და ჟურნალები';
 
   @override
-  String get search_language => 'ძიება ენის ან მშობლიური დამწერლობის მიხედვით...';
+  String get search_language =>
+      'ძიება ენის ან მშობლიური დამწერლობის მიხედვით...';
 
   @override
   String get languages_available => 'ხელმისაწვდომი ენები';
@@ -790,7 +816,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get no_matching_languages => 'შესატყვისი ენები ვერ მოიძებნა';
 
   @override
-  String get try_searching => 'სცადეთ მოძებნოთ მშობლიური დამწერლობა ან ინგლისური მართლწერა';
+  String get try_searching =>
+      'სცადეთ მოძებნოთ მშობლიური დამწერლობა ან ინგლისური მართლწერა';
 
   @override
   String get partially_translated => 'ნაწილობრივ ნათარგმნი';
@@ -819,7 +846,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get surroundings_humidity => 'ტენიანობა';
 
   @override
-  String get surroundings_hydration_advice => 'იყავით კარგად დატენიანებული მიმდინარე ამინდის პირობებში.';
+  String get surroundings_hydration_advice =>
+      'იყავით კარგად დატენიანებული მიმდინარე ამინდის პირობებში.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +943,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get onboard_welcome => 'კეთილი იყოს თქვენი მობრძანება Bloomi-ში';
 
   @override
-  String get onboard_sub => 'თქვენი მეგობრული, ოფლაინ-პირველი ჯანმრთელობისა და კვების თანამგზავრი.';
+  String get onboard_sub =>
+      'თქვენი მეგობრული, ოფლაინ-პირველი ჯანმრთელობისა და კვების თანამგზავრი.';
 
   @override
   String get onboard_get_started => 'დაიწყეთ';
@@ -927,7 +956,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get onboard_skip => 'გამოტოვება';
 
   @override
-  String get onboard_choose_goal => 'რა არის თქვენი მთავარი კეთილდღეობის მიზანი?';
+  String get onboard_choose_goal =>
+      'რა არის თქვენი მთავარი კეთილდღეობის მიზანი?';
 
   @override
   String get onboard_goal_weight_loss => 'ნაზი წონის დაკლება';
@@ -936,7 +966,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get onboard_goal_muscle => 'კუნთების მომატება და ძალა';
 
   @override
-  String get onboard_goal_energy => 'ყოველდღიური ენერგია და სიცოცხლისუნარიანობა';
+  String get onboard_goal_energy =>
+      'ყოველდღიური ენერგია და სიცოცხლისუნარიანობა';
 
   @override
   String get onboard_goal_habits => 'ჯანსაღი გონებამახვილური კვება';
@@ -951,13 +982,15 @@ class AppLocalizationsKa extends AppLocalizations {
   String get onboard_permissions_title => 'ნებართვები და სისტემაში წვდომა';
 
   @override
-  String get onboard_permissions_sub => 'მიეცით წვდომა სინქრონიზაციის ნაბიჯებზე, ვარჯიშებსა და შეხსენებებზე.';
+  String get onboard_permissions_sub =>
+      'მიეცით წვდომა სინქრონიზაციის ნაბიჯებზე, ვარჯიშებსა და შეხსენებებზე.';
 
   @override
   String get onboard_plan_ready_title => 'თქვენი მორგებული გეგმა მზად არის!';
 
   @override
-  String get onboard_plan_ready_sub => 'ჩვენ შევქმენით ნაზი, პერსონალიზებული კვების და კეთილდღეობის საგზაო რუკა მხოლოდ თქვენთვის.';
+  String get onboard_plan_ready_sub =>
+      'ჩვენ შევქმენით ნაზი, პერსონალიზებული კვების და კეთილდღეობის საგზაო რუკა მხოლოდ თქვენთვის.';
 
   @override
   String get onboard_enter_bloomi => 'შედი ბლუმი';
@@ -1044,7 +1077,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get home_health_permission_req => 'საჭიროა Health Connect-ის ნებართვა';
 
   @override
-  String get home_health_permission_desc => 'Bloomi მოითხოვს Health Connect-ის ნებართვას რეალური ნაბიჯების, გულისცემის და მობილური სახლის ვიჯეტების რეალურ დროში სინქრონიზაციისთვის.';
+  String get home_health_permission_desc =>
+      'Bloomi მოითხოვს Health Connect-ის ნებართვას რეალური ნაბიჯების, გულისცემის და მობილური სახლის ვიჯეტების რეალურ დროში სინქრონიზაციისთვის.';
 
   @override
   String get home_allow_health => 'Health Connect-ის დაშვება';
@@ -1081,7 +1115,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get home_details => 'დეტალები';
 
   @override
-  String get home_upgrade_plan_desc => 'განაახლეთ პერსონალიზებული ყოველდღიური მიზნების და AI გეგმის განბლოკვის მიზნით';
+  String get home_upgrade_plan_desc =>
+      'განაახლეთ პერსონალიზებული ყოველდღიური მიზნების და AI გეგმის განბლოკვის მიზნით';
 
   @override
   String get home_unlock => 'განბლოკვა 👑';
@@ -1117,13 +1152,15 @@ class AppLocalizationsKa extends AppLocalizations {
   String get food_recipe_per_serving => 'თითო ემსახურება კვების';
 
   @override
-  String get food_recipe_saved_toast => 'მორგებული საკვები წარმატებით შენახულია!';
+  String get food_recipe_saved_toast =>
+      'მორგებული საკვები წარმატებით შენახულია!';
 
   @override
   String get food_barcode_found => 'პროდუქტი ნაპოვნია!';
 
   @override
-  String get food_barcode_not_found_desc => 'ჩვენ ვერ ვიპოვეთ ეს შტრიხკოდი ღია მონაცემთა ბაზაში. შეგიძლიათ დაამატოთ ის, როგორც მორგებული საკვები.';
+  String get food_barcode_not_found_desc =>
+      'ჩვენ ვერ ვიპოვეთ ეს შტრიხკოდი ღია მონაცემთა ბაზაში. შეგიძლიათ დაამატოთ ის, როგორც მორგებული საკვები.';
 
   @override
   String get food_add_custom_btn => 'დაამატეთ მორგებული საკვები';
@@ -1135,7 +1172,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get food_review_items => 'გადახედეთ აღმოჩენილ საკვებს';
 
   @override
-  String get food_review_hint => 'დაარეგულირეთ რაოდენობა ან ამოიღეთ ნებისმიერი ამოუცნობი ნივთი';
+  String get food_review_hint =>
+      'დაარეგულირეთ რაოდენობა ან ამოიღეთ ნებისმიერი ამოუცნობი ნივთი';
 
   @override
   String get food_log_selected => 'შესვლა შერჩეული საკვები';
@@ -1147,7 +1185,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get food_recent_title => 'უახლესი საკვები';
 
   @override
-  String get food_no_favourites => 'საყვარელი საკვები ჯერ არ არის. შეეხეთ ნებისმიერ საკვებს, რომ შეინახოთ აქ.';
+  String get food_no_favourites =>
+      'საყვარელი საკვები ჯერ არ არის. შეეხეთ ნებისმიერ საკვებს, რომ შეინახოთ აქ.';
 
   @override
   String get food_no_recents => 'ახლახან შესული საკვები ვერ მოიძებნა.';
@@ -1200,7 +1239,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get water_intake_history => 'დღევანდელი წყლის მორები';
 
   @override
-  String get water_no_logs_today => 'დღეს წყალი ჯერ არ არის შემოსული. დაატენიანეთ და შეეხეთ სწრაფი დამატების ღილაკს!';
+  String get water_no_logs_today =>
+      'დღეს წყალი ჯერ არ არის შემოსული. დაატენიანეთ და შეეხეთ სწრაფი დამატების ღილაკს!';
 
   @override
   String get water_adjust_goal => 'ყოველდღიური მიზნის კორექტირება';
@@ -1209,7 +1249,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get health_connect_banner => 'დაკავშირებულია Health Connect-თან';
 
   @override
-  String get health_vitals_summary => 'ყოველდღიური ჯანმრთელობის სასიცოცხლო მნიშვნელობები';
+  String get health_vitals_summary =>
+      'ყოველდღიური ჯანმრთელობის სასიცოცხლო მნიშვნელობები';
 
   @override
   String get health_latest_heart_rate => 'უახლესი გულისცემა';
@@ -1236,7 +1277,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get health_history_trends => 'ისტორიული ტენდენციები';
 
   @override
-  String get health_sync_success => 'ჯანმრთელობის მონაცემები წარმატებით სინქრონიზებულია!';
+  String get health_sync_success =>
+      'ჯანმრთელობის მონაცემები წარმატებით სინქრონიზებულია!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1314,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get health_devices_title => 'დაკავშირებული მოწყობილობები და Wearables';
 
   @override
-  String get health_devices_desc => 'მართეთ დაწყვილებული ჭკვიანი საათები, ფიტნეს ტრეკერები და ჯანმრთელობის სენსორები.';
+  String get health_devices_desc =>
+      'მართეთ დაწყვილებული ჭკვიანი საათები, ფიტნეს ტრეკერები და ჯანმრთელობის სენსორები.';
 
   @override
   String get health_workout_editor_title => 'ვარჯიშის რედაქტირება';
@@ -1290,7 +1333,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get health_workout_date_label => 'თარიღი და დრო';
 
   @override
-  String get plan_daily_wellness_roadmap => 'თქვენი პერსონალიზებული საგზაო რუკა';
+  String get plan_daily_wellness_roadmap =>
+      'თქვენი პერსონალიზებული საგზაო რუკა';
 
   @override
   String get plan_morning_routine => 'დილის რუტინა';
@@ -1372,13 +1416,15 @@ class AppLocalizationsKa extends AppLocalizations {
   String get settings_wear_os_header => 'ატარეთ OS Companion აპლიკაცია';
 
   @override
-  String get settings_wear_os_desc => 'დააინსტალირეთ Bloomi ფილა და კომპლექსი თქვენს Wear OS საათზე, რათა გადახედოთ კალორიებს, წყალს და ნაბიჯებს.';
+  String get settings_wear_os_desc =>
+      'დააინსტალირეთ Bloomi ფილა და კომპლექსი თქვენს Wear OS საათზე, რათა გადახედოთ კალორიებს, წყალს და ნაბიჯებს.';
 
   @override
   String get settings_widgets_header => 'ინტერაქტიული Android ვიჯეტები';
 
   @override
-  String get settings_widgets_desc => 'ჩაამაგრეთ რეალურ დროში ვიჯეტები თქვენი მოწყობილობის მთავარ ეკრანზე მყისიერი განახლებისთვის.';
+  String get settings_widgets_desc =>
+      'ჩაამაგრეთ რეალურ დროში ვიჯეტები თქვენი მოწყობილობის მთავარ ეკრანზე მყისიერი განახლებისთვის.';
 
   @override
   String get settings_about_header => 'ბლუმის შესახებ';
@@ -1390,7 +1436,8 @@ class AppLocalizationsKa extends AppLocalizations {
   String get settings_about_build => 'აშენება 100';
 
   @override
-  String get settings_about_credits => 'შექმნილია ზრუნვით, ჯანსაღი ცხოვრებისათვის.';
+  String get settings_about_credits =>
+      'შექმნილია ზრუნვით, ჯანსაღი ცხოვრებისათვის.';
 
   @override
   String get settings_terms_header => 'წესები და პირობები';
@@ -1402,16 +1449,19 @@ class AppLocalizationsKa extends AppLocalizations {
   String get settings_delete_header => 'ანგარიშისა და მონაცემების წაშლა';
 
   @override
-  String get settings_delete_warning => 'ამ მოქმედების გაუქმება შეუძლებელია. თქვენი ყველა კვება, ვარჯიში, სიცოცხლისუნარიანობა და პროფილი სამუდამოდ წაიშლება.';
+  String get settings_delete_warning =>
+      'ამ მოქმედების გაუქმება შეუძლებელია. თქვენი ყველა კვება, ვარჯიში, სიცოცხლისუნარიანობა და პროფილი სამუდამოდ წაიშლება.';
 
   @override
   String get settings_delete_confirm_btn => 'სამუდამოდ წაშლა';
 
   @override
-  String get onboard_welcome_headline => 'კეთილი იყოს თქვენი მობრძანება Bloomi-ში ✨';
+  String get onboard_welcome_headline =>
+      'კეთილი იყოს თქვენი მობრძანება Bloomi-ში ✨';
 
   @override
-  String get onboard_welcome_tagline => 'ნაზი, ყურადღებიანი ველნესი თვალყურის დევნება, რომელიც შექმნილია თქვენს ცხოვრებაში.';
+  String get onboard_welcome_tagline =>
+      'ნაზი, ყურადღებიანი ველნესი თვალყურის დევნება, რომელიც შექმნილია თქვენს ცხოვრებაში.';
 
   @override
   String get onboard_step_about => 'თქვენს შესახებ';
@@ -1450,22 +1500,26 @@ class AppLocalizationsKa extends AppLocalizations {
   String get notif_channel_hydration_name => 'დამატენიანებელი სტიმულები';
 
   @override
-  String get notif_channel_hydration_desc => 'ნაზი წყლის შეხსენება მთელი დღის განმავლობაში';
+  String get notif_channel_hydration_desc =>
+      'ნაზი წყლის შეხსენება მთელი დღის განმავლობაში';
 
   @override
   String get notif_channel_nutrition_name => 'კვების და კვების შეხსენებები';
 
   @override
-  String get notif_channel_nutrition_desc => 'საუზმის, ლანჩისა და ვახშმის შეხსენების გაფრთხილებები';
+  String get notif_channel_nutrition_desc =>
+      'საუზმის, ლანჩისა და ვახშმის შეხსენების გაფრთხილებები';
 
   @override
   String get notif_channel_steps_name => 'ნაბიჯის ეტაპები';
 
   @override
-  String get notif_channel_steps_desc => 'დღესასწაულები ყოველდღიური ნაბიჯების მიზნების მიღწევისას';
+  String get notif_channel_steps_desc =>
+      'დღესასწაულები ყოველდღიური ნაბიჯების მიზნების მიღწევისას';
 
   @override
-  String get notif_channel_vitals_name => 'ჯანმრთელობისა და სასიცოცხლო მნიშვნელობის შემოწმებები';
+  String get notif_channel_vitals_name =>
+      'ჯანმრთელობისა და სასიცოცხლო მნიშვნელობის შემოწმებები';
 
   @override
   String get notif_channel_vitals_desc => 'წონის და ძილის წინ შეხსენებები';

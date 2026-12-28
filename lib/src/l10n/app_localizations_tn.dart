@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get offline => 'Mokgwa wa go se nne mo inthaneteng';
 
   @override
-  String get offline_sub => 'Diphetogo di tla tsamaisana fa di sena go golaganngwa gape';
+  String get offline_sub =>
+      'Diphetogo di tla tsamaisana fa di sena go golaganngwa gape';
 
   @override
   String get undo => 'Dirolola';
@@ -301,7 +303,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get home_insights_title => 'Ditemogo tsa Gompieno';
 
   @override
-  String get home_quote => 'Ditlhopho tse dinnye tse di itekanetseng di dira diphetogo tse di thunyang.';
+  String get home_quote =>
+      'Ditlhopho tse dinnye tse di itekanetseng di dira diphetogo tse di thunyang.';
 
   @override
   String get home_ai_coach_tip => 'Mokatisi wa AI wa Bloomi';
@@ -358,10 +361,12 @@ class AppLocalizationsTn extends AppLocalizations {
   String get food_empty_meal => 'Ga go ise go kwadisiwe dijo tsa dijo tseno';
 
   @override
-  String get food_empty_diary => 'Ga go na dijo tse di kwadilweng mo letsatsing leno';
+  String get food_empty_diary =>
+      'Ga go na dijo tse di kwadilweng mo letsatsing leno';
 
   @override
-  String get food_log_first_meal => 'Konya + go kwala dijo tsa gago tsa ntlha tse di monate';
+  String get food_log_first_meal =>
+      'Konya + go kwala dijo tsa gago tsa ntlha tse di monate';
 
   @override
   String get food_quick_add => 'Tsenya ka bonako';
@@ -388,7 +393,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get food_macro_summary => 'Thulaganyo ya dikotla tse dikgolo';
 
   @override
-  String get food_delete_meal_confirm => 'A o tlhomamisa gore o batla go tlosa ntlha eno?';
+  String get food_delete_meal_confirm =>
+      'A o tlhomamisa gore o batla go tlosa ntlha eno?';
 
   @override
   String get food_item_deleted => 'Sejo se tlositswe';
@@ -423,25 +429,30 @@ class AppLocalizationsTn extends AppLocalizations {
   String get foodSearch_popular => 'Dijo tse di Ratwang';
 
   @override
-  String get foodSearch_no_results => 'Ga go na dijo tse di tsamaelanang le patlo ya gago';
+  String get foodSearch_no_results =>
+      'Ga go na dijo tse di tsamaelanang le patlo ya gago';
 
   @override
   String get barcode_title => 'Sekenara sa Khoutu ya Bara';
 
   @override
-  String get barcode_align => 'Lepalepanya khoutu ya dibara mo teng ga foreimi ya khamera';
+  String get barcode_align =>
+      'Lepalepanya khoutu ya dibara mo teng ga foreimi ya khamera';
 
   @override
-  String get barcode_not_found => 'Sedirwa ga se bonwe mo polokelotshedimosetsong';
+  String get barcode_not_found =>
+      'Sedirwa ga se bonwe mo polokelotshedimosetsong';
 
   @override
-  String get barcode_premium_feature => 'Go sekaseka khoutu ya dibara go teng ka Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Go sekaseka khoutu ya dibara go teng ka Bloomi Pro';
 
   @override
   String get camera_title => 'Sekenara sa Dijo sa AI';
 
   @override
-  String get camera_tap_hint => 'Tsaya senepe se se bonalang sentle sa dijo tsa gago';
+  String get camera_tap_hint =>
+      'Tsaya senepe se se bonalang sentle sa dijo tsa gago';
 
   @override
   String get camera_analysing => 'Go sekaseka poleiti ya dijo...';
@@ -498,7 +509,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get water_custom_amount => 'Madi a a Tlwaelegileng';
 
   @override
-  String get water_reminder_tip => 'Nwa metsi ka metlha letsatsi lotlhe gore o nne le maatla a a tlhomameng.';
+  String get water_reminder_tip =>
+      'Nwa metsi ka metlha letsatsi lotlhe gore o nne le maatla a a tlhomameng.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -569,7 +581,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get health_waist_hip => 'Tekanyo ya Letheka-go-Letheka';
 
   @override
-  String get health_devices_hub => 'Didiriswa le Lefelo la Tshupanako e e Botlhale';
+  String get health_devices_hub =>
+      'Didiriswa le Lefelo la Tshupanako e e Botlhale';
 
   @override
   String get health_sync_now => 'Kamakanya Tshedimosetso ya Boitekanelo';
@@ -586,7 +599,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get health_metric_detail => 'Dintlha tsa Meteriki';
 
   @override
-  String get health_connected_sensors => 'Disensara tsa Boitekanelo tse di Golagantsweng';
+  String get health_connected_sensors =>
+      'Disensara tsa Boitekanelo tse di Golagantsweng';
 
   @override
   String get plan_title => 'Thulaganyo ya Letsatsi';
@@ -616,7 +630,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get plan_coach_advice => 'Dikatlanegiso tsa Mokatisi wa Bloomi AI';
 
   @override
-  String get plan_generated_title => 'Thulaganyo ya Letsatsi le letsatsi e e itebagantseng le wena';
+  String get plan_generated_title =>
+      'Thulaganyo ya Letsatsi le letsatsi e e itebagantseng le wena';
 
   @override
   String get profile_title => 'Porofaele';
@@ -667,43 +682,50 @@ class AppLocalizationsTn extends AppLocalizations {
   String get appearance_theme => 'Ponagalo le Setlhogo';
 
   @override
-  String get appearance_theme_sub => 'Lefifi, Lesedi, Mokgwa wa Tsamaiso le Ditlhopho tsa Lemorago la Tiriswa';
+  String get appearance_theme_sub =>
+      'Lefifi, Lesedi, Mokgwa wa Tsamaiso le Ditlhopho tsa Lemorago la Tiriswa';
 
   @override
   String get permissions => 'Ditetlelelo le Phitlhelelo ya Tsamaiso';
 
   @override
-  String get permissions_sub => 'Kgolagano ya Boitekanelo, Disensara tsa Dikgato, GPS, Dikitsiso le Khamera';
+  String get permissions_sub =>
+      'Kgolagano ya Boitekanelo, Disensara tsa Dikgato, GPS, Dikitsiso le Khamera';
 
   @override
   String get reminders_notifications => 'Dikgopotso le Dikitsiso';
 
   @override
-  String get reminders_sub => 'Dinako tsa dijo, metsi, go tlhola boima jwa mmele le dikgopotso tsa nako ya go robala';
+  String get reminders_sub =>
+      'Dinako tsa dijo, metsi, go tlhola boima jwa mmele le dikgopotso tsa nako ya go robala';
 
   @override
   String get units_of_measurement => 'Diyuniti tsa go Lekanya';
 
   @override
-  String get units_sub => 'Meteriki (kg, cm, ml, km) kgotsa Imperial (diponto, ft/in, fl oz)';
+  String get units_sub =>
+      'Meteriki (kg, cm, ml, km) kgotsa Imperial (diponto, ft/in, fl oz)';
 
   @override
   String get app_language => 'Puo ya Tiriswa';
 
   @override
-  String get language_sub => 'Setswana, हिन्दी (Sehindi), Seesemane le dipuo di le 195+ tsa lefatshe lotlhe';
+  String get language_sub =>
+      'Setswana, हिन्दी (Sehindi), Seesemane le dipuo di le 195+ tsa lefatshe lotlhe';
 
   @override
   String get home_screen_widgets => 'Diwijete tsa Sekerini sa Gae';
 
   @override
-  String get widgets_sub => 'Diwijete tsa Android tse di tshelang: Hub, Dikgato, Metsi, Phepo le Mascot';
+  String get widgets_sub =>
+      'Diwijete tsa Android tse di tshelang: Hub, Dikgato, Metsi, Phepo le Mascot';
 
   @override
   String get wear_os_watch_app => 'Apara App ya OS Watch';
 
   @override
-  String get wear_os_sub => 'Molekane wa tshupanako e e botlhale, dithaele, mathata le dilo tsa botlhokwa tse di tshelang';
+  String get wear_os_sub =>
+      'Molekane wa tshupanako e e botlhale, dithaele, mathata le dilo tsa botlhokwa tse di tshelang';
 
   @override
   String get goals_wellness => 'MAIKHELELO LE DITEMOGO TSA BOITEKANELO';
@@ -712,40 +734,47 @@ class AppLocalizationsTn extends AppLocalizations {
   String get nutrition_targets => 'Ditekanyetso tsa Phepo le Kgaogano e Kgolo';
 
   @override
-  String get nutrition_targets_sub => 'Seikaelelo sa khalori, poroteine, dikhabohaetereite, mafura le maikaelelo a metsi';
+  String get nutrition_targets_sub =>
+      'Seikaelelo sa khalori, poroteine, dikhabohaetereite, mafura le maikaelelo a metsi';
 
   @override
   String get weekly_recap => 'Poeletso ya Beke le Beke ya Boitekanelo';
 
   @override
-  String get weekly_recap_sub => 'Palogare ya dikhalori tsa malatsi a le 7, rašio ya makro le letsatsi le le gaisang';
+  String get weekly_recap_sub =>
+      'Palogare ya dikhalori tsa malatsi a le 7, rašio ya makro le letsatsi le le gaisang';
 
   @override
   String get streaks_milestones => 'Methalo le Diphitlhelelo';
 
   @override
-  String get streaks_sub => 'Methalo e e matlhagatlhaga ya malomo, dibetšhe le diphitlhelelo';
+  String get streaks_sub =>
+      'Methalo e e matlhagatlhaga ya malomo, dibetšhe le diphitlhelelo';
 
   @override
-  String get connected_devices => 'DIDIRISWA TSE DI GOKAGANGANG LE TSAMAISO YA TIKOLOGO';
+  String get connected_devices =>
+      'DIDIRISWA TSE DI GOKAGANGANG LE TSAMAISO YA TIKOLOGO';
 
   @override
   String get devices_hub => 'Didiriswa le Lefelo la Tshupanako e e Botlhale';
 
   @override
-  String get devices_hub_sub => 'Kgolagano ya Boitekanelo, Tshupanako ya Galaxy, Tshupanako ya Pixel, Garmin';
+  String get devices_hub_sub =>
+      'Kgolagano ya Boitekanelo, Tshupanako ya Galaxy, Tshupanako ya Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Tikologo le Maemo a bosa';
 
   @override
-  String get surroundings_sub => 'Boleng jwa mowa (AQI), tshupane ya UV le dintlha tsa go tsenya metsi mo maemong a bosa';
+  String get surroundings_sub =>
+      'Boleng jwa mowa (AQI), tshupane ya UV le dintlha tsa go tsenya metsi mo maemong a bosa';
 
   @override
   String get bloomi_pro => 'Peeletso ya Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Mokatisi wa Leano la AI, diwijete di le 5 tsa sekerini sa gae le go latedisa dilo tsa botlhokwa';
+  String get bloomi_pro_sub =>
+      'Mokatisi wa Leano la AI, diwijete di le 5 tsa sekerini sa gae le go latedisa dilo tsa botlhokwa';
 
   @override
   String get about_security => 'KA GA & TSHIRELETSO';
@@ -760,22 +789,26 @@ class AppLocalizationsTn extends AppLocalizations {
   String get privacy_policy => 'Pholisi ya Bosephiri';
 
   @override
-  String get privacy_policy_sub => 'Thulaganyo ya tshedimosetso ya ntlha, ya mo sedirisweng';
+  String get privacy_policy_sub =>
+      'Thulaganyo ya tshedimosetso ya ntlha, ya mo sedirisweng';
 
   @override
   String get terms_conditions => 'Melawana le Maemo';
 
   @override
-  String get terms_conditions_sub => 'Melawana ya tirelo le dikaelo tsa boitekanelo';
+  String get terms_conditions_sub =>
+      'Melawana ya tirelo le dikaelo tsa boitekanelo';
 
   @override
   String get delete_account => 'Phimola Akhaonto le Tshedimosetso';
 
   @override
-  String get delete_account_sub => 'Phimola tshedimosetso ya selegae ya SQLite le dibekapo tsa kwa marung ka tsela e e ka se busediweng morago';
+  String get delete_account_sub =>
+      'Phimola tshedimosetso ya selegae ya SQLite le dibekapo tsa kwa marung ka tsela e e ka se busediweng morago';
 
   @override
-  String get healthy_habits => 'Aga mekgwa e e bonolo, e e nnelang ruri ya boitekanelo';
+  String get healthy_habits =>
+      'Aga mekgwa e e bonolo, e e nnelang ruri ya boitekanelo';
 
   @override
   String get all_logs => 'Tshedimosetso ya me e e Latediwang le Dipegelo';
@@ -790,7 +823,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get no_matching_languages => 'Ga go a bonwa dipuo tse di tshwanang';
 
   @override
-  String get try_searching => 'Leka go batla ka mokwalo wa mono gae kgotsa ka mopeleto wa Seesemane';
+  String get try_searching =>
+      'Leka go batla ka mokwalo wa mono gae kgotsa ka mopeleto wa Seesemane';
 
   @override
   String get partially_translated => 'E ranotswe bontlhabongwe';
@@ -819,7 +853,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get surroundings_humidity => 'Bongola';
 
   @override
-  String get surroundings_hydration_advice => 'Nna o na le metsi a mantsi mo maemong a bosa a ga jaana.';
+  String get surroundings_hydration_advice =>
+      'Nna o na le metsi a mantsi mo maemong a bosa a ga jaana.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -852,7 +887,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get notifications_empty => 'Ga go na dikitsiso tse dintšhwa';
 
   @override
-  String get notifications_mark_read => 'Tshwaya Tsotlhe jaaka tse di Buisitsweng';
+  String get notifications_mark_read =>
+      'Tshwaya Tsotlhe jaaka tse di Buisitsweng';
 
   @override
   String get notifications_clear => 'Phimola Tsotlhe';
@@ -915,7 +951,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get onboard_welcome => 'O amogetswe mo Bloomi';
 
   @override
-  String get onboard_sub => 'Molekane wa gago yo o botsalano, wa boitekanelo le dikotla wa ntlha kwa ntle ga inthanete.';
+  String get onboard_sub =>
+      'Molekane wa gago yo o botsalano, wa boitekanelo le dikotla wa ntlha kwa ntle ga inthanete.';
 
   @override
   String get onboard_get_started => 'Simolola';
@@ -927,7 +964,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get onboard_skip => 'Tlola';
 
   @override
-  String get onboard_choose_goal => 'Mokgele wa gago o mogolo wa boitekanelo ke ofe?';
+  String get onboard_choose_goal =>
+      'Mokgele wa gago o mogolo wa boitekanelo ke ofe?';
 
   @override
   String get onboard_goal_weight_loss => 'Go Fokotsa Boima jwa Mmele ka Bonolo';
@@ -936,7 +974,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get onboard_goal_muscle => 'Go Nna le Maatla a Mesifa';
 
   @override
-  String get onboard_goal_energy => 'Maatla le Botshelo jwa Letsatsi le Letsatsi';
+  String get onboard_goal_energy =>
+      'Maatla le Botshelo jwa Letsatsi le Letsatsi';
 
   @override
   String get onboard_goal_habits => 'Go Ja ka Tlhaloganyo e e itekanetseng';
@@ -948,22 +987,26 @@ class AppLocalizationsTn extends AppLocalizations {
   String get onboard_lifestyle => 'Thulaganyo ya Gago ya Letsatsi le Letsatsi';
 
   @override
-  String get onboard_permissions_title => 'Ditetlelelo le Phitlhelelo ya Tsamaiso';
+  String get onboard_permissions_title =>
+      'Ditetlelelo le Phitlhelelo ya Tsamaiso';
 
   @override
-  String get onboard_permissions_sub => 'Naya phitlhelelo ya dikgato tsa go tsamaisanya, go itshidila mmele, le dikgopotso.';
+  String get onboard_permissions_sub =>
+      'Naya phitlhelelo ya dikgato tsa go tsamaisanya, go itshidila mmele, le dikgopotso.';
 
   @override
   String get onboard_plan_ready_title => 'Leano la Gago la Tlwaelo le Siame!';
 
   @override
-  String get onboard_plan_ready_sub => 'Re go diretse mmapa wa tsela o o bonolo, o o itebagantseng le wena wa phepo le boitekanelo fela.';
+  String get onboard_plan_ready_sub =>
+      'Re go diretse mmapa wa tsela o o bonolo, o o itebagantseng le wena wa phepo le boitekanelo fela.';
 
   @override
   String get onboard_enter_bloomi => 'Tsenya Bloomi';
 
   @override
-  String get insights_weekly_report => 'Poeletso ya Beke le Beke ya Boitekanelo';
+  String get insights_weekly_report =>
+      'Poeletso ya Beke le Beke ya Boitekanelo';
 
   @override
   String insights_best_day(Object day) {
@@ -1041,16 +1084,19 @@ class AppLocalizationsTn extends AppLocalizations {
   String get home_unable_load => 'Ga e kgone go laisa dasheboto';
 
   @override
-  String get home_health_permission_req => 'Tetla ya Kgolagano ya Boitekanelo e a Tlhokega';
+  String get home_health_permission_req =>
+      'Tetla ya Kgolagano ya Boitekanelo e a Tlhokega';
 
   @override
-  String get home_health_permission_desc => 'Bloomi e tlhoka tetla ya Health Connect go goga dikgato tsa mmatota, go itaya ga pelo, le go tsamaisanya diwijete tsa legae la selulafouno ka nako ya mmatota.';
+  String get home_health_permission_desc =>
+      'Bloomi e tlhoka tetla ya Health Connect go goga dikgato tsa mmatota, go itaya ga pelo, le go tsamaisanya diwijete tsa legae la selulafouno ka nako ya mmatota.';
 
   @override
   String get home_allow_health => 'Letla Kgolaganyo ya Boitekanelo';
 
   @override
-  String get home_ready_mindful_day => 'A o siametse letsatsi le le nang le mogopolo? ✨';
+  String get home_ready_mindful_day =>
+      'A o siametse letsatsi le le nang le mogopolo? ✨';
 
   @override
   String get home_quick_add => 'Tsenya ka bonako';
@@ -1070,7 +1116,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get home_tap_water_tracker => 'Pompo ya Selatedi sa Metsi 💧';
 
   @override
-  String get home_water_goal_reached => 'Maikaelelo a letsatsi le letsatsi a fitlheletswe 🎉 .';
+  String get home_water_goal_reached =>
+      'Maikaelelo a letsatsi le letsatsi a fitlheletswe 🎉 .';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1081,7 +1128,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get home_details => 'Dintlha';
 
   @override
-  String get home_upgrade_plan_desc => 'Ntšhwafatsa go lotlolola dintlha tsa letsatsi le letsatsi tse di itebagantseng le thulaganyo ya AI';
+  String get home_upgrade_plan_desc =>
+      'Ntšhwafatsa go lotlolola dintlha tsa letsatsi le letsatsi tse di itebagantseng le thulaganyo ya AI';
 
   @override
   String get home_unlock => 'Lotlolola 👑';
@@ -1117,13 +1165,15 @@ class AppLocalizationsTn extends AppLocalizations {
   String get food_recipe_per_serving => 'Phepo ka Sejana';
 
   @override
-  String get food_recipe_saved_toast => 'Dijo tse di rulagantsweng di bolokilwe ka katlego!';
+  String get food_recipe_saved_toast =>
+      'Dijo tse di rulagantsweng di bolokilwe ka katlego!';
 
   @override
   String get food_barcode_found => 'Setlhagiswa se Bonwe!';
 
   @override
-  String get food_barcode_not_found_desc => 'Ga re a kgona go bona khoutu eno ya dibara mo polokelotshedimosetsong e e bulegileng. O ka e tsenya jaaka dijo tsa setso.';
+  String get food_barcode_not_found_desc =>
+      'Ga re a kgona go bona khoutu eno ya dibara mo polokelotshedimosetsong e e bulegileng. O ka e tsenya jaaka dijo tsa setso.';
 
   @override
   String get food_add_custom_btn => 'Tsenya Dijo tse di Itemetsweng';
@@ -1135,7 +1185,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get food_review_items => 'Sekaseka Dijo tse di Lemogileng';
 
   @override
-  String get food_review_hint => 'Fetola bontsi kgotsa tlosa sengwe le sengwe se se sa lemogiweng';
+  String get food_review_hint =>
+      'Fetola bontsi kgotsa tlosa sengwe le sengwe se se sa lemogiweng';
 
   @override
   String get food_log_selected => 'Kwala Dijo tse di Tlhophilweng';
@@ -1147,13 +1198,16 @@ class AppLocalizationsTn extends AppLocalizations {
   String get food_recent_title => 'Dijo tsa Bosheng';
 
   @override
-  String get food_no_favourites => 'Ga go ise go nne le dijo tse ke di ratang. Konya pelo mo dijong dipe go boloka fano.';
+  String get food_no_favourites =>
+      'Ga go ise go nne le dijo tse ke di ratang. Konya pelo mo dijong dipe go boloka fano.';
 
   @override
-  String get food_no_recents => 'Ga go na dijo tse di sa tswang go kwalwa tse di bonweng.';
+  String get food_no_recents =>
+      'Ga go na dijo tse di sa tswang go kwalwa tse di bonweng.';
 
   @override
-  String get food_nutrition_details_title => 'Dintlha tsa Phepo ya Letsatsi le Letsatsi';
+  String get food_nutrition_details_title =>
+      'Dintlha tsa Phepo ya Letsatsi le Letsatsi';
 
   @override
   String get food_macro_protein_label => 'Go Thubega ga Poroteine';
@@ -1200,16 +1254,19 @@ class AppLocalizationsTn extends AppLocalizations {
   String get water_intake_history => 'Dikutu tsa Metsi tsa Gompieno';
 
   @override
-  String get water_no_logs_today => 'Ga go ise go tsenngwe metsi gompieno. Hydrate o bo o tobetsa konopo ya go tsenya ka bonako!';
+  String get water_no_logs_today =>
+      'Ga go ise go tsenngwe metsi gompieno. Hydrate o bo o tobetsa konopo ya go tsenya ka bonako!';
 
   @override
   String get water_adjust_goal => 'Fetola Mokgele wa Letsatsi le Letsatsi';
 
   @override
-  String get health_connect_banner => 'E golagantswe le Kgolagano ya Boitekanelo';
+  String get health_connect_banner =>
+      'E golagantswe le Kgolagano ya Boitekanelo';
 
   @override
-  String get health_vitals_summary => 'Dibotlhokwa tsa Boitekanelo tsa Letsatsi le Letsatsi';
+  String get health_vitals_summary =>
+      'Dibotlhokwa tsa Boitekanelo tsa Letsatsi le Letsatsi';
 
   @override
   String get health_latest_heart_rate => 'Go itaya ga pelo ga bosheng';
@@ -1236,7 +1293,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get health_history_trends => 'Diphetogo tsa Hisitori';
 
   @override
-  String get health_sync_success => 'Tshedimosetso ya boitekanelo e tsamaisana ka katlego!';
+  String get health_sync_success =>
+      'Tshedimosetso ya boitekanelo e tsamaisana ka katlego!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1327,12 @@ class AppLocalizationsTn extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Didiriswa tse di Golagantsweng le Dilo tse di Aparang';
+  String get health_devices_title =>
+      'Didiriswa tse di Golagantsweng le Dilo tse di Aparang';
 
   @override
-  String get health_devices_desc => 'Laola ditshupanako tse di botlhale tse di kopantsweng, dilatedi tsa go ikatisa mmele, le disensara tsa boitekanelo.';
+  String get health_devices_desc =>
+      'Laola ditshupanako tse di botlhale tse di kopantsweng, dilatedi tsa go ikatisa mmele, le disensara tsa boitekanelo.';
 
   @override
   String get health_workout_editor_title => 'Tseleganya go Itshidila mmele';
@@ -1284,13 +1344,15 @@ class AppLocalizationsTn extends AppLocalizations {
   String get health_workout_duration_label => 'Nako (metsotso)';
 
   @override
-  String get health_workout_calories_label => 'Dikhalori tse di fopholediwang (kcal)';
+  String get health_workout_calories_label =>
+      'Dikhalori tse di fopholediwang (kcal)';
 
   @override
   String get health_workout_date_label => 'Letlha le Nako';
 
   @override
-  String get plan_daily_wellness_roadmap => 'Mmapa wa Tsela o o itebagantseng le wena';
+  String get plan_daily_wellness_roadmap =>
+      'Mmapa wa Tsela o o itebagantseng le wena';
 
   @override
   String get plan_morning_routine => 'Tlwaelo ya Moso';
@@ -1305,19 +1367,23 @@ class AppLocalizationsTn extends AppLocalizations {
   String get plan_coach_badge => 'Mokatisi wa AI wa Bloomi';
 
   @override
-  String get plan_weekly_overview => 'Tsepamo ya Boitekanelo jwa Malatsi a le 7';
+  String get plan_weekly_overview =>
+      'Tsepamo ya Boitekanelo jwa Malatsi a le 7';
 
   @override
   String get plan_targets_title => 'Diphitlhelelo le Mekgele ya Boitekanelo';
 
   @override
-  String get plan_calorie_budget_label => 'Tekanyetsokabo ya Dikhalori tsa Letsatsi';
+  String get plan_calorie_budget_label =>
+      'Tekanyetsokabo ya Dikhalori tsa Letsatsi';
 
   @override
-  String get plan_water_budget_label => 'Seikaelelo sa Letsatsi le Letsatsi sa Metsi';
+  String get plan_water_budget_label =>
+      'Seikaelelo sa Letsatsi le Letsatsi sa Metsi';
 
   @override
-  String get plan_step_budget_label => 'Maikaelelo a Kgato ya Letsatsi le Letsatsi';
+  String get plan_step_budget_label =>
+      'Maikaelelo a Kgato ya Letsatsi le Letsatsi';
 
   @override
   String get plan_macro_split_label => 'Tekanyo ya dikotla tse dikgolo';
@@ -1357,28 +1423,35 @@ class AppLocalizationsTn extends AppLocalizations {
   String get profile_gender_other => 'Tse dingwe / Ke rata go se bue';
 
   @override
-  String get profile_activity_sedentary => 'Go nna fela (Go ikatisa go le gonnye kgotsa go sa ikatise)';
+  String get profile_activity_sedentary =>
+      'Go nna fela (Go ikatisa go le gonnye kgotsa go sa ikatise)';
 
   @override
-  String get profile_activity_light => 'E Matlhagatlhaga go se kae (malatsi a le 1-3/beke)';
+  String get profile_activity_light =>
+      'E Matlhagatlhaga go se kae (malatsi a le 1-3/beke)';
 
   @override
-  String get profile_activity_moderate => 'E Matlhagatlhaga ka Magareng (malatsi a le 3-5/beke)';
+  String get profile_activity_moderate =>
+      'E Matlhagatlhaga ka Magareng (malatsi a le 3-5/beke)';
 
   @override
-  String get profile_activity_very => 'E Matlhagatlhaga thata (malatsi a le 6-7/beke)';
+  String get profile_activity_very =>
+      'E Matlhagatlhaga thata (malatsi a le 6-7/beke)';
 
   @override
   String get settings_wear_os_header => 'Apara Tiriso ya Molekane wa OS';
 
   @override
-  String get settings_wear_os_desc => 'Tsenya thaele ya Bloomi le go raraana mo tshupanakong ya gago ya Wear OS go gadima dikhalori, metsi, le dikgato.';
+  String get settings_wear_os_desc =>
+      'Tsenya thaele ya Bloomi le go raraana mo tshupanakong ya gago ya Wear OS go gadima dikhalori, metsi, le dikgato.';
 
   @override
-  String get settings_widgets_header => 'Diwijete tsa Android tse di dirisanang';
+  String get settings_widgets_header =>
+      'Diwijete tsa Android tse di dirisanang';
 
   @override
-  String get settings_widgets_desc => 'Pina diwijete tsa nako ya mmatota mo sekirining sa gae sa sediriswa sa gago go bona dintšhwafatso tsa ka bonako.';
+  String get settings_widgets_desc =>
+      'Pina diwijete tsa nako ya mmatota mo sekirining sa gae sa sediriswa sa gago go bona dintšhwafatso tsa ka bonako.';
 
   @override
   String get settings_about_header => 'Ka ga Bloomi';
@@ -1390,7 +1463,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get settings_about_build => 'Aga 100';
 
   @override
-  String get settings_about_credits => 'E dirilwe ka tlhokomelo ya go tshela ka tlhaloganyo, ka boitekanelo.';
+  String get settings_about_credits =>
+      'E dirilwe ka tlhokomelo ya go tshela ka tlhaloganyo, ka boitekanelo.';
 
   @override
   String get settings_terms_header => 'Melawana le Maemo';
@@ -1402,7 +1476,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get settings_delete_header => 'Phimola Akhaonto le Tshedimosetso';
 
   @override
-  String get settings_delete_warning => 'Tiro eno ga e ka ke ya dirololwa. Dijo tsotlhe tsa gago, go itshidila mmele, dilo tsa botlhokwa le porofaele di tla phimolelwa ruri.';
+  String get settings_delete_warning =>
+      'Tiro eno ga e ka ke ya dirololwa. Dijo tsotlhe tsa gago, go itshidila mmele, dilo tsa botlhokwa le porofaele di tla phimolelwa ruri.';
 
   @override
   String get settings_delete_confirm_btn => 'Phimola ruri';
@@ -1411,7 +1486,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get onboard_welcome_headline => 'O amogetswe mo Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Go latedisa boitekanelo ka bonolo, ka tlhaloganyo go go diretsweng go dikologa botshelo jwa gago.';
+  String get onboard_welcome_tagline =>
+      'Go latedisa boitekanelo ka bonolo, ka tlhaloganyo go go diretsweng go dikologa botshelo jwa gago.';
 
   @override
   String get onboard_step_about => 'Ka ga Gago';
@@ -1429,7 +1505,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get onboard_step_plan => 'Ke siametse!';
 
   @override
-  String get onboard_health_connect_perm => 'Phitlhelelo ya Kgolagano ya Boitekanelo';
+  String get onboard_health_connect_perm =>
+      'Phitlhelelo ya Kgolagano ya Boitekanelo';
 
   @override
   String get onboard_step_sensors_perm => 'Sensara ya Sebadi sa Dikgato';
@@ -1438,7 +1515,8 @@ class AppLocalizationsTn extends AppLocalizations {
   String get onboard_notif_perm => 'Dikgopotso le Dikitsiso tsa Tlhaloganyo';
 
   @override
-  String get onboard_camera_perm => 'Khamera (Khoutu ya Dibara le Sekenara sa Dijo)';
+  String get onboard_camera_perm =>
+      'Khamera (Khoutu ya Dibara le Sekenara sa Dijo)';
 
   @override
   String get onboard_grant_permissions => 'Neela Ditetlelelo';
@@ -1450,25 +1528,30 @@ class AppLocalizationsTn extends AppLocalizations {
   String get notif_channel_hydration_name => 'Dikgogediso tsa go tsenya metsi';
 
   @override
-  String get notif_channel_hydration_desc => 'Dikgopotso tsa metsi a a bonolo letsatsi lotlhe';
+  String get notif_channel_hydration_desc =>
+      'Dikgopotso tsa metsi a a bonolo letsatsi lotlhe';
 
   @override
   String get notif_channel_nutrition_name => 'Dikgopotso tsa Dijo le Phepo';
 
   @override
-  String get notif_channel_nutrition_desc => 'Ditsiboso tsa dikgopotso tsa sefitlholo, tsa motshegare, le tsa maitseboa';
+  String get notif_channel_nutrition_desc =>
+      'Ditsiboso tsa dikgopotso tsa sefitlholo, tsa motshegare, le tsa maitseboa';
 
   @override
   String get notif_channel_steps_name => 'Diphitlhelelo tsa Kgato';
 
   @override
-  String get notif_channel_steps_desc => 'Meletlo fa go fitlhelelwa dintlha tsa dikgato tsa letsatsi le letsatsi';
+  String get notif_channel_steps_desc =>
+      'Meletlo fa go fitlhelelwa dintlha tsa dikgato tsa letsatsi le letsatsi';
 
   @override
-  String get notif_channel_vitals_name => 'Ditshekatsheko tsa Boitekanelo le Dilo tsa Botlhokwa';
+  String get notif_channel_vitals_name =>
+      'Ditshekatsheko tsa Boitekanelo le Dilo tsa Botlhokwa';
 
   @override
-  String get notif_channel_vitals_desc => 'Dikgopotso tsa boima jwa mmele le tsa nako ya go robala';
+  String get notif_channel_vitals_desc =>
+      'Dikgopotso tsa boima jwa mmele le tsa nako ya go robala';
 
   @override
   String get notif_action_log_water => '💧 Kutu +250ml';

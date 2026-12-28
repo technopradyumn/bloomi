@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get home_insights_title => 'Бөгүнгү көрүштер';
 
   @override
-  String get home_quote => 'Бичии кадык шилилге чечектелген өскерлиишкиннерни тургузуп турар.';
+  String get home_quote =>
+      'Бичии кадык шилилге чечектелген өскерлиишкиннерни тургузуп турар.';
 
   @override
   String get home_ai_coach_tip => 'Блуминиң АИ тренери';
@@ -361,13 +363,15 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get food_empty_diary => 'Бо хүнде чемненилге чок';
 
   @override
-  String get food_log_first_meal => 'Бир дугаар амданныг чемиңерни бижиирде + базыптыңар';
+  String get food_log_first_meal =>
+      'Бир дугаар амданныг чемиңерни бижиирде + базыптыңар';
 
   @override
   String get food_quick_add => 'Дүрген немээр';
 
   @override
-  String get food_search_hint => 'Аъш-чем, фруктылар, дал, роти дилеп көрүңер...';
+  String get food_search_hint =>
+      'Аъш-чем, фруктылар, дал, роти дилеп көрүңер...';
 
   @override
   String get food_custom_recipe => 'Аъш-чем болгаш рецепт';
@@ -388,7 +392,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get food_macro_summary => 'Макроэлементилерниң үрелиишкиннери';
 
   @override
-  String get food_delete_meal_confirm => 'Бо чүүлдү шынап-ла үндүрер деп турар силер бе?';
+  String get food_delete_meal_confirm =>
+      'Бо чүүлдү шынап-ла үндүрер деп турар силер бе?';
 
   @override
   String get food_item_deleted => 'Аъш-чемни үндүрген';
@@ -423,19 +428,22 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get foodSearch_popular => 'Популярный чемнер';
 
   @override
-  String get foodSearch_no_results => 'Силерниң дилээңерге дүгжүп турар чемнер чок';
+  String get foodSearch_no_results =>
+      'Силерниң дилээңерге дүгжүп турар чемнер чок';
 
   @override
   String get barcode_title => 'Штрих-кодтуг сканер';
 
   @override
-  String get barcode_align => 'Штрих-кодту камераның рамказының иштинге деңнеп каар';
+  String get barcode_align =>
+      'Штрих-кодту камераның рамказының иштинге деңнеп каар';
 
   @override
   String get barcode_not_found => 'Базада бараан тывылбаан';
 
   @override
-  String get barcode_premium_feature => 'Штрих-кодту сканерлээри Bloomi Pro-биле болур';
+  String get barcode_premium_feature =>
+      'Штрих-кодту сканерлээри Bloomi Pro-биле болур';
 
   @override
   String get camera_title => 'ИИ Аъш-чем сканери';
@@ -498,7 +506,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get water_custom_amount => 'Бот-тускайлаң хемчээл';
 
   @override
-  String get water_reminder_tip => 'Күштүг болур дизе, бүдүн хүн дургузунда сугну доктаамал ижип чоруңар.';
+  String get water_reminder_tip =>
+      'Күштүг болур дизе, бүдүн хүн дургузунда сугну доктаамал ижип чоруңар.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,64 +676,75 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get appearance_theme => 'Даштыкы хевири болгаш темазы';
 
   @override
-  String get appearance_theme_sub => 'Караңгы, чырык, система режими болгаш приложениениң арынының опциялары';
+  String get appearance_theme_sub =>
+      'Караңгы, чырык, система режими болгаш приложениениң арынының опциялары';
 
   @override
   String get permissions => 'Чөпшээрелдер болгаш системаже кирери';
 
   @override
-  String get permissions_sub => 'Кадыкшыл харылзаазы, базым датчиктери, GPS, дыңнадыглар болгаш камера';
+  String get permissions_sub =>
+      'Кадыкшыл харылзаазы, базым датчиктери, GPS, дыңнадыглар болгаш камера';
 
   @override
   String get reminders_notifications => 'Сагындырыглар болгаш дыңнадыглар';
 
   @override
-  String get reminders_sub => 'Аъш-чем үези, суг, деңзизин хынаар болгаш удуур мурнунда сагындырыглар';
+  String get reminders_sub =>
+      'Аъш-чем үези, суг, деңзизин хынаар болгаш удуур мурнунда сагындырыглар';
 
   @override
   String get units_of_measurement => 'Хемчээлдерниң бирги деңнелдери';
 
   @override
-  String get units_sub => 'Метрика (кг, см, мл, км) азы Империал (фунт, фут/дюйм, фл унция)';
+  String get units_sub =>
+      'Метрика (кг, см, мл, км) азы Империал (фунт, фут/дюйм, фл унция)';
 
   @override
   String get app_language => 'Приложениениң дылы';
 
   @override
-  String get language_sub => 'Англи дыл, हिन्दी (Хинди), Хинглиш болгаш 195+ делегей чергелиг дылдар';
+  String get language_sub =>
+      'Англи дыл, हिन्दी (Хинди), Хинглиш болгаш 195+ делегей чергелиг дылдар';
 
   @override
   String get home_screen_widgets => 'Башкы экранның виджеттери';
 
   @override
-  String get widgets_sub => 'Дириг Android виджеттер: Хаб, Базымнар, Суг, Аъш-чем болгаш Талисман';
+  String get widgets_sub =>
+      'Дириг Android виджеттер: Хаб, Базымнар, Суг, Аъш-чем болгаш Талисман';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub => 'Угаанныг шактарның эжи, плиткалар, бергедээшкиннер болгаш дириг амыдырал';
+  String get wear_os_sub =>
+      'Угаанныг шактарның эжи, плиткалар, бергедээшкиннер болгаш дириг амыдырал';
 
   @override
   String get goals_wellness => 'СОРУЛГАЛАР БОЛГАШ КАДЫКШЫЛДЫҢ КӨРҮЖҮЛГЕЛЕРИ';
 
   @override
-  String get nutrition_targets => 'Аъш-чемниң сорулгалары болгаш макро үлежилге';
+  String get nutrition_targets =>
+      'Аъш-чемниң сорулгалары болгаш макро үлежилге';
 
   @override
-  String get nutrition_targets_sub => 'Калория сорулгазы, белок, углеводтар, үс болгаш суг сорулгазы';
+  String get nutrition_targets_sub =>
+      'Калория сорулгазы, белок, углеводтар, үс болгаш суг сорулгазы';
 
   @override
   String get weekly_recap => 'Неделя санында кадыкшылдың түңнелдери';
 
   @override
-  String get weekly_recap_sub => 'хонуктуң ортумак калориязы, макро деңнели болгаш эң эки хүн';
+  String get weekly_recap_sub =>
+      'хонуктуң ортумак калориязы, макро деңнели болгаш эң эки хүн';
 
   @override
   String get streaks_milestones => 'Удуртукчулар болгаш чедиишкиннер';
 
   @override
-  String get streaks_sub => 'Идепкейлиг чечек шыйыглары, демдектер болгаш чедиишкиннер';
+  String get streaks_sub =>
+      'Идепкейлиг чечек шыйыглары, демдектер болгаш чедиишкиннер';
 
   @override
   String get connected_devices => 'ХОЛБАШКАН ХЕРЕКСЕЛДЕР БОЛГАШ ЭКОСИСТЕМА';
@@ -733,19 +753,22 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get devices_hub => 'Хереглелдер болгаш угаанныг шактар төвү';
 
   @override
-  String get devices_hub_sub => 'Хелс Коннект, Галакси Уоч, Пиксель Уоч, Гармин';
+  String get devices_hub_sub =>
+      'Хелс Коннект, Галакси Уоч, Пиксель Уоч, Гармин';
 
   @override
   String get surroundings_weather => 'Долгандыр турар болгаш агаар-бойдус';
 
   @override
-  String get surroundings_sub => 'Агаарның шынары (AQI), УФ индекси болгаш агаар-бойдустуң суггарылгазының дугайында сүмелер';
+  String get surroundings_sub =>
+      'Агаарның шынары (AQI), УФ индекси болгаш агаар-бойдустуң суггарылгазының дугайында сүмелер';
 
   @override
   String get bloomi_pro => 'Блуми Про Подписка';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 эге экранның виджеттери болгаш чугула чүүлдерниң хайгааралы';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 эге экранның виджеттери болгаш чугула чүүлдерниң хайгааралы';
 
   @override
   String get about_security => 'ДУГАЙЫНДА & КАМГАЛАЛГА';
@@ -760,22 +783,26 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get privacy_policy => 'Чажыт чоруктуң политиказы';
 
   @override
-  String get privacy_policy_sub => 'Офлайн-бирги, херекселде данныйлар архитектуразы';
+  String get privacy_policy_sub =>
+      'Офлайн-бирги, херекселде данныйлар архитектуразы';
 
   @override
   String get terms_conditions => 'Условиялар болгаш негелделер';
 
   @override
-  String get terms_conditions_sub => 'Ажыл-чорудулганың негелделери болгаш кадыкшылдың дүрүмнери';
+  String get terms_conditions_sub =>
+      'Ажыл-чорудулганың негелделери болгаш кадыкшылдың дүрүмнери';
 
   @override
   String get delete_account => 'Аккаунтту болгаш медээлерни өжүрүп кааптыңар';
 
   @override
-  String get delete_account_sub => 'SQLite-тиң тус черниң данныйларын болгаш булуттуг копияларын эгиттинмес кылдыр өжүрүп кааптыңар';
+  String get delete_account_sub =>
+      'SQLite-тиң тус черниң данныйларын болгаш булуттуг копияларын эгиттинмес кылдыр өжүрүп кааптыңар';
 
   @override
-  String get healthy_habits => 'Оожум, үргүлчү кадык чаңчылдарны тургузуп алыңар';
+  String get healthy_habits =>
+      'Оожум, үргүлчү кадык чаңчылдарны тургузуп алыңар';
 
   @override
   String get all_logs => 'Мээң хайгаарап турар медээлерим болгаш журналдарым';
@@ -819,7 +846,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get surroundings_humidity => 'Чылыг';
 
   @override
-  String get surroundings_hydration_advice => 'Амгы агаар-бойдустуң байдалдарында сугну эки ижип алыңар.';
+  String get surroundings_hydration_advice =>
+      'Амгы агаар-бойдустуң байдалдарында сугну эки ижип алыңар.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +943,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get onboard_welcome => 'Блумиге уткуштур';
 
   @override
-  String get onboard_sub => 'Силерниң найыралдыг, офлайн-бирги кадыкшыл болгаш чемненилге эш-өөрүңер.';
+  String get onboard_sub =>
+      'Силерниң найыралдыг, офлайн-бирги кадыкшыл болгаш чемненилге эш-өөрүңер.';
 
   @override
   String get onboard_get_started => 'Эгелээр';
@@ -948,16 +977,20 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get onboard_lifestyle => 'Силерниң хүн бүрүде ажыл-чорудулгаңар';
 
   @override
-  String get onboard_permissions_title => 'Чөпшээрелдер болгаш системаже кирери';
+  String get onboard_permissions_title =>
+      'Чөпшээрелдер болгаш системаже кирери';
 
   @override
-  String get onboard_permissions_sub => 'Синхронизация базымнарынче, мергежилгелерже болгаш сагындырыгларже кирер эргени бээр.';
+  String get onboard_permissions_sub =>
+      'Синхронизация базымнарынче, мергежилгелерже болгаш сагындырыгларже кирер эргени бээр.';
 
   @override
-  String get onboard_plan_ready_title => 'Силерниң бот-тускайлаң планыңар белен!';
+  String get onboard_plan_ready_title =>
+      'Силерниң бот-тускайлаң планыңар белен!';
 
   @override
-  String get onboard_plan_ready_sub => 'Бис чүгле силерге чымчак, бот-тускайлаң чемненилге болгаш кадыкшылдың орук картазын тургускан бис.';
+  String get onboard_plan_ready_sub =>
+      'Бис чүгле силерге чымчак, бот-тускайлаң чемненилге болгаш кадыкшылдың орук картазын тургускан бис.';
 
   @override
   String get onboard_enter_bloomi => 'Блумини киирер';
@@ -1041,16 +1074,19 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get home_unable_load => 'Приборлар панелди чүдүрүп шыдаваан';
 
   @override
-  String get home_health_permission_req => 'Кадыкшылга харылзаа чөпшээрели херек';
+  String get home_health_permission_req =>
+      'Кадыкшылга харылзаа чөпшээрели херек';
 
   @override
-  String get home_health_permission_desc => 'Bloomi шын базымнарны, чүректиң согуун болгаш мобильдиг бажыңның виджеттерин шын үеде синхроннаарынга Health Connect чөпшээрелин негеп турар.';
+  String get home_health_permission_desc =>
+      'Bloomi шын базымнарны, чүректиң согуун болгаш мобильдиг бажыңның виджеттерин шын үеде синхроннаарынга Health Connect чөпшээрелин негеп турар.';
 
   @override
   String get home_allow_health => 'Кадыкшылга харылзаазын чөпшээрээр';
 
   @override
-  String get home_ready_mindful_day => 'Сагыш-сеткилдиг хүнге белен силер бе? ✨';
+  String get home_ready_mindful_day =>
+      'Сагыш-сеткилдиг хүнге белен силер бе? ✨';
 
   @override
   String get home_quick_add => 'Дүрген немээр';
@@ -1081,13 +1117,15 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get home_details => 'Тодаргайы-биле';
 
   @override
-  String get home_upgrade_plan_desc => 'Хүннүң-не бот-тускайлаң сорулгаларны болгаш ИИ планын ажыдар дээш чаартылга';
+  String get home_upgrade_plan_desc =>
+      'Хүннүң-не бот-тускайлаң сорулгаларны болгаш ИИ планын ажыдар дээш чаартылга';
 
   @override
   String get home_unlock => 'Ажыдып алыңар 👑';
 
   @override
-  String get home_quick_log_hint => 'Кадыкшыл дугайында бижикти дүрген бижип алыңар';
+  String get home_quick_log_hint =>
+      'Кадыкшыл дугайында бижикти дүрген бижип алыңар';
 
   @override
   String get food_serving_size => 'Порцияның хемчээли';
@@ -1117,13 +1155,15 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get food_recipe_per_serving => 'Бир порцияда чемненилге';
 
   @override
-  String get food_recipe_saved_toast => 'Чагыг-керээлиг чемни чедиишкинниг камнап алган!';
+  String get food_recipe_saved_toast =>
+      'Чагыг-керээлиг чемни чедиишкинниг камнап алган!';
 
   @override
   String get food_barcode_found => 'Бараан тывылган!';
 
   @override
-  String get food_barcode_not_found_desc => 'Бо штрих-кодту ажык дыңнадыглар баазазындан тыппаан бис. Ону чем кылдыр немеп болур силер.';
+  String get food_barcode_not_found_desc =>
+      'Бо штрих-кодту ажык дыңнадыглар баазазындан тыппаан бис. Ону чем кылдыр немеп болур силер.';
 
   @override
   String get food_add_custom_btn => 'Бот-тускайлаң чемни немээр';
@@ -1135,7 +1175,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get food_review_items => 'Илереттинген чемнерни катаптаары';
 
   @override
-  String get food_review_hint => 'Хемчээлди таарыштыр азы таныттынмас чүүлдү үндүрер';
+  String get food_review_hint =>
+      'Хемчээлди таарыштыр азы таныттынмас чүүлдү үндүрер';
 
   @override
   String get food_log_selected => 'Шилиттинген чемнерни бижиир';
@@ -1147,13 +1188,15 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get food_recent_title => 'Соолгу чемнер';
 
   @override
-  String get food_no_favourites => 'Амдыызында ынак чемнер чок. Мында камнап алыр дээш кандыг-даа чемни чүректен базыптыңар.';
+  String get food_no_favourites =>
+      'Амдыызында ынак чемнер чок. Мында камнап алыр дээш кандыг-даа чемни чүректен базыптыңар.';
 
   @override
   String get food_no_recents => 'Чоокта чаа демдеглеттинген чемнер тывылбаан.';
 
   @override
-  String get food_nutrition_details_title => 'Хүннүң чемненилгезиниң дугайында медээлер';
+  String get food_nutrition_details_title =>
+      'Хүннүң чемненилгезиниң дугайында медээлер';
 
   @override
   String get food_macro_protein_label => 'Белоктуң үрелиишкиннери';
@@ -1200,7 +1243,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get water_intake_history => 'Бөгүнгү суг логтары';
 
   @override
-  String get water_no_logs_today => 'Бо хүнде суг чок. Суг ижип алгаш, дүрген немээр кнопканы базыптыңар!';
+  String get water_no_logs_today =>
+      'Бо хүнде суг чок. Суг ижип алгаш, дүрген немээр кнопканы базыптыңар!';
 
   @override
   String get water_adjust_goal => 'Хүннүң сорулгазын таарыштырар';
@@ -1236,7 +1280,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get health_history_trends => 'Төөгүлүг угланыышкыннар';
 
   @override
-  String get health_sync_success => 'Кадыкшыл дугайында медээлер чедиишкинниг синхроннаан!';
+  String get health_sync_success =>
+      'Кадыкшыл дугайында медээлер чедиишкинниг синхроннаан!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1314,12 @@ class AppLocalizationsTyv extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Холушкак херекселдер болгаш кедер херекселдер';
+  String get health_devices_title =>
+      'Холушкак херекселдер болгаш кедер херекселдер';
 
   @override
-  String get health_devices_desc => 'Угаанныг шактарны, фитнес-трекерлерни болгаш кадыкшыл датчиктерин башкарыңар.';
+  String get health_devices_desc =>
+      'Угаанныг шактарны, фитнес-трекерлерни болгаш кадыкшыл датчиктерин башкарыңар.';
 
   @override
   String get health_workout_editor_title => 'Тренировканы өскертир';
@@ -1329,7 +1376,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get profile_body_stats => 'Бодунуң хемчээлдери';
 
   @override
-  String get profile_app_preferences => 'Настройкалар болгаш приложениениң настройкалары';
+  String get profile_app_preferences =>
+      'Настройкалар болгаш приложениениң настройкалары';
 
   @override
   String get profile_edit_name_hint => 'Сээң адың';
@@ -1363,7 +1411,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get profile_activity_light => 'Чиик шимченгир (1-3 хонук/неделя)';
 
   @override
-  String get profile_activity_moderate => 'Ортумак идепкейлиг (3-5 хонук/неделя)';
+  String get profile_activity_moderate =>
+      'Ортумак идепкейлиг (3-5 хонук/неделя)';
 
   @override
   String get profile_activity_very => 'Дыка идепкейлиг (6-7 хонук/неделя)';
@@ -1372,13 +1421,15 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Калорияларны, сугларны болгаш базымнарны көөр дээш, Wear OS шагыңарга Bloomi плитказын болгаш нарыыдаашкынны тургузуп алыңар.';
+  String get settings_wear_os_desc =>
+      'Калорияларны, сугларны болгаш базымнарны көөр дээш, Wear OS шагыңарга Bloomi плитказын болгаш нарыыдаашкынны тургузуп алыңар.';
 
   @override
   String get settings_widgets_header => 'Интерактивтиг Android виджеттер';
 
   @override
-  String get settings_widgets_desc => 'Дүрген чаартылгалар дээш, херекселдиң эге экранынга шын үениң виджеттерин быжыглаңар.';
+  String get settings_widgets_desc =>
+      'Дүрген чаартылгалар дээш, херекселдиң эге экранынга шын үениң виджеттерин быжыглаңар.';
 
   @override
   String get settings_about_header => 'Блуми дугайында';
@@ -1390,7 +1441,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get settings_about_build => '100 кылыр';
 
   @override
-  String get settings_about_credits => 'Сагыш-сеткилдиг, кадык амыдырал дээш кичээнгейлиг кылган.';
+  String get settings_about_credits =>
+      'Сагыш-сеткилдиг, кадык амыдырал дээш кичээнгейлиг кылган.';
 
   @override
   String get settings_terms_header => 'Условиелер болгаш байдалдар';
@@ -1399,10 +1451,12 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get settings_privacy_header => 'Чажыт чоруктуң политиказы';
 
   @override
-  String get settings_delete_header => 'Аккаунтту болгаш медээлерни өжүрүп кааптыңар';
+  String get settings_delete_header =>
+      'Аккаунтту болгаш медээлерни өжүрүп кааптыңар';
 
   @override
-  String get settings_delete_warning => 'Бо ажылды эгидип болбас. Силерниң шупту чемнериңер, тренировкаларыңар, чугула чүүлдериңер болгаш профилиңер кезээ мөңгеде өжүртүнүп каар.';
+  String get settings_delete_warning =>
+      'Бо ажылды эгидип болбас. Силерниң шупту чемнериңер, тренировкаларыңар, чугула чүүлдериңер болгаш профилиңер кезээ мөңгеде өжүртүнүп каар.';
 
   @override
   String get settings_delete_confirm_btn => 'Доктаамал өжүрүп кааптар';
@@ -1411,7 +1465,8 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get onboard_welcome_headline => 'Блумиге уткуштур ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Силерниң амыдыралыңарга дүүштүр кылган чымчак, сагыш-сеткилдиг кадыкшылды хайгаараар.';
+  String get onboard_welcome_tagline =>
+      'Силерниң амыдыралыңарга дүүштүр кылган чымчак, сагыш-сеткилдиг кадыкшылды хайгаараар.';
 
   @override
   String get onboard_step_about => 'Силерниң дугайыңарда';
@@ -1450,25 +1505,30 @@ class AppLocalizationsTyv extends AppLocalizations {
   String get notif_channel_hydration_name => 'Гидратацияның деткимчези';
 
   @override
-  String get notif_channel_hydration_desc => 'Хүн дургузунда чымчак суг сагындырыглары';
+  String get notif_channel_hydration_desc =>
+      'Хүн дургузунда чымчак суг сагындырыглары';
 
   @override
-  String get notif_channel_nutrition_name => 'Аъш-чем болгаш чемненилге дугайында сагындырыглар';
+  String get notif_channel_nutrition_name =>
+      'Аъш-чем болгаш чемненилге дугайында сагындырыглар';
 
   @override
-  String get notif_channel_nutrition_desc => 'Эртенги, дүъш болгаш кежээки чем дугайында сагындырыглар';
+  String get notif_channel_nutrition_desc =>
+      'Эртенги, дүъш болгаш кежээки чем дугайында сагындырыглар';
 
   @override
   String get notif_channel_steps_name => 'Базымның эге чадалары';
 
   @override
-  String get notif_channel_steps_desc => 'Хүннүң базым сорулгаларын чедип алырда байырлалдар';
+  String get notif_channel_steps_desc =>
+      'Хүннүң базым сорулгаларын чедип алырда байырлалдар';
 
   @override
   String get notif_channel_vitals_name => 'Кадыкшыл болгаш чугула хыналдалар';
 
   @override
-  String get notif_channel_vitals_desc => 'Деңзи болгаш удуур бетинде сагындырыглар';
+  String get notif_channel_vitals_desc =>
+      'Деңзи болгаш удуур бетинде сагындырыглар';
 
   @override
   String get notif_action_log_water => '💧 Лог +250мл';

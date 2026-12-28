@@ -1524,4 +1524,22 @@ class AppLocalizationsCe extends AppLocalizations {
       'Йозалла а, дӀавуьжуш а мох-охьа дагадоуьйтуш';
 
   @override
-  String get notif_action_log_water =
+  String get notif_action_log_water => '💧 Лог +250мл';
+
+  @override
+  String get notif_action_snooze => 'Снуз 15м';
+
+  @override
+  String get notif_action_log_meal => '🥗 Лог кхача';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get share => 'Share';
+
+  @override
+  String common_days(Object count) {
+    return '${count}d ago';
+  }
+}

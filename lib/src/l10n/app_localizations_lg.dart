@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get offline => 'Omutindo ogutali ku mutimbagano';
 
   @override
-  String get offline_sub => 'Enkyukakyuka zijja kukwatagana nga zizzeemu okuyungibwa';
+  String get offline_sub =>
+      'Enkyukakyuka zijja kukwatagana nga zizzeemu okuyungibwa';
 
   @override
   String get undo => 'Okuzzaawo';
@@ -301,7 +303,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get home_insights_title => 'Ebigambo bya leero';
 
   @override
-  String get home_quote => 'Okulonda okutono okulamu kuleeta enkyukakyuka ezifuumuuka.';
+  String get home_quote =>
+      'Okulonda okutono okulamu kuleeta enkyukakyuka ezifuumuuka.';
 
   @override
   String get home_ai_coach_tip => 'Omutendesi wa Bloomi AI';
@@ -313,7 +316,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get home_notifications => 'Ebimanyisibwa';
 
   @override
-  String get home_daily_score => 'Obubonero bw\'obulamu obulungi obwa buli lunaku';
+  String get home_daily_score =>
+      'Obubonero bw\'obulamu obulungi obwa buli lunaku';
 
   @override
   String get home_view_all => 'Laba Byonna';
@@ -355,13 +359,15 @@ class AppLocalizationsLg extends AppLocalizations {
   String get food_total_calories => 'Omugatte gwa Kalori';
 
   @override
-  String get food_empty_meal => 'Tewali mmere ewandiikiddwa ku mmere eno n’okutuusa kati';
+  String get food_empty_meal =>
+      'Tewali mmere ewandiikiddwa ku mmere eno n’okutuusa kati';
 
   @override
   String get food_empty_diary => 'Tewali mmere ewandiikiddwa ku lunaku luno';
 
   @override
-  String get food_log_first_meal => 'Koona ku + okuwandiika emmere yo esooka ewooma';
+  String get food_log_first_meal =>
+      'Koona ku + okuwandiika emmere yo esooka ewooma';
 
   @override
   String get food_quick_add => 'Okwongerako amangu';
@@ -388,7 +394,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get food_macro_summary => 'Okumenya kw’ebiriisa ebinene';
 
   @override
-  String get food_delete_meal_confirm => 'Okakasa nti oyagala kuggyawo kintu kino?';
+  String get food_delete_meal_confirm =>
+      'Okakasa nti oyagala kuggyawo kintu kino?';
 
   @override
   String get food_item_deleted => 'Ekintu ky’emmere kiggiddwawo';
@@ -441,7 +448,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get camera_title => 'Ekyuma ekikebera emmere ekya AI';
 
   @override
-  String get camera_tap_hint => 'Kuba ekifaananyi ekitegeerekeka obulungi ku ssowaani yo';
+  String get camera_tap_hint =>
+      'Kuba ekifaananyi ekitegeerekeka obulungi ku ssowaani yo';
 
   @override
   String get camera_analysing => 'Okwekenenya essowaani y\'emmere...';
@@ -483,7 +491,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get water_tracker_title => 'Omulondozi w\'Amazzi';
 
   @override
-  String get water_daily_target => 'Ekiruubirirwa ky’okunywa amazzi buli lunaku';
+  String get water_daily_target =>
+      'Ekiruubirirwa ky’okunywa amazzi buli lunaku';
 
   @override
   String get water_logged_today => 'Logged Leero';
@@ -498,7 +507,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get water_custom_amount => 'Ssente za Custom';
 
   @override
-  String get water_reminder_tip => 'Nywa amazzi buli kiseera olunaku lwonna okufuna amaanyi aganywevu.';
+  String get water_reminder_tip =>
+      'Nywa amazzi buli kiseera olunaku lwonna okufuna amaanyi aganywevu.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -616,7 +626,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get plan_coach_advice => 'Ebiteeso by\'omutendesi wa Bloomi AI';
 
   @override
-  String get plan_generated_title => 'Enteekateeka ya Buli lunaku ekoleddwa ku muntu yenna';
+  String get plan_generated_title =>
+      'Enteekateeka ya Buli lunaku ekoleddwa ku muntu yenna';
 
   @override
   String get profile_title => 'Profile';
@@ -667,43 +678,50 @@ class AppLocalizationsLg extends AppLocalizations {
   String get appearance_theme => 'Endabika & Omulamwa';
 
   @override
-  String get appearance_theme_sub => 'Enzikiza, Ekitangaala, Enkola Mode & App Background Options';
+  String get appearance_theme_sub =>
+      'Enzikiza, Ekitangaala, Enkola Mode & App Background Options';
 
   @override
   String get permissions => 'Olukusa & Okuyingira mu Nkola';
 
   @override
-  String get permissions_sub => 'Health Connect, Step Sensors, GPS, Okumanyisa & Kamera';
+  String get permissions_sub =>
+      'Health Connect, Step Sensors, GPS, Okumanyisa & Kamera';
 
   @override
   String get reminders_notifications => 'Okujjukiza & Okumanyisibwa';
 
   @override
-  String get reminders_sub => 'Ebiseera by\'okulya, amazzi, okukebera obuzito & okujjukiza nga tonnagenda kwebaka';
+  String get reminders_sub =>
+      'Ebiseera by\'okulya, amazzi, okukebera obuzito & okujjukiza nga tonnagenda kwebaka';
 
   @override
   String get units_of_measurement => 'Yuniti z’okupima';
 
   @override
-  String get units_sub => 'Metric (kg, cm, ml, km) oba Imperial (lbs, ffuuti/mu, fl oz) .';
+  String get units_sub =>
+      'Metric (kg, cm, ml, km) oba Imperial (lbs, ffuuti/mu, fl oz) .';
 
   @override
   String get app_language => 'Olulimi lwa App';
 
   @override
-  String get language_sub => 'Olungereza, हिन्दी (Hindi), Hinglish & 195+ ennimi z\'ensi yonna';
+  String get language_sub =>
+      'Olungereza, हिन्दी (Hindi), Hinglish & 195+ ennimi z\'ensi yonna';
 
   @override
   String get home_screen_widgets => 'Ebikozesebwa ku Screen z\'Awaka';
 
   @override
-  String get widgets_sub => 'Live Android widgets: Hub, Emitendera, Amazzi, Endya & Mascot';
+  String get widgets_sub =>
+      'Live Android widgets: Hub, Emitendera, Amazzi, Endya & Mascot';
 
   @override
   String get wear_os_watch_app => 'Yambala App ya OS Watch';
 
   @override
-  String get wear_os_sub => 'Smartwatch companion, tiles, ebizibu & live vitals';
+  String get wear_os_sub =>
+      'Smartwatch companion, tiles, ebizibu & live vitals';
 
   @override
   String get goals_wellness => 'GOALS & WELLNESS INSIGHTS';
@@ -712,13 +730,15 @@ class AppLocalizationsLg extends AppLocalizations {
   String get nutrition_targets => 'Ebigendererwa by\'endya & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Calorie target, protein, carbs, amasavu & amazzi ekiruubirirwa';
+  String get nutrition_targets_sub =>
+      'Calorie target, protein, carbs, amasavu & amazzi ekiruubirirwa';
 
   @override
   String get weekly_recap => 'Okuddamu okukwata ku bulamu obulungi buli wiiki';
 
   @override
-  String get weekly_recap_sub => '7-ennaku calorie average, macro ratio & olunaku olusinga obulungi';
+  String get weekly_recap_sub =>
+      '7-ennaku calorie average, macro ratio & olunaku olusinga obulungi';
 
   @override
   String get streaks_milestones => 'Streaks & Ebikulu ebigenda mu maaso';
@@ -733,19 +753,22 @@ class AppLocalizationsLg extends AppLocalizations {
   String get devices_hub => 'Ebyuma & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Essaawa ya Galaxy, Essaawa ya Pixel, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Essaawa ya Galaxy, Essaawa ya Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Ebitwetoolodde & Embeera y\'obudde';
 
   @override
-  String get surroundings_sub => 'Omutindo gw’empewo (AQI), UV index & obukodyo bw’okufukirira amazzi mu mbeera y’obudde';
+  String get surroundings_sub =>
+      'Omutindo gw’empewo (AQI), UV index & obukodyo bw’okufukirira amazzi mu mbeera y’obudde';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Okwewandiisa';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 ebikozesebwa ku screen y\'awaka & okulondoola ebikulu';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 ebikozesebwa ku screen y\'awaka & okulondoola ebikulu';
 
   @override
   String get about_security => 'ABOUT & SECURITY';
@@ -754,7 +777,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get about_bloomi => 'Ebikwata ku Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Zimba ebikwata ku nsonga, enkyusa, ebikwata ku nsonga';
+  String get about_bloomi_sub =>
+      'Zimba ebikwata ku nsonga, enkyusa, ebikwata ku nsonga';
 
   @override
   String get privacy_policy => 'Enkola y’Ebyama';
@@ -766,22 +790,26 @@ class AppLocalizationsLg extends AppLocalizations {
   String get terms_conditions => 'Ebiragiro n\'Obukwakkulizo';
 
   @override
-  String get terms_conditions_sub => 'Ebiragiro by’obuweereza n’ebiragiro by’obulamu obulungi';
+  String get terms_conditions_sub =>
+      'Ebiragiro by’obuweereza n’ebiragiro by’obulamu obulungi';
 
   @override
   String get delete_account => 'Sazaamu Akawunti & Data';
 
   @override
-  String get delete_account_sub => 'Sangulawo mu ngeri etakyukakyuka data ya SQLite ey\'omu kitundu ne backups z\'ekire';
+  String get delete_account_sub =>
+      'Sangulawo mu ngeri etakyukakyuka data ya SQLite ey\'omu kitundu ne backups z\'ekire';
 
   @override
-  String get healthy_habits => 'Zimba emize egy’obulamu obulungi emigonvu, egy’olubeerera';
+  String get healthy_habits =>
+      'Zimba emize egy’obulamu obulungi emigonvu, egy’olubeerera';
 
   @override
   String get all_logs => 'Data Yange & Logs Eyalondoolebwa';
 
   @override
-  String get search_language => 'Noonya okusinziira ku lulimi oba ennukuta enzaaliranwa...';
+  String get search_language =>
+      'Noonya okusinziira ku lulimi oba ennukuta enzaaliranwa...';
 
   @override
   String get languages_available => 'Ennimi Eziriwo';
@@ -790,7 +818,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get no_matching_languages => 'Tewali nnimi zikwatagana zizuuliddwa';
 
   @override
-  String get try_searching => 'Gezaako okunoonya ng’okozesa ennukuta enzaaliranwa oba mu mpandiika y’Olungereza';
+  String get try_searching =>
+      'Gezaako okunoonya ng’okozesa ennukuta enzaaliranwa oba mu mpandiika y’Olungereza';
 
   @override
   String get partially_translated => 'Ekitundu kivvuunuddwa';
@@ -819,7 +848,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get surroundings_humidity => 'Obunnyogovu';
 
   @override
-  String get surroundings_hydration_advice => 'Sigala ng’olina amazzi amalungi mu mbeera y’obudde eriwo kati.';
+  String get surroundings_hydration_advice =>
+      'Sigala ng’olina amazzi amalungi mu mbeera y’obudde eriwo kati.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +945,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get onboard_welcome => 'Mwaniriziddwa mu Bloomi';
 
   @override
-  String get onboard_sub => 'Munno ow’omukwano, offline-asooka ku bulamu n’endya munno.';
+  String get onboard_sub =>
+      'Munno ow’omukwano, offline-asooka ku bulamu n’endya munno.';
 
   @override
   String get onboard_get_started => 'Tandika';
@@ -927,7 +958,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get onboard_skip => 'Skip';
 
   @override
-  String get onboard_choose_goal => 'Kiruubirirwa kyo ekikulu eky’obulamu obulungi kye ki?';
+  String get onboard_choose_goal =>
+      'Kiruubirirwa kyo ekikulu eky’obulamu obulungi kye ki?';
 
   @override
   String get onboard_goal_weight_loss => 'Okugejja mu ngeri ey’obwegendereza';
@@ -951,19 +983,22 @@ class AppLocalizationsLg extends AppLocalizations {
   String get onboard_permissions_title => 'Olukusa & Okuyingira mu Nkola';
 
   @override
-  String get onboard_permissions_sub => 'Wa olukusa okutuuka ku mitendera gy’okukwataganya, okukola dduyiro, n’okujjukiza.';
+  String get onboard_permissions_sub =>
+      'Wa olukusa okutuuka ku mitendera gy’okukwataganya, okukola dduyiro, n’okujjukiza.';
 
   @override
   String get onboard_plan_ready_title => 'Enteekateeka yo eya Custom ewedde!';
 
   @override
-  String get onboard_plan_ready_sub => 'Twakola enteekateeka y’endya n’obulamu obulungi ennyangu, ey’obuntubulamu ku lulwo lwokka.';
+  String get onboard_plan_ready_sub =>
+      'Twakola enteekateeka y’endya n’obulamu obulungi ennyangu, ey’obuntubulamu ku lulwo lwokka.';
 
   @override
   String get onboard_enter_bloomi => 'Yingira mu Bloomi';
 
   @override
-  String get insights_weekly_report => 'Okuddamu okukwata ku bulamu obulungi buli wiiki';
+  String get insights_weekly_report =>
+      'Okuddamu okukwata ku bulamu obulungi buli wiiki';
 
   @override
   String insights_best_day(Object day) {
@@ -979,7 +1014,8 @@ class AppLocalizationsLg extends AppLocalizations {
   }
 
   @override
-  String get insights_keep_going => 'Mugende mu maaso n\'enkulaakulana ey\'ekitalo!';
+  String get insights_keep_going =>
+      'Mugende mu maaso n\'enkulaakulana ey\'ekitalo!';
 
   @override
   String get widgets_title => 'Ebikozesebwa ku Screen z\'Awaka';
@@ -1041,10 +1077,12 @@ class AppLocalizationsLg extends AppLocalizations {
   String get home_unable_load => 'Tekisoboka kutikka daasiboodi';
 
   @override
-  String get home_health_permission_req => 'Olukusa lwa Health Connect Lwetaagisa';
+  String get home_health_permission_req =>
+      'Olukusa lwa Health Connect Lwetaagisa';
 
   @override
-  String get home_health_permission_desc => 'Bloomi yeetaaga olukusa lwa Health Connect okusika emitendera egy’amazima, okukuba kw’omutima, n’okukwataganya widgets z’awaka ku ssimu mu kiseera ekituufu.';
+  String get home_health_permission_desc =>
+      'Bloomi yeetaaga olukusa lwa Health Connect okusika emitendera egy’amazima, okukuba kw’omutima, n’okukwataganya widgets z’awaka ku ssimu mu kiseera ekituufu.';
 
   @override
   String get home_allow_health => 'Kiriza Ebyobulamu Okuyunga';
@@ -1070,7 +1108,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get home_tap_water_tracker => 'Tap for Water Tracker 💧';
 
   @override
-  String get home_water_goal_reached => 'Ekiruubirirwa kya buli lunaku kituuse 🎉';
+  String get home_water_goal_reached =>
+      'Ekiruubirirwa kya buli lunaku kituuse 🎉';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1081,13 +1120,15 @@ class AppLocalizationsLg extends AppLocalizations {
   String get home_details => 'Ebisingawo';
 
   @override
-  String get home_upgrade_plan_desc => 'Upgrade okusumulula personalized buli lunaku targets & AI enteekateeka';
+  String get home_upgrade_plan_desc =>
+      'Upgrade okusumulula personalized buli lunaku targets & AI enteekateeka';
 
   @override
   String get home_unlock => 'Sumulula 👑';
 
   @override
-  String get home_quick_log_hint => 'Yanguwa wandiika okuyingira kw’obulamu obulungi';
+  String get home_quick_log_hint =>
+      'Yanguwa wandiika okuyingira kw’obulamu obulungi';
 
   @override
   String get food_serving_size => 'Sayizi y’okugabula';
@@ -1117,13 +1158,15 @@ class AppLocalizationsLg extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Serving Endya';
 
   @override
-  String get food_recipe_saved_toast => 'Emmere eya custom eterekeddwa bulungi!';
+  String get food_recipe_saved_toast =>
+      'Emmere eya custom eterekeddwa bulungi!';
 
   @override
   String get food_barcode_found => 'Ekintu Kizuuliddwa!';
 
   @override
-  String get food_barcode_not_found_desc => 'Tetwasobodde kusanga bbaakoodi eno mu database enzigule. Osobola okugigattako ng’emmere ey’ennono.';
+  String get food_barcode_not_found_desc =>
+      'Tetwasobodde kusanga bbaakoodi eno mu database enzigule. Osobola okugigattako ng’emmere ey’ennono.';
 
   @override
   String get food_add_custom_btn => 'Okwongerako Emmere ya Custom';
@@ -1135,7 +1178,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get food_review_items => 'Weekenneenye Emmere Ezuuliddwa';
 
   @override
-  String get food_review_hint => 'Teekateeka obungi oba ggyawo ekintu kyonna ekitamanyiddwa';
+  String get food_review_hint =>
+      'Teekateeka obungi oba ggyawo ekintu kyonna ekitamanyiddwa';
 
   @override
   String get food_log_selected => 'Log Emmere Erondeddwa';
@@ -1147,7 +1191,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get food_recent_title => 'Emmere Eyaakafuluma';
 
   @override
-  String get food_no_favourites => 'Tewali mmere gye njagala nnyo n’okutuusa kati. Tap heart ku mmere yonna okutereka wano.';
+  String get food_no_favourites =>
+      'Tewali mmere gye njagala nnyo n’okutuusa kati. Tap heart ku mmere yonna okutereka wano.';
 
   @override
   String get food_no_recents => 'Tewali mmere yaakatimba yazuulibwa.';
@@ -1200,7 +1245,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get water_intake_history => 'Ebikondo by\'amazzi ebya leero';
 
   @override
-  String get water_no_logs_today => 'Tewali mazzi gatemeddwa n\'okutuusa kati leero. Hydrate era onyige ku button ey\'amangu ey\'okugattako!';
+  String get water_no_logs_today =>
+      'Tewali mazzi gatemeddwa n\'okutuusa kati leero. Hydrate era onyige ku button ey\'amangu ey\'okugattako!';
 
   @override
   String get water_adjust_goal => 'Teekateeka Ekiruubirirwa kya Buli lunaku';
@@ -1236,7 +1282,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get health_history_trends => 'Emitendera gy’Ebyafaayo';
 
   @override
-  String get health_sync_success => 'Ebikwata ku by\'obulamu bikwataganye bulungi!';
+  String get health_sync_success =>
+      'Ebikwata ku by\'obulamu bikwataganye bulungi!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1319,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get health_devices_title => 'Ebyuma Ebiyungiddwa & Ebiyambalwa';
 
   @override
-  String get health_devices_desc => 'Dukanya essaawa ez’amagezi ezigatta, ebilondoola omubiri, ne sensa z’ebyobulamu.';
+  String get health_devices_desc =>
+      'Dukanya essaawa ez’amagezi ezigatta, ebilondoola omubiri, ne sensa z’ebyobulamu.';
 
   @override
   String get health_workout_editor_title => 'Edit Workout mu kukola emirimu';
@@ -1305,19 +1353,23 @@ class AppLocalizationsLg extends AppLocalizations {
   String get plan_coach_badge => 'Omutendesi wa Bloomi AI';
 
   @override
-  String get plan_weekly_overview => 'Essira liteekeddwa ku bulamu obulungi obw’ennaku 7';
+  String get plan_weekly_overview =>
+      'Essira liteekeddwa ku bulamu obulungi obw’ennaku 7';
 
   @override
-  String get plan_targets_title => 'Ebiruubirirwa & Ebiruubirirwa by\'obulamu obulungi';
+  String get plan_targets_title =>
+      'Ebiruubirirwa & Ebiruubirirwa by\'obulamu obulungi';
 
   @override
   String get plan_calorie_budget_label => 'Embalirira ya Kalori ya Buli lunaku';
 
   @override
-  String get plan_water_budget_label => 'Ekiruubirirwa ky\'amazzi ekya buli lunaku';
+  String get plan_water_budget_label =>
+      'Ekiruubirirwa ky\'amazzi ekya buli lunaku';
 
   @override
-  String get plan_step_budget_label => 'Ekiruubirirwa ky\'omutendera gwa buli lunaku';
+  String get plan_step_budget_label =>
+      'Ekiruubirirwa ky\'omutendera gwa buli lunaku';
 
   @override
   String get plan_macro_split_label => 'Omugerageranyo gw’ebiriisa ebinene';
@@ -1329,7 +1381,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get profile_body_stats => 'Ebipimo by’Omubiri';
 
   @override
-  String get profile_app_preferences => 'Ebintu by\'oyagala & Enteekateeka za App';
+  String get profile_app_preferences =>
+      'Ebintu by\'oyagala & Enteekateeka za App';
 
   @override
   String get profile_edit_name_hint => 'Erinnya lyo';
@@ -1357,13 +1410,15 @@ class AppLocalizationsLg extends AppLocalizations {
   String get profile_gender_other => 'Ebirala / Okwagala obutagamba';
 
   @override
-  String get profile_activity_sedentary => 'Sedentary (Dduyiro mutono oba nga tolina) .';
+  String get profile_activity_sedentary =>
+      'Sedentary (Dduyiro mutono oba nga tolina) .';
 
   @override
   String get profile_activity_light => 'Lightly Active (ennaku 1-3/wiiki)';
 
   @override
-  String get profile_activity_moderate => 'Omulimu ogw’ekigero (ennaku 3-5/wiiki)';
+  String get profile_activity_moderate =>
+      'Omulimu ogw’ekigero (ennaku 3-5/wiiki)';
 
   @override
   String get profile_activity_very => 'Active nnyo (ennaku 6-7/wiiki)';
@@ -1372,13 +1427,15 @@ class AppLocalizationsLg extends AppLocalizations {
   String get settings_wear_os_header => 'Yambala App ya OS Companion';
 
   @override
-  String get settings_wear_os_desc => 'Teeka tile ya Bloomi n’ebizibu ku ssaawa yo eya Wear OS okutunula ku kalori, amazzi n’emitendera.';
+  String get settings_wear_os_desc =>
+      'Teeka tile ya Bloomi n’ebizibu ku ssaawa yo eya Wear OS okutunula ku kalori, amazzi n’emitendera.';
 
   @override
   String get settings_widgets_header => 'Widgets za Android ezikwatagana';
 
   @override
-  String get settings_widgets_desc => 'Pin widgets mu kiseera ekituufu ku screen y’ekyuma kyo eky’awaka okusobola okutereeza amangu.';
+  String get settings_widgets_desc =>
+      'Pin widgets mu kiseera ekituufu ku screen y’ekyuma kyo eky’awaka okusobola okutereeza amangu.';
 
   @override
   String get settings_about_header => 'Ebikwata ku Bloomi';
@@ -1390,7 +1447,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get settings_about_build => 'Zimba 100';
 
   @override
-  String get settings_about_credits => 'Ekoleddwa n’obwegendereza ku bulamu obw’ebirowoozo, obulungi.';
+  String get settings_about_credits =>
+      'Ekoleddwa n’obwegendereza ku bulamu obw’ebirowoozo, obulungi.';
 
   @override
   String get settings_terms_header => 'Ebiragiro n’Obukwakkulizo';
@@ -1402,7 +1460,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get settings_delete_header => 'Sazaamu Akawunti & Data';
 
   @override
-  String get settings_delete_warning => 'Ekikolwa kino tekiyinza kuddibwamu. Emmere yo yonna, workouts, vitals, ne profile yo bijja kusazibwamu enkalakkalira.';
+  String get settings_delete_warning =>
+      'Ekikolwa kino tekiyinza kuddibwamu. Emmere yo yonna, workouts, vitals, ne profile yo bijja kusazibwamu enkalakkalira.';
 
   @override
   String get settings_delete_confirm_btn => 'Okusazaamu Enkalakkalira';
@@ -1411,7 +1470,8 @@ class AppLocalizationsLg extends AppLocalizations {
   String get onboard_welcome_headline => 'Mwaniriziddwa mu Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Gentle, mindful wellness tracking etegekeddwa okwetoloola obulamu bwo.';
+  String get onboard_welcome_tagline =>
+      'Gentle, mindful wellness tracking etegekeddwa okwetoloola obulamu bwo.';
 
   @override
   String get onboard_step_about => 'Ebikukwatako';
@@ -1450,25 +1510,29 @@ class AppLocalizationsLg extends AppLocalizations {
   String get notif_channel_hydration_name => 'Ebiwujjo by’amazzi';
 
   @override
-  String get notif_channel_hydration_desc => 'Okujjukiza amazzi amagonvu olunaku lwonna';
+  String get notif_channel_hydration_desc =>
+      'Okujjukiza amazzi amagonvu olunaku lwonna';
 
   @override
   String get notif_channel_nutrition_name => 'Emmere & Endya Ebijjukiza';
 
   @override
-  String get notif_channel_nutrition_desc => 'Okulabula okujjukiza ekyenkya, ekyemisana n’ekyeggulo';
+  String get notif_channel_nutrition_desc =>
+      'Okulabula okujjukiza ekyenkya, ekyemisana n’ekyeggulo';
 
   @override
   String get notif_channel_steps_name => 'Emitendera egy’omugaso';
 
   @override
-  String get notif_channel_steps_desc => 'Ebikujjuko nga otuuse ku biruubirirwa by’emitendera egya buli lunaku';
+  String get notif_channel_steps_desc =>
+      'Ebikujjuko nga otuuse ku biruubirirwa by’emitendera egya buli lunaku';
 
   @override
   String get notif_channel_vitals_name => 'Okukebera Ebyobulamu & Ebikulu';
 
   @override
-  String get notif_channel_vitals_desc => 'Obuzito n’okujjukiza empewo-down nga tonnagenda kwebaka';
+  String get notif_channel_vitals_desc =>
+      'Obuzito n’okujjukiza empewo-down nga tonnagenda kwebaka';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

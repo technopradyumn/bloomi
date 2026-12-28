@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -957,7 +958,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get onboard_plan_ready_title => 'カスタムプランの準備が完了しました。';
 
   @override
-  String get onboard_plan_ready_sub => '私たちはあなただけのために、優しくパーソナライズされた栄養と健康のロードマップを作成しました。';
+  String get onboard_plan_ready_sub =>
+      '私たちはあなただけのために、優しくパーソナライズされた栄養と健康のロードマップを作成しました。';
 
   @override
   String get onboard_enter_bloomi => 'ブルーミに入る';
@@ -1044,7 +1046,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get home_health_permission_req => 'ヘルスコネクトの許可が必要です';
 
   @override
-  String get home_health_permission_desc => 'Bloomi では、実際の歩数、心拍数を取得し、モバイル ホーム ウィジェットをリアルタイムで同期するには、ヘルスコネクトのアクセス許可が必要です。';
+  String get home_health_permission_desc =>
+      'Bloomi では、実際の歩数、心拍数を取得し、モバイル ホーム ウィジェットをリアルタイムで同期するには、ヘルスコネクトのアクセス許可が必要です。';
 
   @override
   String get home_allow_health => 'ヘルスコネクトを許可する';
@@ -1123,7 +1126,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get food_barcode_found => '商品が見つかりました！';
 
   @override
-  String get food_barcode_not_found_desc => '公開されているデータベースではこのバーコードが見つかりませんでした。カスタムフードとして追加することもできます。';
+  String get food_barcode_not_found_desc =>
+      '公開されているデータベースではこのバーコードが見つかりませんでした。カスタムフードとして追加することもできます。';
 
   @override
   String get food_add_custom_btn => 'カスタムフードを追加する';
@@ -1200,7 +1204,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get water_intake_history => '今日の水の記録';
 
   @override
-  String get water_no_logs_today => '今日はまだ水は溜まっていません。水分補給して、簡単に追加ボタンをタップしてください。';
+  String get water_no_logs_today =>
+      '今日はまだ水は溜まっていません。水分補給して、簡単に追加ボタンをタップしてください。';
 
   @override
   String get water_adjust_goal => '毎日の目標を調整する';
@@ -1272,7 +1277,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get health_devices_title => '接続されたデバイスとウェアラブル';
 
   @override
-  String get health_devices_desc => 'ペアリングされたスマートウォッチ、フィットネス トラッカー、ヘルス センサーを管理します。';
+  String get health_devices_desc =>
+      'ペアリングされたスマートウォッチ、フィットネス トラッカー、ヘルス センサーを管理します。';
 
   @override
   String get health_workout_editor_title => 'ワークアウトの編集';
@@ -1372,13 +1378,15 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS コンパニオン アプリ';
 
   @override
-  String get settings_wear_os_desc => 'Wear OS ウォッチに Bloomi タイルとコンプリケーションをインストールすると、カロリー、水分、歩数を一目で確認できます。';
+  String get settings_wear_os_desc =>
+      'Wear OS ウォッチに Bloomi タイルとコンプリケーションをインストールすると、カロリー、水分、歩数を一目で確認できます。';
 
   @override
   String get settings_widgets_header => 'インタラクティブな Android ウィジェット';
 
   @override
-  String get settings_widgets_desc => 'デバイスのホーム画面にリアルタイム ウィジェットをピン留めすると、すぐに更新できます。';
+  String get settings_widgets_desc =>
+      'デバイスのホーム画面にリアルタイム ウィジェットをピン留めすると、すぐに更新できます。';
 
   @override
   String get settings_about_header => 'ブルーミについて';
@@ -1402,7 +1410,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settings_delete_header => 'アカウントとデータの削除';
 
   @override
-  String get settings_delete_warning => 'この操作は元に戻すことができません。すべての食事、トレーニング、バイタル、プロフィールは完全に削除されます。';
+  String get settings_delete_warning =>
+      'この操作は元に戻すことができません。すべての食事、トレーニング、バイタル、プロフィールは完全に削除されます。';
 
   @override
   String get settings_delete_confirm_btn => '完全に削除';

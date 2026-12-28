@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get offline => 'Režimas neprisijungus';
 
   @override
-  String get offline_sub => 'Pakeitimai bus sinchronizuojami, kai vėl prisijungsite';
+  String get offline_sub =>
+      'Pakeitimai bus sinchronizuojami, kai vėl prisijungsite';
 
   @override
   String get undo => 'Anuliuoti';
@@ -301,7 +303,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get home_insights_title => 'Šiandienos įžvalgos';
 
   @override
-  String get home_quote => 'Maži sveiki pasirinkimai sukuria žydinčias transformacijas.';
+  String get home_quote =>
+      'Maži sveiki pasirinkimai sukuria žydinčias transformacijas.';
 
   @override
   String get home_ai_coach_tip => 'Bloom AI treneris';
@@ -355,13 +358,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get food_total_calories => 'Bendras kalorijų kiekis';
 
   @override
-  String get food_empty_meal => 'Šiam patiekalui dar nėra užregistruotų maisto produktų';
+  String get food_empty_meal =>
+      'Šiam patiekalui dar nėra užregistruotų maisto produktų';
 
   @override
   String get food_empty_diary => 'Šiai dienai valgymų neužregistruota';
 
   @override
-  String get food_log_first_meal => 'Bakstelėkite +, kad užregistruotumėte pirmąjį skanų patiekalą';
+  String get food_log_first_meal =>
+      'Bakstelėkite +, kad užregistruotumėte pirmąjį skanų patiekalą';
 
   @override
   String get food_quick_add => 'Greitas pridėjimas';
@@ -388,7 +393,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get food_macro_summary => 'Makroelementų suskirstymas';
 
   @override
-  String get food_delete_meal_confirm => 'Ar tikrai norite pašalinti šį elementą?';
+  String get food_delete_meal_confirm =>
+      'Ar tikrai norite pašalinti šį elementą?';
 
   @override
   String get food_item_deleted => 'Pašalintas maisto produktas';
@@ -423,7 +429,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get foodSearch_popular => 'Populiarūs patiekalai';
 
   @override
-  String get foodSearch_no_results => 'Nėra jūsų paiešką atitinkančių maisto produktų';
+  String get foodSearch_no_results =>
+      'Nėra jūsų paiešką atitinkančių maisto produktų';
 
   @override
   String get barcode_title => 'Brūkšninių kodų skaitytuvas';
@@ -435,7 +442,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get barcode_not_found => 'Prekė nerasta duomenų bazėje';
 
   @override
-  String get barcode_premium_feature => 'Brūkšninių kodų nuskaitymas galimas naudojant „Bloomi Pro“.';
+  String get barcode_premium_feature =>
+      'Brūkšninių kodų nuskaitymas galimas naudojant „Bloomi Pro“.';
 
   @override
   String get camera_title => 'AI maisto skaitytuvas';
@@ -498,7 +506,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get water_custom_amount => 'Tinkinta suma';
 
   @override
-  String get water_reminder_tip => 'Reguliariai gerkite vandenį visą dieną, kad gautumėte nuolatinę energiją.';
+  String get water_reminder_tip =>
+      'Reguliariai gerkite vandenį visą dieną, kad gautumėte nuolatinę energiją.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +676,50 @@ class AppLocalizationsLt extends AppLocalizations {
   String get appearance_theme => 'Išvaizda ir tema';
 
   @override
-  String get appearance_theme_sub => 'Tamsios, šviesios, sistemos režimo ir programos fono parinktys';
+  String get appearance_theme_sub =>
+      'Tamsios, šviesios, sistemos režimo ir programos fono parinktys';
 
   @override
   String get permissions => 'Leidimai ir prieiga prie sistemos';
 
   @override
-  String get permissions_sub => '„Health Connect“, žingsnių jutikliai, GPS, pranešimai ir fotoaparatas';
+  String get permissions_sub =>
+      '„Health Connect“, žingsnių jutikliai, GPS, pranešimai ir fotoaparatas';
 
   @override
   String get reminders_notifications => 'Priminimai ir pranešimai';
 
   @override
-  String get reminders_sub => 'Valgymo laikas, vanduo, svorio registracija ir priminimai apie miegą';
+  String get reminders_sub =>
+      'Valgymo laikas, vanduo, svorio registracija ir priminimai apie miegą';
 
   @override
   String get units_of_measurement => 'Matavimo vienetai';
 
   @override
-  String get units_sub => 'Metrinė (kg, cm, ml, km) arba imperinė (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrinė (kg, cm, ml, km) arba imperinė (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Programos kalba';
 
   @override
-  String get language_sub => 'Anglų, हिन्दी (hindi), hingų ir 195 ir daugiau pasaulinių kalbų';
+  String get language_sub =>
+      'Anglų, हिन्दी (hindi), hingų ir 195 ir daugiau pasaulinių kalbų';
 
   @override
   String get home_screen_widgets => 'Pagrindinio ekrano valdikliai';
 
   @override
-  String get widgets_sub => 'Tiesioginiai „Android“ valdikliai: centras, žingsniai, vanduo, mityba ir talismanas';
+  String get widgets_sub =>
+      'Tiesioginiai „Android“ valdikliai: centras, žingsniai, vanduo, mityba ir talismanas';
 
   @override
   String get wear_os_watch_app => '„Wear OS Watch“ programa';
 
   @override
-  String get wear_os_sub => 'Išmaniojo laikrodžio kompanionas, plytelės, komplikacijos ir gyvybiškai svarbūs dalykai';
+  String get wear_os_sub =>
+      'Išmaniojo laikrodžio kompanionas, plytelės, komplikacijos ir gyvybiškai svarbūs dalykai';
 
   @override
   String get goals_wellness => 'TIKSLAI IR SVEIKATOS ĮŽVALGOS';
@@ -712,13 +728,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get nutrition_targets => 'Mitybos tikslai ir makro padalijimas';
 
   @override
-  String get nutrition_targets_sub => 'Tikslas kalorijų kiekis, baltymų, angliavandenių, riebalų ir vandens tikslas';
+  String get nutrition_targets_sub =>
+      'Tikslas kalorijų kiekis, baltymų, angliavandenių, riebalų ir vandens tikslas';
 
   @override
   String get weekly_recap => 'Savaitės sveikatingumo apžvalga';
 
   @override
-  String get weekly_recap_sub => '7 dienų kalorijų vidurkis, makro santykis ir geriausia diena';
+  String get weekly_recap_sub =>
+      '7 dienų kalorijų vidurkis, makro santykis ir geriausia diena';
 
   @override
   String get streaks_milestones => 'Juostos ir etapai';
@@ -733,19 +751,22 @@ class AppLocalizationsLt extends AppLocalizations {
   String get devices_hub => 'Įrenginiai ir išmaniųjų laikrodžių centras';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Apylinkės ir orai';
 
   @override
-  String get surroundings_sub => 'Oro kokybės (AQI), UV indekso ir oro drėkinimo patarimai';
+  String get surroundings_sub =>
+      'Oro kokybės (AQI), UV indekso ir oro drėkinimo patarimai';
 
   @override
   String get bloomi_pro => '„Bloomi Pro“ prenumerata';
 
   @override
-  String get bloomi_pro_sub => 'AI plano treneris, 5 pagrindinio ekrano valdikliai ir gyvybinių funkcijų stebėjimas';
+  String get bloomi_pro_sub =>
+      'AI plano treneris, 5 pagrindinio ekrano valdikliai ir gyvybinių funkcijų stebėjimas';
 
   @override
   String get about_security => 'APIE IR SAUGUMAS';
@@ -754,28 +775,33 @@ class AppLocalizationsLt extends AppLocalizations {
   String get about_bloomi => 'Apie Bloomą';
 
   @override
-  String get about_bloomi_sub => 'Sukūrimo specifikacijos, versija, priskyrimai';
+  String get about_bloomi_sub =>
+      'Sukūrimo specifikacijos, versija, priskyrimai';
 
   @override
   String get privacy_policy => 'Privatumo politika';
 
   @override
-  String get privacy_policy_sub => 'Pirmiausia neprisijungus, įrenginio duomenų architektūra';
+  String get privacy_policy_sub =>
+      'Pirmiausia neprisijungus, įrenginio duomenų architektūra';
 
   @override
   String get terms_conditions => 'Taisyklės ir sąlygos';
 
   @override
-  String get terms_conditions_sub => 'Paslaugų teikimo sąlygos ir sveikatingumo gairės';
+  String get terms_conditions_sub =>
+      'Paslaugų teikimo sąlygos ir sveikatingumo gairės';
 
   @override
   String get delete_account => 'Ištrinkite paskyrą ir duomenis';
 
   @override
-  String get delete_account_sub => 'Negrįžtamai ištrinkite vietinius SQLite duomenis ir debesies atsargines kopijas';
+  String get delete_account_sub =>
+      'Negrįžtamai ištrinkite vietinius SQLite duomenis ir debesies atsargines kopijas';
 
   @override
-  String get healthy_habits => 'Sukurkite švelnius, ilgalaikius sveikatingumo įpročius';
+  String get healthy_habits =>
+      'Sukurkite švelnius, ilgalaikius sveikatingumo įpročius';
 
   @override
   String get all_logs => 'Mano sekami duomenys ir žurnalai';
@@ -790,7 +816,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get no_matching_languages => 'Atitinkančių kalbų nerasta';
 
   @override
-  String get try_searching => 'Pabandykite ieškoti pagal gimtąją arba anglų kalbos rašybą';
+  String get try_searching =>
+      'Pabandykite ieškoti pagal gimtąją arba anglų kalbos rašybą';
 
   @override
   String get partially_translated => 'Iš dalies išversta';
@@ -819,7 +846,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get surroundings_humidity => 'Drėgmė';
 
   @override
-  String get surroundings_hydration_advice => 'Išlikite gerai hidratuoti esamomis oro sąlygomis.';
+  String get surroundings_hydration_advice =>
+      'Išlikite gerai hidratuoti esamomis oro sąlygomis.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +943,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get onboard_welcome => 'Sveiki atvykę į Bloomą';
 
   @override
-  String get onboard_sub => 'Jūsų draugiškas, neprisijungęs sveikatos ir mitybos draugas.';
+  String get onboard_sub =>
+      'Jūsų draugiškas, neprisijungęs sveikatos ir mitybos draugas.';
 
   @override
   String get onboard_get_started => 'Pradėkite';
@@ -927,7 +956,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get onboard_skip => 'Praleisti';
 
   @override
-  String get onboard_choose_goal => 'Koks jūsų pagrindinis sveikatingumo tikslas?';
+  String get onboard_choose_goal =>
+      'Koks jūsų pagrindinis sveikatingumo tikslas?';
 
   @override
   String get onboard_goal_weight_loss => 'Švelnus svorio metimas';
@@ -951,13 +981,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get onboard_permissions_title => 'Leidimai ir prieiga prie sistemos';
 
   @override
-  String get onboard_permissions_sub => 'Suteikite prieigą prie sinchronizavimo veiksmų, treniruočių ir priminimų.';
+  String get onboard_permissions_sub =>
+      'Suteikite prieigą prie sinchronizavimo veiksmų, treniruočių ir priminimų.';
 
   @override
   String get onboard_plan_ready_title => 'Jūsų tinkintas planas paruoštas!';
 
   @override
-  String get onboard_plan_ready_sub => 'Sukūrėme švelnų, individualizuotą mitybos ir sveikatingumo planą kaip tik jums.';
+  String get onboard_plan_ready_sub =>
+      'Sukūrėme švelnų, individualizuotą mitybos ir sveikatingumo planą kaip tik jums.';
 
   @override
   String get onboard_enter_bloomi => 'Įeikite Bloom';
@@ -1041,10 +1073,12 @@ class AppLocalizationsLt extends AppLocalizations {
   String get home_unable_load => 'Nepavyko įkelti prietaisų skydelio';
 
   @override
-  String get home_health_permission_req => 'Reikalingas „Health Connect“ leidimas';
+  String get home_health_permission_req =>
+      'Reikalingas „Health Connect“ leidimas';
 
   @override
-  String get home_health_permission_desc => '„Bloom“ reikalingas „Health Connect“ leidimas, kad būtų galima nustatyti tikrus žingsnius, širdies ritmą ir sinchronizuoti mobiliojo namo valdiklius realiuoju laiku.';
+  String get home_health_permission_desc =>
+      '„Bloom“ reikalingas „Health Connect“ leidimas, kad būtų galima nustatyti tikrus žingsnius, širdies ritmą ir sinchronizuoti mobiliojo namo valdiklius realiuoju laiku.';
 
   @override
   String get home_allow_health => 'Leisti „Health Connect“.';
@@ -1081,7 +1115,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get home_details => 'Detalės';
 
   @override
-  String get home_upgrade_plan_desc => 'Atnaujinkite, kad atrakintumėte suasmenintus kasdienius tikslus ir AI planą';
+  String get home_upgrade_plan_desc =>
+      'Atnaujinkite, kad atrakintumėte suasmenintus kasdienius tikslus ir AI planą';
 
   @override
   String get home_unlock => 'Atrakinti 👑';
@@ -1117,13 +1152,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get food_recipe_per_serving => 'Mityba porcijai';
 
   @override
-  String get food_recipe_saved_toast => 'Pagal užsakymą maistas sėkmingai išsaugotas!';
+  String get food_recipe_saved_toast =>
+      'Pagal užsakymą maistas sėkmingai išsaugotas!';
 
   @override
   String get food_barcode_found => 'Produktas rastas!';
 
   @override
-  String get food_barcode_not_found_desc => 'Negalėjome rasti šio brūkšninio kodo atviroje duomenų bazėje. Galite pridėti jį kaip individualų maistą.';
+  String get food_barcode_not_found_desc =>
+      'Negalėjome rasti šio brūkšninio kodo atviroje duomenų bazėje. Galite pridėti jį kaip individualų maistą.';
 
   @override
   String get food_add_custom_btn => 'Pridėti individualų maistą';
@@ -1135,10 +1172,12 @@ class AppLocalizationsLt extends AppLocalizations {
   String get food_review_items => 'Peržiūrėkite aptiktus maisto produktus';
 
   @override
-  String get food_review_hint => 'Koreguokite kiekius arba pašalinkite neatpažintą prekę';
+  String get food_review_hint =>
+      'Koreguokite kiekius arba pašalinkite neatpažintą prekę';
 
   @override
-  String get food_log_selected => 'Prisijunkite prie pasirinktų maisto produktų';
+  String get food_log_selected =>
+      'Prisijunkite prie pasirinktų maisto produktų';
 
   @override
   String get food_favourites_title => 'Mėgstamiausias maistas';
@@ -1147,13 +1186,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get food_recent_title => 'Naujausi maisto produktai';
 
   @override
-  String get food_no_favourites => 'Mėgstamiausių maisto produktų dar nėra. Bakstelėkite bet kokį maistą, kad sutaupytumėte čia.';
+  String get food_no_favourites =>
+      'Mėgstamiausių maisto produktų dar nėra. Bakstelėkite bet kokį maistą, kad sutaupytumėte čia.';
 
   @override
   String get food_no_recents => 'Nerasta neseniai įrašytų maisto produktų.';
 
   @override
-  String get food_nutrition_details_title => 'Išsami informacija apie kasdienę mitybą';
+  String get food_nutrition_details_title =>
+      'Išsami informacija apie kasdienę mitybą';
 
   @override
   String get food_macro_protein_label => 'Baltymų skaidymas';
@@ -1200,7 +1241,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get water_intake_history => 'Šiandienos vandens žurnalai';
 
   @override
-  String get water_no_logs_today => 'Šiandien dar nėra vandens. Drėkinkite ir bakstelėkite greito pridėjimo mygtuką!';
+  String get water_no_logs_today =>
+      'Šiandien dar nėra vandens. Drėkinkite ir bakstelėkite greito pridėjimo mygtuką!';
 
   @override
   String get water_adjust_goal => 'Koreguokite dienos tikslą';
@@ -1236,7 +1278,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get health_history_trends => 'Istorinės tendencijos';
 
   @override
-  String get health_sync_success => 'Sveikatos duomenys sėkmingai sinchronizuoti!';
+  String get health_sync_success =>
+      'Sveikatos duomenys sėkmingai sinchronizuoti!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1312,12 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Prijungti įrenginiai ir nešiojami įrenginiai';
+  String get health_devices_title =>
+      'Prijungti įrenginiai ir nešiojami įrenginiai';
 
   @override
-  String get health_devices_desc => 'Tvarkykite suporuotus išmaniuosius laikrodžius, kūno rengybos stebėjimo priemones ir sveikatos jutiklius.';
+  String get health_devices_desc =>
+      'Tvarkykite suporuotus išmaniuosius laikrodžius, kūno rengybos stebėjimo priemones ir sveikatos jutiklius.';
 
   @override
   String get health_workout_editor_title => 'Redaguoti treniruotę';
@@ -1357,13 +1402,16 @@ class AppLocalizationsLt extends AppLocalizations {
   String get profile_gender_other => 'Kita / Nenorėčiau pasakyti';
 
   @override
-  String get profile_activity_sedentary => 'Sėdimas (mažai arba visai nesportuoja)';
+  String get profile_activity_sedentary =>
+      'Sėdimas (mažai arba visai nesportuoja)';
 
   @override
-  String get profile_activity_light => 'Lengvai aktyvus (1-3 dienas per savaitę)';
+  String get profile_activity_light =>
+      'Lengvai aktyvus (1-3 dienas per savaitę)';
 
   @override
-  String get profile_activity_moderate => 'Vidutiniškai aktyvus (3-5 dienas per savaitę)';
+  String get profile_activity_moderate =>
+      'Vidutiniškai aktyvus (3-5 dienas per savaitę)';
 
   @override
   String get profile_activity_very => 'Labai aktyvus (6-7 dienas per savaitę)';
@@ -1372,13 +1420,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get settings_wear_os_header => '„Wear OS Companion“ programa';
 
   @override
-  String get settings_wear_os_desc => 'Įdiekite „Bloomi“ plytelę ir komplikaciją „Wear OS“ laikrodyje, kad pažvelgtumėte į kalorijas, vandenį ir žingsnius.';
+  String get settings_wear_os_desc =>
+      'Įdiekite „Bloomi“ plytelę ir komplikaciją „Wear OS“ laikrodyje, kad pažvelgtumėte į kalorijas, vandenį ir žingsnius.';
 
   @override
   String get settings_widgets_header => 'Interaktyvūs Android valdikliai';
 
   @override
-  String get settings_widgets_desc => 'Prisekite realaus laiko valdiklius pagrindiniame įrenginio ekrane, kad gautumėte tiesioginius naujinius.';
+  String get settings_widgets_desc =>
+      'Prisekite realaus laiko valdiklius pagrindiniame įrenginio ekrane, kad gautumėte tiesioginius naujinius.';
 
   @override
   String get settings_about_header => 'Apie Bloomą';
@@ -1390,7 +1440,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get settings_about_build => 'Pastatyti 100';
 
   @override
-  String get settings_about_credits => 'Sukurtas rūpestingai sąmoningam, sveikam gyvenimui.';
+  String get settings_about_credits =>
+      'Sukurtas rūpestingai sąmoningam, sveikam gyvenimui.';
 
   @override
   String get settings_terms_header => 'Taisyklės ir sąlygos';
@@ -1402,7 +1453,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get settings_delete_header => 'Ištrinkite paskyrą ir duomenis';
 
   @override
-  String get settings_delete_warning => 'Šio veiksmo anuliuoti negalima. Visi jūsų valgiai, treniruotės, gyvybiškai svarbūs elementai ir profilis bus visam laikui ištrinti.';
+  String get settings_delete_warning =>
+      'Šio veiksmo anuliuoti negalima. Visi jūsų valgiai, treniruotės, gyvybiškai svarbūs elementai ir profilis bus visam laikui ištrinti.';
 
   @override
   String get settings_delete_confirm_btn => 'Ištrinti visam laikui';
@@ -1411,7 +1463,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get onboard_welcome_headline => 'Sveiki atvykę į Bloom ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Švelnus, dėmesingas sveikatos stebėjimas, sukurtas atsižvelgiant į jūsų gyvenimą.';
+  String get onboard_welcome_tagline =>
+      'Švelnus, dėmesingas sveikatos stebėjimas, sukurtas atsižvelgiant į jūsų gyvenimą.';
 
   @override
   String get onboard_step_about => 'Apie Tave';
@@ -1438,7 +1491,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get onboard_notif_perm => 'Sąmoningi priminimai ir pranešimai';
 
   @override
-  String get onboard_camera_perm => 'Kamera (brūkšninių kodų ir maisto skaitytuvas)';
+  String get onboard_camera_perm =>
+      'Kamera (brūkšninių kodų ir maisto skaitytuvas)';
 
   @override
   String get onboard_grant_permissions => 'Suteikite leidimus';
@@ -1450,22 +1504,26 @@ class AppLocalizationsLt extends AppLocalizations {
   String get notif_channel_hydration_name => 'Drėkinimo stimuliatoriai';
 
   @override
-  String get notif_channel_hydration_desc => 'Švelnūs vandens priminimai visą dieną';
+  String get notif_channel_hydration_desc =>
+      'Švelnūs vandens priminimai visą dieną';
 
   @override
   String get notif_channel_nutrition_name => 'Maitinimo ir mitybos priminimai';
 
   @override
-  String get notif_channel_nutrition_desc => 'Pusryčių, pietų ir vakarienės priminimo įspėjimai';
+  String get notif_channel_nutrition_desc =>
+      'Pusryčių, pietų ir vakarienės priminimo įspėjimai';
 
   @override
   String get notif_channel_steps_name => 'Žingsnio etapai';
 
   @override
-  String get notif_channel_steps_desc => 'Šventės, kai pasiekiami dienos žingsnių tikslai';
+  String get notif_channel_steps_desc =>
+      'Šventės, kai pasiekiami dienos žingsnių tikslai';
 
   @override
-  String get notif_channel_vitals_name => 'Sveikatos ir gyvybinių funkcijų patikrinimai';
+  String get notif_channel_vitals_name =>
+      'Sveikatos ir gyvybinių funkcijų patikrinimai';
 
   @override
   String get notif_channel_vitals_desc => 'Priminimai apie svorį ir miegą';

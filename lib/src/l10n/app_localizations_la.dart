@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get home_insights_title => 'Hodiernae insights';
 
   @override
-  String get home_quote => 'Electiones parvae sanae virentes mutationes creant.';
+  String get home_quote =>
+      'Electiones parvae sanae virentes mutationes creant.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -361,7 +363,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get food_empty_diary => 'Non cibum initium huius diei';
 
   @override
-  String get food_log_first_meal => 'ICTUS + ut stipes amet delectamentum prandium';
+  String get food_log_first_meal =>
+      'ICTUS + ut stipes amet delectamentum prandium';
 
   @override
   String get food_quick_add => 'Velox Add';
@@ -435,7 +438,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get barcode_not_found => 'Product non inveni in database';
 
   @override
-  String get barcode_premium_feature => 'Barcode intuens is available cum Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Barcode intuens is available cum Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -498,7 +502,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get water_custom_amount => 'Consuetudo vehicula';
 
   @override
-  String get water_reminder_tip => 'Bibere aquam regulariter per diem pro stabilis industria.';
+  String get water_reminder_tip =>
+      'Bibere aquam regulariter per diem pro stabilis industria.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +672,50 @@ class AppLocalizationsLa extends AppLocalizations {
   String get appearance_theme => 'Aspectus & Theme';
 
   @override
-  String get appearance_theme_sub => 'Tenebris, Lux, Ratio Modus & App Maecenas vitae Options';
+  String get appearance_theme_sub =>
+      'Tenebris, Lux, Ratio Modus & App Maecenas vitae Options';
 
   @override
   String get permissions => 'Permissionibus & Ratio Access';
 
   @override
-  String get permissions_sub => 'Health Connect, Gradus Sensores, GPS, Notificaciones & Camera';
+  String get permissions_sub =>
+      'Health Connect, Gradus Sensores, GPS, Notificaciones & Camera';
 
   @override
   String get reminders_notifications => 'Recordationes & Suspendisse';
 
   @override
-  String get reminders_sub => 'Farina tempora, aqua, pondus reprehendo-in & tempus somniorum';
+  String get reminders_sub =>
+      'Farina tempora, aqua, pondus reprehendo-in & tempus somniorum';
 
   @override
   String get units_of_measurement => 'Unitates mensurae';
 
   @override
-  String get units_sub => 'Metrica (kg, cm, ml, km) seu Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrica (kg, cm, ml, km) seu Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'App Lingua';
 
   @override
-  String get language_sub => 'English, (Hindi), Hinglish & 195+ global languages';
+  String get language_sub =>
+      'English, (Hindi), Hinglish & 195+ global languages';
 
   @override
   String get home_screen_widgets => 'Home Screen Widgets';
 
   @override
-  String get widgets_sub => 'Live Android content: Hub, Gradus, Aqua, Nutrition & Mascot';
+  String get widgets_sub =>
+      'Live Android content: Hub, Gradus, Aqua, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'Gerunt OS Watch App';
 
   @override
-  String get wear_os_sub => 'Smartwatch comes, tiles, inpedimenta & vitalia vivant';
+  String get wear_os_sub =>
+      'Smartwatch comes, tiles, inpedimenta & vitalia vivant';
 
   @override
   String get goals_wellness => 'GOALS & WELLNESS INSIGHTS\'';
@@ -712,13 +724,15 @@ class AppLocalizationsLa extends AppLocalizations {
   String get nutrition_targets => 'Pellentesque Targets & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Suspendisse iaculis, interdum, carbs, pinguis meta aqua';
+  String get nutrition_targets_sub =>
+      'Suspendisse iaculis, interdum, carbs, pinguis meta aqua';
 
   @override
   String get weekly_recap => 'Weekly Hotel Recap';
 
   @override
-  String get weekly_recap_sub => 'VII-dies calorie mediocris, tortor ratio & dies optimus';
+  String get weekly_recap_sub =>
+      'VII-dies calorie mediocris, tortor ratio & dies optimus';
 
   @override
   String get streaks_milestones => 'Striae & Milestones';
@@ -733,19 +747,22 @@ class AppLocalizationsLa extends AppLocalizations {
   String get devices_hub => 'Hub & machinae Smartwatch';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Circumcirca & Tempestas';
 
   @override
-  String get surroundings_sub => 'Aeris qualitas (AQI), UV index & tempestatum hydropicus apicibus';
+  String get surroundings_sub =>
+      'Aeris qualitas (AQI), UV index & tempestatum hydropicus apicibus';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Subscription';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 domus screen contenta & vitalia tracking';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 domus screen contenta & vitalia tracking';
 
   @override
   String get about_security => 'DE & SECURITAS';
@@ -754,13 +771,15 @@ class AppLocalizationsLa extends AppLocalizations {
   String get about_bloomi => 'De Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Specificationes, versionem, attributiones aedificant';
+  String get about_bloomi_sub =>
+      'Specificationes, versionem, attributiones aedificant';
 
   @override
   String get privacy_policy => 'Privacy Policy';
 
   @override
-  String get privacy_policy_sub => 'Offline-primum, on-fabrica data architecturae';
+  String get privacy_policy_sub =>
+      'Offline-primum, on-fabrica data architecturae';
 
   @override
   String get terms_conditions => 'Terms & Conditions';
@@ -772,10 +791,12 @@ class AppLocalizationsLa extends AppLocalizations {
   String get delete_account => 'Delere Ratio & Data';
 
   @override
-  String get delete_account_sub => 'Irreversibly dele locus SQLite notitia et nubes tergum';
+  String get delete_account_sub =>
+      'Irreversibly dele locus SQLite notitia et nubes tergum';
 
   @override
-  String get healthy_habits => 'Aedificate mansuetum, habitum sanitatem permanentem';
+  String get healthy_habits =>
+      'Aedificate mansuetum, habitum sanitatem permanentem';
 
   @override
   String get all_logs => 'Mea Idolum Data & Acta publica omnia';
@@ -790,7 +811,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get no_matching_languages => 'Non matching linguis inventis';
 
   @override
-  String get try_searching => 'Conare investigatione indigena scriptum vel orthographiam Anglicam';
+  String get try_searching =>
+      'Conare investigatione indigena scriptum vel orthographiam Anglicam';
 
   @override
   String get partially_translated => 'Partialiter translata';
@@ -819,7 +841,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get surroundings_humidity => 'Umor';
 
   @override
-  String get surroundings_hydration_advice => 'Mane bene hydrated in hodierna tempestatum.';
+  String get surroundings_hydration_advice =>
+      'Mane bene hydrated in hodierna tempestatum.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -927,7 +950,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get onboard_skip => 'Skip';
 
   @override
-  String get onboard_choose_goal => 'Quod est opus tuum primaria sanitatem metam?';
+  String get onboard_choose_goal =>
+      'Quod est opus tuum primaria sanitatem metam?';
 
   @override
   String get onboard_goal_weight_loss => 'Lenis pondus damnum';
@@ -951,13 +975,15 @@ class AppLocalizationsLa extends AppLocalizations {
   String get onboard_permissions_title => 'Permissionibus & Ratio Access';
 
   @override
-  String get onboard_permissions_sub => 'Da accessum ad sync gradibus, workouts et commonitiones.';
+  String get onboard_permissions_sub =>
+      'Da accessum ad sync gradibus, workouts et commonitiones.';
 
   @override
   String get onboard_plan_ready_title => 'Your Custom Plan is Promptus!';
 
   @override
-  String get onboard_plan_ready_sub => 'Lenem, personalem nutritionem et sanitatem roadmap ficti sumus tibi iusta.';
+  String get onboard_plan_ready_sub =>
+      'Lenem, personalem nutritionem et sanitatem roadmap ficti sumus tibi iusta.';
 
   @override
   String get onboard_enter_bloomi => 'Intra Bloomi';
@@ -1044,7 +1070,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get home_health_permission_req => 'Salutem Iungo Permissio required';
 
   @override
-  String get home_health_permission_desc => 'Bloomi requirit Salutem Iungo licentiam trahere veras gradus, cor rate, et sync mobile domestica contenta in tempore reali.';
+  String get home_health_permission_desc =>
+      'Bloomi requirit Salutem Iungo licentiam trahere veras gradus, cor rate, et sync mobile domestica contenta in tempore reali.';
 
   @override
   String get home_allow_health => 'Salutem permittere Iungo';
@@ -1081,7 +1108,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get home_details => 'Singula';
 
   @override
-  String get home_upgrade_plan_desc => 'Upgrade ad recludam personalized cotidie scuta & AI consilium';
+  String get home_upgrade_plan_desc =>
+      'Upgrade ad recludam personalized cotidie scuta & AI consilium';
 
   @override
   String get home_unlock => 'Basem';
@@ -1123,7 +1151,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get food_barcode_found => 'Product Found!';
 
   @override
-  String get food_barcode_not_found_desc => 'Hoc barcode in aperto database invenire non potuimus. Cibum consuetudinarium addere potes.';
+  String get food_barcode_not_found_desc =>
+      'Hoc barcode in aperto database invenire non potuimus. Cibum consuetudinarium addere potes.';
 
   @override
   String get food_add_custom_btn => 'Add Custom Food';
@@ -1147,7 +1176,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get food_recent_title => 'Recentes Victus';
 
   @override
-  String get food_no_favourites => 'No favorite foods yet. Tap cor on any food to save here.';
+  String get food_no_favourites =>
+      'No favorite foods yet. Tap cor on any food to save here.';
 
   @override
   String get food_no_recents => 'Nulla nuper initium edulium invenisti.';
@@ -1200,7 +1230,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get water_intake_history => 'Hodie aqua Acta publica omnia';
 
   @override
-  String get water_no_logs_today => 'Nulla aqua initium adhuc hodie. Hydrate ac ICTUS velox addendi button!';
+  String get water_no_logs_today =>
+      'Nulla aqua initium adhuc hodie. Hydrate ac ICTUS velox addendi button!';
 
   @override
   String get water_adjust_goal => 'Adjust Daily Metam';
@@ -1272,7 +1303,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get health_devices_title => 'Connexa Fabrica & Wearables';
 
   @override
-  String get health_devices_desc => 'Curo paribus smart vigiliis, idoneitate elit, et sensoriis sanitatis.';
+  String get health_devices_desc =>
+      'Curo paribus smart vigiliis, idoneitate elit, et sensoriis sanitatis.';
 
   @override
   String get health_workout_editor_title => 'Edit Workout';
@@ -1357,13 +1389,15 @@ class AppLocalizationsLa extends AppLocalizations {
   String get profile_gender_other => 'Alii / Malo non dicere';
 
   @override
-  String get profile_activity_sedentary => 'SEDENTARIUS (Parva ad nullum exercitium)';
+  String get profile_activity_sedentary =>
+      'SEDENTARIUS (Parva ad nullum exercitium)';
 
   @override
   String get profile_activity_light => 'Leviter Active (1-3 dies / week)';
 
   @override
-  String get profile_activity_moderate => 'Mediocriter Active (3-5 dies / week)';
+  String get profile_activity_moderate =>
+      'Mediocriter Active (3-5 dies / week)';
 
   @override
   String get profile_activity_very => 'Ipsum Active (6-7 dies/septimana)';
@@ -1372,13 +1406,15 @@ class AppLocalizationsLa extends AppLocalizations {
   String get settings_wear_os_header => 'OS gere comes App';
 
   @override
-  String get settings_wear_os_desc => 'Instrue tilem Bloomi et complicationem in gere OS tuos ut perspicias in calories, aqua, et vestigia.';
+  String get settings_wear_os_desc =>
+      'Instrue tilem Bloomi et complicationem in gere OS tuos ut perspicias in calories, aqua, et vestigia.';
 
   @override
   String get settings_widgets_header => 'Interactive Android Widgets';
 
   @override
-  String get settings_widgets_desc => 'Pin real-time widgets in fabrica domus screen pro instant updates.';
+  String get settings_widgets_desc =>
+      'Pin real-time widgets in fabrica domus screen pro instant updates.';
 
   @override
   String get settings_about_header => 'De Bloomi';
@@ -1402,7 +1438,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get settings_delete_header => 'Delere Ratio & Data';
 
   @override
-  String get settings_delete_warning => 'Haec actio infectum fieri non potest. Omnia prandia, workout, viscera, profile perpetuo delebuntur.';
+  String get settings_delete_warning =>
+      'Haec actio infectum fieri non potest. Omnia prandia, workout, viscera, profile perpetuo delebuntur.';
 
   @override
   String get settings_delete_confirm_btn => 'in perpetuum Delete';
@@ -1411,7 +1448,8 @@ class AppLocalizationsLa extends AppLocalizations {
   String get onboard_welcome_headline => 'Gratam Bloomi';
 
   @override
-  String get onboard_welcome_tagline => 'Mitis, memor salubris semita vitae tuae destinata est.';
+  String get onboard_welcome_tagline =>
+      'Mitis, memor salubris semita vitae tuae destinata est.';
 
   @override
   String get onboard_step_about => 'De te';
@@ -1453,22 +1491,26 @@ class AppLocalizationsLa extends AppLocalizations {
   String get notif_channel_hydration_desc => 'Lenis aqua iteratis per diem';
 
   @override
-  String get notif_channel_nutrition_name => 'Prandium & Nutrition Recordationes';
+  String get notif_channel_nutrition_name =>
+      'Prandium & Nutrition Recordationes';
 
   @override
-  String get notif_channel_nutrition_desc => 'Prandium, prandium, cenam in summis monitionibus';
+  String get notif_channel_nutrition_desc =>
+      'Prandium, prandium, cenam in summis monitionibus';
 
   @override
   String get notif_channel_steps_name => 'Gradus Milestones';
 
   @override
-  String get notif_channel_steps_desc => 'Celebrationes cum perveniens cotidie gradus scuta';
+  String get notif_channel_steps_desc =>
+      'Celebrationes cum perveniens cotidie gradus scuta';
 
   @override
   String get notif_channel_vitals_name => 'Salutem & Vitalis SCUTULATUM';
 
   @override
-  String get notif_channel_vitals_desc => 'Pondus et tempus requiescendi vento-descendit memorias';
+  String get notif_channel_vitals_desc =>
+      'Pondus et tempus requiescendi vento-descendit memorias';
 
   @override
   String get notif_action_log_water => 'Log +250ml';

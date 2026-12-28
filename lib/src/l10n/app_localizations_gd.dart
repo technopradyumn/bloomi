@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get offline => 'Modh far loidhne';
 
   @override
-  String get offline_sub => 'Thèid na h-atharraichean a shioncronachadh nuair a thèid an ath-cheangal';
+  String get offline_sub =>
+      'Thèid na h-atharraichean a shioncronachadh nuair a thèid an ath-cheangal';
 
   @override
   String get undo => 'Neo-dhèanamh';
@@ -301,7 +303,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get home_insights_title => 'Lèirsinnean an-diugh';
 
   @override
-  String get home_quote => 'Bidh roghainnean beaga fallain a \'cruthachadh atharrachaidhean blàth.';
+  String get home_quote =>
+      'Bidh roghainnean beaga fallain a \'cruthachadh atharrachaidhean blàth.';
 
   @override
   String get home_ai_coach_tip => 'Coidse Bloomi AI';
@@ -355,13 +358,16 @@ class AppLocalizationsGd extends AppLocalizations {
   String get food_total_calories => 'Calories iomlan';
 
   @override
-  String get food_empty_meal => 'Chan eil biadh sam bith air a chlàradh airson a’ bhiadh seo fhathast';
+  String get food_empty_meal =>
+      'Chan eil biadh sam bith air a chlàradh airson a’ bhiadh seo fhathast';
 
   @override
-  String get food_empty_diary => 'Chan eil biadh air a chlàradh airson an latha seo';
+  String get food_empty_diary =>
+      'Chan eil biadh air a chlàradh airson an latha seo';
 
   @override
-  String get food_log_first_meal => 'Tap + gus a’ chiad bhiadh blasta agad a chlàradh';
+  String get food_log_first_meal =>
+      'Tap + gus a’ chiad bhiadh blasta agad a chlàradh';
 
   @override
   String get food_quick_add => 'Cuir ris gu sgiobalta';
@@ -388,7 +394,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get food_macro_summary => 'Briseadh sìos Macronutrient';
 
   @override
-  String get food_delete_meal_confirm => 'A bheil thu cinnteach gu bheil thu airson an rud seo a thoirt air falbh?';
+  String get food_delete_meal_confirm =>
+      'A bheil thu cinnteach gu bheil thu airson an rud seo a thoirt air falbh?';
 
   @override
   String get food_item_deleted => 'Rud bìdh air a thoirt air falbh';
@@ -423,19 +430,22 @@ class AppLocalizationsGd extends AppLocalizations {
   String get foodSearch_popular => 'Miasan mòr-chòrdte';
 
   @override
-  String get foodSearch_no_results => 'Gun bhiadh sam bith a fhreagras air an rannsachadh agad';
+  String get foodSearch_no_results =>
+      'Gun bhiadh sam bith a fhreagras air an rannsachadh agad';
 
   @override
   String get barcode_title => 'Barcode scanner';
 
   @override
-  String get barcode_align => 'Co-thaobhadh còd-barra taobh a-staigh frèam a’ chamara';
+  String get barcode_align =>
+      'Co-thaobhadh còd-barra taobh a-staigh frèam a’ chamara';
 
   @override
   String get barcode_not_found => 'Bathar nach deach a lorg san stòr-dàta';
 
   @override
-  String get barcode_premium_feature => 'Tha sganadh còd-bàr ri fhaighinn le Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Tha sganadh còd-bàr ri fhaighinn le Bloomi Pro';
 
   @override
   String get camera_title => 'Sganadair bìdh AI';
@@ -498,7 +508,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get water_custom_amount => 'Suim Custom';
 
   @override
-  String get water_reminder_tip => 'Deoch uisge gu cunbhalach tron ​​latha airson lùth seasmhach.';
+  String get water_reminder_tip =>
+      'Deoch uisge gu cunbhalach tron ​​latha airson lùth seasmhach.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +678,50 @@ class AppLocalizationsGd extends AppLocalizations {
   String get appearance_theme => 'Coltas & Cuspair';
 
   @override
-  String get appearance_theme_sub => 'Dorcha, Solas, Modh Siostam & Cùl-roghainnean App';
+  String get appearance_theme_sub =>
+      'Dorcha, Solas, Modh Siostam & Cùl-roghainnean App';
 
   @override
   String get permissions => 'Ceadan & ruigsinneachd siostam';
 
   @override
-  String get permissions_sub => 'Ceangal Slàinte, Sensors Ceum, GPS, Brathan & Camara';
+  String get permissions_sub =>
+      'Ceangal Slàinte, Sensors Ceum, GPS, Brathan & Camara';
 
   @override
   String get reminders_notifications => 'Cuimhneachain & Brathan';
 
   @override
-  String get reminders_sub => 'Amannan bìdh, uisge, clàradh cuideam & cuimhneachain àm leabaidh';
+  String get reminders_sub =>
+      'Amannan bìdh, uisge, clàradh cuideam & cuimhneachain àm leabaidh';
 
   @override
   String get units_of_measurement => 'Aonadan Tomhais';
 
   @override
-  String get units_sub => 'Metric (kg, cm, ml, km) no Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metric (kg, cm, ml, km) no Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Cànan App';
 
   @override
-  String get language_sub => 'Beurla, हिन्दी (Hindi), Hinglish & 195+ cànan cruinne';
+  String get language_sub =>
+      'Beurla, हिन्दी (Hindi), Hinglish & 195+ cànan cruinne';
 
   @override
   String get home_screen_widgets => 'Widgets sgrion dachaigh';
 
   @override
-  String get widgets_sub => 'Widgets Android beò: Hub, Ceumannan, Uisge, Beathachadh & Mascot';
+  String get widgets_sub =>
+      'Widgets Android beò: Hub, Ceumannan, Uisge, Beathachadh & Mascot';
 
   @override
   String get wear_os_watch_app => 'Caith OS Watch App';
 
   @override
-  String get wear_os_sub => 'Companach smartwatch, leacan, duilgheadasan & beòthachaidhean beò';
+  String get wear_os_sub =>
+      'Companach smartwatch, leacan, duilgheadasan & beòthachaidhean beò';
 
   @override
   String get goals_wellness => 'CUSPAIREAN & MOLAIDHEAN SEACHD';
@@ -712,19 +730,22 @@ class AppLocalizationsGd extends AppLocalizations {
   String get nutrition_targets => 'Targaidean Beathachaidh & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Targaid calorie, pròtain, carbs, amas geir is uisge';
+  String get nutrition_targets_sub =>
+      'Targaid calorie, pròtain, carbs, amas geir is uisge';
 
   @override
   String get weekly_recap => 'Geàrr-chunntas sunnd seachdaineach';
 
   @override
-  String get weekly_recap_sub => 'Cuibheasachd calorie 7-latha, co-mheas macro & an latha as fheàrr';
+  String get weekly_recap_sub =>
+      'Cuibheasachd calorie 7-latha, co-mheas macro & an latha as fheàrr';
 
   @override
   String get streaks_milestones => 'Streaks & clachan-mìle';
 
   @override
-  String get streaks_sub => 'Sruthan blàthan gnìomhach, bràistean & coileanaidhean';
+  String get streaks_sub =>
+      'Sruthan blàthan gnìomhach, bràistean & coileanaidhean';
 
   @override
   String get connected_devices => 'Innealan ceangailte & ECOSYSTEM';
@@ -733,19 +754,22 @@ class AppLocalizationsGd extends AppLocalizations {
   String get devices_hub => 'Innealan & Hub Smartwatch';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Aimsir mun cuairt';
 
   @override
-  String get surroundings_sub => 'Càileachd adhair (AQI), clàr-amais UV & molaidhean uisgeachaidh sìde';
+  String get surroundings_sub =>
+      'Càileachd adhair (AQI), clàr-amais UV & molaidhean uisgeachaidh sìde';
 
   @override
   String get bloomi_pro => 'Fo-sgrìobhadh Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Coidse Plana AI, 5 widgets sgrion dachaigh & lorg deatamach';
+  String get bloomi_pro_sub =>
+      'Coidse Plana AI, 5 widgets sgrion dachaigh & lorg deatamach';
 
   @override
   String get about_security => 'ABHAINN & SEARMOINEAN';
@@ -760,19 +784,22 @@ class AppLocalizationsGd extends AppLocalizations {
   String get privacy_policy => 'Poileasaidh Dìomhaireachd';
 
   @override
-  String get privacy_policy_sub => 'Ailtireachd dàta far-loidhne an-toiseach, air-inneal';
+  String get privacy_policy_sub =>
+      'Ailtireachd dàta far-loidhne an-toiseach, air-inneal';
 
   @override
   String get terms_conditions => 'Teirmean & Cùmhnantan';
 
   @override
-  String get terms_conditions_sub => 'Cumhachan seirbheis agus stiùireadh sunnd';
+  String get terms_conditions_sub =>
+      'Cumhachan seirbheis agus stiùireadh sunnd';
 
   @override
   String get delete_account => 'Sguab às Cunntas & Dàta';
 
   @override
-  String get delete_account_sub => 'Cuir às do dhàta ionadail SQLite agus cùl-taic sgòthan gu do-sheachanta';
+  String get delete_account_sub =>
+      'Cuir às do dhàta ionadail SQLite agus cùl-taic sgòthan gu do-sheachanta';
 
   @override
   String get healthy_habits => 'Tog cleachdaidhean sunnd socair, maireannach';
@@ -781,7 +808,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get all_logs => 'An dàta is na logaichean a chaidh a thracadh agam';
 
   @override
-  String get search_language => 'Rannsaich a rèir cànan no sgriobt dùthchasach ...';
+  String get search_language =>
+      'Rannsaich a rèir cànan no sgriobt dùthchasach ...';
 
   @override
   String get languages_available => 'Cànanan rim faighinn';
@@ -790,7 +818,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get no_matching_languages => 'Cha deach cànanan co-ionnan a lorg';
 
   @override
-  String get try_searching => 'Feuch ri rannsachadh le sgriobt dùthchasach no litreachadh Beurla';
+  String get try_searching =>
+      'Feuch ri rannsachadh le sgriobt dùthchasach no litreachadh Beurla';
 
   @override
   String get partially_translated => 'Eadar-theangachadh gu ìre';
@@ -819,7 +848,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get surroundings_humidity => 'Taiseachd';
 
   @override
-  String get surroundings_hydration_advice => 'Cùm uisgeachadh gu math anns an t-sìde gnàthach.';
+  String get surroundings_hydration_advice =>
+      'Cùm uisgeachadh gu math anns an t-sìde gnàthach.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +945,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get onboard_welcome => 'Fàilte gu Bloomi';
 
   @override
-  String get onboard_sub => 'Do chompanach slàinte is beathachaidh càirdeil, far-loidhne.';
+  String get onboard_sub =>
+      'Do chompanach slàinte is beathachaidh càirdeil, far-loidhne.';
 
   @override
   String get onboard_get_started => 'Tòisich';
@@ -951,13 +982,15 @@ class AppLocalizationsGd extends AppLocalizations {
   String get onboard_permissions_title => 'Ceadan & ruigsinneachd siostam';
 
   @override
-  String get onboard_permissions_sub => 'Thoir seachad cothrom air ceumannan sioncranachaidh, workouts, agus cuimhneachain.';
+  String get onboard_permissions_sub =>
+      'Thoir seachad cothrom air ceumannan sioncranachaidh, workouts, agus cuimhneachain.';
 
   @override
   String get onboard_plan_ready_title => 'Tha am Plana Custom agad deiseil!';
 
   @override
-  String get onboard_plan_ready_sub => 'Chruthaich sinn mapa-rathaid beathachaidh is sunnd socair, pearsanaichte dìreach dhutsa.';
+  String get onboard_plan_ready_sub =>
+      'Chruthaich sinn mapa-rathaid beathachaidh is sunnd socair, pearsanaichte dìreach dhutsa.';
 
   @override
   String get onboard_enter_bloomi => 'Cuir a-steach Bloomi';
@@ -1044,7 +1077,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get home_health_permission_req => 'Cead Ceangal Slàinte a dhìth';
 
   @override
-  String get home_health_permission_desc => 'Feumaidh Bloomi cead Health Connect gus fìor cheumannan a tharraing, ìre cridhe, agus sioncranachadh widgets dachaigh gluasadach ann an àm fìor.';
+  String get home_health_permission_desc =>
+      'Feumaidh Bloomi cead Health Connect gus fìor cheumannan a tharraing, ìre cridhe, agus sioncranachadh widgets dachaigh gluasadach ann an àm fìor.';
 
   @override
   String get home_allow_health => 'Leig le Health Connect';
@@ -1081,7 +1115,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get home_details => 'Mion-fhiosrachadh';
 
   @override
-  String get home_upgrade_plan_desc => 'Ùrachadh gus targaidean làitheil pearsanta & plana AI fhuasgladh';
+  String get home_upgrade_plan_desc =>
+      'Ùrachadh gus targaidean làitheil pearsanta & plana AI fhuasgladh';
 
   @override
   String get home_unlock => 'Fuasgail 👑';
@@ -1117,13 +1152,15 @@ class AppLocalizationsGd extends AppLocalizations {
   String get food_recipe_per_serving => 'Le bhith a \'frithealadh beathachadh';
 
   @override
-  String get food_recipe_saved_toast => 'Biadh gnàthaichte air a shàbhaladh gu soirbheachail!';
+  String get food_recipe_saved_toast =>
+      'Biadh gnàthaichte air a shàbhaladh gu soirbheachail!';
 
   @override
   String get food_barcode_found => 'Bathar air a lorg!';
 
   @override
-  String get food_barcode_not_found_desc => 'Cha b\' urrainn dhuinn an còd-barra seo a lorg san stòr-dàta fosgailte. Faodaidh tu a chur ris mar bhiadh àbhaisteach.';
+  String get food_barcode_not_found_desc =>
+      'Cha b\' urrainn dhuinn an còd-barra seo a lorg san stòr-dàta fosgailte. Faodaidh tu a chur ris mar bhiadh àbhaisteach.';
 
   @override
   String get food_add_custom_btn => 'Cuir ris Biadh Custom';
@@ -1135,7 +1172,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get food_review_items => 'Dèan lèirmheas air Biadhan Lorgte';
 
   @override
-  String get food_review_hint => 'Atharraich meudan no thoir air falbh rud neo-aithnichte';
+  String get food_review_hint =>
+      'Atharraich meudan no thoir air falbh rud neo-aithnichte';
 
   @override
   String get food_log_selected => 'Log a-steach Biadhan Taghte';
@@ -1147,13 +1185,16 @@ class AppLocalizationsGd extends AppLocalizations {
   String get food_recent_title => 'Biadh o chionn ghoirid';
 
   @override
-  String get food_no_favourites => 'Chan eil biadhan as fheàrr leotha fhathast. Tap cridhe air biadh sam bith airson a shàbhaladh an seo.';
+  String get food_no_favourites =>
+      'Chan eil biadhan as fheàrr leotha fhathast. Tap cridhe air biadh sam bith airson a shàbhaladh an seo.';
 
   @override
-  String get food_no_recents => 'Cha deach biadhan a chaidh a chlàradh o chionn ghoirid a lorg.';
+  String get food_no_recents =>
+      'Cha deach biadhan a chaidh a chlàradh o chionn ghoirid a lorg.';
 
   @override
-  String get food_nutrition_details_title => 'Fiosrachadh beathachaidh làitheil';
+  String get food_nutrition_details_title =>
+      'Fiosrachadh beathachaidh làitheil';
 
   @override
   String get food_macro_protein_label => 'Briseadh sìos pròtain';
@@ -1200,7 +1241,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get water_intake_history => 'Clàran uisge an latha an-diugh';
 
   @override
-  String get water_no_logs_today => 'Chan eil uisge air a chlàradh fhathast an-diugh. Hydrate agus tap air putan cuir-ris sgiobalta!';
+  String get water_no_logs_today =>
+      'Chan eil uisge air a chlàradh fhathast an-diugh. Hydrate agus tap air putan cuir-ris sgiobalta!';
 
   @override
   String get water_adjust_goal => 'Atharraich Amas Làitheil';
@@ -1236,7 +1278,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get health_history_trends => 'Claonaidhean Eachdraidheil';
 
   @override
-  String get health_sync_success => 'Chaidh dàta slàinte a shioncronachadh gu soirbheachail!';
+  String get health_sync_success =>
+      'Chaidh dàta slàinte a shioncronachadh gu soirbheachail!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1312,12 @@ class AppLocalizationsGd extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Innealan co-cheangailte & so-ruigsinneach';
+  String get health_devices_title =>
+      'Innealan co-cheangailte & so-ruigsinneach';
 
   @override
-  String get health_devices_desc => 'Stiùirich smartwatches càraideach, lorgairean fallaineachd, agus mothachairean slàinte.';
+  String get health_devices_desc =>
+      'Stiùirich smartwatches càraideach, lorgairean fallaineachd, agus mothachairean slàinte.';
 
   @override
   String get health_workout_editor_title => 'Deasaich Workout';
@@ -1290,7 +1335,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get health_workout_date_label => 'Ceann-latha agus Àm';
 
   @override
-  String get plan_daily_wellness_roadmap => 'An clàr-rathaid pearsanaichte agad';
+  String get plan_daily_wellness_roadmap =>
+      'An clàr-rathaid pearsanaichte agad';
 
   @override
   String get plan_morning_routine => 'Gnàth-shìde na maidne';
@@ -1357,28 +1403,34 @@ class AppLocalizationsGd extends AppLocalizations {
   String get profile_gender_other => 'Eile / B’ fheàrr leam gun a ràdh';
 
   @override
-  String get profile_activity_sedentary => 'Sedentary (Glè bheag gun eacarsaich)';
+  String get profile_activity_sedentary =>
+      'Sedentary (Glè bheag gun eacarsaich)';
 
   @override
-  String get profile_activity_light => 'Gnìomhach aotrom (1-3 latha / seachdain)';
+  String get profile_activity_light =>
+      'Gnìomhach aotrom (1-3 latha / seachdain)';
 
   @override
-  String get profile_activity_moderate => 'Meadhanach gnìomhach (3-5 latha / seachdain)';
+  String get profile_activity_moderate =>
+      'Meadhanach gnìomhach (3-5 latha / seachdain)';
 
   @override
-  String get profile_activity_very => 'Gu math gnìomhach (6-7 latha / seachdain)';
+  String get profile_activity_very =>
+      'Gu math gnìomhach (6-7 latha / seachdain)';
 
   @override
   String get settings_wear_os_header => 'Cleachd OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Stàlaich an leac Bloomi agus iom-fhillteachd air an uaireadair Wear OS agad gus sùil a thoirt air calaraidhean, uisge, agus ceumannan.';
+  String get settings_wear_os_desc =>
+      'Stàlaich an leac Bloomi agus iom-fhillteachd air an uaireadair Wear OS agad gus sùil a thoirt air calaraidhean, uisge, agus ceumannan.';
 
   @override
   String get settings_widgets_header => 'Widgets Android eadar-ghnìomhach';
 
   @override
-  String get settings_widgets_desc => 'Pin widgets fìor-ùine air scrion dachaigh an inneal agad airson ùrachaidhean sa bhad.';
+  String get settings_widgets_desc =>
+      'Pin widgets fìor-ùine air scrion dachaigh an inneal agad airson ùrachaidhean sa bhad.';
 
   @override
   String get settings_about_header => 'Mu Bloomi';
@@ -1390,7 +1442,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get settings_about_build => 'Tog 100';
 
   @override
-  String get settings_about_credits => 'Air a chiùradh le cùram airson beatha mhothachail, fhallain.';
+  String get settings_about_credits =>
+      'Air a chiùradh le cùram airson beatha mhothachail, fhallain.';
 
   @override
   String get settings_terms_header => 'Cumhachan is Cùmhnantan';
@@ -1402,7 +1455,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get settings_delete_header => 'Sguab às Cunntas & Dàta';
 
   @override
-  String get settings_delete_warning => 'Chan urrainnear an gnìomh seo a chuir dheth. Thèid na biadhan, na h-àiteachan-obrach, na h-innealan deatamach agus na pròifil agad a dhubhadh às gu buan.';
+  String get settings_delete_warning =>
+      'Chan urrainnear an gnìomh seo a chuir dheth. Thèid na biadhan, na h-àiteachan-obrach, na h-innealan deatamach agus na pròifil agad a dhubhadh às gu buan.';
 
   @override
   String get settings_delete_confirm_btn => 'Sguab às gu buan';
@@ -1411,7 +1465,8 @@ class AppLocalizationsGd extends AppLocalizations {
   String get onboard_welcome_headline => 'Fàilte gu Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Rianachd sunnd socair, mothachail air a dhealbhadh timcheall air do bheatha.';
+  String get onboard_welcome_tagline =>
+      'Rianachd sunnd socair, mothachail air a dhealbhadh timcheall air do bheatha.';
 
   @override
   String get onboard_step_about => 'Mu do dheidhinn';
@@ -1450,25 +1505,31 @@ class AppLocalizationsGd extends AppLocalizations {
   String get notif_channel_hydration_name => 'Nudges Hydration';
 
   @override
-  String get notif_channel_hydration_desc => 'Cuimhneachain uisge socair fad an latha';
+  String get notif_channel_hydration_desc =>
+      'Cuimhneachain uisge socair fad an latha';
 
   @override
-  String get notif_channel_nutrition_name => 'Cuimhneachain Biadh is Beathachaidh';
+  String get notif_channel_nutrition_name =>
+      'Cuimhneachain Biadh is Beathachaidh';
 
   @override
-  String get notif_channel_nutrition_desc => 'Rabhaidhean cuimhneachaidh bracaist, lòn is dìnnear';
+  String get notif_channel_nutrition_desc =>
+      'Rabhaidhean cuimhneachaidh bracaist, lòn is dìnnear';
 
   @override
   String get notif_channel_steps_name => 'Ceum Clach-mhìle';
 
   @override
-  String get notif_channel_steps_desc => 'Comharraidhean nuair a ruigeas tu targaidean ceum làitheil';
+  String get notif_channel_steps_desc =>
+      'Comharraidhean nuair a ruigeas tu targaidean ceum làitheil';
 
   @override
-  String get notif_channel_vitals_name => 'Sgrùdaidhean Slàinte is Beathaichean';
+  String get notif_channel_vitals_name =>
+      'Sgrùdaidhean Slàinte is Beathaichean';
 
   @override
-  String get notif_channel_vitals_desc => 'Cuimhneachain lùbach cuideam is àm leabaidh';
+  String get notif_channel_vitals_desc =>
+      'Cuimhneachain lùbach cuideam is àm leabaidh';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

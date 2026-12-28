@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get offline => 'Mode \'Offline';
 
   @override
-  String get offline_sub => '\'E sync \'a e ngaahi liliu \'i he taimi \'e toe fehokotaki ai';
+  String get offline_sub =>
+      '\'E sync \'a e ngaahi liliu \'i he taimi \'e toe fehokotaki ai';
 
   @override
   String get undo => 'Fakafoki';
@@ -301,7 +303,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get home_insights_title => 'Ngaahi Fakakaukau \'o e \'Aho ni';
 
   @override
-  String get home_quote => 'ʻOku fakatupu ʻe he fanga kiʻi fili moʻui leleí ha ngaahi liliu ʻoku fisifisimuʻa.';
+  String get home_quote =>
+      'ʻOku fakatupu ʻe he fanga kiʻi fili moʻui leleí ha ngaahi liliu ʻoku fisifisimuʻa.';
 
   @override
   String get home_ai_coach_tip => 'Faiako Bloomi AI';
@@ -355,19 +358,22 @@ class AppLocalizationsTo extends AppLocalizations {
   String get food_total_calories => 'Fakakatoa \'o e Kaloli';
 
   @override
-  String get food_empty_meal => '\'Oku te\'eki ke \'iai ha me\'akai kuo logged ki he me\'atokoni ko \'eni';
+  String get food_empty_meal =>
+      '\'Oku te\'eki ke \'iai ha me\'akai kuo logged ki he me\'atokoni ko \'eni';
 
   @override
   String get food_empty_diary => '\'Ikai ha me\'akai \'oku log ki he \'aho ni';
 
   @override
-  String get food_log_first_meal => 'Lomiʻi + ke log hoʻo fuofua meʻakai fakafiefia .';
+  String get food_log_first_meal =>
+      'Lomiʻi + ke log hoʻo fuofua meʻakai fakafiefia .';
 
   @override
   String get food_quick_add => 'Tānaki vave';
 
   @override
-  String get food_search_hint => 'Fekumi ki he ngaahi ipu, fua\'i\'akau, dal, roti...';
+  String get food_search_hint =>
+      'Fekumi ki he ngaahi ipu, fua\'i\'akau, dal, roti...';
 
   @override
   String get food_custom_recipe => 'Me\'akai & Founga ngaohi \'o e me\'akai';
@@ -388,7 +394,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get food_macro_summary => 'Fakamovetevete \'o e me\'akai lahi';
 
   @override
-  String get food_delete_meal_confirm => '\'Oku ke fakapapau\'i \'oku ke fie to\'o \'a e me\'a ko \'eni?';
+  String get food_delete_meal_confirm =>
+      '\'Oku ke fakapapau\'i \'oku ke fie to\'o \'a e me\'a ko \'eni?';
 
   @override
   String get food_item_deleted => 'Kuo to\'o \'a e me\'akai';
@@ -423,19 +430,22 @@ class AppLocalizationsTo extends AppLocalizations {
   String get foodSearch_popular => 'Ngaahi Meʻakai Manakoa';
 
   @override
-  String get foodSearch_no_results => '\'Ikai ha me\'akai \'oku fe\'unga mo ho\'o fekumi';
+  String get foodSearch_no_results =>
+      '\'Ikai ha me\'akai \'oku fe\'unga mo ho\'o fekumi';
 
   @override
   String get barcode_title => 'Sikani Pakouti';
 
   @override
-  String get barcode_align => 'Fakatonutonu \'a e barcode \'i loto \'i he fakava\'e \'o e me\'a-faka\'ata';
+  String get barcode_align =>
+      'Fakatonutonu \'a e barcode \'i loto \'i he fakava\'e \'o e me\'a-faka\'ata';
 
   @override
   String get barcode_not_found => 'Koloa \'oku \'ikai ke ma\'u \'i he database';
 
   @override
-  String get barcode_premium_feature => '\'Oku ma\'u \'a e sikani \'o e Barcode \'i he Bloomi Pro .';
+  String get barcode_premium_feature =>
+      '\'Oku ma\'u \'a e sikani \'o e Barcode \'i he Bloomi Pro .';
 
   @override
   String get camera_title => 'AI Sikani Me\'akai';
@@ -498,7 +508,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get water_custom_amount => 'Lahi Faka-Kasitomu';
 
   @override
-  String get water_reminder_tip => 'Inu maʻu pē ʻa e vaí ʻi he ʻahó kotoa ki ha ivi tuʻumaʻu.';
+  String get water_reminder_tip =>
+      'Inu maʻu pē ʻa e vaí ʻi he ʻahó kotoa ki ha ivi tuʻumaʻu.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -530,7 +541,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get workout_calories_burned => 'Kaloli vela';
 
   @override
-  String get workout_empty => '\'Ikai ha ngaahi fakamalohisino kuo \'osi \'i he \'aho ni';
+  String get workout_empty =>
+      '\'Ikai ha ngaahi fakamalohisino kuo \'osi \'i he \'aho ni';
 
   @override
   String get workout_save_success => 'Workout fakahaofi lavame\'a!';
@@ -586,7 +598,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get health_metric_detail => 'Fakaikiiki \'o e Metric';
 
   @override
-  String get health_connected_sensors => 'Sensors Mo\'ui Lelei \'oku Fehokotaki';
+  String get health_connected_sensors =>
+      'Sensors Mo\'ui Lelei \'oku Fehokotaki';
 
   @override
   String get plan_title => 'Palani Faka\'aho';
@@ -610,10 +623,12 @@ class AppLocalizationsTo extends AppLocalizations {
   String get plan_meal_suggestions => 'Ngaahi Fokotuʻu Meʻakai';
 
   @override
-  String get plan_healthy_habits => 'Ngaahi To\'onga Mo\'ui Lelei & Ngaahi Tokoni';
+  String get plan_healthy_habits =>
+      'Ngaahi To\'onga Mo\'ui Lelei & Ngaahi Tokoni';
 
   @override
-  String get plan_coach_advice => 'Ngaahi Fokotu\'u \'a e Faiako \'o e Bloomi AI';
+  String get plan_coach_advice =>
+      'Ngaahi Fokotu\'u \'a e Faiako \'o e Bloomi AI';
 
   @override
   String get plan_generated_title => 'Tepile Faka\'aho Fakafo\'ituitui';
@@ -667,85 +682,101 @@ class AppLocalizationsTo extends AppLocalizations {
   String get appearance_theme => 'Fōtunga & Kaveinga';
 
   @override
-  String get appearance_theme_sub => 'Fakapo\'uli, Maama, Founga \'o e sisitemi & Ngaahi Fili \'o e App \'i he muimui\'i';
+  String get appearance_theme_sub =>
+      'Fakapo\'uli, Maama, Founga \'o e sisitemi & Ngaahi Fili \'o e App \'i he muimui\'i';
 
   @override
   String get permissions => 'Ngaahi Fakangofua & Hu ki he Sisitemi';
 
   @override
-  String get permissions_sub => 'Fehokotaki\'anga mo\'ui lelei, Sensors sitepu, GPS, Ngaahi fakatokanga & Me\'a-faka\'ata';
+  String get permissions_sub =>
+      'Fehokotaki\'anga mo\'ui lelei, Sensors sitepu, GPS, Ngaahi fakatokanga & Me\'a-faka\'ata';
 
   @override
   String get reminders_notifications => 'Ngaahi Fakamanatu & Fakatokanga';
 
   @override
-  String get reminders_sub => 'Taimi kai, vai, mamafa \'o e sivi & fakamanatu taimi mohe';
+  String get reminders_sub =>
+      'Taimi kai, vai, mamafa \'o e sivi & fakamanatu taimi mohe';
 
   @override
   String get units_of_measurement => 'Ngaahi \'Iuniti \'o e Fua';
 
   @override
-  String get units_sub => 'Metiki (kilo, cm, ml, km) pe \'Imipeli (pauni, fute/\'i, fl oz)';
+  String get units_sub =>
+      'Metiki (kilo, cm, ml, km) pe \'Imipeli (pauni, fute/\'i, fl oz)';
 
   @override
   String get app_language => 'Lea App';
 
   @override
-  String get language_sub => 'Faka-Pilitānia, हिन्दी (Hinitī), Faka-Hingili & 195+ ngaahi lea fakamāmani lahi';
+  String get language_sub =>
+      'Faka-Pilitānia, हिन्दी (Hinitī), Faka-Hingili & 195+ ngaahi lea fakamāmani lahi';
 
   @override
   String get home_screen_widgets => 'Ngaahi Widget \'o e Screen \'o e \'Api';
 
   @override
-  String get widgets_sub => 'Ngaahi me\'angaue Android mo\'ui: Hub, Ngaahi sitepu, Vai, Me\'akai & Mascot';
+  String get widgets_sub =>
+      'Ngaahi me\'angaue Android mo\'ui: Hub, Ngaahi sitepu, Vai, Me\'akai & Mascot';
 
   @override
   String get wear_os_watch_app => 'Tui OS Sio App .';
 
   @override
-  String get wear_os_sub => 'Smartwatch hoa, ngaahi taila, ngaahi faingata\'a & ngaahi me\'a mahu\'inga mo\'ui';
+  String get wear_os_sub =>
+      'Smartwatch hoa, ngaahi taila, ngaahi faingata\'a & ngaahi me\'a mahu\'inga mo\'ui';
 
   @override
-  String get goals_wellness => 'NGAAHI TAUMU\'A & NGAAHI \'ILO KI HE MO\'UI LELEI';
+  String get goals_wellness =>
+      'NGAAHI TAUMU\'A & NGAAHI \'ILO KI HE MO\'UI LELEI';
 
   @override
-  String get nutrition_targets => 'Ngaahi Taumu\'a \'o e Me\'akai & Macro Split';
+  String get nutrition_targets =>
+      'Ngaahi Taumu\'a \'o e Me\'akai & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Taumu\'a \'o e kaloli, polotini, carbs, ngako & taumu\'a \'o e vai';
+  String get nutrition_targets_sub =>
+      'Taumu\'a \'o e kaloli, polotini, carbs, ngako & taumu\'a \'o e vai';
 
   @override
   String get weekly_recap => 'Recap Fakauike \'o e Mo\'ui Lelei';
 
   @override
-  String get weekly_recap_sub => '7-\'aho \'o e \'avalisi \'o e kaloli, macro \'o e \'aho & \'aho lelei taha';
+  String get weekly_recap_sub =>
+      '7-\'aho \'o e \'avalisi \'o e kaloli, macro \'o e \'aho & \'aho lelei taha';
 
   @override
   String get streaks_milestones => 'Ngaahi Laine & Ngaahi Mamaile';
 
   @override
-  String get streaks_sub => 'Ngaahi laine \'o e matala\'i\'akau \'oku ngaue, ngaahi pine & ngaahi lavame\'a';
+  String get streaks_sub =>
+      'Ngaahi laine \'o e matala\'i\'akau \'oku ngaue, ngaahi pine & ngaahi lavame\'a';
 
   @override
-  String get connected_devices => 'NGAAHI ME\'ANGAUE \'OKU FEHOKOTAKI & \'EKOSISITEMI';
+  String get connected_devices =>
+      'NGAAHI ME\'ANGAUE \'OKU FEHOKOTAKI & \'EKOSISITEMI';
 
   @override
   String get devices_hub => 'Ngaahi me\'angaue & Hub \'o e Smartwatch';
 
   @override
-  String get devices_hub_sub => 'Fehokotaki\'anga mo\'ui lelei, Matamata \'o e kaniva, Matamata Pixel, Garmin';
+  String get devices_hub_sub =>
+      'Fehokotaki\'anga mo\'ui lelei, Matamata \'o e kaniva, Matamata Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Ngaahi \'Atakai & \'Ea';
 
   @override
-  String get surroundings_sub => 'Ko e tu\'unga lelei \'o e \'ea (AQI), UV index & ngaahi tokoni ki he hydration \'o e \'ea';
+  String get surroundings_sub =>
+      'Ko e tu\'unga lelei \'o e \'ea (AQI), UV index & ngaahi tokoni ki he hydration \'o e \'ea';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Lesisita';
 
   @override
-  String get bloomi_pro_sub => 'AI Palani Faiako, 5 ngaahi me\'a \'o e screen \'i \'api & muimui\'i \'o e ngaahi me\'a mahu\'inga';
+  String get bloomi_pro_sub =>
+      'AI Palani Faiako, 5 ngaahi me\'a \'o e screen \'i \'api & muimui\'i \'o e ngaahi me\'a mahu\'inga';
 
   @override
   String get about_security => 'FEKAU\'AKI & MALU';
@@ -754,28 +785,33 @@ class AppLocalizationsTo extends AppLocalizations {
   String get about_bloomi => 'Fekau\'aki mo Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Langa ha ngaahi fakaikiiki, version, ngaahi faka\'ilonga';
+  String get about_bloomi_sub =>
+      'Langa ha ngaahi fakaikiiki, version, ngaahi faka\'ilonga';
 
   @override
   String get privacy_policy => 'Tu\'utu\'uni Fakalukufua';
 
   @override
-  String get privacy_policy_sub => 'Offline-\'uluaki, \'i he-device \'o e fakamatala \'o e \'atakai';
+  String get privacy_policy_sub =>
+      'Offline-\'uluaki, \'i he-device \'o e fakamatala \'o e \'atakai';
 
   @override
   String get terms_conditions => 'Ngaahi Tu\'utu\'uni & Ngaahi Tu\'unga';
 
   @override
-  String get terms_conditions_sub => 'Ngaahi tu\'utu\'uni \'o e ngaue mo e ngaahi fakahinohino ki he mo\'ui lelei';
+  String get terms_conditions_sub =>
+      'Ngaahi tu\'utu\'uni \'o e ngaue mo e ngaahi fakahinohino ki he mo\'ui lelei';
 
   @override
   String get delete_account => 'Tamate\'i \'a e \'akauni & fakamatala';
 
   @override
-  String get delete_account_sub => 'Tamate\'i ta\'efakafoki \'a e fakamatala fakalotofonua SQLite mo e ngaahi backups \'o e \'ao .';
+  String get delete_account_sub =>
+      'Tamate\'i ta\'efakafoki \'a e fakamatala fakalotofonua SQLite mo e ngaahi backups \'o e \'ao .';
 
   @override
-  String get healthy_habits => 'Langa ha ngaahi tō‘onga mo‘ui lelei anga-malū mo tu‘uloa .';
+  String get healthy_habits =>
+      'Langa ha ngaahi tō‘onga mo‘ui lelei anga-malū mo tu‘uloa .';
 
   @override
   String get all_logs => 'Ko \'eku ngaahi fakamatala muimui\'i & Ngaahi tohi';
@@ -787,10 +823,12 @@ class AppLocalizationsTo extends AppLocalizations {
   String get languages_available => 'Ngaahi Lea ʻOku Maʻu';
 
   @override
-  String get no_matching_languages => 'Naʻe ʻikai ke maʻu ha ngaahi lea ʻoku feʻunga';
+  String get no_matching_languages =>
+      'Naʻe ʻikai ke maʻu ha ngaahi lea ʻoku feʻunga';
 
   @override
-  String get try_searching => 'Feinga ke kumi \'aki \'a e tohi fakafonua pe sipela faka-Pilitania .';
+  String get try_searching =>
+      'Feinga ke kumi \'aki \'a e tohi fakafonua pe sipela faka-Pilitania .';
 
   @override
   String get partially_translated => 'Liliu fakakonga';
@@ -819,7 +857,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get surroundings_humidity => 'Momoko';
 
   @override
-  String get surroundings_hydration_advice => 'Nofo hydrated lelei \'i he ngaahi tu\'unga \'o e \'ea lolotonga.';
+  String get surroundings_hydration_advice =>
+      'Nofo hydrated lelei \'i he ngaahi tu\'unga \'o e \'ea lolotonga.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +954,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get onboard_welcome => 'Malo e lelei ki he Bloomi .';
 
   @override
-  String get onboard_sub => 'Ko ho\'o anga fakakaume\'a, offline-\'uluaki mo\'ui lelei mo e hoa me\'akai.';
+  String get onboard_sub =>
+      'Ko ho\'o anga fakakaume\'a, offline-\'uluaki mo\'ui lelei mo e hoa me\'akai.';
 
   @override
   String get onboard_get_started => 'Kamata';
@@ -927,7 +967,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get onboard_skip => 'Fakalaka';
 
   @override
-  String get onboard_choose_goal => 'Ko e hā hoʻo taumuʻa tefito ki he moʻui leleí?';
+  String get onboard_choose_goal =>
+      'Ko e hā hoʻo taumuʻa tefito ki he moʻui leleí?';
 
   @override
   String get onboard_goal_weight_loss => 'Mole Mamafa \'a e Mamafa';
@@ -948,16 +989,19 @@ class AppLocalizationsTo extends AppLocalizations {
   String get onboard_lifestyle => 'Ko Hoʻo Founga Fakaʻahó .';
 
   @override
-  String get onboard_permissions_title => 'Ngaahi Fakangofua & Hu ki he Sisitemi';
+  String get onboard_permissions_title =>
+      'Ngaahi Fakangofua & Hu ki he Sisitemi';
 
   @override
-  String get onboard_permissions_sub => 'Foaki \'a e \'ata ki he ngaahi sitepu sync, workouts, mo e ngaahi fakamanatu.';
+  String get onboard_permissions_sub =>
+      'Foaki \'a e \'ata ki he ngaahi sitepu sync, workouts, mo e ngaahi fakamanatu.';
 
   @override
   String get onboard_plan_ready_title => 'Kuo Mateuteu Ho\'o Palani Custom!';
 
   @override
-  String get onboard_plan_ready_sub => 'Na\'a mau fa\'u ha mape \'o e hala \'o e me\'akai mo e mo\'ui lelei \'oku malimali, fakafo\'ituitui ma\'au pe.';
+  String get onboard_plan_ready_sub =>
+      'Na\'a mau fa\'u ha mape \'o e hala \'o e me\'akai mo e mo\'ui lelei \'oku malimali, fakafo\'ituitui ma\'au pe.';
 
   @override
   String get onboard_enter_bloomi => 'Fakahu Bloomi .';
@@ -1041,13 +1085,16 @@ class AppLocalizationsTo extends AppLocalizations {
   String get home_unable_load => '\'Oku \'ikai lava ke uta \'a e dashboard';
 
   @override
-  String get home_health_permission_req => 'Fiema\'u \'a e Fakangofua ki he Fehokotaki\'anga Mo\'ui';
+  String get home_health_permission_req =>
+      'Fiema\'u \'a e Fakangofua ki he Fehokotaki\'anga Mo\'ui';
 
   @override
-  String get home_health_permission_desc => '\'Oku fie ma\'u \'e he Bloomi \'a e ngofua \'o e Health Connect ke to\'o \'a e ngaahi sitepu mo\'oni, tu\'unga \'o e loto, mo e sync \'a e ngaahi widgets \'o e \'api fe\'ave\'aki \'i he taimi mo\'oni.';
+  String get home_health_permission_desc =>
+      '\'Oku fie ma\'u \'e he Bloomi \'a e ngofua \'o e Health Connect ke to\'o \'a e ngaahi sitepu mo\'oni, tu\'unga \'o e loto, mo e sync \'a e ngaahi widgets \'o e \'api fe\'ave\'aki \'i he taimi mo\'oni.';
 
   @override
-  String get home_allow_health => 'Faka\'ata \'a e Fehokotaki\'anga \'o e Mo\'ui';
+  String get home_allow_health =>
+      'Faka\'ata \'a e Fehokotaki\'anga \'o e Mo\'ui';
 
   @override
   String get home_ready_mindful_day => 'Mateuteu ki ha \'aho fakakaukau? ✨';
@@ -1081,7 +1128,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get home_details => 'Fakaikiiki';
 
   @override
-  String get home_upgrade_plan_desc => 'Fakalelei\'i ke fakaava \'a e ngaahi taumu\'a faka\'aho fakafo\'ituitui & palani AI';
+  String get home_upgrade_plan_desc =>
+      'Fakalelei\'i ke fakaava \'a e ngaahi taumu\'a faka\'aho fakafo\'ituitui & palani AI';
 
   @override
   String get home_unlock => 'Fakaava 👑 .';
@@ -1108,7 +1156,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get food_recipe_add_ingredient => 'Tānaki atu ʻa e meʻakai';
 
   @override
-  String get food_recipe_directions => 'Ngaahi Fakahinohino & Ngaahi Fakatokanga';
+  String get food_recipe_directions =>
+      'Ngaahi Fakahinohino & Ngaahi Fakatokanga';
 
   @override
   String get food_recipe_total => 'Fakakatoa \'o e me\'akai \'o e Recipe';
@@ -1117,13 +1166,15 @@ class AppLocalizationsTo extends AppLocalizations {
   String get food_recipe_per_serving => 'Fakame\'atokoni \'i he Sevesi';
 
   @override
-  String get food_recipe_saved_toast => 'Me\'akai angamaheni kuo fakahaofi lavame\'a!';
+  String get food_recipe_saved_toast =>
+      'Me\'akai angamaheni kuo fakahaofi lavame\'a!';
 
   @override
   String get food_barcode_found => 'Kuo Maʻu ʻa e Koloá!';
 
   @override
-  String get food_barcode_not_found_desc => 'Naʻe ʻikai ke mau lava ʻo maʻu ʻa e barcode ko ʻení ʻi he database ʻoku fakaava. Te ke lava ʻo tānaki atu ia ko ha meʻakai angamaheni.';
+  String get food_barcode_not_found_desc =>
+      'Naʻe ʻikai ke mau lava ʻo maʻu ʻa e barcode ko ʻení ʻi he database ʻoku fakaava. Te ke lava ʻo tānaki atu ia ko ha meʻakai angamaheni.';
 
   @override
   String get food_add_custom_btn => 'Tānaki atu ha Meʻakai Fakaʻofoʻofa';
@@ -1135,7 +1186,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get food_review_items => 'Toe vakaiʻi ʻa e Ngaahi Meʻakai Kuo ʻIloʻí';
 
   @override
-  String get food_review_hint => 'Fakatonutonu e ngaahi lahi pe toʻo ha meʻa ʻoku ʻikai ʻiloʻi .';
+  String get food_review_hint =>
+      'Fakatonutonu e ngaahi lahi pe toʻo ha meʻa ʻoku ʻikai ʻiloʻi .';
 
   @override
   String get food_log_selected => 'Log Ngaahi Me\'akai Fili';
@@ -1147,13 +1199,16 @@ class AppLocalizationsTo extends AppLocalizations {
   String get food_recent_title => 'Ngaahi Meʻakai Kimuí ni mai';
 
   @override
-  String get food_no_favourites => 'Te\'eki ke \'iai ha ngaahi me\'akai manakoa. Tap loto ki ha fa\'ahinga me\'akai ke fakahaofi heni.';
+  String get food_no_favourites =>
+      'Te\'eki ke \'iai ha ngaahi me\'akai manakoa. Tap loto ki ha fa\'ahinga me\'akai ke fakahaofi heni.';
 
   @override
-  String get food_no_recents => 'Na\'e \'ikai ke ma\'u ha ngaahi me\'akai na\'e toki logged.';
+  String get food_no_recents =>
+      'Na\'e \'ikai ke ma\'u ha ngaahi me\'akai na\'e toki logged.';
 
   @override
-  String get food_nutrition_details_title => 'Fakaikiiki \'o e Me\'akai Faka\'aho';
+  String get food_nutrition_details_title =>
+      'Fakaikiiki \'o e Me\'akai Faka\'aho';
 
   @override
   String get food_macro_protein_label => 'Ko e Movetevete \'o e Polotini';
@@ -1200,7 +1255,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get water_intake_history => 'Ngaahi Loka Vai \'o e \'aho ni';
 
   @override
-  String get water_no_logs_today => 'Kuo te\'eki ke \'i ai ha vai \'oku logged he \'aho ni. Hydrate pea lomi\'i ha button tanaki atu vave!';
+  String get water_no_logs_today =>
+      'Kuo te\'eki ke \'i ai ha vai \'oku logged he \'aho ni. Hydrate pea lomi\'i ha button tanaki atu vave!';
 
   @override
   String get water_adjust_goal => 'Fe‘unu‘aki ‘a e Taumu‘a Faka‘ahó';
@@ -1209,7 +1265,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get health_connect_banner => 'Fehokotaki ki he Mo\'ui Fehokotaki .';
 
   @override
-  String get health_vitals_summary => 'Ngaahi Me\'a Mahu\'inga Faka\'aho ki he Mo\'ui Lelei';
+  String get health_vitals_summary =>
+      'Ngaahi Me\'a Mahu\'inga Faka\'aho ki he Mo\'ui Lelei';
 
   @override
   String get health_latest_heart_rate => 'Tu\'unga Fakamuimuitaha \'o e Loto';
@@ -1236,7 +1293,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get health_history_trends => 'Ngaahi Alunga Fakahisitōlia';
 
   @override
-  String get health_sync_success => 'Kuo synced lavame\'a \'a e fakamatala mo\'ui lelei!';
+  String get health_sync_success =>
+      'Kuo synced lavame\'a \'a e fakamatala mo\'ui lelei!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1327,12 @@ class AppLocalizationsTo extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Ngaahi me\'angaue fehokotaki & Ngaahi me\'a \'oku tui';
+  String get health_devices_title =>
+      'Ngaahi me\'angaue fehokotaki & Ngaahi me\'a \'oku tui';
 
   @override
-  String get health_devices_desc => 'Puleʻi ʻa e ngaahi smartwatches fakahoa, ngaahi meʻa muimuiʻi fakamalohisino, mo e ngaahi ongoʻi moʻui lelei.';
+  String get health_devices_desc =>
+      'Puleʻi ʻa e ngaahi smartwatches fakahoa, ngaahi meʻa muimuiʻi fakamalohisino, mo e ngaahi ongoʻi moʻui lelei.';
 
   @override
   String get health_workout_editor_title => 'Fakatonutonu e fakamalohisino';
@@ -1290,7 +1350,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get health_workout_date_label => '\'Aho mo e Taimi';
 
   @override
-  String get plan_daily_wellness_roadmap => 'Ko ho\'o Mape Hala Fakafo\'ituitui .';
+  String get plan_daily_wellness_roadmap =>
+      'Ko ho\'o Mape Hala Fakafo\'ituitui .';
 
   @override
   String get plan_morning_routine => 'Ngaue Pongipongi';
@@ -1308,7 +1369,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get plan_weekly_overview => 'Tokanga ki he Mo\'ui Lelei \'aho \'e 7';
 
   @override
-  String get plan_targets_title => 'Ngaahi Taumu\'a & Taumu\'a \'o e Mo\'ui Lelei';
+  String get plan_targets_title =>
+      'Ngaahi Taumu\'a & Taumu\'a \'o e Mo\'ui Lelei';
 
   @override
   String get plan_calorie_budget_label => 'Patiseti Kaloli Faka\'aho';
@@ -1329,7 +1391,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get profile_body_stats => 'Ngaahi Fua \'o e Sino';
 
   @override
-  String get profile_app_preferences => 'Ngaahi manako & Ngaahi tu\'unga \'o e App';
+  String get profile_app_preferences =>
+      'Ngaahi manako & Ngaahi tu\'unga \'o e App';
 
   @override
   String get profile_edit_name_hint => 'Ko ho hingoa .';
@@ -1357,13 +1420,16 @@ class AppLocalizationsTo extends AppLocalizations {
   String get profile_gender_other => 'Kehe / Sai ange ke \'oua \'e lea .';
 
   @override
-  String get profile_activity_sedentary => 'Nofo (Si\'isi\'i pe \'ikai ha fakamalohisino)';
+  String get profile_activity_sedentary =>
+      'Nofo (Si\'isi\'i pe \'ikai ha fakamalohisino)';
 
   @override
-  String get profile_activity_light => 'Ma\'ama\'a \'a e Ngaue (\'aho \'e 1-3/uike)';
+  String get profile_activity_light =>
+      'Ma\'ama\'a \'a e Ngaue (\'aho \'e 1-3/uike)';
 
   @override
-  String get profile_activity_moderate => 'Fakafuofua \'a e Ngaue (\'aho \'e 3-5/uike)';
+  String get profile_activity_moderate =>
+      'Fakafuofua \'a e Ngaue (\'aho \'e 3-5/uike)';
 
   @override
   String get profile_activity_very => 'Fu\'u Active (\'aho \'e 6-7/uike)';
@@ -1372,13 +1438,15 @@ class AppLocalizationsTo extends AppLocalizations {
   String get settings_wear_os_header => 'Tui OS Hoa App .';
 
   @override
-  String get settings_wear_os_desc => 'Fokotu\'u \'a e tile Bloomi mo e faingata\'a \'i ho\'o uati Wear OS ke sio ki he calories, vai, mo e ngaahi sitepu.';
+  String get settings_wear_os_desc =>
+      'Fokotu\'u \'a e tile Bloomi mo e faingata\'a \'i ho\'o uati Wear OS ke sio ki he calories, vai, mo e ngaahi sitepu.';
 
   @override
   String get settings_widgets_header => 'Ngaahi Widget Android fetu\'utaki';
 
   @override
-  String get settings_widgets_desc => 'Pin taimi mo\'oni widgets \'i ho\'o device screen \'api ki he ngaahi fakafo\'ou vave.';
+  String get settings_widgets_desc =>
+      'Pin taimi mo\'oni widgets \'i ho\'o device screen \'api ki he ngaahi fakafo\'ou vave.';
 
   @override
   String get settings_about_header => 'Fekau\'aki mo Bloomi';
@@ -1390,10 +1458,12 @@ class AppLocalizationsTo extends AppLocalizations {
   String get settings_about_build => 'Langa 100 .';
 
   @override
-  String get settings_about_credits => 'Naʻe ngaohi ʻaki ʻa e tokanga ki he moʻui fakaʻatamai mo moʻui leleí.';
+  String get settings_about_credits =>
+      'Naʻe ngaohi ʻaki ʻa e tokanga ki he moʻui fakaʻatamai mo moʻui leleí.';
 
   @override
-  String get settings_terms_header => 'Ngaahi Tu\'utu\'uni mo e Ngaahi Tu\'unga';
+  String get settings_terms_header =>
+      'Ngaahi Tu\'utu\'uni mo e Ngaahi Tu\'unga';
 
   @override
   String get settings_privacy_header => 'Tu\'utu\'uni Fakalukufua';
@@ -1402,7 +1472,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get settings_delete_header => 'Tamate\'i \'a e \'akauni & fakamatala';
 
   @override
-  String get settings_delete_warning => 'He ʻikai lava ke fakafoki ʻa e ngāue ko ʻení. Ko ho\'o me\'akai kotoa pe, fakamalohisino, ngaahi me\'a mahu\'inga, mo e fakamatala \'e tamate\'i tu\'uloa.';
+  String get settings_delete_warning =>
+      'He ʻikai lava ke fakafoki ʻa e ngāue ko ʻení. Ko ho\'o me\'akai kotoa pe, fakamalohisino, ngaahi me\'a mahu\'inga, mo e fakamatala \'e tamate\'i tu\'uloa.';
 
   @override
   String get settings_delete_confirm_btn => 'Tamateʻi Tuʻuloa';
@@ -1411,7 +1482,8 @@ class AppLocalizationsTo extends AppLocalizations {
   String get onboard_welcome_headline => 'Malo e lelei ki he Bloomi ✨ .';
 
   @override
-  String get onboard_welcome_tagline => 'Malimali, fakakaukau wellness muimui\'i \'oku fa\'u \'o takatakai \'i ho\'o mo\'ui.';
+  String get onboard_welcome_tagline =>
+      'Malimali, fakakaukau wellness muimui\'i \'oku fa\'u \'o takatakai \'i ho\'o mo\'ui.';
 
   @override
   String get onboard_step_about => 'Fekau\'aki mo Koe';
@@ -1435,10 +1507,12 @@ class AppLocalizationsTo extends AppLocalizations {
   String get onboard_step_sensors_perm => 'Sensor Lau Sitepu';
 
   @override
-  String get onboard_notif_perm => 'Ngaahi Fakamanatu & Fakatokanga Faka\'atamai';
+  String get onboard_notif_perm =>
+      'Ngaahi Fakamanatu & Fakatokanga Faka\'atamai';
 
   @override
-  String get onboard_camera_perm => 'Me\'a-faka\'ata (Barcode & Sikani Me\'akai)';
+  String get onboard_camera_perm =>
+      'Me\'a-faka\'ata (Barcode & Sikani Me\'akai)';
 
   @override
   String get onboard_grant_permissions => 'Foaki Ngaahi Ngofua';
@@ -1450,25 +1524,31 @@ class AppLocalizationsTo extends AppLocalizations {
   String get notif_channel_hydration_name => 'Ngaahi faka\'ai\'ai \'o e vai';
 
   @override
-  String get notif_channel_hydration_desc => 'Ngaahi fakamanatu vai malimali \'i he \'aho kotoa .';
+  String get notif_channel_hydration_desc =>
+      'Ngaahi fakamanatu vai malimali \'i he \'aho kotoa .';
 
   @override
-  String get notif_channel_nutrition_name => 'Ngaahi Fakamanatu ki he Me\'atokoni & Me\'akai';
+  String get notif_channel_nutrition_name =>
+      'Ngaahi Fakamanatu ki he Me\'atokoni & Me\'akai';
 
   @override
-  String get notif_channel_nutrition_desc => 'Ngaahi fakatokanga fakamanatu ki he kai pongipongí, kai hoʻataá, mo e kai efiafí';
+  String get notif_channel_nutrition_desc =>
+      'Ngaahi fakatokanga fakamanatu ki he kai pongipongí, kai hoʻataá, mo e kai efiafí';
 
   @override
   String get notif_channel_steps_name => 'Ngaahi Mamaile ʻo e Sitepú';
 
   @override
-  String get notif_channel_steps_desc => 'Ngaahi katoanga \'i he taimi \'oku a\'u ai ki he ngaahi taumu\'a sitepu faka\'aho .';
+  String get notif_channel_steps_desc =>
+      'Ngaahi katoanga \'i he taimi \'oku a\'u ai ki he ngaahi taumu\'a sitepu faka\'aho .';
 
   @override
-  String get notif_channel_vitals_name => 'Sivi Mo\'ui Lelei & Ngaahi Me\'a Mahu\'inga';
+  String get notif_channel_vitals_name =>
+      'Sivi Mo\'ui Lelei & Ngaahi Me\'a Mahu\'inga';
 
   @override
-  String get notif_channel_vitals_desc => 'Mamafa mo e taimi mohe matangi-ki lalo fakamanatu .';
+  String get notif_channel_vitals_desc =>
+      'Mamafa mo e taimi mohe matangi-ki lalo fakamanatu .';
 
   @override
   String get notif_action_log_water => '💧 Loka +250ml';

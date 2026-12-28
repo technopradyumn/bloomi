@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -951,13 +952,15 @@ class AppLocalizationsKo extends AppLocalizations {
   String get onboard_permissions_title => '권한 및 시스템 액세스';
 
   @override
-  String get onboard_permissions_sub => '걸음 수, 운동, 알림을 동기화할 수 있는 액세스 권한을 부여하세요.';
+  String get onboard_permissions_sub =>
+      '걸음 수, 운동, 알림을 동기화할 수 있는 액세스 권한을 부여하세요.';
 
   @override
   String get onboard_plan_ready_title => '맞춤형 계획이 준비되었습니다!';
 
   @override
-  String get onboard_plan_ready_sub => '우리는 귀하를 위한 온화하고 맞춤화된 영양 및 웰니스 로드맵을 만들었습니다.';
+  String get onboard_plan_ready_sub =>
+      '우리는 귀하를 위한 온화하고 맞춤화된 영양 및 웰니스 로드맵을 만들었습니다.';
 
   @override
   String get onboard_enter_bloomi => '블루미를 입력하세요';
@@ -1044,7 +1047,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get home_health_permission_req => '헬스 커넥트 권한 필요';
 
   @override
-  String get home_health_permission_desc => 'Bloomi에서 실제 걸음수, 심박수를 가져오고 모바일 홈 위젯을 실시간으로 동기화하려면 헬스 커넥트 권한이 필요합니다.';
+  String get home_health_permission_desc =>
+      'Bloomi에서 실제 걸음수, 심박수를 가져오고 모바일 홈 위젯을 실시간으로 동기화하려면 헬스 커넥트 권한이 필요합니다.';
 
   @override
   String get home_allow_health => '헬스 커넥트 허용';
@@ -1123,7 +1127,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get food_barcode_found => '제품 발견!';
 
   @override
-  String get food_barcode_not_found_desc => '공개 데이터베이스에서 이 바코드를 찾을 수 없습니다. 맞춤형 식품으로 추가할 수 있습니다.';
+  String get food_barcode_not_found_desc =>
+      '공개 데이터베이스에서 이 바코드를 찾을 수 없습니다. 맞춤형 식품으로 추가할 수 있습니다.';
 
   @override
   String get food_add_custom_btn => '맞춤 음식 추가';
@@ -1200,7 +1205,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get water_intake_history => '오늘의 물 기록';
 
   @override
-  String get water_no_logs_today => '오늘은 아직 물이 기록되지 않았습니다. 수분을 공급하고 빠른 추가 버튼을 탭하세요!';
+  String get water_no_logs_today =>
+      '오늘은 아직 물이 기록되지 않았습니다. 수분을 공급하고 빠른 추가 버튼을 탭하세요!';
 
   @override
   String get water_adjust_goal => '일일 목표 조정';
@@ -1372,7 +1378,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS 도우미 앱';
 
   @override
-  String get settings_wear_os_desc => 'Wear OS 시계에 Bloomi 타일과 컴플리케이션을 설치하면 칼로리, 물, 걸음 수를 한눈에 확인할 수 있습니다.';
+  String get settings_wear_os_desc =>
+      'Wear OS 시계에 Bloomi 타일과 컴플리케이션을 설치하면 칼로리, 물, 걸음 수를 한눈에 확인할 수 있습니다.';
 
   @override
   String get settings_widgets_header => '대화형 Android 위젯';
@@ -1402,7 +1409,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settings_delete_header => '계정 및 데이터 삭제';
 
   @override
-  String get settings_delete_warning => '이 작업은 취소할 수 없습니다. 모든 식사, 운동, 필수 정보, 프로필이 영구적으로 삭제됩니다.';
+  String get settings_delete_warning =>
+      '이 작업은 취소할 수 없습니다. 모든 식사, 운동, 필수 정보, 프로필이 영구적으로 삭제됩니다.';
 
   @override
   String get settings_delete_confirm_btn => '영구 삭제';

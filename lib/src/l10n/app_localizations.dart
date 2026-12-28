@@ -255,7 +255,8 @@ import 'app_localizations_zu.dart';
 /// be consistent with the languages listed in the AppLocalizations.supportedLocales
 /// property.
 abstract class AppLocalizations {
-  AppLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  AppLocalizations(String locale)
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -263,7 +264,8 @@ abstract class AppLocalizations {
     return Localizations.of<AppLocalizations>(context, AppLocalizations);
   }
 
-  static const LocalizationsDelegate<AppLocalizations> delegate = _AppLocalizationsDelegate();
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+      _AppLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -274,10 +276,11 @@ abstract class AppLocalizations {
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
-  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
-    delegate,
-    ...GlobalMaterialLocalizations.delegates,
-  ];
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+      <LocalizationsDelegate<dynamic>>[
+        delegate,
+        ...GlobalMaterialLocalizations.delegates,
+      ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -478,7 +481,7 @@ abstract class AppLocalizations {
     Locale('zh'),
     Locale('zh', 'CN'),
     Locale('zh', 'TW'),
-    Locale('zu')
+    Locale('zu'),
   ];
 
   /// No description provided for @app_name.
@@ -3308,7 +3311,8 @@ abstract class AppLocalizations {
   String common_days(Object count);
 }
 
-class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
   const _AppLocalizationsDelegate();
 
   @override
@@ -3317,234 +3321,629 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['af', 'ak', 'am', 'ar', 'as', 'av', 'awa', 'ay', 'az', 'ba', 'bcl', 'be', 'bg', 'bgc', 'bho', 'bi', 'bm', 'bn', 'bo', 'br', 'brx', 'bs', 'bua', 'ca', 'ce', 'ceb', 'ch', 'chr', 'co', 'cr', 'cs', 'csb', 'cv', 'cy', 'da', 'de', 'doi', 'dv', 'dz', 'ee', 'el', 'en', 'eo', 'es', 'et', 'eu', 'fa', 'ff', 'fi', 'fil', 'fj', 'fo', 'fr', 'fur', 'fy', 'ga', 'gbm', 'gd', 'gl', 'gn', 'grt', 'gu', 'ha', 'haw', 'he', 'hi', 'hil', 'hmn', 'hne', 'hr', 'ht', 'hu', 'hy', 'id', 'ig', 'ilo', 'is', 'it', 'iu', 'ja', 'jv', 'ka', 'kfy', 'kha', 'kk', 'kl', 'km', 'kn', 'ko', 'kok', 'ks', 'ksw', 'ku', 'ky', 'la', 'lb', 'lbj', 'lg', 'lij', 'ln', 'lo', 'lt', 'lus', 'lv', 'mag', 'mai', 'mg', 'mh', 'mi', 'mk', 'ml', 'mn', 'mni', 'mnw', 'mr', 'ms', 'mt', 'mwr', 'my', 'nah', 'ne', 'new', 'nl', 'no', 'nr', 'nv', 'ny', 'oc', 'oj', 'om', 'or', 'os', 'pa', 'pag', 'pam', 'pap', 'pl', 'ps', 'pt', 'qu', 'raj', 'rm', 'ro', 'ru', 'rw', 'sa', 'sah', 'sat', 'sc', 'sd', 'shn', 'si', 'sk', 'sl', 'sm', 'sn', 'so', 'sq', 'sr', 'ss', 'st', 'su', 'sv', 'sw', 'szl', 'ta', 'tcy', 'te', 'tg', 'th', 'ti', 'tk', 'tn', 'to', 'tpi', 'tr', 'trp', 'ts', 'tt', 'tyv', 'ug', 'uk', 'ur', 'uz', 've', 'vec', 'vi', 'war', 'wo', 'xh', 'yi', 'yo', 'yua', 'zh', 'zu'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>[
+    'af',
+    'ak',
+    'am',
+    'ar',
+    'as',
+    'av',
+    'awa',
+    'ay',
+    'az',
+    'ba',
+    'bcl',
+    'be',
+    'bg',
+    'bgc',
+    'bho',
+    'bi',
+    'bm',
+    'bn',
+    'bo',
+    'br',
+    'brx',
+    'bs',
+    'bua',
+    'ca',
+    'ce',
+    'ceb',
+    'ch',
+    'chr',
+    'co',
+    'cr',
+    'cs',
+    'csb',
+    'cv',
+    'cy',
+    'da',
+    'de',
+    'doi',
+    'dv',
+    'dz',
+    'ee',
+    'el',
+    'en',
+    'eo',
+    'es',
+    'et',
+    'eu',
+    'fa',
+    'ff',
+    'fi',
+    'fil',
+    'fj',
+    'fo',
+    'fr',
+    'fur',
+    'fy',
+    'ga',
+    'gbm',
+    'gd',
+    'gl',
+    'gn',
+    'grt',
+    'gu',
+    'ha',
+    'haw',
+    'he',
+    'hi',
+    'hil',
+    'hmn',
+    'hne',
+    'hr',
+    'ht',
+    'hu',
+    'hy',
+    'id',
+    'ig',
+    'ilo',
+    'is',
+    'it',
+    'iu',
+    'ja',
+    'jv',
+    'ka',
+    'kfy',
+    'kha',
+    'kk',
+    'kl',
+    'km',
+    'kn',
+    'ko',
+    'kok',
+    'ks',
+    'ksw',
+    'ku',
+    'ky',
+    'la',
+    'lb',
+    'lbj',
+    'lg',
+    'lij',
+    'ln',
+    'lo',
+    'lt',
+    'lus',
+    'lv',
+    'mag',
+    'mai',
+    'mg',
+    'mh',
+    'mi',
+    'mk',
+    'ml',
+    'mn',
+    'mni',
+    'mnw',
+    'mr',
+    'ms',
+    'mt',
+    'mwr',
+    'my',
+    'nah',
+    'ne',
+    'new',
+    'nl',
+    'no',
+    'nr',
+    'nv',
+    'ny',
+    'oc',
+    'oj',
+    'om',
+    'or',
+    'os',
+    'pa',
+    'pag',
+    'pam',
+    'pap',
+    'pl',
+    'ps',
+    'pt',
+    'qu',
+    'raj',
+    'rm',
+    'ro',
+    'ru',
+    'rw',
+    'sa',
+    'sah',
+    'sat',
+    'sc',
+    'sd',
+    'shn',
+    'si',
+    'sk',
+    'sl',
+    'sm',
+    'sn',
+    'so',
+    'sq',
+    'sr',
+    'ss',
+    'st',
+    'su',
+    'sv',
+    'sw',
+    'szl',
+    'ta',
+    'tcy',
+    'te',
+    'tg',
+    'th',
+    'ti',
+    'tk',
+    'tn',
+    'to',
+    'tpi',
+    'tr',
+    'trp',
+    'ts',
+    'tt',
+    'tyv',
+    'ug',
+    'uk',
+    'ur',
+    'uz',
+    've',
+    'vec',
+    'vi',
+    'war',
+    'wo',
+    'xh',
+    'yi',
+    'yo',
+    'yua',
+    'zh',
+    'zu',
+  ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
 }
 
 AppLocalizations lookupAppLocalizations(Locale locale) {
-
   // Lookup logic when language+country codes are specified.
   switch (locale.languageCode) {
-    case 'en': {
-  switch (locale.countryCode) {
-    case 'IN': return AppLocalizationsEnIn();
-   }
-  break;
-   }
-    case 'zh': {
-  switch (locale.countryCode) {
-    case 'CN': return AppLocalizationsZhCn();
-case 'TW': return AppLocalizationsZhTw();
-   }
-  break;
-   }
+    case 'en':
+      {
+        switch (locale.countryCode) {
+          case 'IN':
+            return AppLocalizationsEnIn();
+        }
+        break;
+      }
+    case 'zh':
+      {
+        switch (locale.countryCode) {
+          case 'CN':
+            return AppLocalizationsZhCn();
+          case 'TW':
+            return AppLocalizationsZhTw();
+        }
+        break;
+      }
   }
 
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
-    case 'af': return AppLocalizationsAf();
-    case 'ak': return AppLocalizationsAk();
-    case 'am': return AppLocalizationsAm();
-    case 'ar': return AppLocalizationsAr();
-    case 'as': return AppLocalizationsAs();
-    case 'av': return AppLocalizationsAv();
-    case 'awa': return AppLocalizationsAwa();
-    case 'ay': return AppLocalizationsAy();
-    case 'az': return AppLocalizationsAz();
-    case 'ba': return AppLocalizationsBa();
-    case 'bcl': return AppLocalizationsBcl();
-    case 'be': return AppLocalizationsBe();
-    case 'bg': return AppLocalizationsBg();
-    case 'bgc': return AppLocalizationsBgc();
-    case 'bho': return AppLocalizationsBho();
-    case 'bi': return AppLocalizationsBi();
-    case 'bm': return AppLocalizationsBm();
-    case 'bn': return AppLocalizationsBn();
-    case 'bo': return AppLocalizationsBo();
-    case 'br': return AppLocalizationsBr();
-    case 'brx': return AppLocalizationsBrx();
-    case 'bs': return AppLocalizationsBs();
-    case 'bua': return AppLocalizationsBua();
-    case 'ca': return AppLocalizationsCa();
-    case 'ce': return AppLocalizationsCe();
-    case 'ceb': return AppLocalizationsCeb();
-    case 'ch': return AppLocalizationsCh();
-    case 'chr': return AppLocalizationsChr();
-    case 'co': return AppLocalizationsCo();
-    case 'cr': return AppLocalizationsCr();
-    case 'cs': return AppLocalizationsCs();
-    case 'csb': return AppLocalizationsCsb();
-    case 'cv': return AppLocalizationsCv();
-    case 'cy': return AppLocalizationsCy();
-    case 'da': return AppLocalizationsDa();
-    case 'de': return AppLocalizationsDe();
-    case 'doi': return AppLocalizationsDoi();
-    case 'dv': return AppLocalizationsDv();
-    case 'dz': return AppLocalizationsDz();
-    case 'ee': return AppLocalizationsEe();
-    case 'el': return AppLocalizationsEl();
-    case 'en': return AppLocalizationsEn();
-    case 'eo': return AppLocalizationsEo();
-    case 'es': return AppLocalizationsEs();
-    case 'et': return AppLocalizationsEt();
-    case 'eu': return AppLocalizationsEu();
-    case 'fa': return AppLocalizationsFa();
-    case 'ff': return AppLocalizationsFf();
-    case 'fi': return AppLocalizationsFi();
-    case 'fil': return AppLocalizationsFil();
-    case 'fj': return AppLocalizationsFj();
-    case 'fo': return AppLocalizationsFo();
-    case 'fr': return AppLocalizationsFr();
-    case 'fur': return AppLocalizationsFur();
-    case 'fy': return AppLocalizationsFy();
-    case 'ga': return AppLocalizationsGa();
-    case 'gbm': return AppLocalizationsGbm();
-    case 'gd': return AppLocalizationsGd();
-    case 'gl': return AppLocalizationsGl();
-    case 'gn': return AppLocalizationsGn();
-    case 'grt': return AppLocalizationsGrt();
-    case 'gu': return AppLocalizationsGu();
-    case 'ha': return AppLocalizationsHa();
-    case 'haw': return AppLocalizationsHaw();
-    case 'he': return AppLocalizationsHe();
-    case 'hi': return AppLocalizationsHi();
-    case 'hil': return AppLocalizationsHil();
-    case 'hmn': return AppLocalizationsHmn();
-    case 'hne': return AppLocalizationsHne();
-    case 'hr': return AppLocalizationsHr();
-    case 'ht': return AppLocalizationsHt();
-    case 'hu': return AppLocalizationsHu();
-    case 'hy': return AppLocalizationsHy();
-    case 'id': return AppLocalizationsId();
-    case 'ig': return AppLocalizationsIg();
-    case 'ilo': return AppLocalizationsIlo();
-    case 'is': return AppLocalizationsIs();
-    case 'it': return AppLocalizationsIt();
-    case 'iu': return AppLocalizationsIu();
-    case 'ja': return AppLocalizationsJa();
-    case 'jv': return AppLocalizationsJv();
-    case 'ka': return AppLocalizationsKa();
-    case 'kfy': return AppLocalizationsKfy();
-    case 'kha': return AppLocalizationsKha();
-    case 'kk': return AppLocalizationsKk();
-    case 'kl': return AppLocalizationsKl();
-    case 'km': return AppLocalizationsKm();
-    case 'kn': return AppLocalizationsKn();
-    case 'ko': return AppLocalizationsKo();
-    case 'kok': return AppLocalizationsKok();
-    case 'ks': return AppLocalizationsKs();
-    case 'ksw': return AppLocalizationsKsw();
-    case 'ku': return AppLocalizationsKu();
-    case 'ky': return AppLocalizationsKy();
-    case 'la': return AppLocalizationsLa();
-    case 'lb': return AppLocalizationsLb();
-    case 'lbj': return AppLocalizationsLbj();
-    case 'lg': return AppLocalizationsLg();
-    case 'lij': return AppLocalizationsLij();
-    case 'ln': return AppLocalizationsLn();
-    case 'lo': return AppLocalizationsLo();
-    case 'lt': return AppLocalizationsLt();
-    case 'lus': return AppLocalizationsLus();
-    case 'lv': return AppLocalizationsLv();
-    case 'mag': return AppLocalizationsMag();
-    case 'mai': return AppLocalizationsMai();
-    case 'mg': return AppLocalizationsMg();
-    case 'mh': return AppLocalizationsMh();
-    case 'mi': return AppLocalizationsMi();
-    case 'mk': return AppLocalizationsMk();
-    case 'ml': return AppLocalizationsMl();
-    case 'mn': return AppLocalizationsMn();
-    case 'mni': return AppLocalizationsMni();
-    case 'mnw': return AppLocalizationsMnw();
-    case 'mr': return AppLocalizationsMr();
-    case 'ms': return AppLocalizationsMs();
-    case 'mt': return AppLocalizationsMt();
-    case 'mwr': return AppLocalizationsMwr();
-    case 'my': return AppLocalizationsMy();
-    case 'nah': return AppLocalizationsNah();
-    case 'ne': return AppLocalizationsNe();
-    case 'new': return AppLocalizationsNew();
-    case 'nl': return AppLocalizationsNl();
-    case 'no': return AppLocalizationsNo();
-    case 'nr': return AppLocalizationsNr();
-    case 'nv': return AppLocalizationsNv();
-    case 'ny': return AppLocalizationsNy();
-    case 'oc': return AppLocalizationsOc();
-    case 'oj': return AppLocalizationsOj();
-    case 'om': return AppLocalizationsOm();
-    case 'or': return AppLocalizationsOr();
-    case 'os': return AppLocalizationsOs();
-    case 'pa': return AppLocalizationsPa();
-    case 'pag': return AppLocalizationsPag();
-    case 'pam': return AppLocalizationsPam();
-    case 'pap': return AppLocalizationsPap();
-    case 'pl': return AppLocalizationsPl();
-    case 'ps': return AppLocalizationsPs();
-    case 'pt': return AppLocalizationsPt();
-    case 'qu': return AppLocalizationsQu();
-    case 'raj': return AppLocalizationsRaj();
-    case 'rm': return AppLocalizationsRm();
-    case 'ro': return AppLocalizationsRo();
-    case 'ru': return AppLocalizationsRu();
-    case 'rw': return AppLocalizationsRw();
-    case 'sa': return AppLocalizationsSa();
-    case 'sah': return AppLocalizationsSah();
-    case 'sat': return AppLocalizationsSat();
-    case 'sc': return AppLocalizationsSc();
-    case 'sd': return AppLocalizationsSd();
-    case 'shn': return AppLocalizationsShn();
-    case 'si': return AppLocalizationsSi();
-    case 'sk': return AppLocalizationsSk();
-    case 'sl': return AppLocalizationsSl();
-    case 'sm': return AppLocalizationsSm();
-    case 'sn': return AppLocalizationsSn();
-    case 'so': return AppLocalizationsSo();
-    case 'sq': return AppLocalizationsSq();
-    case 'sr': return AppLocalizationsSr();
-    case 'ss': return AppLocalizationsSs();
-    case 'st': return AppLocalizationsSt();
-    case 'su': return AppLocalizationsSu();
-    case 'sv': return AppLocalizationsSv();
-    case 'sw': return AppLocalizationsSw();
-    case 'szl': return AppLocalizationsSzl();
-    case 'ta': return AppLocalizationsTa();
-    case 'tcy': return AppLocalizationsTcy();
-    case 'te': return AppLocalizationsTe();
-    case 'tg': return AppLocalizationsTg();
-    case 'th': return AppLocalizationsTh();
-    case 'ti': return AppLocalizationsTi();
-    case 'tk': return AppLocalizationsTk();
-    case 'tn': return AppLocalizationsTn();
-    case 'to': return AppLocalizationsTo();
-    case 'tpi': return AppLocalizationsTpi();
-    case 'tr': return AppLocalizationsTr();
-    case 'trp': return AppLocalizationsTrp();
-    case 'ts': return AppLocalizationsTs();
-    case 'tt': return AppLocalizationsTt();
-    case 'tyv': return AppLocalizationsTyv();
-    case 'ug': return AppLocalizationsUg();
-    case 'uk': return AppLocalizationsUk();
-    case 'ur': return AppLocalizationsUr();
-    case 'uz': return AppLocalizationsUz();
-    case 've': return AppLocalizationsVe();
-    case 'vec': return AppLocalizationsVec();
-    case 'vi': return AppLocalizationsVi();
-    case 'war': return AppLocalizationsWar();
-    case 'wo': return AppLocalizationsWo();
-    case 'xh': return AppLocalizationsXh();
-    case 'yi': return AppLocalizationsYi();
-    case 'yo': return AppLocalizationsYo();
-    case 'yua': return AppLocalizationsYua();
-    case 'zh': return AppLocalizationsZh();
-    case 'zu': return AppLocalizationsZu();
+    case 'af':
+      return AppLocalizationsAf();
+    case 'ak':
+      return AppLocalizationsAk();
+    case 'am':
+      return AppLocalizationsAm();
+    case 'ar':
+      return AppLocalizationsAr();
+    case 'as':
+      return AppLocalizationsAs();
+    case 'av':
+      return AppLocalizationsAv();
+    case 'awa':
+      return AppLocalizationsAwa();
+    case 'ay':
+      return AppLocalizationsAy();
+    case 'az':
+      return AppLocalizationsAz();
+    case 'ba':
+      return AppLocalizationsBa();
+    case 'bcl':
+      return AppLocalizationsBcl();
+    case 'be':
+      return AppLocalizationsBe();
+    case 'bg':
+      return AppLocalizationsBg();
+    case 'bgc':
+      return AppLocalizationsBgc();
+    case 'bho':
+      return AppLocalizationsBho();
+    case 'bi':
+      return AppLocalizationsBi();
+    case 'bm':
+      return AppLocalizationsBm();
+    case 'bn':
+      return AppLocalizationsBn();
+    case 'bo':
+      return AppLocalizationsBo();
+    case 'br':
+      return AppLocalizationsBr();
+    case 'brx':
+      return AppLocalizationsBrx();
+    case 'bs':
+      return AppLocalizationsBs();
+    case 'bua':
+      return AppLocalizationsBua();
+    case 'ca':
+      return AppLocalizationsCa();
+    case 'ce':
+      return AppLocalizationsCe();
+    case 'ceb':
+      return AppLocalizationsCeb();
+    case 'ch':
+      return AppLocalizationsCh();
+    case 'chr':
+      return AppLocalizationsChr();
+    case 'co':
+      return AppLocalizationsCo();
+    case 'cr':
+      return AppLocalizationsCr();
+    case 'cs':
+      return AppLocalizationsCs();
+    case 'csb':
+      return AppLocalizationsCsb();
+    case 'cv':
+      return AppLocalizationsCv();
+    case 'cy':
+      return AppLocalizationsCy();
+    case 'da':
+      return AppLocalizationsDa();
+    case 'de':
+      return AppLocalizationsDe();
+    case 'doi':
+      return AppLocalizationsDoi();
+    case 'dv':
+      return AppLocalizationsDv();
+    case 'dz':
+      return AppLocalizationsDz();
+    case 'ee':
+      return AppLocalizationsEe();
+    case 'el':
+      return AppLocalizationsEl();
+    case 'en':
+      return AppLocalizationsEn();
+    case 'eo':
+      return AppLocalizationsEo();
+    case 'es':
+      return AppLocalizationsEs();
+    case 'et':
+      return AppLocalizationsEt();
+    case 'eu':
+      return AppLocalizationsEu();
+    case 'fa':
+      return AppLocalizationsFa();
+    case 'ff':
+      return AppLocalizationsFf();
+    case 'fi':
+      return AppLocalizationsFi();
+    case 'fil':
+      return AppLocalizationsFil();
+    case 'fj':
+      return AppLocalizationsFj();
+    case 'fo':
+      return AppLocalizationsFo();
+    case 'fr':
+      return AppLocalizationsFr();
+    case 'fur':
+      return AppLocalizationsFur();
+    case 'fy':
+      return AppLocalizationsFy();
+    case 'ga':
+      return AppLocalizationsGa();
+    case 'gbm':
+      return AppLocalizationsGbm();
+    case 'gd':
+      return AppLocalizationsGd();
+    case 'gl':
+      return AppLocalizationsGl();
+    case 'gn':
+      return AppLocalizationsGn();
+    case 'grt':
+      return AppLocalizationsGrt();
+    case 'gu':
+      return AppLocalizationsGu();
+    case 'ha':
+      return AppLocalizationsHa();
+    case 'haw':
+      return AppLocalizationsHaw();
+    case 'he':
+      return AppLocalizationsHe();
+    case 'hi':
+      return AppLocalizationsHi();
+    case 'hil':
+      return AppLocalizationsHil();
+    case 'hmn':
+      return AppLocalizationsHmn();
+    case 'hne':
+      return AppLocalizationsHne();
+    case 'hr':
+      return AppLocalizationsHr();
+    case 'ht':
+      return AppLocalizationsHt();
+    case 'hu':
+      return AppLocalizationsHu();
+    case 'hy':
+      return AppLocalizationsHy();
+    case 'id':
+      return AppLocalizationsId();
+    case 'ig':
+      return AppLocalizationsIg();
+    case 'ilo':
+      return AppLocalizationsIlo();
+    case 'is':
+      return AppLocalizationsIs();
+    case 'it':
+      return AppLocalizationsIt();
+    case 'iu':
+      return AppLocalizationsIu();
+    case 'ja':
+      return AppLocalizationsJa();
+    case 'jv':
+      return AppLocalizationsJv();
+    case 'ka':
+      return AppLocalizationsKa();
+    case 'kfy':
+      return AppLocalizationsKfy();
+    case 'kha':
+      return AppLocalizationsKha();
+    case 'kk':
+      return AppLocalizationsKk();
+    case 'kl':
+      return AppLocalizationsKl();
+    case 'km':
+      return AppLocalizationsKm();
+    case 'kn':
+      return AppLocalizationsKn();
+    case 'ko':
+      return AppLocalizationsKo();
+    case 'kok':
+      return AppLocalizationsKok();
+    case 'ks':
+      return AppLocalizationsKs();
+    case 'ksw':
+      return AppLocalizationsKsw();
+    case 'ku':
+      return AppLocalizationsKu();
+    case 'ky':
+      return AppLocalizationsKy();
+    case 'la':
+      return AppLocalizationsLa();
+    case 'lb':
+      return AppLocalizationsLb();
+    case 'lbj':
+      return AppLocalizationsLbj();
+    case 'lg':
+      return AppLocalizationsLg();
+    case 'lij':
+      return AppLocalizationsLij();
+    case 'ln':
+      return AppLocalizationsLn();
+    case 'lo':
+      return AppLocalizationsLo();
+    case 'lt':
+      return AppLocalizationsLt();
+    case 'lus':
+      return AppLocalizationsLus();
+    case 'lv':
+      return AppLocalizationsLv();
+    case 'mag':
+      return AppLocalizationsMag();
+    case 'mai':
+      return AppLocalizationsMai();
+    case 'mg':
+      return AppLocalizationsMg();
+    case 'mh':
+      return AppLocalizationsMh();
+    case 'mi':
+      return AppLocalizationsMi();
+    case 'mk':
+      return AppLocalizationsMk();
+    case 'ml':
+      return AppLocalizationsMl();
+    case 'mn':
+      return AppLocalizationsMn();
+    case 'mni':
+      return AppLocalizationsMni();
+    case 'mnw':
+      return AppLocalizationsMnw();
+    case 'mr':
+      return AppLocalizationsMr();
+    case 'ms':
+      return AppLocalizationsMs();
+    case 'mt':
+      return AppLocalizationsMt();
+    case 'mwr':
+      return AppLocalizationsMwr();
+    case 'my':
+      return AppLocalizationsMy();
+    case 'nah':
+      return AppLocalizationsNah();
+    case 'ne':
+      return AppLocalizationsNe();
+    case 'new':
+      return AppLocalizationsNew();
+    case 'nl':
+      return AppLocalizationsNl();
+    case 'no':
+      return AppLocalizationsNo();
+    case 'nr':
+      return AppLocalizationsNr();
+    case 'nv':
+      return AppLocalizationsNv();
+    case 'ny':
+      return AppLocalizationsNy();
+    case 'oc':
+      return AppLocalizationsOc();
+    case 'oj':
+      return AppLocalizationsOj();
+    case 'om':
+      return AppLocalizationsOm();
+    case 'or':
+      return AppLocalizationsOr();
+    case 'os':
+      return AppLocalizationsOs();
+    case 'pa':
+      return AppLocalizationsPa();
+    case 'pag':
+      return AppLocalizationsPag();
+    case 'pam':
+      return AppLocalizationsPam();
+    case 'pap':
+      return AppLocalizationsPap();
+    case 'pl':
+      return AppLocalizationsPl();
+    case 'ps':
+      return AppLocalizationsPs();
+    case 'pt':
+      return AppLocalizationsPt();
+    case 'qu':
+      return AppLocalizationsQu();
+    case 'raj':
+      return AppLocalizationsRaj();
+    case 'rm':
+      return AppLocalizationsRm();
+    case 'ro':
+      return AppLocalizationsRo();
+    case 'ru':
+      return AppLocalizationsRu();
+    case 'rw':
+      return AppLocalizationsRw();
+    case 'sa':
+      return AppLocalizationsSa();
+    case 'sah':
+      return AppLocalizationsSah();
+    case 'sat':
+      return AppLocalizationsSat();
+    case 'sc':
+      return AppLocalizationsSc();
+    case 'sd':
+      return AppLocalizationsSd();
+    case 'shn':
+      return AppLocalizationsShn();
+    case 'si':
+      return AppLocalizationsSi();
+    case 'sk':
+      return AppLocalizationsSk();
+    case 'sl':
+      return AppLocalizationsSl();
+    case 'sm':
+      return AppLocalizationsSm();
+    case 'sn':
+      return AppLocalizationsSn();
+    case 'so':
+      return AppLocalizationsSo();
+    case 'sq':
+      return AppLocalizationsSq();
+    case 'sr':
+      return AppLocalizationsSr();
+    case 'ss':
+      return AppLocalizationsSs();
+    case 'st':
+      return AppLocalizationsSt();
+    case 'su':
+      return AppLocalizationsSu();
+    case 'sv':
+      return AppLocalizationsSv();
+    case 'sw':
+      return AppLocalizationsSw();
+    case 'szl':
+      return AppLocalizationsSzl();
+    case 'ta':
+      return AppLocalizationsTa();
+    case 'tcy':
+      return AppLocalizationsTcy();
+    case 'te':
+      return AppLocalizationsTe();
+    case 'tg':
+      return AppLocalizationsTg();
+    case 'th':
+      return AppLocalizationsTh();
+    case 'ti':
+      return AppLocalizationsTi();
+    case 'tk':
+      return AppLocalizationsTk();
+    case 'tn':
+      return AppLocalizationsTn();
+    case 'to':
+      return AppLocalizationsTo();
+    case 'tpi':
+      return AppLocalizationsTpi();
+    case 'tr':
+      return AppLocalizationsTr();
+    case 'trp':
+      return AppLocalizationsTrp();
+    case 'ts':
+      return AppLocalizationsTs();
+    case 'tt':
+      return AppLocalizationsTt();
+    case 'tyv':
+      return AppLocalizationsTyv();
+    case 'ug':
+      return AppLocalizationsUg();
+    case 'uk':
+      return AppLocalizationsUk();
+    case 'ur':
+      return AppLocalizationsUr();
+    case 'uz':
+      return AppLocalizationsUz();
+    case 've':
+      return AppLocalizationsVe();
+    case 'vec':
+      return AppLocalizationsVec();
+    case 'vi':
+      return AppLocalizationsVi();
+    case 'war':
+      return AppLocalizationsWar();
+    case 'wo':
+      return AppLocalizationsWo();
+    case 'xh':
+      return AppLocalizationsXh();
+    case 'yi':
+      return AppLocalizationsYi();
+    case 'yo':
+      return AppLocalizationsYo();
+    case 'yua':
+      return AppLocalizationsYua();
+    case 'zh':
+      return AppLocalizationsZh();
+    case 'zu':
+      return AppLocalizationsZu();
   }
 
   throw FlutterError(
     'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
     'an issue with the localizations generation tool. Please file an issue '
     'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.'
+    'that was used.',
   );
 }

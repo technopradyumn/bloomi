@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get offline => 'Modun Offline';
 
   @override
-  String get offline_sub => 'I inadelanta siha u fanma sinkronisa yanggen manma konekta ta\'lo';
+  String get offline_sub =>
+      'I inadelanta siha u fanma sinkronisa yanggen manma konekta ta\'lo';
 
   @override
   String get undo => 'Na\'suha';
@@ -301,7 +303,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get home_insights_title => 'I tiningo\'-måmi på\'go na ha\'åni';
 
   @override
-  String get home_quote => 'I dikike\' na cho\'cho\' siha ni\' manmaolek para i salut, ma na\'fanhuyong nuebu na inadelanta siha.';
+  String get home_quote =>
+      'I dikike\' na cho\'cho\' siha ni\' manmaolek para i salut, ma na\'fanhuyong nuebu na inadelanta siha.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -355,19 +358,23 @@ class AppLocalizationsCh extends AppLocalizations {
   String get food_total_calories => 'Todu i Kaloria siha';
 
   @override
-  String get food_empty_meal => 'taya\' nengkanno\' ma\'a\'atan para este na nengkanno\' på\'go';
+  String get food_empty_meal =>
+      'taya\' nengkanno\' ma\'a\'atan para este na nengkanno\' på\'go';
 
   @override
-  String get food_empty_diary => 'Ti ma rikonisa i nengkanno\' para este na ha\'åni';
+  String get food_empty_diary =>
+      'Ti ma rikonisa i nengkanno\' para este na ha\'åni';
 
   @override
-  String get food_log_first_meal => 'Påtta i + para un rikohi i fine\'nina na gof na\'magof na nengkanno\'-mu';
+  String get food_log_first_meal =>
+      'Påtta i + para un rikohi i fine\'nina na gof na\'magof na nengkanno\'-mu';
 
   @override
   String get food_quick_add => 'Quick Add';
 
   @override
-  String get food_search_hint => 'Li\'e\' i nengkanno\', i fruta, i dal, i roti...';
+  String get food_search_hint =>
+      'Li\'e\' i nengkanno\', i fruta, i dal, i roti...';
 
   @override
   String get food_custom_recipe => 'Nengkanno\' yan Riseta ni\' Ma\'ayek';
@@ -388,7 +395,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get food_macro_summary => 'Ma\'utot i Makronutriente';
 
   @override
-  String get food_delete_meal_confirm => 'Siguru hao na malago\' hao muna\'suha este na kosas?';
+  String get food_delete_meal_confirm =>
+      'Siguru hao na malago\' hao muna\'suha este na kosas?';
 
   @override
   String get food_item_deleted => 'Ma na\'suha i nengkanno\'';
@@ -423,7 +431,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get foodSearch_popular => 'Plåtu siha ni\' Manma\'å\'ñao';
 
   @override
-  String get foodSearch_no_results => 'taya\' nengkanno\' ni\' parehu yan i inaligao-mu';
+  String get foodSearch_no_results =>
+      'taya\' nengkanno\' ni\' parehu yan i inaligao-mu';
 
   @override
   String get barcode_title => 'Barcode Scanner';
@@ -435,7 +444,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get barcode_not_found => 'Ti ma sodda\' i prudukto gi i basen datos';
 
   @override
-  String get barcode_premium_feature => 'I barcode scanning siña ma\'usa gi Bloomi Pro';
+  String get barcode_premium_feature =>
+      'I barcode scanning siña ma\'usa gi Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -498,7 +508,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get water_custom_amount => 'Kustumbren Kantidå';
 
   @override
-  String get water_reminder_tip => 'Gimen hanom todu i tiempo gi todu i ha\'åni para un gof fitme i minetgot-mu.';
+  String get water_reminder_tip =>
+      'Gimen hanom todu i tiempo gi todu i ha\'åni para un gof fitme i minetgot-mu.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -569,7 +580,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get health_waist_hip => 'Ratio gi entre i sintura yan i sintura';
 
   @override
-  String get health_devices_hub => 'Hub para i dipattamenton-ñiha yan i relo-ñiha';
+  String get health_devices_hub =>
+      'Hub para i dipattamenton-ñiha yan i relo-ñiha';
 
   @override
   String get health_sync_now => 'Sinkronisa i Dåtan Salud';
@@ -616,7 +628,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get plan_coach_advice => 'Rekomendasion Siha put i Bloomi AI Coach';
 
   @override
-  String get plan_generated_title => 'Eskedyul kada diha ni\' ma\'ayek para i taotao';
+  String get plan_generated_title =>
+      'Eskedyul kada diha ni\' ma\'ayek para i taotao';
 
   @override
   String get profile_title => 'Prufil';
@@ -667,64 +680,75 @@ class AppLocalizationsCh extends AppLocalizations {
   String get appearance_theme => 'I fina\'tinas yan i tema';
 
   @override
-  String get appearance_theme_sub => 'Pineddong, Lina\'la\', Modun Sistema yan Opsion siha gi i Fondon App';
+  String get appearance_theme_sub =>
+      'Pineddong, Lina\'la\', Modun Sistema yan Opsion siha gi i Fondon App';
 
   @override
   String get permissions => 'På\'go yan Inafekta gi Sistema';
 
   @override
-  String get permissions_sub => 'Health Connect, Step Sensors, GPS, Notifikasion siha yan Kamera';
+  String get permissions_sub =>
+      'Health Connect, Step Sensors, GPS, Notifikasion siha yan Kamera';
 
   @override
   String get reminders_notifications => 'Manma\'å\'ñao yan Notifikasion siha';
 
   @override
-  String get reminders_sub => 'Oras nengkanno\', hånom, che\'cho\' peso yan manma\'å\'ñao na manma\'å\'ñao';
+  String get reminders_sub =>
+      'Oras nengkanno\', hånom, che\'cho\' peso yan manma\'å\'ñao na manma\'å\'ñao';
 
   @override
   String get units_of_measurement => 'Unit siha ni\' Midida';
 
   @override
-  String get units_sub => 'Metric (kg, cm, ml, km) pat Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metric (kg, cm, ml, km) pat Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Fino\' CHamoru';
 
   @override
-  String get language_sub => 'Ingles, हिन्दी (Hindi), Hinglish yan 195+ na lengguåhi siha gi enteru mundo';
+  String get language_sub =>
+      'Ingles, हिन्दी (Hindi), Hinglish yan 195+ na lengguåhi siha gi enteru mundo';
 
   @override
   String get home_screen_widgets => 'Widgets gi i Home Screen';
 
   @override
-  String get widgets_sub => 'Live Android widgets: Hub, Steps, Water, Nutrition & Mascot';
+  String get widgets_sub =>
+      'Live Android widgets: Hub, Steps, Water, Nutrition & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub => 'Kompañero gi i relo, tiles, komplikao yan lina\'la\'';
+  String get wear_os_sub =>
+      'Kompañero gi i relo, tiles, komplikao yan lina\'la\'';
 
   @override
   String get goals_wellness => 'I METAN YAN I INA\'LA\' I INA\'LA\'';
 
   @override
-  String get nutrition_targets => 'I Manma\'ayek na Nutrision yan i Makro na Dibidi';
+  String get nutrition_targets =>
+      'I Manma\'ayek na Nutrision yan i Makro na Dibidi';
 
   @override
-  String get nutrition_targets_sub => 'I mina\'dos na kaloria, proteina, karbohidrat, laña yan hånom';
+  String get nutrition_targets_sub =>
+      'I mina\'dos na kaloria, proteina, karbohidrat, laña yan hånom';
 
   @override
   String get weekly_recap => 'Rekap gi i Saina kada Simana';
 
   @override
-  String get weekly_recap_sub => '7-dihas na prodokto, macro ratio yan i mas maolek na diha';
+  String get weekly_recap_sub =>
+      '7-dihas na prodokto, macro ratio yan i mas maolek na diha';
 
   @override
   String get streaks_milestones => 'I lina\'la\' yan i lina\'la\' siha';
 
   @override
-  String get streaks_sub => 'Manå\'paka\' na lina\'la\', insignia yan inayek siha';
+  String get streaks_sub =>
+      'Manå\'paka\' na lina\'la\', insignia yan inayek siha';
 
   @override
   String get connected_devices => 'MANMA\'Å\'ÅÑAO NA DISPÅSITO YAN EKOSISTEMA';
@@ -733,19 +757,22 @@ class AppLocalizationsCh extends AppLocalizations {
   String get devices_hub => 'Hub para i dipattamenton-ñiha yan i relo-ñiha';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'I lina\'la\' yan i tiempo';
 
   @override
-  String get surroundings_sub => 'Kålidåt aire (AQI), UV index yan tiningo\' put i hånom gi i tiempo';
+  String get surroundings_sub =>
+      'Kålidåt aire (AQI), UV index yan tiningo\' put i hånom gi i tiempo';
 
   @override
   String get bloomi_pro => 'Suskrision Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 na pantalan gi i gima\' yan i inatan i lina\'la\'';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 na pantalan gi i gima\' yan i inatan i lina\'la\'';
 
   @override
   String get about_security => 'PUT YAN SEGURIDAD';
@@ -754,43 +781,51 @@ class AppLocalizationsCh extends AppLocalizations {
   String get about_bloomi => 'Put Bloomi';
 
   @override
-  String get about_bloomi_sub => 'I espesifikåsion i fina\'tinas, i båndan-ña, i atribusion-ña';
+  String get about_bloomi_sub =>
+      'I espesifikåsion i fina\'tinas, i båndan-ña, i atribusion-ña';
 
   @override
   String get privacy_policy => 'Pålitika put Pribåsi';
 
   @override
-  String get privacy_policy_sub => 'Offline-first, on-device na arkitekturan dañu';
+  String get privacy_policy_sub =>
+      'Offline-first, on-device na arkitekturan dañu';
 
   @override
   String get terms_conditions => 'Areklamento yan Kondision siha';
 
   @override
-  String get terms_conditions_sub => 'I kondision i setbisio yan i guinaiyan hinemlo\'';
+  String get terms_conditions_sub =>
+      'I kondision i setbisio yan i guinaiyan hinemlo\'';
 
   @override
   String get delete_account => 'Na\'suha i Kuenta yan i Dåta';
 
   @override
-  String get delete_account_sub => 'Na\'suha i SQLite na datos yan i backup siha gi i cloud';
+  String get delete_account_sub =>
+      'Na\'suha i SQLite na datos yan i backup siha gi i cloud';
 
   @override
-  String get healthy_habits => 'Na\'guaha manmaolek yan manlå\'la\' na kustumbren hinemlo\'';
+  String get healthy_habits =>
+      'Na\'guaha manmaolek yan manlå\'la\' na kustumbren hinemlo\'';
 
   @override
   String get all_logs => 'I Ma\'a\'atan na Datos-hu yan i Log-hu siha';
 
   @override
-  String get search_language => 'Fanli\'e\' gi i fino\' CHamoru pat gi i tinige\' natibu...';
+  String get search_language =>
+      'Fanli\'e\' gi i fino\' CHamoru pat gi i tinige\' natibu...';
 
   @override
   String get languages_available => 'I Lengguåhi siha ni\' Guaha';
 
   @override
-  String get no_matching_languages => 'Ti ma sodda\' i parehu na lengguåhi siha';
+  String get no_matching_languages =>
+      'Ti ma sodda\' i parehu na lengguåhi siha';
 
   @override
-  String get try_searching => 'Påtte gi i tinige\'-mu pat gi i tinige\'-mu gi fino\' Engles';
+  String get try_searching =>
+      'Påtte gi i tinige\'-mu pat gi i tinige\'-mu gi fino\' Engles';
 
   @override
   String get partially_translated => 'Ma translada dididi\' ha\'';
@@ -819,7 +854,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get surroundings_humidity => 'Humididåt';
 
   @override
-  String get surroundings_hydration_advice => 'Manma\'å\'ñao hao gi i tiempon på\'go.';
+  String get surroundings_hydration_advice =>
+      'Manma\'å\'ñao hao gi i tiempon på\'go.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +951,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get onboard_welcome => 'Magof na matto gi Bloomi';
 
   @override
-  String get onboard_sub => 'I amko\', offline-first na kompañero-mu put salut yan nutrision.';
+  String get onboard_sub =>
+      'I amko\', offline-first na kompañero-mu put salut yan nutrision.';
 
   @override
   String get onboard_get_started => 'Tutuhon';
@@ -927,7 +964,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get onboard_skip => 'Fanhånao';
 
   @override
-  String get onboard_choose_goal => 'Hafa i primet na intension-mu put hinemlo\'?';
+  String get onboard_choose_goal =>
+      'Hafa i primet na intension-mu put hinemlo\'?';
 
   @override
   String get onboard_goal_weight_loss => 'Sumen na Pineddong Peso';
@@ -951,13 +989,15 @@ class AppLocalizationsCh extends AppLocalizations {
   String get onboard_permissions_title => 'På\'go yan Inafekta gi Sistema';
 
   @override
-  String get onboard_permissions_sub => 'Na\'i akseso para i sinkronisasion na pas, ehersisiu, yan manma\'å\'ñao.';
+  String get onboard_permissions_sub =>
+      'Na\'i akseso para i sinkronisasion na pas, ehersisiu, yan manma\'å\'ñao.';
 
   @override
   String get onboard_plan_ready_title => 'Listo i Planun-mu!';
 
   @override
-  String get onboard_plan_ready_sub => 'In fa\'tinas un planu put nutrision yan hinemlo\' ni\' maolek yan para hagu.';
+  String get onboard_plan_ready_sub =>
+      'In fa\'tinas un planu put nutrision yan hinemlo\' ni\' maolek yan para hagu.';
 
   @override
   String get onboard_enter_bloomi => 'hålom gi Bloomi';
@@ -1041,10 +1081,12 @@ class AppLocalizationsCh extends AppLocalizations {
   String get home_unable_load => 'Ti siña ma\'a\'atan i dashboard';
 
   @override
-  String get home_health_permission_req => 'Manma nisisita i Påtten Health Connect';
+  String get home_health_permission_req =>
+      'Manma nisisita i Påtten Health Connect';
 
   @override
-  String get home_health_permission_desc => 'I Bloomi ha nisisita i Health Connect na permiso para u na\'guaha pas, i lina\'la\' i korason, yan u na\'sinkronisa i widget siha gi i gima\' gi i tiempon-ña.';
+  String get home_health_permission_desc =>
+      'I Bloomi ha nisisita i Health Connect na permiso para u na\'guaha pas, i lina\'la\' i korason, yan u na\'sinkronisa i widget siha gi i gima\' gi i tiempon-ña.';
 
   @override
   String get home_allow_health => 'Na\'i siñat i Health Connect';
@@ -1070,7 +1112,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get home_tap_water_tracker => 'Tap para i Tracker Hanom 💧';
 
   @override
-  String get home_water_goal_reached => 'Ma na\'setbe i minalago\'-mu kada diha 🎉';
+  String get home_water_goal_reached =>
+      'Ma na\'setbe i minalago\'-mu kada diha 🎉';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1081,7 +1124,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get home_details => 'Detåt siha';
 
   @override
-  String get home_upgrade_plan_desc => 'Na\'lå\'la\' para un na\'lå\'la\' i lina\'la\'-mu kada diha yan i planun AI';
+  String get home_upgrade_plan_desc =>
+      'Na\'lå\'la\' para un na\'lå\'la\' i lina\'la\'-mu kada diha yan i planun AI';
 
   @override
   String get home_unlock => 'Na\'lå\'la\' 👑';
@@ -1117,13 +1161,15 @@ class AppLocalizationsCh extends AppLocalizations {
   String get food_recipe_per_serving => 'Kada na Påtten Nutrision';
 
   @override
-  String get food_recipe_saved_toast => 'Ma na\'setbe i nengkanno\' ni\' ma fa\'tinas ginen i kustumbre!';
+  String get food_recipe_saved_toast =>
+      'Ma na\'setbe i nengkanno\' ni\' ma fa\'tinas ginen i kustumbre!';
 
   @override
   String get food_barcode_found => 'Ma sodda\' i prudukto!';
 
   @override
-  String get food_barcode_not_found_desc => 'Ti siña in sodda\' este na barcode gi i mababa na basen datos. Siña un addåpta este komo nengkanno\'.';
+  String get food_barcode_not_found_desc =>
+      'Ti siña in sodda\' este na barcode gi i mababa na basen datos. Siña un addåpta este komo nengkanno\'.';
 
   @override
   String get food_add_custom_btn => 'Na\'i Kustumbren Nengkanno\'';
@@ -1135,7 +1181,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get food_review_items => 'Ribisa i Ma\'ayek na Nengkanno\' siha';
 
   @override
-  String get food_review_hint => 'Na\'lå\'la\' i kantidå-ña pat na\'suha maseha hafa na kosas ni\' ti ma tungo\'';
+  String get food_review_hint =>
+      'Na\'lå\'la\' i kantidå-ña pat na\'suha maseha hafa na kosas ni\' ti ma tungo\'';
 
   @override
   String get food_log_selected => 'Log I Ma\'ayek na Nengkanno\' siha';
@@ -1147,13 +1194,16 @@ class AppLocalizationsCh extends AppLocalizations {
   String get food_recent_title => 'På\'go na Nengkanno\'';
 
   @override
-  String get food_no_favourites => 'Ti guaha nengkanno\' ni\' malago\'-hu på\'go. Gof ya-mu i nengkanno\' para un na\'setbe guini.';
+  String get food_no_favourites =>
+      'Ti guaha nengkanno\' ni\' malago\'-hu på\'go. Gof ya-mu i nengkanno\' para un na\'setbe guini.';
 
   @override
-  String get food_no_recents => 'Ti ma sodda\' i nuebu na nengkanno\' ni\' ma rikohi.';
+  String get food_no_recents =>
+      'Ti ma sodda\' i nuebu na nengkanno\' ni\' ma rikohi.';
 
   @override
-  String get food_nutrition_details_title => 'Detalles put i Nutrision kada diha';
+  String get food_nutrition_details_title =>
+      'Detalles put i Nutrision kada diha';
 
   @override
   String get food_macro_protein_label => 'Pineddong i Proteina';
@@ -1200,7 +1250,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get water_intake_history => 'I Hanom gi På\'go na Ha\'åni';
 
   @override
-  String get water_no_logs_today => 'Ti ma\'a\'atan i hanom på\'go na ha\'åni. Na\'fanhånom ya un laknos i boton ni\' para un addåpta!';
+  String get water_no_logs_today =>
+      'Ti ma\'a\'atan i hanom på\'go na ha\'åni. Na\'fanhånom ya un laknos i boton ni\' para un addåpta!';
 
   @override
   String get water_adjust_goal => 'Na\'lå\'la\' i Me\'nan-måmi kada diha';
@@ -1236,7 +1287,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get health_history_trends => 'I Manma\'pos na Manåmko\'';
 
   @override
-  String get health_sync_success => 'Ma sinkronisa i dañuyan na infotmasion put salut!';
+  String get health_sync_success =>
+      'Ma sinkronisa i dañuyan na infotmasion put salut!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1321,12 @@ class AppLocalizationsCh extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Dipattamenton Manma\'a\'atan yan Manma\'a\'atan';
+  String get health_devices_title =>
+      'Dipattamenton Manma\'a\'atan yan Manma\'a\'atan';
 
   @override
-  String get health_devices_desc => 'Mana\'guaha parehu na relo siha, fitness trackers, yan sensor siha put salut.';
+  String get health_devices_desc =>
+      'Mana\'guaha parehu na relo siha, fitness trackers, yan sensor siha put salut.';
 
   @override
   String get health_workout_editor_title => 'Na\'lå\'la\' i Ehersisio';
@@ -1329,7 +1383,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get profile_body_stats => 'Mididan Tataotao';
 
   @override
-  String get profile_app_preferences => 'I minalago\' yan i setbisio siha gi i app';
+  String get profile_app_preferences =>
+      'I minalago\' yan i setbisio siha gi i app';
 
   @override
   String get profile_edit_name_hint => 'I na\'an-mu';
@@ -1357,13 +1412,15 @@ class AppLocalizationsCh extends AppLocalizations {
   String get profile_gender_other => 'Otro / Ti malago\' yu\' hu sangani hao';
 
   @override
-  String get profile_activity_sedentary => 'Ti ma\'a\'atan (Ti meggai na ehersisiu)';
+  String get profile_activity_sedentary =>
+      'Ti ma\'a\'atan (Ti meggai na ehersisiu)';
 
   @override
   String get profile_activity_light => 'Ti gof aktibu (1-3 dihas/simana)';
 
   @override
-  String get profile_activity_moderate => 'Moderåt na Aktibu (3-5 dihas/simana)';
+  String get profile_activity_moderate =>
+      'Moderåt na Aktibu (3-5 dihas/simana)';
 
   @override
   String get profile_activity_very => 'Gof Aktibu (6-7 dihas/simana)';
@@ -1372,13 +1429,15 @@ class AppLocalizationsCh extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Inestotba i Bloomi tile yan i komplikasion gi i Wear OS na relo-mu para un li\'e\' i calories, hånom, yan i pas.';
+  String get settings_wear_os_desc =>
+      'Inestotba i Bloomi tile yan i komplikasion gi i Wear OS na relo-mu para un li\'e\' i calories, hånom, yan i pas.';
 
   @override
   String get settings_widgets_header => 'Android Widgets ni\' Manma\'usa';
 
   @override
-  String get settings_widgets_desc => 'Pin i widgets gi i tutuhon i dipattamenton-mu para i insigidas na inadelanta siha.';
+  String get settings_widgets_desc =>
+      'Pin i widgets gi i tutuhon i dipattamenton-mu para i insigidas na inadelanta siha.';
 
   @override
   String get settings_about_header => 'Put Bloomi';
@@ -1390,7 +1449,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get settings_about_build => 'Fa\'tinas 100';
 
   @override
-  String get settings_about_credits => 'Ma fa\'tinas yan inatan para i lina\'la\' ni\' manmaolek yan manmaolek.';
+  String get settings_about_credits =>
+      'Ma fa\'tinas yan inatan para i lina\'la\' ni\' manmaolek yan manmaolek.';
 
   @override
   String get settings_terms_header => 'Areklamento yan Kondision siha';
@@ -1402,7 +1462,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get settings_delete_header => 'Na\'suha i Kuenta yan i Dåta';
 
   @override
-  String get settings_delete_warning => 'Ti siña ma na\'suha este na aksion. Todu i nengkanno\'-mu, i ehersisiu-mu, i vitals-mu, yan i prugråma-mu para u ma na\'suha.';
+  String get settings_delete_warning =>
+      'Ti siña ma na\'suha este na aksion. Todu i nengkanno\'-mu, i ehersisiu-mu, i vitals-mu, yan i prugråma-mu para u ma na\'suha.';
 
   @override
   String get settings_delete_confirm_btn => 'Na\'suha para todu i tiempo';
@@ -1411,7 +1472,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get onboard_welcome_headline => 'Magof na matto gi Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Manma\'å\'ñao, manma\'å\'ñao na inatan i hinemlo\'-mu ni\' ma disidi gi todu i lina\'la-mu.';
+  String get onboard_welcome_tagline =>
+      'Manma\'å\'ñao, manma\'å\'ñao na inatan i hinemlo\'-mu ni\' ma disidi gi todu i lina\'la-mu.';
 
   @override
   String get onboard_step_about => 'Put Hågu';
@@ -1435,7 +1497,8 @@ class AppLocalizationsCh extends AppLocalizations {
   String get onboard_step_sensors_perm => 'Sensor i Kontador Pas';
 
   @override
-  String get onboard_notif_perm => 'Manma\'å\'ñao na Manma\'å\'ñao yan Notifikasion siha';
+  String get onboard_notif_perm =>
+      'Manma\'å\'ñao na Manma\'å\'ñao yan Notifikasion siha';
 
   @override
   String get onboard_camera_perm => 'Kamera (Barcode yan Food Scanner)';
@@ -1450,25 +1513,30 @@ class AppLocalizationsCh extends AppLocalizations {
   String get notif_channel_hydration_name => 'I Manma\'a\'ñao nu i Hidrasion';
 
   @override
-  String get notif_channel_hydration_desc => 'Manma\'å\'ñao na manma\'å\'ñao nu i hanom gi todu i ha\'åni';
+  String get notif_channel_hydration_desc =>
+      'Manma\'å\'ñao na manma\'å\'ñao nu i hanom gi todu i ha\'åni';
 
   @override
-  String get notif_channel_nutrition_name => 'Manma\'å\'ñao put i Nengkanno\' yan i Nutrision';
+  String get notif_channel_nutrition_name =>
+      'Manma\'å\'ñao put i Nengkanno\' yan i Nutrision';
 
   @override
-  String get notif_channel_nutrition_desc => 'Abisa put i amotsa, talo\'åni, yan sena';
+  String get notif_channel_nutrition_desc =>
+      'Abisa put i amotsa, talo\'åni, yan sena';
 
   @override
   String get notif_channel_steps_name => 'I mas impottånte na pas';
 
   @override
-  String get notif_channel_steps_desc => 'Silebrasion yanggen ma na\'setbe i inayek-ñiha kada diha';
+  String get notif_channel_steps_desc =>
+      'Silebrasion yanggen ma na\'setbe i inayek-ñiha kada diha';
 
   @override
   String get notif_channel_vitals_name => 'Che\'cho\' Salut yan Vitals';
 
   @override
-  String get notif_channel_vitals_desc => 'Manma\'å\'ñao put i peso yan i tiempon puengi';
+  String get notif_channel_vitals_desc =>
+      'Manma\'å\'ñao put i peso yan i tiempon puengi';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

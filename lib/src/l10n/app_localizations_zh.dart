@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -733,7 +734,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get devices_hub => '设备和智能手表中心';
 
   @override
-  String get devices_hub_sub => 'Health Connect、Galaxy Watch、Pixel Watch、Garmin';
+  String get devices_hub_sub =>
+      'Health Connect、Galaxy Watch、Pixel Watch、Garmin';
 
   @override
   String get surroundings_weather => '周围环境和天气';
@@ -1044,7 +1046,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get home_health_permission_req => '需要 Health Connect 许可';
 
   @override
-  String get home_health_permission_desc => 'Bloomi 需要 Health Connect 权限才能实时提取真实步数、心率并同步移动家庭小部件。';
+  String get home_health_permission_desc =>
+      'Bloomi 需要 Health Connect 权限才能实时提取真实步数、心率并同步移动家庭小部件。';
 
   @override
   String get home_allow_health => '允许 Health Connect';
@@ -1372,7 +1375,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS 配套应用程序';
 
   @override
-  String get settings_wear_os_desc => '在您的 Wear OS 手表上安装 Bloomi 磁贴和复杂功能，即可查看卡路里、水和步数。';
+  String get settings_wear_os_desc =>
+      '在您的 Wear OS 手表上安装 Bloomi 磁贴和复杂功能，即可查看卡路里、水和步数。';
 
   @override
   String get settings_widgets_header => '交互式 Android 小部件';
@@ -1493,7 +1497,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
 /// The translations for Chinese, as used in China (`zh_CN`).
 class AppLocalizationsZhCn extends AppLocalizationsZh {
-  AppLocalizationsZhCn(): super('zh_CN');
+  AppLocalizationsZhCn() : super('zh_CN');
 
   @override
   String get app_name => '布卢米';
@@ -2220,7 +2224,8 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
   String get devices_hub => '设备和智能手表中心';
 
   @override
-  String get devices_hub_sub => 'Health Connect、Galaxy Watch、Pixel Watch、Garmin';
+  String get devices_hub_sub =>
+      'Health Connect、Galaxy Watch、Pixel Watch、Garmin';
 
   @override
   String get surroundings_weather => '周围环境和天气';
@@ -2531,7 +2536,8 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
   String get home_health_permission_req => '需要 Health Connect 许可';
 
   @override
-  String get home_health_permission_desc => 'Bloomi 需要 Health Connect 权限才能实时提取真实步数、心率并同步移动家庭小部件。';
+  String get home_health_permission_desc =>
+      'Bloomi 需要 Health Connect 权限才能实时提取真实步数、心率并同步移动家庭小部件。';
 
   @override
   String get home_allow_health => '允许 Health Connect';
@@ -2859,7 +2865,8 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
   String get settings_wear_os_header => 'Wear OS 配套应用程序';
 
   @override
-  String get settings_wear_os_desc => '在您的 Wear OS 手表上安装 Bloomi 磁贴和复杂功能，即可查看卡路里、水和步数。';
+  String get settings_wear_os_desc =>
+      '在您的 Wear OS 手表上安装 Bloomi 磁贴和复杂功能，即可查看卡路里、水和步数。';
 
   @override
   String get settings_widgets_header => '交互式 Android 小部件';
@@ -2980,7 +2987,7 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
 class AppLocalizationsZhTw extends AppLocalizationsZh {
-  AppLocalizationsZhTw(): super('zh_TW');
+  AppLocalizationsZhTw() : super('zh_TW');
 
   @override
   String get app_name => '布魯米';
@@ -3707,7 +3714,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get devices_hub => '設備和智慧手錶中心';
 
   @override
-  String get devices_hub_sub => 'Health Connect、Galaxy Watch、Pixel Watch、Garmin';
+  String get devices_hub_sub =>
+      'Health Connect、Galaxy Watch、Pixel Watch、Garmin';
 
   @override
   String get surroundings_weather => '周圍環境和天氣';
@@ -4018,7 +4026,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get home_health_permission_req => '需要 Health Connect 許可';
 
   @override
-  String get home_health_permission_desc => 'Bloomi 需要 Health Connect 權限才能即時提取真實步數、心率並同步移動家庭小工具。';
+  String get home_health_permission_desc =>
+      'Bloomi 需要 Health Connect 權限才能即時提取真實步數、心率並同步移動家庭小工具。';
 
   @override
   String get home_allow_health => '允許 Health Connect';
@@ -4346,7 +4355,8 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get settings_wear_os_header => 'Wear OS 配對應用程式';
 
   @override
-  String get settings_wear_os_desc => '在您的 Wear OS 手錶上安裝 Bloomi 磁貼和複雜功能，即可查看卡路里、水和步數。';
+  String get settings_wear_os_desc =>
+      '在您的 Wear OS 手錶上安裝 Bloomi 磁貼和複雜功能，即可查看卡路里、水和步數。';
 
   @override
   String get settings_widgets_header => '互動式 Android 小工具';

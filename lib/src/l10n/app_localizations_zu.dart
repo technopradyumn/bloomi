@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get home_insights_title => 'Imibono Yanamuhla';
 
   @override
-  String get home_quote => 'Izinketho ezincane ezinempilo zidala izinguquko eziqhakazayo.';
+  String get home_quote =>
+      'Izinketho ezincane ezinempilo zidala izinguquko eziqhakazayo.';
 
   @override
   String get home_ai_coach_tip => 'Umqeqeshi we-Bloomi AI';
@@ -355,13 +357,15 @@ class AppLocalizationsZu extends AppLocalizations {
   String get food_total_calories => 'Amakhalori Aphelele';
 
   @override
-  String get food_empty_meal => 'Akukho kudla okufakiwe kulokhu kudla okwamanje';
+  String get food_empty_meal =>
+      'Akukho kudla okufakiwe kulokhu kudla okwamanje';
 
   @override
   String get food_empty_diary => 'Akukho ukudla okufakiwe kwalolu suku';
 
   @override
-  String get food_log_first_meal => 'Thepha + ukuze ungene ekudleni kwakho kokuqala okumnandi';
+  String get food_log_first_meal =>
+      'Thepha + ukuze ungene ekudleni kwakho kokuqala okumnandi';
 
   @override
   String get food_quick_add => 'Engeza Ngokushesha';
@@ -388,7 +392,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get food_macro_summary => 'Ukuhlukaniswa Kwemacronutrient';
 
   @override
-  String get food_delete_meal_confirm => 'Uqinisekile ukuthi ufuna ukususa le nto?';
+  String get food_delete_meal_confirm =>
+      'Uqinisekile ukuthi ufuna ukususa le nto?';
 
   @override
   String get food_item_deleted => 'Into yokudla isusiwe';
@@ -429,13 +434,15 @@ class AppLocalizationsZu extends AppLocalizations {
   String get barcode_title => 'Iskena sebhakhodi';
 
   @override
-  String get barcode_align => 'Qondanisa ibhakhodi ngaphakathi kohlaka lwekhamera';
+  String get barcode_align =>
+      'Qondanisa ibhakhodi ngaphakathi kohlaka lwekhamera';
 
   @override
   String get barcode_not_found => 'Umkhiqizo awutholakali kusizindalwazi';
 
   @override
-  String get barcode_premium_feature => 'Ukuskena ibhakhodi kuyatholakala nge-Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Ukuskena ibhakhodi kuyatholakala nge-Bloomi Pro';
 
   @override
   String get camera_title => 'Iskena Sokudla se-AI';
@@ -498,7 +505,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get water_custom_amount => 'Inani Ngokwezifiso';
 
   @override
-  String get water_reminder_tip => 'Phuza amanzi njalo usuku lonke ukuze uthole amandla.';
+  String get water_reminder_tip =>
+      'Phuza amanzi njalo usuku lonke ukuze uthole amandla.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -616,7 +624,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get plan_coach_advice => 'Izincomo Zomqeqeshi we-Bloomi AI';
 
   @override
-  String get plan_generated_title => 'Isheduli Yansuku zonke Eyenziwe Ngezifiso';
+  String get plan_generated_title =>
+      'Isheduli Yansuku zonke Eyenziwe Ngezifiso';
 
   @override
   String get profile_title => 'Iphrofayela';
@@ -667,64 +676,75 @@ class AppLocalizationsZu extends AppLocalizations {
   String get appearance_theme => 'Ukubukeka Netimu';
 
   @override
-  String get appearance_theme_sub => 'Okumnyama, Okukhanyayo, Imodi Yesistimu Nezinketho Zasemuva Lohlelo Lokusebenza';
+  String get appearance_theme_sub =>
+      'Okumnyama, Okukhanyayo, Imodi Yesistimu Nezinketho Zasemuva Lohlelo Lokusebenza';
 
   @override
   String get permissions => 'Izimvume Nokufinyelela Kwesistimu';
 
   @override
-  String get permissions_sub => 'I-Health Connect, Izinzwa zesinyathelo, i-GPS, Izaziso nekhamera';
+  String get permissions_sub =>
+      'I-Health Connect, Izinzwa zesinyathelo, i-GPS, Izaziso nekhamera';
 
   @override
   String get reminders_notifications => 'Izikhumbuzi Nezaziso';
 
   @override
-  String get reminders_sub => 'Izikhathi zokudla, amanzi, ukungena kwesisindo nesikhathi sokulala';
+  String get reminders_sub =>
+      'Izikhathi zokudla, amanzi, ukungena kwesisindo nesikhathi sokulala';
 
   @override
   String get units_of_measurement => 'Amayunithi Wokulinganisa';
 
   @override
-  String get units_sub => 'I-Metric (kg, cm, ml, km) noma i-Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'I-Metric (kg, cm, ml, km) noma i-Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Ulimi Lokusebenza';
 
   @override
-  String get language_sub => 'IsiNgisi, isi-हिन्दी (isi-Hindi), isi-Hinglish kanye nezilimi zomhlaba ezingu-195+';
+  String get language_sub =>
+      'IsiNgisi, isi-हिन्दी (isi-Hindi), isi-Hinglish kanye nezilimi zomhlaba ezingu-195+';
 
   @override
   String get home_screen_widgets => 'Amawijethi esikrini sasekhaya';
 
   @override
-  String get widgets_sub => 'Amawijethi e-Android abukhoma: Ihabhu, Izinyathelo, Amanzi, Ukudla Okunempilo & I-Mascot';
+  String get widgets_sub =>
+      'Amawijethi e-Android abukhoma: Ihabhu, Izinyathelo, Amanzi, Ukudla Okunempilo & I-Mascot';
 
   @override
   String get wear_os_watch_app => 'I-Wear OS Watch App';
 
   @override
-  String get wear_os_sub => 'Umngane we-Smartwatch, amathayili, izinkinga nokubalulekile okubukhoma';
+  String get wear_os_sub =>
+      'Umngane we-Smartwatch, amathayili, izinkinga nokubalulekile okubukhoma';
 
   @override
   String get goals_wellness => 'IMIGOMO NEMINININGWANE YEMPILO';
 
   @override
-  String get nutrition_targets => 'Okuqondisiwe Kokondleka Nokuhlukaniswa Okukhulu';
+  String get nutrition_targets =>
+      'Okuqondisiwe Kokondleka Nokuhlukaniswa Okukhulu';
 
   @override
-  String get nutrition_targets_sub => 'Umgomo wekhalori, amaprotheni, ama-carbs, amafutha namanzi';
+  String get nutrition_targets_sub =>
+      'Umgomo wekhalori, amaprotheni, ama-carbs, amafutha namanzi';
 
   @override
   String get weekly_recap => 'I-Weekly Wellness Recap';
 
   @override
-  String get weekly_recap_sub => 'Isilinganiso sekhalori sezinsuku ezingu-7, isilinganiso esikhulu nosuku oluhle kakhulu';
+  String get weekly_recap_sub =>
+      'Isilinganiso sekhalori sezinsuku ezingu-7, isilinganiso esikhulu nosuku oluhle kakhulu';
 
   @override
   String get streaks_milestones => 'Ama-Streaks & Milestones';
 
   @override
-  String get streaks_sub => 'I-blossom streak esebenzayo, amabheji nezimpumelelo';
+  String get streaks_sub =>
+      'I-blossom streak esebenzayo, amabheji nezimpumelelo';
 
   @override
   String get connected_devices => 'AMADIVAYISI AXHUNYIWE NE-ECOSYSTEM';
@@ -733,19 +753,22 @@ class AppLocalizationsZu extends AppLocalizations {
   String get devices_hub => 'Amadivayisi ne-Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'I-Health Connect, i-Galaxy Watch, i-Pixel Watch, i-Garmin';
+  String get devices_hub_sub =>
+      'I-Health Connect, i-Galaxy Watch, i-Pixel Watch, i-Garmin';
 
   @override
   String get surroundings_weather => 'Okuzungezile & Isimo Sezulu';
 
   @override
-  String get surroundings_sub => 'Ikhwalithi yomoya (AQI), inkomba ye-UV kanye namathiphu okushintshashintsha kwesimo sezulu';
+  String get surroundings_sub =>
+      'Ikhwalithi yomoya (AQI), inkomba ye-UV kanye namathiphu okushintshashintsha kwesimo sezulu';
 
   @override
   String get bloomi_pro => 'Ukubhaliswa kwe-Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Umqeqeshi Wokuhlela we-AI, amawijethi esikrini sasekhaya angu-5 nokulandelela okubalulekile';
+  String get bloomi_pro_sub =>
+      'Umqeqeshi Wokuhlela we-AI, amawijethi esikrini sasekhaya angu-5 nokulandelela okubalulekile';
 
   @override
   String get about_security => 'MAYELANA NOKUPHEPHA';
@@ -760,22 +783,26 @@ class AppLocalizationsZu extends AppLocalizations {
   String get privacy_policy => 'Inqubomgomo Yobumfihlo';
 
   @override
-  String get privacy_policy_sub => 'Okungaxhunyiwe ku-inthanethi kuqala, ukwakheka kwedatha ekudivayisi';
+  String get privacy_policy_sub =>
+      'Okungaxhunyiwe ku-inthanethi kuqala, ukwakheka kwedatha ekudivayisi';
 
   @override
   String get terms_conditions => 'Imigomo Nemibandela';
 
   @override
-  String get terms_conditions_sub => 'Imigomo yesevisi nemihlahlandlela yezempilo';
+  String get terms_conditions_sub =>
+      'Imigomo yesevisi nemihlahlandlela yezempilo';
 
   @override
   String get delete_account => 'Susa i-akhawunti nedatha';
 
   @override
-  String get delete_account_sub => 'Sula ngokungenakulungiseka idatha yendawo ye-SQLite nezipele zamafu';
+  String get delete_account_sub =>
+      'Sula ngokungenakulungiseka idatha yendawo ye-SQLite nezipele zamafu';
 
   @override
-  String get healthy_habits => 'Yakha imikhuba emnene, yokuphila kahle ehlala njalo';
+  String get healthy_habits =>
+      'Yakha imikhuba emnene, yokuphila kahle ehlala njalo';
 
   @override
   String get all_logs => 'Idatha Yami Elandelwayo Namalogi';
@@ -790,7 +817,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get no_matching_languages => 'Azikho izilimi ezifanayo ezitholiwe';
 
   @override
-  String get try_searching => 'Zama ukusesha ngeskripthi somdabu noma isipelingi sesiNgisi';
+  String get try_searching =>
+      'Zama ukusesha ngeskripthi somdabu noma isipelingi sesiNgisi';
 
   @override
   String get partially_translated => 'Ihunyushwe ngokwengxenye';
@@ -819,7 +847,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get surroundings_humidity => 'Umswakama';
 
   @override
-  String get surroundings_hydration_advice => 'Hlala unamanzi amaningi esimweni sezulu samanje.';
+  String get surroundings_hydration_advice =>
+      'Hlala unamanzi amaningi esimweni sezulu samanje.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +944,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get onboard_welcome => 'Siyakwamukela ku-Bloomi';
 
   @override
-  String get onboard_sub => 'Umngane wakho wezempilo nokudla okunobungane, okungaxhunyiwe ku-inthanethi.';
+  String get onboard_sub =>
+      'Umngane wakho wezempilo nokudla okunobungane, okungaxhunyiwe ku-inthanethi.';
 
   @override
   String get onboard_get_started => 'Qalisa';
@@ -927,7 +957,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get onboard_skip => 'Yeqa';
 
   @override
-  String get onboard_choose_goal => 'Iyini inhloso yakho eyinhloko yokuphila kahle?';
+  String get onboard_choose_goal =>
+      'Iyini inhloso yakho eyinhloko yokuphila kahle?';
 
   @override
   String get onboard_goal_weight_loss => 'Ukuncipha Kwesisindo Emnene';
@@ -951,13 +982,16 @@ class AppLocalizationsZu extends AppLocalizations {
   String get onboard_permissions_title => 'Izimvume Nokufinyelela Kwesistimu';
 
   @override
-  String get onboard_permissions_sub => 'Nikeza ukufinyelela ezinyathelweni zokuvumelanisa, ukujima, nezikhumbuzi.';
+  String get onboard_permissions_sub =>
+      'Nikeza ukufinyelela ezinyathelweni zokuvumelanisa, ukujima, nezikhumbuzi.';
 
   @override
-  String get onboard_plan_ready_title => 'Uhlelo Lwakho Ngokwezifiso Lulungile!';
+  String get onboard_plan_ready_title =>
+      'Uhlelo Lwakho Ngokwezifiso Lulungile!';
 
   @override
-  String get onboard_plan_ready_sub => 'Sikwenzele umhlahlandlela omnene, owenziwe ngezifiso kanye nokuphila kahle ngenxa yakho.';
+  String get onboard_plan_ready_sub =>
+      'Sikwenzele umhlahlandlela omnene, owenziwe ngezifiso kanye nokuphila kahle ngenxa yakho.';
 
   @override
   String get onboard_enter_bloomi => 'Ngena eBloomi';
@@ -1041,10 +1075,12 @@ class AppLocalizationsZu extends AppLocalizations {
   String get home_unable_load => 'Ayikwazi ukulayisha ideshibhodi';
 
   @override
-  String get home_health_permission_req => 'Kudingeka Imvume Yokuxhumana Kwezempilo';
+  String get home_health_permission_req =>
+      'Kudingeka Imvume Yokuxhumana Kwezempilo';
 
   @override
-  String get home_health_permission_desc => 'I-Bloomi idinga imvume ye-Health Connect ukuze idonse izinyathelo zangempela, ukushaya kwenhliziyo, nokuvumelanisa amawijethi asekhaya eselula ngesikhathi sangempela.';
+  String get home_health_permission_desc =>
+      'I-Bloomi idinga imvume ye-Health Connect ukuze idonse izinyathelo zangempela, ukushaya kwenhliziyo, nokuvumelanisa amawijethi asekhaya eselula ngesikhathi sangempela.';
 
   @override
   String get home_allow_health => 'Vumela i-Health Connect';
@@ -1081,7 +1117,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get home_details => 'Imininingwane';
 
   @override
-  String get home_upgrade_plan_desc => 'Thuthukisa ukuze uvule okuhlosiwe komuntu siqu kwansuku zonke nohlelo lwe-AI';
+  String get home_upgrade_plan_desc =>
+      'Thuthukisa ukuze uvule okuhlosiwe komuntu siqu kwansuku zonke nohlelo lwe-AI';
 
   @override
   String get home_unlock => 'Vula 👑';
@@ -1117,13 +1154,15 @@ class AppLocalizationsZu extends AppLocalizations {
   String get food_recipe_per_serving => 'Ngokusebenzisa Ukudla Okunempilo';
 
   @override
-  String get food_recipe_saved_toast => 'Ukudla kwangokwezifiso kulondolozwe ngempumelelo!';
+  String get food_recipe_saved_toast =>
+      'Ukudla kwangokwezifiso kulondolozwe ngempumelelo!';
 
   @override
   String get food_barcode_found => 'Umkhiqizo Utholakele!';
 
   @override
-  String get food_barcode_not_found_desc => 'Asikwazanga ukuthola le bhakhodi kusizindalwazi esivulekile. Ungakwengeza njengokudla kwangokwezifiso.';
+  String get food_barcode_not_found_desc =>
+      'Asikwazanga ukuthola le bhakhodi kusizindalwazi esivulekile. Ungakwengeza njengokudla kwangokwezifiso.';
 
   @override
   String get food_add_custom_btn => 'Engeza Ukudla Ngokwezifiso';
@@ -1135,7 +1174,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get food_review_items => 'Buyekeza Ukudla Okutholiwe';
 
   @override
-  String get food_review_hint => 'Lungisa amanani noma susa noma iyiphi into engaziwa';
+  String get food_review_hint =>
+      'Lungisa amanani noma susa noma iyiphi into engaziwa';
 
   @override
   String get food_log_selected => 'Ngena Ukudla Okukhethiwe';
@@ -1147,7 +1187,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get food_recent_title => 'Ukudla Kwakamuva';
 
   @override
-  String get food_no_favourites => 'Akukho ukudla okuyintandokazi okwamanje. Thepha inhliziyo kunoma yikuphi ukudla ukuze ulondoloze lapha.';
+  String get food_no_favourites =>
+      'Akukho ukudla okuyintandokazi okwamanje. Thepha inhliziyo kunoma yikuphi ukudla ukuze ulondoloze lapha.';
 
   @override
   String get food_no_recents => 'Akukho ukudla okufakwe kamuva okutholakele.';
@@ -1200,7 +1241,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get water_intake_history => 'Izigodo Zamanzi Zanamuhla';
 
   @override
-  String get water_no_logs_today => 'Awekho amanzi afakiwe okwamanje. Hydrate bese ucindezela inkinobho engeza ngokushesha!';
+  String get water_no_logs_today =>
+      'Awekho amanzi afakiwe okwamanje. Hydrate bese ucindezela inkinobho engeza ngokushesha!';
 
   @override
   String get water_adjust_goal => 'Lungisa Umgomo Wansuku zonke';
@@ -1236,7 +1278,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get health_history_trends => 'Amathrendi Omlando';
 
   @override
-  String get health_sync_success => 'Idatha yezempilo ivunyelaniswe ngempumelelo!';
+  String get health_sync_success =>
+      'Idatha yezempilo ivunyelaniswe ngempumelelo!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1315,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get health_devices_title => 'Amadivayisi Axhunyiwe Nokugqokekayo';
 
   @override
-  String get health_devices_desc => 'Phatha amawashi ahlakaniphile abhanqiwe, izilandeleli zokufaneleka, nezinzwa zezempilo.';
+  String get health_devices_desc =>
+      'Phatha amawashi ahlakaniphile abhanqiwe, izilandeleli zokufaneleka, nezinzwa zezempilo.';
 
   @override
   String get health_workout_editor_title => 'Hlela Ukujima';
@@ -1290,7 +1334,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get health_workout_date_label => 'Idethi nesikhathi';
 
   @override
-  String get plan_daily_wellness_roadmap => 'Umhlahlandlela Wakho Owenziwe Ngokwakho';
+  String get plan_daily_wellness_roadmap =>
+      'Umhlahlandlela Wakho Owenziwe Ngokwakho';
 
   @override
   String get plan_morning_routine => 'Umjikelezo Wasekuseni';
@@ -1329,7 +1374,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get profile_body_stats => 'Izilinganiso Zomzimba';
 
   @override
-  String get profile_app_preferences => 'Izintandokazi nezilungiselelo zohlelo lokusebenza';
+  String get profile_app_preferences =>
+      'Izintandokazi nezilungiselelo zohlelo lokusebenza';
 
   @override
   String get profile_edit_name_hint => 'Igama lakho';
@@ -1357,28 +1403,34 @@ class AppLocalizationsZu extends AppLocalizations {
   String get profile_gender_other => 'Okunye / Khetha ukungasho';
 
   @override
-  String get profile_activity_sedentary => 'I-Sedentary (Kancane noma ukungazivocavoci)';
+  String get profile_activity_sedentary =>
+      'I-Sedentary (Kancane noma ukungazivocavoci)';
 
   @override
-  String get profile_activity_light => 'Isebenza Kancane (izinsuku ezingu-1-3/isonto)';
+  String get profile_activity_light =>
+      'Isebenza Kancane (izinsuku ezingu-1-3/isonto)';
 
   @override
-  String get profile_activity_moderate => 'Isebenza Ngokumaphakathi (izinsuku ezi-3-5/isonto)';
+  String get profile_activity_moderate =>
+      'Isebenza Ngokumaphakathi (izinsuku ezi-3-5/isonto)';
 
   @override
-  String get profile_activity_very => 'Isebenza Kakhulu (izinsuku ezingu-6-7/isonto)';
+  String get profile_activity_very =>
+      'Isebenza Kakhulu (izinsuku ezingu-6-7/isonto)';
 
   @override
   String get settings_wear_os_header => 'Gqoka i-OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Faka ithayela le-Bloomi kanye nenkinga ewashini lakho le-Wear OS ukuze ubuke amakhalori, amanzi, nezinyathelo.';
+  String get settings_wear_os_desc =>
+      'Faka ithayela le-Bloomi kanye nenkinga ewashini lakho le-Wear OS ukuze ubuke amakhalori, amanzi, nezinyathelo.';
 
   @override
   String get settings_widgets_header => 'Amawijethi e-Android asebenzayo';
 
   @override
-  String get settings_widgets_desc => 'Phina amawijethi esikhathi sangempela esikrinini sasekhaya sedivayisi yakho ukuze uthole izibuyekezo ezisheshayo.';
+  String get settings_widgets_desc =>
+      'Phina amawijethi esikhathi sangempela esikrinini sasekhaya sedivayisi yakho ukuze uthole izibuyekezo ezisheshayo.';
 
   @override
   String get settings_about_header => 'Mayelana neBloomi';
@@ -1390,7 +1442,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get settings_about_build => 'Yakha i-100';
 
   @override
-  String get settings_about_credits => 'Iklanywe ngokunakekela ukuphila okunengqondo, okunempilo.';
+  String get settings_about_credits =>
+      'Iklanywe ngokunakekela ukuphila okunengqondo, okunempilo.';
 
   @override
   String get settings_terms_header => 'Imigomo Nemibandela';
@@ -1402,7 +1455,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get settings_delete_header => 'Susa i-akhawunti nedatha';
 
   @override
-  String get settings_delete_warning => 'Lesi senzo asikwazi ukuhlehliswa. Konke ukudla kwakho, ukujima, okubalulekile, nephrofayela kuzosuswa unomphela.';
+  String get settings_delete_warning =>
+      'Lesi senzo asikwazi ukuhlehliswa. Konke ukudla kwakho, ukujima, okubalulekile, nephrofayela kuzosuswa unomphela.';
 
   @override
   String get settings_delete_confirm_btn => 'Susa Unomphela';
@@ -1411,7 +1465,8 @@ class AppLocalizationsZu extends AppLocalizations {
   String get onboard_welcome_headline => 'Siyakwamukela ku-Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Ukulandelela ukuphila kahle okuthambile okuklanyelwe ukuphila kwakho konke.';
+  String get onboard_welcome_tagline =>
+      'Ukulandelela ukuphila kahle okuthambile okuklanyelwe ukuphila kwakho konke.';
 
   @override
   String get onboard_step_about => 'Mayelana Nawe';
@@ -1450,25 +1505,30 @@ class AppLocalizationsZu extends AppLocalizations {
   String get notif_channel_hydration_name => 'I-Hydration Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Izikhumbuzi zamanzi athambile usuku lonke';
+  String get notif_channel_hydration_desc =>
+      'Izikhumbuzi zamanzi athambile usuku lonke';
 
   @override
-  String get notif_channel_nutrition_name => 'Izikhumbuzo Zokudla Nokudla Okunomsoco';
+  String get notif_channel_nutrition_name =>
+      'Izikhumbuzo Zokudla Nokudla Okunomsoco';
 
   @override
-  String get notif_channel_nutrition_desc => 'Izaziso zesikhumbuzo sasekuseni, sasemini nesakusihlwa';
+  String get notif_channel_nutrition_desc =>
+      'Izaziso zesikhumbuzo sasekuseni, sasemini nesakusihlwa';
 
   @override
   String get notif_channel_steps_name => 'Step Milestones';
 
   @override
-  String get notif_channel_steps_desc => 'Imigubho lapho ufinyelela impokophelo yezinyathelo zansuku zonke';
+  String get notif_channel_steps_desc =>
+      'Imigubho lapho ufinyelela impokophelo yezinyathelo zansuku zonke';
 
   @override
   String get notif_channel_vitals_name => 'Ukuhlolwa Kwezempilo Nokubalulekile';
 
   @override
-  String get notif_channel_vitals_desc => 'Izikhumbuzi zokuphefumula phansi ngesisindo nesikhathi sokulala';
+  String get notif_channel_vitals_desc =>
+      'Izikhumbuzi zokuphefumula phansi ngesisindo nesikhathi sokulala';
 
   @override
   String get notif_action_log_water => '💧 Ilogi +250ml';

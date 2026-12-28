@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get offline => 'Moda Offline';
 
   @override
-  String get offline_sub => 'Gava ku ji nû ve were girêdan dê guheztin hevdeng bibin';
+  String get offline_sub =>
+      'Gava ku ji nû ve were girêdan dê guheztin hevdeng bibin';
 
   @override
   String get undo => 'Undo';
@@ -301,7 +303,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get home_insights_title => 'Nêrînên Îro';
 
   @override
-  String get home_quote => 'Vebijarkên piçûk ên tendurist veguherînên kulîlk çêdikin.';
+  String get home_quote =>
+      'Vebijarkên piçûk ên tendurist veguherînên kulîlk çêdikin.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -355,13 +358,15 @@ class AppLocalizationsKu extends AppLocalizations {
   String get food_total_calories => 'Tevahiya Kalorî';
 
   @override
-  String get food_empty_meal => 'Ji bo vê xwarinê hêj tu xwarin nehatiye tomarkirin';
+  String get food_empty_meal =>
+      'Ji bo vê xwarinê hêj tu xwarin nehatiye tomarkirin';
 
   @override
   String get food_empty_diary => 'Ji bo vê rojê xwarin nehat tomarkirin';
 
   @override
-  String get food_log_first_meal => 'Bikirtînin + da ku yekem xwarina xweya xweş têkevin';
+  String get food_log_first_meal =>
+      'Bikirtînin + da ku yekem xwarina xweya xweş têkevin';
 
   @override
   String get food_quick_add => 'Zû Zêdekirin';
@@ -388,7 +393,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get food_macro_summary => 'Dabeşkirina Macronutrient';
 
   @override
-  String get food_delete_meal_confirm => 'Ma tu bi rastî dixwazî vê babetê jê bikî?';
+  String get food_delete_meal_confirm =>
+      'Ma tu bi rastî dixwazî vê babetê jê bikî?';
 
   @override
   String get food_item_deleted => 'Xwarinê hate rakirin';
@@ -429,13 +435,15 @@ class AppLocalizationsKu extends AppLocalizations {
   String get barcode_title => 'Barcode Scanner';
 
   @override
-  String get barcode_align => 'Barkodê di hundurê çarçoweya kamerayê de berhev bikin';
+  String get barcode_align =>
+      'Barkodê di hundurê çarçoweya kamerayê de berhev bikin';
 
   @override
   String get barcode_not_found => 'Hilber di databasê de nehat dîtin';
 
   @override
-  String get barcode_premium_feature => 'Skanandina barkodê bi Bloomi Pro re heye';
+  String get barcode_premium_feature =>
+      'Skanandina barkodê bi Bloomi Pro re heye';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -498,7 +506,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get water_custom_amount => 'Mîqdara Custom';
 
   @override
-  String get water_reminder_tip => 'Ji bo enerjiya domdar, di nav rojê de bi rêkûpêk avê vexwin.';
+  String get water_reminder_tip =>
+      'Ji bo enerjiya domdar, di nav rojê de bi rêkûpêk avê vexwin.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +676,50 @@ class AppLocalizationsKu extends AppLocalizations {
   String get appearance_theme => 'Xuyabûn & Mijar';
 
   @override
-  String get appearance_theme_sub => 'Tarî, Ronahî, Moda Pergalê & Vebijarkên Paşîna Serlêdanê';
+  String get appearance_theme_sub =>
+      'Tarî, Ronahî, Moda Pergalê & Vebijarkên Paşîna Serlêdanê';
 
   @override
   String get permissions => 'Destûr û Gihîştina Pergalê';
 
   @override
-  String get permissions_sub => 'Têkiliya Tenduristî, Sensorên Gav, GPS, Notification & Kamera';
+  String get permissions_sub =>
+      'Têkiliya Tenduristî, Sensorên Gav, GPS, Notification & Kamera';
 
   @override
   String get reminders_notifications => 'Bîranîn & Agahdarî';
 
   @override
-  String get reminders_sub => 'Demên xwarinê, av, kontrolkirina giraniyê û bîranînên dema razanê';
+  String get reminders_sub =>
+      'Demên xwarinê, av, kontrolkirina giraniyê û bîranînên dema razanê';
 
   @override
   String get units_of_measurement => 'Yekîneyên Pîvan';
 
   @override
-  String get units_sub => 'Metrîk (kg, cm, ml, km) an Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrîk (kg, cm, ml, km) an Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Ziman App';
 
   @override
-  String get language_sub => 'Îngilîzî, हिन्दी (Hindî), Hinglish & 195+ zimanên cîhanî';
+  String get language_sub =>
+      'Îngilîzî, हिन्दी (Hindî), Hinglish & 195+ zimanên cîhanî';
 
   @override
   String get home_screen_widgets => 'Widgets Screen Home';
 
   @override
-  String get widgets_sub => 'Widgetên zindî yên Android: Hub, Gav, Av, Xwarin & Mascot';
+  String get widgets_sub =>
+      'Widgetên zindî yên Android: Hub, Gav, Av, Xwarin & Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear App Watch OS';
 
   @override
-  String get wear_os_sub => 'Hevala Smartwatch, çîp, tevlihevî û girîngiyên zindî';
+  String get wear_os_sub =>
+      'Hevala Smartwatch, çîp, tevlihevî û girîngiyên zindî';
 
   @override
   String get goals_wellness => 'ARMANC Û NÎŞANÊN XWEŞIYÊ';
@@ -712,13 +728,15 @@ class AppLocalizationsKu extends AppLocalizations {
   String get nutrition_targets => 'Armancên Xwarinê & Parçebûna Makro';
 
   @override
-  String get nutrition_targets_sub => 'Armanca kalorî, proteîn, karbohîdartan, rûn û avê';
+  String get nutrition_targets_sub =>
+      'Armanca kalorî, proteîn, karbohîdartan, rûn û avê';
 
   @override
   String get weekly_recap => 'Wexly Wellness Recap';
 
   @override
-  String get weekly_recap_sub => 'Naveroka kaloriya 7-roj, rêjeya makro & roja çêtirîn';
+  String get weekly_recap_sub =>
+      'Naveroka kaloriya 7-roj, rêjeya makro & roja çêtirîn';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones';
@@ -733,19 +751,22 @@ class AppLocalizationsKu extends AppLocalizations {
   String get devices_hub => 'Amûr & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Derdor & Weather';
 
   @override
-  String get surroundings_sub => 'Qalîteya hewayê (AQI), index UV & serişteyên hîdrokirina hewayê';
+  String get surroundings_sub =>
+      'Qalîteya hewayê (AQI), index UV & serişteyên hîdrokirina hewayê';
 
   @override
   String get bloomi_pro => 'Abonetiya Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 widgetên ekrana malê & şopandina girîng';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 widgetên ekrana malê & şopandina girîng';
 
   @override
   String get about_security => 'DERBARÊ & EWLEHIYÊ';
@@ -772,7 +793,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get delete_account => 'Hesab & Daneyên jêbirin';
 
   @override
-  String get delete_account_sub => 'Daneyên herêmî yên SQLite û paşvekêşên ewr bi rengek bêveger jêbirin';
+  String get delete_account_sub =>
+      'Daneyên herêmî yên SQLite û paşvekêşên ewr bi rengek bêveger jêbirin';
 
   @override
   String get healthy_habits => 'Adetên saxlemiya nerm û domdar ava bikin';
@@ -790,7 +812,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get no_matching_languages => 'Zimanên lihevhatî nehatin dîtin';
 
   @override
-  String get try_searching => 'Bi tîpa xwemalî an rastnivîsa Englishngilîzî biceribînin';
+  String get try_searching =>
+      'Bi tîpa xwemalî an rastnivîsa Englishngilîzî biceribînin';
 
   @override
   String get partially_translated => 'Qismî hatiye wergerandin';
@@ -819,7 +842,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get surroundings_humidity => 'Humidity';
 
   @override
-  String get surroundings_hydration_advice => 'Di şert û mercên hewaya heyî de baş hîdrote bimînin.';
+  String get surroundings_hydration_advice =>
+      'Di şert û mercên hewaya heyî de baş hîdrote bimînin.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +939,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get onboard_welcome => 'Hûn bi xêr hatin Bloomi';
 
   @override
-  String get onboard_sub => 'Hevalê weya heval, negirêdayî-yekemîn tenduristî û xwarinê.';
+  String get onboard_sub =>
+      'Hevalê weya heval, negirêdayî-yekemîn tenduristî û xwarinê.';
 
   @override
   String get onboard_get_started => 'Dest pê bike';
@@ -951,13 +976,15 @@ class AppLocalizationsKu extends AppLocalizations {
   String get onboard_permissions_title => 'Destûr û Gihîştina Pergalê';
 
   @override
-  String get onboard_permissions_sub => 'Gihîştina gavên hevdemkirinê, xebat û bîranînan bidin.';
+  String get onboard_permissions_sub =>
+      'Gihîştina gavên hevdemkirinê, xebat û bîranînan bidin.';
 
   @override
   String get onboard_plan_ready_title => 'Plana weya xwerû amade ye!';
 
   @override
-  String get onboard_plan_ready_sub => 'Me tenê ji bo we nexşeyek nerm, kesane ya xwarin û başbûnê çêkir.';
+  String get onboard_plan_ready_sub =>
+      'Me tenê ji bo we nexşeyek nerm, kesane ya xwarin û başbûnê çêkir.';
 
   @override
   String get onboard_enter_bloomi => 'Têkeve Bloomi';
@@ -1041,10 +1068,12 @@ class AppLocalizationsKu extends AppLocalizations {
   String get home_unable_load => 'Nikare dashboardê bar bike';
 
   @override
-  String get home_health_permission_req => 'Destûra Têkiliya Tenduristiyê Pêdivî ye';
+  String get home_health_permission_req =>
+      'Destûra Têkiliya Tenduristiyê Pêdivî ye';
 
   @override
-  String get home_health_permission_desc => 'Bloomi destûra Health Connect hewce dike ku gavên rastîn, rêjeya dil, û widgetên xaniyê desta di demek rast de hevdeng bike.';
+  String get home_health_permission_desc =>
+      'Bloomi destûra Health Connect hewce dike ku gavên rastîn, rêjeya dil, û widgetên xaniyê desta di demek rast de hevdeng bike.';
 
   @override
   String get home_allow_health => 'Destûrê bide Têkiliya Tenduristiyê';
@@ -1081,7 +1110,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get home_details => 'Details';
 
   @override
-  String get home_upgrade_plan_desc => 'Nûve bikin da ku armancên rojane yên kesane û plansaziya AI-ê vekin';
+  String get home_upgrade_plan_desc =>
+      'Nûve bikin da ku armancên rojane yên kesane û plansaziya AI-ê vekin';
 
   @override
   String get home_unlock => '👑 vekin';
@@ -1123,7 +1153,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get food_barcode_found => 'Product Found!';
 
   @override
-  String get food_barcode_not_found_desc => 'Me nikaribû vê barkodê di databasa vekirî de bibîne. Hûn dikarin wê wekî xwarinek xwerû lê zêde bikin.';
+  String get food_barcode_not_found_desc =>
+      'Me nikaribû vê barkodê di databasa vekirî de bibîne. Hûn dikarin wê wekî xwarinek xwerû lê zêde bikin.';
 
   @override
   String get food_add_custom_btn => 'Xwarina Xweser lê zêde bikin';
@@ -1135,7 +1166,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get food_review_items => 'Xwarinên Tesbîtkirî Binirxînin';
 
   @override
-  String get food_review_hint => 'Hêjmaran eyar bikin an tiştên ku nayên naskirin jê bikin';
+  String get food_review_hint =>
+      'Hêjmaran eyar bikin an tiştên ku nayên naskirin jê bikin';
 
   @override
   String get food_log_selected => 'Têketin Xwarinên Hilbijartî';
@@ -1147,7 +1179,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get food_recent_title => 'Xwarinên Dawî';
 
   @override
-  String get food_no_favourites => 'Xwarinên bijarte hîn tune. Dilê xwe li ser her xwarinê bixin da ku li vir xilas bikin.';
+  String get food_no_favourites =>
+      'Xwarinên bijarte hîn tune. Dilê xwe li ser her xwarinê bixin da ku li vir xilas bikin.';
 
   @override
   String get food_no_recents => 'Xwarinên nû hatine tomarkirin nehatin dîtin.';
@@ -1200,7 +1233,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get water_intake_history => 'Têketinên Avê yên Îro';
 
   @override
-  String get water_no_logs_today => 'Îro jî av neçûye. Hidrate bikin û bişkojkek lêzêdekirina bilez bikirtînin!';
+  String get water_no_logs_today =>
+      'Îro jî av neçûye. Hidrate bikin û bişkojkek lêzêdekirina bilez bikirtînin!';
 
   @override
   String get water_adjust_goal => 'Armanca rojane eyar bikin';
@@ -1236,7 +1270,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get health_history_trends => 'Trendên Dîrokî';
 
   @override
-  String get health_sync_success => 'Daneyên tenduristiyê bi serfirazî hevdem kirin!';
+  String get health_sync_success =>
+      'Daneyên tenduristiyê bi serfirazî hevdem kirin!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1307,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get health_devices_title => 'Amûrên Girêdayî & Wearables';
 
   @override
-  String get health_devices_desc => 'Zencîreyên smartwatches, şopînerên fitnessê, û senzorên tenduristiyê yên hevgirtî birêve bibin.';
+  String get health_devices_desc =>
+      'Zencîreyên smartwatches, şopînerên fitnessê, û senzorên tenduristiyê yên hevgirtî birêve bibin.';
 
   @override
   String get health_workout_editor_title => 'Biguherîne Workout';
@@ -1372,13 +1408,15 @@ class AppLocalizationsKu extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Pîrek û tevliheviya Bloomi li ser demjimêra Wear OS-ê saz bikin da ku li kalorî, av û gavan binihêrin.';
+  String get settings_wear_os_desc =>
+      'Pîrek û tevliheviya Bloomi li ser demjimêra Wear OS-ê saz bikin da ku li kalorî, av û gavan binihêrin.';
 
   @override
   String get settings_widgets_header => 'Widgetên Android-ê yên înteraktîf';
 
   @override
-  String get settings_widgets_desc => 'Ji bo nûvekirinên tavilê widgetên di dema rast de li ser ekrana malê ya cîhaza xwe pîne bikin.';
+  String get settings_widgets_desc =>
+      'Ji bo nûvekirinên tavilê widgetên di dema rast de li ser ekrana malê ya cîhaza xwe pîne bikin.';
 
   @override
   String get settings_about_header => 'Der barê Bloomi de';
@@ -1390,7 +1428,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get settings_about_build => '100 ava bikin';
 
   @override
-  String get settings_about_credits => 'Bi lênêrînek ji bo jiyanek bihiş, tendurist hatî çêkirin.';
+  String get settings_about_credits =>
+      'Bi lênêrînek ji bo jiyanek bihiş, tendurist hatî çêkirin.';
 
   @override
   String get settings_terms_header => 'Şert û mercên';
@@ -1402,7 +1441,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get settings_delete_header => 'Hesab & Daneyên jêbirin';
 
   @override
-  String get settings_delete_warning => 'Ev kiryar nayê betal kirin. Hemî xwarin, xebat, girîng û profîla we dê bi domdarî werin jêbirin.';
+  String get settings_delete_warning =>
+      'Ev kiryar nayê betal kirin. Hemî xwarin, xebat, girîng û profîla we dê bi domdarî werin jêbirin.';
 
   @override
   String get settings_delete_confirm_btn => 'Bi daîmî jêbirin';
@@ -1411,7 +1451,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get onboard_welcome_headline => 'Hûn bi xêr hatin Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Şopandina xweşbîniya nerm, hişyar li dora jiyana we hatî sêwirandin.';
+  String get onboard_welcome_tagline =>
+      'Şopandina xweşbîniya nerm, hişyar li dora jiyana we hatî sêwirandin.';
 
   @override
   String get onboard_step_about => 'About You';
@@ -1450,19 +1491,22 @@ class AppLocalizationsKu extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydration Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Di tevahiya rojê de bîrên avê yên nerm';
+  String get notif_channel_hydration_desc =>
+      'Di tevahiya rojê de bîrên avê yên nerm';
 
   @override
   String get notif_channel_nutrition_name => 'Bîranînên Xwarin û Xwarinê';
 
   @override
-  String get notif_channel_nutrition_desc => 'Hişyariyên bîranîna taştê, firavîn û şîvê';
+  String get notif_channel_nutrition_desc =>
+      'Hişyariyên bîranîna taştê, firavîn û şîvê';
 
   @override
   String get notif_channel_steps_name => 'Pêngava Milestones';
 
   @override
-  String get notif_channel_steps_desc => 'Pîrozbahî dema ku bigihîjin armancên gavên rojane';
+  String get notif_channel_steps_desc =>
+      'Pîrozbahî dema ku bigihîjin armancên gavên rojane';
 
   @override
   String get notif_channel_vitals_name => 'Kontrolên Tenduristî û Jiyan';

@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get offline => 'Oflayn tertip';
 
   @override
-  String get offline_sub => 'Üýtgeşmeler täzeden birikdirilenden soň sinhronlanar';
+  String get offline_sub =>
+      'Üýtgeşmeler täzeden birikdirilenden soň sinhronlanar';
 
   @override
   String get undo => 'Yza gaýtar';
@@ -301,7 +303,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get home_insights_title => 'Şu günki düşünjeler';
 
   @override
-  String get home_quote => 'Kiçijik sagdyn saýlawlar gülläp ösýän özgerişleri döredýär.';
+  String get home_quote =>
+      'Kiçijik sagdyn saýlawlar gülläp ösýän özgerişleri döredýär.';
 
   @override
   String get home_ai_coach_tip => '“Bloomi AI” tälimçisi';
@@ -361,7 +364,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get food_empty_diary => 'Bu gün nahar ýok';
 
   @override
-  String get food_log_first_meal => 'Ilkinji lezzetli naharyňyzy ýazmak üçin + basyň';
+  String get food_log_first_meal =>
+      'Ilkinji lezzetli naharyňyzy ýazmak üçin + basyň';
 
   @override
   String get food_quick_add => 'Çalt goş';
@@ -388,7 +392,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get food_macro_summary => 'Makronutrientiň bölünişi';
 
   @override
-  String get food_delete_meal_confirm => 'Bu elementi aýyrmak isleýändigiňize ynanýarsyňyzmy?';
+  String get food_delete_meal_confirm =>
+      'Bu elementi aýyrmak isleýändigiňize ynanýarsyňyzmy?';
 
   @override
   String get food_item_deleted => 'Iýmit önümi aýryldy';
@@ -429,13 +434,15 @@ class AppLocalizationsTk extends AppLocalizations {
   String get barcode_title => 'Ştrih-kod skaneri';
 
   @override
-  String get barcode_align => 'Ştrih koduny kamera çarçuwasynyň içinde deňleşdiriň';
+  String get barcode_align =>
+      'Ştrih koduny kamera çarçuwasynyň içinde deňleşdiriň';
 
   @override
   String get barcode_not_found => 'Maglumat bazasynda ýok';
 
   @override
-  String get barcode_premium_feature => 'Ştrih-kod skaneri Bloomi Pro bilen elýeterlidir';
+  String get barcode_premium_feature =>
+      'Ştrih-kod skaneri Bloomi Pro bilen elýeterlidir';
 
   @override
   String get camera_title => 'AI iýmit skaneri';
@@ -498,7 +505,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get water_custom_amount => 'Omörite mukdar';
 
   @override
-  String get water_reminder_tip => 'Dowamly energiýa üçin günüň dowamynda yzygiderli suw içiň.';
+  String get water_reminder_tip =>
+      'Dowamly energiýa üçin günüň dowamynda yzygiderli suw içiň.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +675,50 @@ class AppLocalizationsTk extends AppLocalizations {
   String get appearance_theme => 'Daş görnüşi we mowzugy';
 
   @override
-  String get appearance_theme_sub => 'Garaňky, ýagtylyk, ulgam tertibi we programma fon görnüşleri';
+  String get appearance_theme_sub =>
+      'Garaňky, ýagtylyk, ulgam tertibi we programma fon görnüşleri';
 
   @override
   String get permissions => 'Rugsatlar we ulgama giriş';
 
   @override
-  String get permissions_sub => 'Saglyk birikmesi, ädim datçikleri, GPS, bildirişler we kamera';
+  String get permissions_sub =>
+      'Saglyk birikmesi, ädim datçikleri, GPS, bildirişler we kamera';
 
   @override
   String get reminders_notifications => 'Inderatlatmalar we bildirişler';
 
   @override
-  String get reminders_sub => 'Nahar wagty, suw, agramy barlamak we ýatmak ýatlatmalary';
+  String get reminders_sub =>
+      'Nahar wagty, suw, agramy barlamak we ýatmak ýatlatmalary';
 
   @override
   String get units_of_measurement => 'Ölçeg bölümleri';
 
   @override
-  String get units_sub => 'Metrik (kg, sm, ml, km) ýa-da Imperial (lbs, ft / in, fl oz)';
+  String get units_sub =>
+      'Metrik (kg, sm, ml, km) ýa-da Imperial (lbs, ft / in, fl oz)';
 
   @override
   String get app_language => 'Programma dili';
 
   @override
-  String get language_sub => 'Iňlis, हिन्दी (Hindi), Hinglish we 195+ global diller';
+  String get language_sub =>
+      'Iňlis, हिन्दी (Hindi), Hinglish we 195+ global diller';
 
   @override
   String get home_screen_widgets => 'Öý ekrany widjetleri';
 
   @override
-  String get widgets_sub => 'Janly Android gurallary: Hub, ädimler, suw, iýmitleniş we maskot';
+  String get widgets_sub =>
+      'Janly Android gurallary: Hub, ädimler, suw, iýmitleniş we maskot';
 
   @override
   String get wear_os_watch_app => 'OS Watch programmasyny geýiň';
 
   @override
-  String get wear_os_sub => 'Akylly sagadyň ýoldaşy, plitkalar, kynçylyklar we janly witallar';
+  String get wear_os_sub =>
+      'Akylly sagadyň ýoldaşy, plitkalar, kynçylyklar we janly witallar';
 
   @override
   String get goals_wellness => 'MAKSATLAR WE GÖRNÜŞLIK DÜZGÜNLERI';
@@ -712,13 +727,15 @@ class AppLocalizationsTk extends AppLocalizations {
   String get nutrition_targets => 'Iýmitleniş maksatlary we makro bölünişi';
 
   @override
-  String get nutrition_targets_sub => 'Kaloriýa nyşany, belok, ugler, ýag we suw maksady';
+  String get nutrition_targets_sub =>
+      'Kaloriýa nyşany, belok, ugler, ýag we suw maksady';
 
   @override
   String get weekly_recap => 'Hepdelik saglyk ýagdaýy';
 
   @override
-  String get weekly_recap_sub => '7 günlük kaloriýa ortaça, makro gatnaşygy we iň gowy gün';
+  String get weekly_recap_sub =>
+      '7 günlük kaloriýa ortaça, makro gatnaşygy we iň gowy gün';
 
   @override
   String get streaks_milestones => 'Akollar we basgançaklar';
@@ -733,19 +750,22 @@ class AppLocalizationsTk extends AppLocalizations {
   String get devices_hub => 'Enjamlar we Smartwatch merkezi';
 
   @override
-  String get devices_hub_sub => 'Saglyk birikmesi, “Galaxy Watch”, “Pixel Watch”, “Garmin”';
+  String get devices_hub_sub =>
+      'Saglyk birikmesi, “Galaxy Watch”, “Pixel Watch”, “Garmin”';
 
   @override
   String get surroundings_weather => 'Daş-töwerek we howa';
 
   @override
-  String get surroundings_sub => 'Howanyň hili (AQI), UV indeks we howa gidrasiýa maslahatlary';
+  String get surroundings_sub =>
+      'Howanyň hili (AQI), UV indeks we howa gidrasiýa maslahatlary';
 
   @override
   String get bloomi_pro => '“Bloomi Pro” abunalygy';
 
   @override
-  String get bloomi_pro_sub => 'AI meýilnama tälimçisi, 5 sany ekran widjeti we witals yzarlamak';
+  String get bloomi_pro_sub =>
+      'AI meýilnama tälimçisi, 5 sany ekran widjeti we witals yzarlamak';
 
   @override
   String get about_security => 'HOWPSUZLYK HAKYNDA';
@@ -760,7 +780,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get privacy_policy => 'Gizlinlik syýasaty';
 
   @override
-  String get privacy_policy_sub => 'Oflayn, enjamdaky maglumatlar arhitekturasy';
+  String get privacy_policy_sub =>
+      'Oflayn, enjamdaky maglumatlar arhitekturasy';
 
   @override
   String get terms_conditions => 'Şertler we şertler';
@@ -772,7 +793,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get delete_account => 'Hasaby we maglumatlary pozuň';
 
   @override
-  String get delete_account_sub => 'Localerli SQLite maglumatlaryny we bulut ätiýaçlyklaryny yzyna gaýtaryp bolmaz';
+  String get delete_account_sub =>
+      'Localerli SQLite maglumatlaryny we bulut ätiýaçlyklaryny yzyna gaýtaryp bolmaz';
 
   @override
   String get healthy_habits => 'Leumşak, dowamly saglyk endiklerini dörediň';
@@ -790,7 +812,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get no_matching_languages => 'Gabat gelýän diller tapylmady';
 
   @override
-  String get try_searching => 'Nativeerli skript ýa-da iňlis harplary bilen gözläp görüň';
+  String get try_searching =>
+      'Nativeerli skript ýa-da iňlis harplary bilen gözläp görüň';
 
   @override
   String get partially_translated => 'Bölekleýin terjime edildi';
@@ -819,7 +842,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get surroundings_humidity => 'Çyglylyk';
 
   @override
-  String get surroundings_hydration_advice => 'Häzirki howa şertlerinde gowy gidratly boluň.';
+  String get surroundings_hydration_advice =>
+      'Häzirki howa şertlerinde gowy gidratly boluň.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +939,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get onboard_welcome => 'Bloomi-e hoş geldiňiz';
 
   @override
-  String get onboard_sub => 'Dostlukly, oflayn ilkinji saglyk we iýmitleniş ýoldaşyňyz.';
+  String get onboard_sub =>
+      'Dostlukly, oflayn ilkinji saglyk we iýmitleniş ýoldaşyňyz.';
 
   @override
   String get onboard_get_started => 'Başla';
@@ -951,13 +976,15 @@ class AppLocalizationsTk extends AppLocalizations {
   String get onboard_permissions_title => 'Rugsatlar we ulgama giriş';
 
   @override
-  String get onboard_permissions_sub => 'Sinhronlamak ädimlerine, türgenleşiklere we ýatlatmalara ygtyýar beriň.';
+  String get onboard_permissions_sub =>
+      'Sinhronlamak ädimlerine, türgenleşiklere we ýatlatmalara ygtyýar beriň.';
 
   @override
   String get onboard_plan_ready_title => 'Hususy meýilnamaňyz taýýar!';
 
   @override
-  String get onboard_plan_ready_sub => 'Diňe siziň üçin ýumşak, şahsylaşdyrylan iýmitleniş we saglyk ýol kartasyny taýýarladyk.';
+  String get onboard_plan_ready_sub =>
+      'Diňe siziň üçin ýumşak, şahsylaşdyrylan iýmitleniş we saglyk ýol kartasyny taýýarladyk.';
 
   @override
   String get onboard_enter_bloomi => '“Bloomi” -e giriň';
@@ -1044,7 +1071,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get home_health_permission_req => 'Saglyk birikmesi üçin rugsat gerek';
 
   @override
-  String get home_health_permission_desc => '“Bloomi” hakyky ädimleri, ýürek urmasyny we ykjam öý widjetlerini hakyky wagtda sinhronlamak üçin “Health Connect” rugsady talap edýär.';
+  String get home_health_permission_desc =>
+      '“Bloomi” hakyky ädimleri, ýürek urmasyny we ykjam öý widjetlerini hakyky wagtda sinhronlamak üçin “Health Connect” rugsady talap edýär.';
 
   @override
   String get home_allow_health => 'Saglyk birikmesine rugsat beriň';
@@ -1081,7 +1109,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get home_details => 'Jikme-jiklikler';
 
   @override
-  String get home_upgrade_plan_desc => 'Şahsylaşdyrylan gündelik maksatlary we AI meýilnamasyny açmak üçin täzeläň';
+  String get home_upgrade_plan_desc =>
+      'Şahsylaşdyrylan gündelik maksatlary we AI meýilnamasyny açmak üçin täzeläň';
 
   @override
   String get home_unlock => 'Gulpy açmak';
@@ -1123,7 +1152,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get food_barcode_found => 'Önüm tapyldy!';
 
   @override
-  String get food_barcode_not_found_desc => 'Bu ştrih koduny açyk maglumatlar bazasynda tapyp bilmedik. Adaty iýmit hökmünde goşup bilersiňiz.';
+  String get food_barcode_not_found_desc =>
+      'Bu ştrih koduny açyk maglumatlar bazasynda tapyp bilmedik. Adaty iýmit hökmünde goşup bilersiňiz.';
 
   @override
   String get food_add_custom_btn => 'Omörite iýmit goşuň';
@@ -1135,7 +1165,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get food_review_items => 'Detüze çykarylan iýmitleri gözden geçiriň';
 
   @override
-  String get food_review_hint => 'Mukdarlary sazlaň ýa-da tanalmaýan elementi aýyryň';
+  String get food_review_hint =>
+      'Mukdarlary sazlaň ýa-da tanalmaýan elementi aýyryň';
 
   @override
   String get food_log_selected => 'Saýlanan iýmitleri hasaba alyň';
@@ -1147,10 +1178,12 @@ class AppLocalizationsTk extends AppLocalizations {
   String get food_recent_title => 'Soňky iýmitler';
 
   @override
-  String get food_no_favourites => 'Entek halaýan iýmit ýok. Bu ýerde tygşytlamak üçin islendik iýmitiň ýüregine basyň.';
+  String get food_no_favourites =>
+      'Entek halaýan iýmit ýok. Bu ýerde tygşytlamak üçin islendik iýmitiň ýüregine basyň.';
 
   @override
-  String get food_no_recents => 'Recentlyakynda hasaba alnan iýmitler tapylmady.';
+  String get food_no_recents =>
+      'Recentlyakynda hasaba alnan iýmitler tapylmady.';
 
   @override
   String get food_nutrition_details_title => 'Gündelik iýmitleniş maglumatlary';
@@ -1200,7 +1233,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get water_intake_history => 'Şu günki suw ýazgylary';
 
   @override
-  String get water_no_logs_today => 'Häzirki wagtda suw ýok. Gidrat we çalt goşmak düwmesine basyň!';
+  String get water_no_logs_today =>
+      'Häzirki wagtda suw ýok. Gidrat we çalt goşmak düwmesine basyň!';
 
   @override
   String get water_adjust_goal => 'Gündelik maksady sazlaň';
@@ -1236,7 +1270,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get health_history_trends => 'Taryhy tendensiýalar';
 
   @override
-  String get health_sync_success => 'Saglyk maglumatlary üstünlikli sinhronlandy!';
+  String get health_sync_success =>
+      'Saglyk maglumatlary üstünlikli sinhronlandy!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1307,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get health_devices_title => 'Birikdirilen enjamlar we geýilýän zatlar';
 
   @override
-  String get health_devices_desc => 'Jübütlenen akylly sagatlary, fitnes yzarlaýjylaryny we saglyk datçiklerini dolandyryň.';
+  String get health_devices_desc =>
+      'Jübütlenen akylly sagatlary, fitnes yzarlaýjylaryny we saglyk datçiklerini dolandyryň.';
 
   @override
   String get health_workout_editor_title => 'Türgenleşigi redaktirläň';
@@ -1372,13 +1408,15 @@ class AppLocalizationsTk extends AppLocalizations {
   String get settings_wear_os_header => 'OS ýoldaş programmasyny geýiň';
 
   @override
-  String get settings_wear_os_desc => 'Kaloriýa, suw we ädimlere göz aýlamak üçin “Bloomi” kafelini we çylşyrymlylygy “Wear OS” sagadyňyza guruň.';
+  String get settings_wear_os_desc =>
+      'Kaloriýa, suw we ädimlere göz aýlamak üçin “Bloomi” kafelini we çylşyrymlylygy “Wear OS” sagadyňyza guruň.';
 
   @override
   String get settings_widgets_header => 'Interaktiw Android widjetleri';
 
   @override
-  String get settings_widgets_desc => 'Derrew täzelenmeler üçin enjamyňyzyň baş ekranyna real wagt gurallaryny dakyň.';
+  String get settings_widgets_desc =>
+      'Derrew täzelenmeler üçin enjamyňyzyň baş ekranyna real wagt gurallaryny dakyň.';
 
   @override
   String get settings_about_header => 'Bloomi hakda';
@@ -1390,7 +1428,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get settings_about_build => '100 guruň';
 
   @override
-  String get settings_about_credits => 'Akyldar, sagdyn durmuş üçin alada bilen ýasaldy.';
+  String get settings_about_credits =>
+      'Akyldar, sagdyn durmuş üçin alada bilen ýasaldy.';
 
   @override
   String get settings_terms_header => 'Şertler we şertler';
@@ -1402,7 +1441,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get settings_delete_header => 'Hasaby we maglumatlary pozuň';
 
   @override
-  String get settings_delete_warning => 'Bu hereketi yzyna gaýtaryp bolmaz. Naharlaryňyzyň, türgenleşikleriňiziň, witallaryňyzyň we profiliňiz hemişelik ýok ediler.';
+  String get settings_delete_warning =>
+      'Bu hereketi yzyna gaýtaryp bolmaz. Naharlaryňyzyň, türgenleşikleriňiziň, witallaryňyzyň we profiliňiz hemişelik ýok ediler.';
 
   @override
   String get settings_delete_confirm_btn => 'Hemişelik pozuň';
@@ -1411,7 +1451,8 @@ class AppLocalizationsTk extends AppLocalizations {
   String get onboard_welcome_headline => '“Bloomi” -e hoş geldiňiz';
 
   @override
-  String get onboard_welcome_tagline => 'Durmuşyňyzda döredilen mylaýym, aňly saglygy yzarlamak.';
+  String get onboard_welcome_tagline =>
+      'Durmuşyňyzda döredilen mylaýym, aňly saglygy yzarlamak.';
 
   @override
   String get onboard_step_about => 'Sen hakda';
@@ -1450,25 +1491,29 @@ class AppLocalizationsTk extends AppLocalizations {
   String get notif_channel_hydration_name => 'Gidrasiýa düwünleri';
 
   @override
-  String get notif_channel_hydration_desc => 'Günüň dowamynda mylaýym suw ýatlatmalary';
+  String get notif_channel_hydration_desc =>
+      'Günüň dowamynda mylaýym suw ýatlatmalary';
 
   @override
   String get notif_channel_nutrition_name => 'Nahar we iýmit ýatlatmalary';
 
   @override
-  String get notif_channel_nutrition_desc => 'Ertirlik, günortanlyk we agşamlyk ýatlatma duýduryşlary';
+  String get notif_channel_nutrition_desc =>
+      'Ertirlik, günortanlyk we agşamlyk ýatlatma duýduryşlary';
 
   @override
   String get notif_channel_steps_name => 'Stepdim ädimleri';
 
   @override
-  String get notif_channel_steps_desc => 'Gündelik ädim maksatlaryna ýetilende dabaralar';
+  String get notif_channel_steps_desc =>
+      'Gündelik ädim maksatlaryna ýetilende dabaralar';
 
   @override
   String get notif_channel_vitals_name => 'Saglyk we ähmiýetli barlaglar';
 
   @override
-  String get notif_channel_vitals_desc => 'Agramy we ýatýan wagty ýel öwüsýän ýatlatmalar';
+  String get notif_channel_vitals_desc =>
+      'Agramy we ýatýan wagty ýel öwüsýän ýatlatmalar';
 
   @override
   String get notif_action_log_water => '💧 Log + 250ml';

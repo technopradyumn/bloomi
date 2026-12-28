@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get home_insights_title => 'Hodiaŭaj Enrigardoj';
 
   @override
-  String get home_quote => 'Malgrandaj sanaj elektoj kreas florantajn transformojn.';
+  String get home_quote =>
+      'Malgrandaj sanaj elektoj kreas florantajn transformojn.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI-Trejnisto';
@@ -355,13 +357,15 @@ class AppLocalizationsEo extends AppLocalizations {
   String get food_total_calories => 'Totalaj Kalorioj';
 
   @override
-  String get food_empty_meal => 'Ankoraŭ neniuj manĝaĵoj registritaj por ĉi tiu manĝo';
+  String get food_empty_meal =>
+      'Ankoraŭ neniuj manĝaĵoj registritaj por ĉi tiu manĝo';
 
   @override
   String get food_empty_diary => 'Neniuj manĝoj registritaj por ĉi tiu tago';
 
   @override
-  String get food_log_first_meal => 'Frapu + por ensaluti vian unuan bongustan manĝon';
+  String get food_log_first_meal =>
+      'Frapu + por ensaluti vian unuan bongustan manĝon';
 
   @override
   String get food_quick_add => 'Rapida Aldono';
@@ -388,7 +392,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get food_macro_summary => 'Makronutraj Rompoj';
 
   @override
-  String get food_delete_meal_confirm => 'Ĉu vi certas, ke vi volas forigi ĉi tiun objekton?';
+  String get food_delete_meal_confirm =>
+      'Ĉu vi certas, ke vi volas forigi ĉi tiun objekton?';
 
   @override
   String get food_item_deleted => 'Manĝaĵo forigita';
@@ -435,7 +440,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get barcode_not_found => 'Produkto ne trovita en datumbazo';
 
   @override
-  String get barcode_premium_feature => 'Strekkoda skanado haveblas kun Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Strekkoda skanado haveblas kun Bloomi Pro';
 
   @override
   String get camera_title => 'AI Manĝaĵo-Skanilo';
@@ -498,7 +504,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get water_custom_amount => 'Propra Kvanto';
 
   @override
-  String get water_reminder_tip => 'Trinku akvon regule dum la tago por konstanta energio.';
+  String get water_reminder_tip =>
+      'Trinku akvon regule dum la tago por konstanta energio.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +674,50 @@ class AppLocalizationsEo extends AppLocalizations {
   String get appearance_theme => 'Apero & Temo';
 
   @override
-  String get appearance_theme_sub => 'Mallumaj, Lumaj, Sistemreĝimo kaj Fonaj Opcioj';
+  String get appearance_theme_sub =>
+      'Mallumaj, Lumaj, Sistemreĝimo kaj Fonaj Opcioj';
 
   @override
   String get permissions => 'Permesoj kaj Sistema Aliro';
 
   @override
-  String get permissions_sub => 'Sano Konekti, Paŝaj Sensiloj, GPS, Sciigoj kaj Fotilo';
+  String get permissions_sub =>
+      'Sano Konekti, Paŝaj Sensiloj, GPS, Sciigoj kaj Fotilo';
 
   @override
   String get reminders_notifications => 'Memorigiloj kaj Sciigoj';
 
   @override
-  String get reminders_sub => 'Manĝhoroj, akvo, pezo-enregistro kaj memorigiloj pri enlitiĝo';
+  String get reminders_sub =>
+      'Manĝhoroj, akvo, pezo-enregistro kaj memorigiloj pri enlitiĝo';
 
   @override
   String get units_of_measurement => 'Unuoj de Mezuro';
 
   @override
-  String get units_sub => 'Metrika (kg, cm, ml, km) aŭ Imperia (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrika (kg, cm, ml, km) aŭ Imperia (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'App Lingvo';
 
   @override
-  String get language_sub => 'La angla, हिन्दी (hinda), la hingla kaj pli ol 195 tutmondaj lingvoj';
+  String get language_sub =>
+      'La angla, हिन्दी (hinda), la hingla kaj pli ol 195 tutmondaj lingvoj';
 
   @override
   String get home_screen_widgets => 'Hejkranaj Fenestraĵoj';
 
   @override
-  String get widgets_sub => 'Vivaj Android-fenestraĵoj: Nabo, Paŝoj, Akvo, Nutrado kaj Maskoto';
+  String get widgets_sub =>
+      'Vivaj Android-fenestraĵoj: Nabo, Paŝoj, Akvo, Nutrado kaj Maskoto';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub => 'Smartwatch-kunulo, kaheloj, komplikaĵoj kaj vivaj vitaloj';
+  String get wear_os_sub =>
+      'Smartwatch-kunulo, kaheloj, komplikaĵoj kaj vivaj vitaloj';
 
   @override
   String get goals_wellness => 'CELOJ & BONFESTOKONOJ';
@@ -712,13 +726,15 @@ class AppLocalizationsEo extends AppLocalizations {
   String get nutrition_targets => 'Nutrado-Celoj & Makro-Disigo';
 
   @override
-  String get nutrition_targets_sub => 'Kaloria celo, proteino, karbonhidratoj, graso kaj akvocelo';
+  String get nutrition_targets_sub =>
+      'Kaloria celo, proteino, karbonhidratoj, graso kaj akvocelo';
 
   @override
   String get weekly_recap => 'Semajna Bonfarta Resumo';
 
   @override
-  String get weekly_recap_sub => '7-taga kaloria mezumo, makroproporcio kaj plej bona tago';
+  String get weekly_recap_sub =>
+      '7-taga kaloria mezumo, makroproporcio kaj plej bona tago';
 
   @override
   String get streaks_milestones => 'Strioj & Mejloŝtonoj';
@@ -733,19 +749,22 @@ class AppLocalizationsEo extends AppLocalizations {
   String get devices_hub => 'Aparatoj kaj Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Ĉirkaŭaĵo & Vetero';
 
   @override
-  String get surroundings_sub => 'Aera kvalito (AQI), UV-indekso kaj veterhidrataj konsiletoj';
+  String get surroundings_sub =>
+      'Aera kvalito (AQI), UV-indekso kaj veterhidrataj konsiletoj';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Abono';
 
   @override
-  String get bloomi_pro_sub => 'Trejnisto de AI Plano, 5 hejkranaj fenestraĵoj kaj spurado de esencaj aferoj';
+  String get bloomi_pro_sub =>
+      'Trejnisto de AI Plano, 5 hejkranaj fenestraĵoj kaj spurado de esencaj aferoj';
 
   @override
   String get about_security => 'PRI & SEKURECO';
@@ -760,19 +779,22 @@ class AppLocalizationsEo extends AppLocalizations {
   String get privacy_policy => 'Privateca Politiko';
 
   @override
-  String get privacy_policy_sub => 'Senrete unue, sur-aparata datuma arkitekturo';
+  String get privacy_policy_sub =>
+      'Senrete unue, sur-aparata datuma arkitekturo';
 
   @override
   String get terms_conditions => 'Kondiĉoj kaj Kondiĉoj';
 
   @override
-  String get terms_conditions_sub => 'Kondiĉoj de servo kaj gvidlinioj pri bonfarto';
+  String get terms_conditions_sub =>
+      'Kondiĉoj de servo kaj gvidlinioj pri bonfarto';
 
   @override
   String get delete_account => 'Forigi konton kaj datumojn';
 
   @override
-  String get delete_account_sub => 'Nereveneble viŝu lokajn SQLite-datumojn kaj nubajn sekurkopiojn';
+  String get delete_account_sub =>
+      'Nereveneble viŝu lokajn SQLite-datumojn kaj nubajn sekurkopiojn';
 
   @override
   String get healthy_habits => 'Konstruu mildajn, daŭrajn bonfarajn kutimojn';
@@ -790,7 +812,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get no_matching_languages => 'Neniuj kongruaj lingvoj trovitaj';
 
   @override
-  String get try_searching => 'Provu serĉi laŭ denaska skribo aŭ angla literumo';
+  String get try_searching =>
+      'Provu serĉi laŭ denaska skribo aŭ angla literumo';
 
   @override
   String get partially_translated => 'Parte tradukita';
@@ -819,7 +842,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get surroundings_humidity => 'Humideco';
 
   @override
-  String get surroundings_hydration_advice => 'Restu bone hidratita en nunaj veterkondiĉoj.';
+  String get surroundings_hydration_advice =>
+      'Restu bone hidratita en nunaj veterkondiĉoj.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +939,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get onboard_welcome => 'Bonvenon al Bloomi';
 
   @override
-  String get onboard_sub => 'Via amika, eksterrete unua kunulo pri sano kaj nutrado.';
+  String get onboard_sub =>
+      'Via amika, eksterrete unua kunulo pri sano kaj nutrado.';
 
   @override
   String get onboard_get_started => 'Komencu';
@@ -951,13 +976,15 @@ class AppLocalizationsEo extends AppLocalizations {
   String get onboard_permissions_title => 'Permesoj kaj Sistema Aliro';
 
   @override
-  String get onboard_permissions_sub => 'Donu aliron al sinkronigi paŝojn, trejnadojn kaj memorigilojn.';
+  String get onboard_permissions_sub =>
+      'Donu aliron al sinkronigi paŝojn, trejnadojn kaj memorigilojn.';
 
   @override
   String get onboard_plan_ready_title => 'Via Propra Plano estas Preta!';
 
   @override
-  String get onboard_plan_ready_sub => 'Ni kreis mildan, personigitan nutradon kaj bonfartan vojmapon nur por vi.';
+  String get onboard_plan_ready_sub =>
+      'Ni kreis mildan, personigitan nutradon kaj bonfartan vojmapon nur por vi.';
 
   @override
   String get onboard_enter_bloomi => 'Eniru Bloomi';
@@ -1044,7 +1071,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get home_health_permission_req => 'Permeso de Health Connect Bezonata';
 
   @override
-  String get home_health_permission_desc => 'Bloomi postulas Health Connect-permeson por tiri realajn paŝojn, korfrekvencon kaj sinkronigi poŝtelefonajn fenestaĵojn en reala tempo.';
+  String get home_health_permission_desc =>
+      'Bloomi postulas Health Connect-permeson por tiri realajn paŝojn, korfrekvencon kaj sinkronigi poŝtelefonajn fenestaĵojn en reala tempo.';
 
   @override
   String get home_allow_health => 'Permesu Health Connect';
@@ -1081,7 +1109,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get home_details => 'Detaloj';
 
   @override
-  String get home_upgrade_plan_desc => 'Ĝisdatigu por malŝlosi personigitajn ĉiutagajn celojn kaj AI-planon';
+  String get home_upgrade_plan_desc =>
+      'Ĝisdatigu por malŝlosi personigitajn ĉiutagajn celojn kaj AI-planon';
 
   @override
   String get home_unlock => 'Malŝlosu 👑';
@@ -1123,7 +1152,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get food_barcode_found => 'Produkto Trovita!';
 
   @override
-  String get food_barcode_not_found_desc => 'Ni ne povis trovi ĉi tiun strekkodon en la malfermita datumbazo. Vi povas aldoni ĝin kiel kutiman manĝaĵon.';
+  String get food_barcode_not_found_desc =>
+      'Ni ne povis trovi ĉi tiun strekkodon en la malfermita datumbazo. Vi povas aldoni ĝin kiel kutiman manĝaĵon.';
 
   @override
   String get food_add_custom_btn => 'Aldoni Propran Manĝaĵon';
@@ -1135,7 +1165,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get food_review_items => 'Revizio Detektita Manĝaĵojn';
 
   @override
-  String get food_review_hint => 'Alĝustigu kvantojn aŭ forigu ajnan nerekonitan objekton';
+  String get food_review_hint =>
+      'Alĝustigu kvantojn aŭ forigu ajnan nerekonitan objekton';
 
   @override
   String get food_log_selected => 'Ensalutu Elektitajn Manĝaĵojn';
@@ -1147,10 +1178,12 @@ class AppLocalizationsEo extends AppLocalizations {
   String get food_recent_title => 'Lastatempaj Manĝaĵoj';
 
   @override
-  String get food_no_favourites => 'Ankoraŭ neniuj preferataj manĝaĵoj. Frapu koron sur ajna manĝaĵo por ŝpari ĉi tie.';
+  String get food_no_favourites =>
+      'Ankoraŭ neniuj preferataj manĝaĵoj. Frapu koron sur ajna manĝaĵo por ŝpari ĉi tie.';
 
   @override
-  String get food_no_recents => 'Neniuj lastatempe registritaj manĝaĵoj trovitaj.';
+  String get food_no_recents =>
+      'Neniuj lastatempe registritaj manĝaĵoj trovitaj.';
 
   @override
   String get food_nutrition_details_title => 'Ĉiutaga Nutrado Detaloj';
@@ -1200,7 +1233,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get water_intake_history => 'Hodiaŭ Akvo-Registroj';
 
   @override
-  String get water_no_logs_today => 'Neniu akvo enhakita ankoraŭ hodiaŭ. Hidrumi kaj frapeti rapidan aldona butonon!';
+  String get water_no_logs_today =>
+      'Neniu akvo enhakita ankoraŭ hodiaŭ. Hidrumi kaj frapeti rapidan aldona butonon!';
 
   @override
   String get water_adjust_goal => 'Alĝustigu Ĉiutagan Celon';
@@ -1272,7 +1306,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get health_devices_title => 'Konektitaj Aparatoj & Porteblaj';
 
   @override
-  String get health_devices_desc => 'Administru parigitajn inteligentajn horloĝojn, taŭgecajn spurojn kaj sansensilojn.';
+  String get health_devices_desc =>
+      'Administru parigitajn inteligentajn horloĝojn, taŭgecajn spurojn kaj sansensilojn.';
 
   @override
   String get health_workout_editor_title => 'Redakti Trejnadon';
@@ -1357,7 +1392,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get profile_gender_other => 'Alia / Prefere ne diri';
 
   @override
-  String get profile_activity_sedentary => 'Sedenta (Malmulte al neniu ekzerco)';
+  String get profile_activity_sedentary =>
+      'Sedenta (Malmulte al neniu ekzerco)';
 
   @override
   String get profile_activity_light => 'Malpeze Aktiva (1-3 tagoj/semajno)';
@@ -1372,13 +1408,15 @@ class AppLocalizationsEo extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Instalu la kahelon kaj komplikaĵon Bloomi sur via Wear OS-horloĝo por rigardi kaloriojn, akvon kaj paŝojn.';
+  String get settings_wear_os_desc =>
+      'Instalu la kahelon kaj komplikaĵon Bloomi sur via Wear OS-horloĝo por rigardi kaloriojn, akvon kaj paŝojn.';
 
   @override
   String get settings_widgets_header => 'Interagaj Android Widgets';
 
   @override
-  String get settings_widgets_desc => 'Alpinglu realtempajn fenestraĵojn sur via aparato hejmekrano por tujaj ĝisdatigoj.';
+  String get settings_widgets_desc =>
+      'Alpinglu realtempajn fenestraĵojn sur via aparato hejmekrano por tujaj ĝisdatigoj.';
 
   @override
   String get settings_about_header => 'Pri Bloomi';
@@ -1402,7 +1440,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get settings_delete_header => 'Forigi konton kaj datumojn';
 
   @override
-  String get settings_delete_warning => 'Ĉi tiu ago ne povas esti malfarita. Ĉiuj viaj manĝoj, trejnadoj, vitalaĵoj kaj profilo estos konstante forigitaj.';
+  String get settings_delete_warning =>
+      'Ĉi tiu ago ne povas esti malfarita. Ĉiuj viaj manĝoj, trejnadoj, vitalaĵoj kaj profilo estos konstante forigitaj.';
 
   @override
   String get settings_delete_confirm_btn => 'Konstante Forigi';
@@ -1411,7 +1450,8 @@ class AppLocalizationsEo extends AppLocalizations {
   String get onboard_welcome_headline => 'Bonvenon al Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Milda, atenta bonstato-spurado desegnita ĉirkaŭ via vivo.';
+  String get onboard_welcome_tagline =>
+      'Milda, atenta bonstato-spurado desegnita ĉirkaŭ via vivo.';
 
   @override
   String get onboard_step_about => 'Pri Vi';
@@ -1450,19 +1490,23 @@ class AppLocalizationsEo extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hidraciaj Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Mildaj akvaj memorigiloj dum la tuta tago';
+  String get notif_channel_hydration_desc =>
+      'Mildaj akvaj memorigiloj dum la tuta tago';
 
   @override
-  String get notif_channel_nutrition_name => 'Rememorigiloj pri Manĝo kaj Nutrado';
+  String get notif_channel_nutrition_name =>
+      'Rememorigiloj pri Manĝo kaj Nutrado';
 
   @override
-  String get notif_channel_nutrition_desc => 'Rememorigiloj pri matenmanĝo, tagmanĝo kaj vespermanĝo';
+  String get notif_channel_nutrition_desc =>
+      'Rememorigiloj pri matenmanĝo, tagmanĝo kaj vespermanĝo';
 
   @override
   String get notif_channel_steps_name => 'Paŝoj Mejloŝtonoj';
 
   @override
-  String get notif_channel_steps_desc => 'Festoj atinginte ĉiutagajn paŝocelojn';
+  String get notif_channel_steps_desc =>
+      'Festoj atinginte ĉiutagajn paŝocelojn';
 
   @override
   String get notif_channel_vitals_name => 'Kontroloj pri Sano kaj Vitalaĵoj';

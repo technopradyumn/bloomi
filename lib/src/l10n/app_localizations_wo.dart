@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get home_insights_title => 'Tay gis-gis';
 
   @override
-  String get home_quote => 'Tanneef yu ndaw yu sell dañuy indi coppite yu am solo.';
+  String get home_quote =>
+      'Tanneef yu ndaw yu sell dañuy indi coppite yu am solo.';
 
   @override
   String get home_ai_coach_tip => 'Anterneer IA Bloomi';
@@ -361,7 +363,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get food_empty_diary => 'Amul benn ñam buñ bind ci bis bii';
 
   @override
-  String get food_log_first_meal => 'Bësal + ngir dugal sa lekk bu neex bu njëkk';
+  String get food_log_first_meal =>
+      'Bësal + ngir dugal sa lekk bu neex bu njëkk';
 
   @override
   String get food_quick_add => 'Yokk lu gaaw';
@@ -388,7 +391,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get food_macro_summary => 'Xeetu ferñeent yu mag yi';
 
   @override
-  String get food_delete_meal_confirm => 'Ndax wóor nga ni bëgg nga dindi mbir mii?';
+  String get food_delete_meal_confirm =>
+      'Ndax wóor nga ni bëgg nga dindi mbir mii?';
 
   @override
   String get food_item_deleted => 'dindi nañu lekk';
@@ -498,7 +502,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get water_custom_amount => 'Dañuy xayma';
 
   @override
-  String get water_reminder_tip => 'Deel faral di naan ndox bis bi yépp ngir am doole.';
+  String get water_reminder_tip =>
+      'Deel faral di naan ndox bis bi yépp ngir am doole.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,25 +672,29 @@ class AppLocalizationsWo extends AppLocalizations {
   String get appearance_theme => 'Melokaan & Tema';
 
   @override
-  String get appearance_theme_sub => 'Lëndëm, Leer, Modu Sistem & Tànneefi ginaaw App';
+  String get appearance_theme_sub =>
+      'Lëndëm, Leer, Modu Sistem & Tànneefi ginaaw App';
 
   @override
   String get permissions => 'Ndigal & Dugg ci Sistem';
 
   @override
-  String get permissions_sub => 'Koneksioŋ wérgi-yaram, kaptër jéego, GPS, yëgle ak kamera';
+  String get permissions_sub =>
+      'Koneksioŋ wérgi-yaram, kaptër jéego, GPS, yëgle ak kamera';
 
   @override
   String get reminders_notifications => 'Fattali ak yëgle';
 
   @override
-  String get reminders_sub => 'Waxtu lekk, ndox, saytu diisaay ak fàttaliku waxtu nelaw';
+  String get reminders_sub =>
+      'Waxtu lekk, ndox, saytu diisaay ak fàttaliku waxtu nelaw';
 
   @override
   String get units_of_measurement => 'Unité de mesure';
 
   @override
-  String get units_sub => 'Metrik (kg, cm, ml, km) wala Impérial (livre, pied/in, fl oz)';
+  String get units_sub =>
+      'Metrik (kg, cm, ml, km) wala Impérial (livre, pied/in, fl oz)';
 
   @override
   String get app_language => 'Làkku app';
@@ -697,28 +706,33 @@ class AppLocalizationsWo extends AppLocalizations {
   String get home_screen_widgets => 'Widget yi ci ekraŋu dalal';
 
   @override
-  String get widgets_sub => 'Widget Android yiy dundu: Hub, Jéego, Ndox, Dundin & Maskot';
+  String get widgets_sub =>
+      'Widget Android yiy dundu: Hub, Jéego, Ndox, Dundin & Maskot';
 
   @override
   String get wear_os_watch_app => 'Solal aplikaasioŋu seetaan OS';
 
   @override
-  String get wear_os_sub => 'Smartwatch àndadoo, carreaux, jafe-jafe ak dundu gu am solo';
+  String get wear_os_sub =>
+      'Smartwatch àndadoo, carreaux, jafe-jafe ak dundu gu am solo';
 
   @override
   String get goals_wellness => 'GOALS & LEERAL';
 
   @override
-  String get nutrition_targets => 'Mébet yiñ tëral ci wàllu dundu ak xaaj bu mag';
+  String get nutrition_targets =>
+      'Mébet yiñ tëral ci wàllu dundu ak xaaj bu mag';
 
   @override
-  String get nutrition_targets_sub => 'Kalori yiñ bëgga am, protein yi, glusid yi, grees yi ak ndox mi';
+  String get nutrition_targets_sub =>
+      'Kalori yiñ bëgga am, protein yi, glusid yi, grees yi ak ndox mi';
 
   @override
   String get weekly_recap => 'Recap ayu-bis bu nekk ci wérgi-yaram';
 
   @override
-  String get weekly_recap_sub => 'kalori yu 7 fan, ratio macro & bis bi gëna baax';
+  String get weekly_recap_sub =>
+      'kalori yu 7 fan, ratio macro & bis bi gëna baax';
 
   @override
   String get streaks_milestones => 'Streaks & Jaar-jaar';
@@ -733,19 +747,22 @@ class AppLocalizationsWo extends AppLocalizations {
   String get devices_hub => 'Aparey yi ak Hub Montre Smart';
 
   @override
-  String get devices_hub_sub => 'Koneksioŋ ci wàllu wérgi-yaram, Montre Galaxy, Montre Pixel, Garmin';
+  String get devices_hub_sub =>
+      'Koneksioŋ ci wàllu wérgi-yaram, Montre Galaxy, Montre Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Mbir yi ko wër ak klimaa bi';
 
   @override
-  String get surroundings_sub => 'Kalite ngelaw li (AQI), indice UV ak tegtali hidrataasioŋ ci klimaa bi';
+  String get surroundings_sub =>
+      'Kalite ngelaw li (AQI), indice UV ak tegtali hidrataasioŋ ci klimaa bi';
 
   @override
   String get bloomi_pro => 'Abonemaa ci Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Anterneer Planu IA, 5 widget ekraŋu dalal ak toppu mbir yu am solo';
+  String get bloomi_pro_sub =>
+      'Anterneer Planu IA, 5 widget ekraŋu dalal ak toppu mbir yu am solo';
 
   @override
   String get about_security => 'CI & KAARAANGE';
@@ -760,7 +777,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get privacy_policy => 'Politigu sutura';
 
   @override
-  String get privacy_policy_sub => 'Architecture done yi njëkka nekk ci biir aparey bi';
+  String get privacy_policy_sub =>
+      'Architecture done yi njëkka nekk ci biir aparey bi';
 
   @override
   String get terms_conditions => 'Anam yi ak sart yi';
@@ -790,7 +808,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get no_matching_languages => 'Amul benn làkk bu méngoo';
 
   @override
-  String get try_searching => 'Jéemal seetee ci mbindu làkk wi wala ci ortograafi Àngle';
+  String get try_searching =>
+      'Jéemal seetee ci mbindu làkk wi wala ci ortograafi Àngle';
 
   @override
   String get partially_translated => 'Tekki nañu ko';
@@ -819,7 +838,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get surroundings_humidity => 'Humidité';
 
   @override
-  String get surroundings_hydration_advice => 'Deel am ndox mu bari ci jamono jii.';
+  String get surroundings_hydration_advice =>
+      'Deel am ndox mu bari ci jamono jii.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +935,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get onboard_welcome => 'Dalal jàmm ci Bloomi';
 
   @override
-  String get onboard_sub => 'Sa xarit bu baax, bi njëkk ci wàllu wérgi-yaram ak dundu gu baax.';
+  String get onboard_sub =>
+      'Sa xarit bu baax, bi njëkk ci wàllu wérgi-yaram ak dundu gu baax.';
 
   @override
   String get onboard_get_started => 'Tambalil';
@@ -927,7 +948,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get onboard_skip => 'Teg';
 
   @override
-  String get onboard_choose_goal => 'Lan mooy sa mébet bu njëkk ci wàllu wérgi-yaram?';
+  String get onboard_choose_goal =>
+      'Lan mooy sa mébet bu njëkk ci wàllu wérgi-yaram?';
 
   @override
   String get onboard_goal_weight_loss => 'Wàññi poid bu woyof';
@@ -951,13 +973,15 @@ class AppLocalizationsWo extends AppLocalizations {
   String get onboard_permissions_title => 'Ndigal & Dugg ci Sistem';
 
   @override
-  String get onboard_permissions_sub => 'May leen ñu mëna senkronise jéego yi, tàggat yaram yi ak fàttalikaay yi.';
+  String get onboard_permissions_sub =>
+      'May leen ñu mëna senkronise jéego yi, tàggat yaram yi ak fàttalikaay yi.';
 
   @override
   String get onboard_plan_ready_title => 'Sa palaŋu jagleel waajal na!';
 
   @override
-  String get onboard_plan_ready_sub => 'Defar nanu kàrtu yoon bu yomb, buñ personaalise bu baax ci wàllu dundu ak wérgi-yaram, ngir yaw kese.';
+  String get onboard_plan_ready_sub =>
+      'Defar nanu kàrtu yoon bu yomb, buñ personaalise bu baax ci wàllu dundu ak wérgi-yaram, ngir yaw kese.';
 
   @override
   String get onboard_enter_bloomi => 'Duggal ci Bloomi';
@@ -1041,10 +1065,12 @@ class AppLocalizationsWo extends AppLocalizations {
   String get home_unable_load => 'Mënuñu sarse tablo bi';
 
   @override
-  String get home_health_permission_req => 'Dañuy laaj ndigalu lëkkaloo ak wérgi-yaram';
+  String get home_health_permission_req =>
+      'Dañuy laaj ndigalu lëkkaloo ak wérgi-yaram';
 
   @override
-  String get home_health_permission_desc => 'Bloomi dafay laaj ndigalu Health Connect ngir mëna jël jéego yu dëggu yi, xët wi ak senkronise widget kër mobile ci saa si.';
+  String get home_health_permission_desc =>
+      'Bloomi dafay laaj ndigalu Health Connect ngir mëna jël jéego yu dëggu yi, xët wi ak senkronise widget kër mobile ci saa si.';
 
   @override
   String get home_allow_health => 'Nangu Wérgi-yaram lëkkaloo';
@@ -1081,13 +1107,15 @@ class AppLocalizationsWo extends AppLocalizations {
   String get home_details => 'Ay detay';
 
   @override
-  String get home_upgrade_plan_desc => 'Yeesal ngir dindi ay mébet yuñ personaalise bu bës bu nekk ak palaŋu IA';
+  String get home_upgrade_plan_desc =>
+      'Yeesal ngir dindi ay mébet yuñ personaalise bu bës bu nekk ak palaŋu IA';
 
   @override
   String get home_unlock => 'Tibbi 👑';
 
   @override
-  String get home_quick_log_hint => 'Enregistrer ci saasi ab duggal ci wérgi-yaram';
+  String get home_quick_log_hint =>
+      'Enregistrer ci saasi ab duggal ci wérgi-yaram';
 
   @override
   String get food_serving_size => 'Dayo porsioŋ';
@@ -1117,13 +1145,15 @@ class AppLocalizationsWo extends AppLocalizations {
   String get food_recipe_per_serving => 'Nutrition bu nekk';
 
   @override
-  String get food_recipe_saved_toast => 'Ñam yiñ defar ñu denc nañu ko bu baax!';
+  String get food_recipe_saved_toast =>
+      'Ñam yiñ defar ñu denc nañu ko bu baax!';
 
   @override
   String get food_barcode_found => 'Gis nañu produit bi!';
 
   @override
-  String get food_barcode_not_found_desc => 'Mënu nu gis kodu bar bi ci base de done bu ubbeeku bi. Mën nga ko boole ci ñam wi nga bëgg.';
+  String get food_barcode_not_found_desc =>
+      'Mënu nu gis kodu bar bi ci base de done bu ubbeeku bi. Mën nga ko boole ci ñam wi nga bëgg.';
 
   @override
   String get food_add_custom_btn => 'Yokk ñam wuñ jagleel';
@@ -1147,7 +1177,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get food_recent_title => 'Ñam yu bees';
 
   @override
-  String get food_no_favourites => 'Ba leegi amul ñam wuma taamu. Bësal xol ci bépp ñam ngir denc fii.';
+  String get food_no_favourites =>
+      'Ba leegi amul ñam wuma taamu. Bësal xol ci bépp ñam ngir denc fii.';
 
   @override
   String get food_no_recents => 'Amul benn ñam buñu jota dugal ci këyit.';
@@ -1200,7 +1231,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get water_intake_history => 'Logs ndox tay';
 
   @override
-  String get water_no_logs_today => 'Tay amagul ndox mu dugg. Hidrate te bës butoŋu yokk bu gaaw bi!';
+  String get water_no_logs_today =>
+      'Tay amagul ndox mu dugg. Hidrate te bës butoŋu yokk bu gaaw bi!';
 
   @override
   String get water_adjust_goal => 'Defar mébetu bis bu nekk';
@@ -1236,7 +1268,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get health_history_trends => 'Tendensi taarix';
 
   @override
-  String get health_sync_success => 'Done yu wérgi-yaram dañu leen boole bu baax!';
+  String get health_sync_success =>
+      'Done yu wérgi-yaram dañu leen boole bu baax!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1305,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get health_devices_title => 'Aparey yuñ boole ak yiñ mëna sol';
 
   @override
-  String get health_devices_desc => 'Fexe am montor yu xarañ yuñ boole, toppukaayu fitness ak kaptëru wérgi-yaram.';
+  String get health_devices_desc =>
+      'Fexe am montor yu xarañ yuñ boole, toppukaayu fitness ak kaptëru wérgi-yaram.';
 
   @override
   String get health_workout_editor_title => 'Soppi tàggat yaram';
@@ -1357,7 +1391,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get profile_gender_other => 'Leneen / Taamuwul wax';
 
   @override
-  String get profile_activity_sedentary => 'Toog (Tàggat yaram bu néew wala amul)';
+  String get profile_activity_sedentary =>
+      'Toog (Tàggat yaram bu néew wala amul)';
 
   @override
   String get profile_activity_light => 'Dafay yëngu bu baax (1-3 fan/ayu-bis)';
@@ -1372,13 +1407,15 @@ class AppLocalizationsWo extends AppLocalizations {
   String get settings_wear_os_header => 'Solal App Companion OS';
 
   @override
-  String get settings_wear_os_desc => 'Sampaaleel carreaux Bloomi ak jafe-jafe ci sa montor Wear OS ngir xoolaat kalori yi, ndox mi ak jéego yi.';
+  String get settings_wear_os_desc =>
+      'Sampaaleel carreaux Bloomi ak jafe-jafe ci sa montor Wear OS ngir xoolaat kalori yi, ndox mi ak jéego yi.';
 
   @override
   String get settings_widgets_header => 'Widget Android yuy weccoo xalaat';
 
   @override
-  String get settings_widgets_desc => 'Pineel widget yi ci saasi ci ekraŋu dalal sa aparey ngir am yeesali ci saasi.';
+  String get settings_widgets_desc =>
+      'Pineel widget yi ci saasi ci ekraŋu dalal sa aparey ngir am yeesali ci saasi.';
 
   @override
   String get settings_about_header => 'Lu jëm ci Bloomi';
@@ -1390,7 +1427,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get settings_about_build => 'Tabax 100';
 
   @override
-  String get settings_about_credits => 'Ñu ngi ko defaree ci xel mu dal, dundu gu sell.';
+  String get settings_about_credits =>
+      'Ñu ngi ko defaree ci xel mu dal, dundu gu sell.';
 
   @override
   String get settings_terms_header => 'Anam yi ak sart yi';
@@ -1402,7 +1440,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get settings_delete_header => 'efaase kontu bi ak ay done';
 
   @override
-  String get settings_delete_warning => 'Mënu ñu delloo jëf jii. Dina ñu efaase sa lekk yépp, say tàggat yaram, say mbir yu am solo ak sa profil.';
+  String get settings_delete_warning =>
+      'Mënu ñu delloo jëf jii. Dina ñu efaase sa lekk yépp, say tàggat yaram, say mbir yu am solo ak sa profil.';
 
   @override
   String get settings_delete_confirm_btn => 'efaase ba fàww';
@@ -1411,7 +1450,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get onboard_welcome_headline => 'Dalal jàmm ci Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Topp wérgi-yaram bu woyof, xel mu dal, ñu defaree ko ci sa dundu.';
+  String get onboard_welcome_tagline =>
+      'Topp wérgi-yaram bu woyof, xel mu dal, ñu defaree ko ci sa dundu.';
 
   @override
   String get onboard_step_about => 'ci yaw';
@@ -1450,7 +1490,8 @@ class AppLocalizationsWo extends AppLocalizations {
   String get notif_channel_hydration_name => 'Nudges ngir hidratasioŋ';
 
   @override
-  String get notif_channel_hydration_desc => 'ndox mu woyof ñuy fàttali nit ñi ci bis bi yépp';
+  String get notif_channel_hydration_desc =>
+      'ndox mu woyof ñuy fàttali nit ñi ci bis bi yépp';
 
   @override
   String get notif_channel_nutrition_name => 'Lekk ak fàttaliku dundu gu baax';
@@ -1462,13 +1503,15 @@ class AppLocalizationsWo extends AppLocalizations {
   String get notif_channel_steps_name => 'Jéego yu am solo';
 
   @override
-  String get notif_channel_steps_desc => 'Màggal sudee yegg nañu ci jéego yiñ tëral bis bu nekk';
+  String get notif_channel_steps_desc =>
+      'Màggal sudee yegg nañu ci jéego yiñ tëral bis bu nekk';
 
   @override
   String get notif_channel_vitals_name => 'Saytu wérgi-yaram ak dundu';
 
   @override
-  String get notif_channel_vitals_desc => 'Diisaay ak fàttaliku ngelaw lu wàcci balaa ngay nelaw';
+  String get notif_channel_vitals_desc =>
+      'Diisaay ak fàttaliku ngelaw lu wàcci balaa ngay nelaw';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

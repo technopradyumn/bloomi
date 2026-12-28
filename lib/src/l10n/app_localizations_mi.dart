@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get home_insights_title => 'Nga Maramatanga o tenei ra';
 
   @override
-  String get home_quote => 'Ko nga whiringa hauora iti e hanga ana i nga huringa pua.';
+  String get home_quote =>
+      'Ko nga whiringa hauora iti e hanga ana i nga huringa pua.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Kaiako';
@@ -388,7 +390,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get food_macro_summary => 'Te Wehenga Macronutrient';
 
   @override
-  String get food_delete_meal_confirm => 'Kei te tino hiahia koe ki te tango i tenei mea?';
+  String get food_delete_meal_confirm =>
+      'Kei te tino hiahia koe ki te tango i tenei mea?';
 
   @override
   String get food_item_deleted => 'Kua tangohia te kai';
@@ -432,10 +435,12 @@ class AppLocalizationsMi extends AppLocalizations {
   String get barcode_align => 'Tiarohia te waeherepae ki roto i te anga kamera';
 
   @override
-  String get barcode_not_found => 'Karekau te hua i kitea i roto i te patengi raraunga';
+  String get barcode_not_found =>
+      'Karekau te hua i kitea i roto i te patengi raraunga';
 
   @override
-  String get barcode_premium_feature => 'Kei te waatea te matawai paewaehere me Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Kei te waatea te matawai paewaehere me Bloomi Pro';
 
   @override
   String get camera_title => 'Matawai Kai AI';
@@ -498,7 +503,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get water_custom_amount => 'Rahi Ritenga';
 
   @override
-  String get water_reminder_tip => 'Inu wai i nga wa katoa puta noa i te ra mo te kaha tonu.';
+  String get water_reminder_tip =>
+      'Inu wai i nga wa katoa puta noa i te ra mo te kaha tonu.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +673,50 @@ class AppLocalizationsMi extends AppLocalizations {
   String get appearance_theme => 'Te ahua me te kaupapa';
 
   @override
-  String get appearance_theme_sub => 'Pouri, Maama, Aratau Pūnaha & Kōwhiringa Papamuri Taupānga';
+  String get appearance_theme_sub =>
+      'Pouri, Maama, Aratau Pūnaha & Kōwhiringa Papamuri Taupānga';
 
   @override
   String get permissions => 'Whakaaetanga me te Whakaaetanga Pūnaha';
 
   @override
-  String get permissions_sub => 'Tūhono Hauora, Pūoko Takahanga, GPS, Whakamōhiotanga & Kāmera';
+  String get permissions_sub =>
+      'Tūhono Hauora, Pūoko Takahanga, GPS, Whakamōhiotanga & Kāmera';
 
   @override
   String get reminders_notifications => 'Whakamaumahara & Whakamōhiotanga';
 
   @override
-  String get reminders_sub => 'Nga wa kai, te wai, te urunga taumaha me nga whakamaharatanga mo te moe';
+  String get reminders_sub =>
+      'Nga wa kai, te wai, te urunga taumaha me nga whakamaharatanga mo te moe';
 
   @override
   String get units_of_measurement => 'Waeine ine';
 
   @override
-  String get units_sub => 'Ineine (kg, cm, ml, km) ranei Imperial (pauna, ft/in, fl oz)';
+  String get units_sub =>
+      'Ineine (kg, cm, ml, km) ranei Imperial (pauna, ft/in, fl oz)';
 
   @override
   String get app_language => 'Reo Taupānga';
 
   @override
-  String get language_sub => 'Ingarihi, हिन्दी (Hindi), Hinglish & 195+ reo o te ao';
+  String get language_sub =>
+      'Ingarihi, हिन्दी (Hindi), Hinglish & 195+ reo o te ao';
 
   @override
   String get home_screen_widgets => 'Wāhitau Mata Kāinga';
 
   @override
-  String get widgets_sub => 'Nga widget Android ora: Hub, Hipanga, Wai, Kai me te Mascot';
+  String get widgets_sub =>
+      'Nga widget Android ora: Hub, Hipanga, Wai, Kai me te Mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub => 'Ko te hoa mahi Smartwatch, nga taera, nga raruraru me nga mea ora';
+  String get wear_os_sub =>
+      'Ko te hoa mahi Smartwatch, nga taera, nga raruraru me nga mea ora';
 
   @override
   String get goals_wellness => 'NGA WHAI WHAKAMAHI ME TE WHAKAMAHI';
@@ -712,19 +725,22 @@ class AppLocalizationsMi extends AppLocalizations {
   String get nutrition_targets => 'Nga Whainga Kai me te Wehenga Tonotono';
 
   @override
-  String get nutrition_targets_sub => 'Te whainga Calorie, te pūmua, te warowaiha, te ngako me te wai';
+  String get nutrition_targets_sub =>
+      'Te whainga Calorie, te pūmua, te warowaiha, te ngako me te wai';
 
   @override
   String get weekly_recap => 'He Recap Waiora ia wiki';
 
   @override
-  String get weekly_recap_sub => '7-ra te tau toharite o te calorie, te ōwehenga tonotono me te ra pai';
+  String get weekly_recap_sub =>
+      '7-ra te tau toharite o te calorie, te ōwehenga tonotono me te ra pai';
 
   @override
   String get streaks_milestones => 'Nga Tirohanga me nga Milestones';
 
   @override
-  String get streaks_sub => 'Nga puāwaitanga kaha, tohu me nga whakatutukitanga';
+  String get streaks_sub =>
+      'Nga puāwaitanga kaha, tohu me nga whakatutukitanga';
 
   @override
   String get connected_devices => 'NGĀ PŪrere HĀNOA me te ECOSYSTEM';
@@ -733,19 +749,22 @@ class AppLocalizationsMi extends AppLocalizations {
   String get devices_hub => 'Pūrere & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Hono Hauora, Mataara Tupuni, Mataara Pika, Garmin';
+  String get devices_hub_sub =>
+      'Hono Hauora, Mataara Tupuni, Mataara Pika, Garmin';
 
   @override
   String get surroundings_weather => 'Te Taiao me te Huarere';
 
   @override
-  String get surroundings_sub => 'Te kounga o te rangi (AQI), te taurangi UV me nga tohutohu whakamakuku huarere';
+  String get surroundings_sub =>
+      'Te kounga o te rangi (AQI), te taurangi UV me nga tohutohu whakamakuku huarere';
 
   @override
   String get bloomi_pro => 'Ohaurunga Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'Kaiako Mahere AI, e 5 nga taputapu mata o te kaainga me te whai i nga mea nui';
+  String get bloomi_pro_sub =>
+      'Kaiako Mahere AI, e 5 nga taputapu mata o te kaainga me te whai i nga mea nui';
 
   @override
   String get about_security => 'MO TE WHAKAMAHI';
@@ -760,19 +779,22 @@ class AppLocalizationsMi extends AppLocalizations {
   String get privacy_policy => 'Kaupapahere Tūmataiti';
 
   @override
-  String get privacy_policy_sub => 'Tuimotu-tuatahi, hoahoanga raraunga i runga i te taputapu';
+  String get privacy_policy_sub =>
+      'Tuimotu-tuatahi, hoahoanga raraunga i runga i te taputapu';
 
   @override
   String get terms_conditions => 'Nga Ture me nga Tikanga';
 
   @override
-  String get terms_conditions_sub => 'Nga tikanga o te ratonga me nga aratohu oranga';
+  String get terms_conditions_sub =>
+      'Nga tikanga o te ratonga me nga aratohu oranga';
 
   @override
   String get delete_account => 'Muku Pūkete & Raraunga';
 
   @override
-  String get delete_account_sub => 'Muku korekore i nga raraunga SQLite rohe me nga taapiri kapua';
+  String get delete_account_sub =>
+      'Muku korekore i nga raraunga SQLite rohe me nga taapiri kapua';
 
   @override
   String get healthy_habits => 'Hangaia nga tikanga oranga ngawari, pumau tonu';
@@ -790,7 +812,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get no_matching_languages => 'Kaore i kitea nga reo rite';
 
   @override
-  String get try_searching => 'Whakamātauria te rapu mā te tuhi māori me te takikupu Ingarihi';
+  String get try_searching =>
+      'Whakamātauria te rapu mā te tuhi māori me te takikupu Ingarihi';
 
   @override
   String get partially_translated => 'Kua whakamaoritia tetahi waahanga';
@@ -819,7 +842,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get surroundings_humidity => 'Te haumākū';
 
   @override
-  String get surroundings_hydration_advice => 'Kia pai te whakamakuku i nga ahuatanga o te rangi o naianei.';
+  String get surroundings_hydration_advice =>
+      'Kia pai te whakamakuku i nga ahuatanga o te rangi o naianei.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +939,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get onboard_welcome => 'Nau mai ki Bloomi';
 
   @override
-  String get onboard_sub => 'Ko to hoa pai, tuimotu-tuatahi mo te hauora me te kai kai.';
+  String get onboard_sub =>
+      'Ko to hoa pai, tuimotu-tuatahi mo te hauora me te kai kai.';
 
   @override
   String get onboard_get_started => 'Tīmatahia';
@@ -948,16 +973,19 @@ class AppLocalizationsMi extends AppLocalizations {
   String get onboard_lifestyle => 'To Mahi Ia Ia';
 
   @override
-  String get onboard_permissions_title => 'Whakaaetanga me te Whakaaetanga Pūnaha';
+  String get onboard_permissions_title =>
+      'Whakaaetanga me te Whakaaetanga Pūnaha';
 
   @override
-  String get onboard_permissions_sub => 'Whakaaetia te uru ki te tukutahi i nga hikoinga, nga whakangungu, me nga whakamaumahara.';
+  String get onboard_permissions_sub =>
+      'Whakaaetia te uru ki te tukutahi i nga hikoinga, nga whakangungu, me nga whakamaumahara.';
 
   @override
   String get onboard_plan_ready_title => 'Kua Reri To Mahere Ritenga!';
 
   @override
-  String get onboard_plan_ready_sub => 'I waihangahia e matou he mapi huarahi mo te kai me te oranga pai mo koe anake.';
+  String get onboard_plan_ready_sub =>
+      'I waihangahia e matou he mapi huarahi mo te kai me te oranga pai mo koe anake.';
 
   @override
   String get onboard_enter_bloomi => 'Tomo Bloomi';
@@ -979,7 +1007,8 @@ class AppLocalizationsMi extends AppLocalizations {
   }
 
   @override
-  String get insights_keep_going => 'Kia mau ki te ahunga whakamua whakamiharo!';
+  String get insights_keep_going =>
+      'Kia mau ki te ahunga whakamua whakamiharo!';
 
   @override
   String get widgets_title => 'Wāhitau Mata Kāinga';
@@ -1041,10 +1070,12 @@ class AppLocalizationsMi extends AppLocalizations {
   String get home_unable_load => 'Kaore e taea te uta papatohu';
 
   @override
-  String get home_health_permission_req => 'Hauora Hono Whakaaetanga e hiahiatia ana';
+  String get home_health_permission_req =>
+      'Hauora Hono Whakaaetanga e hiahiatia ana';
 
   @override
-  String get home_health_permission_desc => 'Me whakaae a Bloomi Hauora Hono ki te kumea nga hikoinga tuturu, te reiti o te ngakau, me te tukutahi i nga taputapu kaainga pūkoro i te waa tuuturu.';
+  String get home_health_permission_desc =>
+      'Me whakaae a Bloomi Hauora Hono ki te kumea nga hikoinga tuturu, te reiti o te ngakau, me te tukutahi i nga taputapu kaainga pūkoro i te waa tuuturu.';
 
   @override
   String get home_allow_health => 'Whakaaetia te Hononga Hauora';
@@ -1081,7 +1112,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get home_details => 'Nga korero';
 
   @override
-  String get home_upgrade_plan_desc => 'Whakapai ake ki te iriti i nga whaainga o ia ra me te mahere AI';
+  String get home_upgrade_plan_desc =>
+      'Whakapai ake ki te iriti i nga whaainga o ia ra me te mahere AI';
 
   @override
   String get home_unlock => 'Wewete 👑';
@@ -1123,7 +1155,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get food_barcode_found => 'Kua kitea te hua!';
 
   @override
-  String get food_barcode_not_found_desc => 'Kāore i kitea tēnei waeherepae i te pātengi raraunga tuwhera. Ka taea e koe te taapiri hei kai ritenga.';
+  String get food_barcode_not_found_desc =>
+      'Kāore i kitea tēnei waeherepae i te pātengi raraunga tuwhera. Ka taea e koe te taapiri hei kai ritenga.';
 
   @override
   String get food_add_custom_btn => 'Tāpiri Kai Ritenga';
@@ -1135,7 +1168,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get food_review_items => 'Te arotake i nga kai kua kitea';
 
   @override
-  String get food_review_hint => 'Whakaritehia te rahinga tango ranei i tetahi mea kaore i te mohiotia';
+  String get food_review_hint =>
+      'Whakaritehia te rahinga tango ranei i tetahi mea kaore i te mohiotia';
 
   @override
   String get food_log_selected => 'Rangitaki Nga Kai kua tohua';
@@ -1147,7 +1181,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get food_recent_title => 'Nga Kai Hou';
 
   @override
-  String get food_no_favourites => 'Kare ano he kai tino pai. Patohia te ngakau ki tetahi kai hei penapena i konei.';
+  String get food_no_favourites =>
+      'Kare ano he kai tino pai. Patohia te ngakau ki tetahi kai hei penapena i konei.';
 
   @override
   String get food_no_recents => 'Karekau i kitea nga kai kua rehitatia.';
@@ -1200,7 +1235,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get water_intake_history => 'Nga Rakau Wai o tenei ra';
 
   @override
-  String get water_no_logs_today => 'Karekau he wai i taraka i tenei ra. Horoihia me te paato i te paatene taapiri tere!';
+  String get water_no_logs_today =>
+      'Karekau he wai i taraka i tenei ra. Horoihia me te paato i te paatene taapiri tere!';
 
   @override
   String get water_adjust_goal => 'Whakaritea te Whainga o Ia ra';
@@ -1272,7 +1308,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get health_devices_title => 'Ngā Pūrere Tūhono me ngā Wearables';
 
   @override
-  String get health_devices_desc => 'Whakahaerehia nga maataki atamai takirua, nga kaitarai tinana, me nga pukoro hauora.';
+  String get health_devices_desc =>
+      'Whakahaerehia nga maataki atamai takirua, nga kaitarai tinana, me nga pukoro hauora.';
 
   @override
   String get health_workout_editor_title => 'Whakatika Mahi';
@@ -1372,13 +1409,15 @@ class AppLocalizationsMi extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Tāutahia te tāpa Bloomi me te pōauautanga ki runga i to mataaratanga Wear OS ki te titiro ki nga kaarai, wai me nga hikoi.';
+  String get settings_wear_os_desc =>
+      'Tāutahia te tāpa Bloomi me te pōauautanga ki runga i to mataaratanga Wear OS ki te titiro ki nga kaarai, wai me nga hikoi.';
 
   @override
   String get settings_widgets_header => 'Tauwhitiwhiti Android Widgets';
 
   @override
-  String get settings_widgets_desc => 'Whakapirihia nga widget wa-tūturu i runga i te mata o to taputapu mo nga whakahou tere.';
+  String get settings_widgets_desc =>
+      'Whakapirihia nga widget wa-tūturu i runga i te mata o to taputapu mo nga whakahou tere.';
 
   @override
   String get settings_about_header => 'Mo Bloomi';
@@ -1390,7 +1429,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get settings_about_build => 'Hanga 100';
 
   @override
-  String get settings_about_credits => 'He mea hanga ma te manaaki mo te noho whakaaro, te oranga hauora.';
+  String get settings_about_credits =>
+      'He mea hanga ma te manaaki mo te noho whakaaro, te oranga hauora.';
 
   @override
   String get settings_terms_header => 'Nga Ture me nga Tikanga';
@@ -1402,7 +1442,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get settings_delete_header => 'Muku Pūkete & Raraunga';
 
   @override
-  String get settings_delete_warning => 'Kaore e taea te whakakore i tenei mahi. Ko o kai katoa, ko nga mahi whakangungu, ko nga mea tino nui, me o korero ka mukua ake.';
+  String get settings_delete_warning =>
+      'Kaore e taea te whakakore i tenei mahi. Ko o kai katoa, ko nga mahi whakangungu, ko nga mea tino nui, me o korero ka mukua ake.';
 
   @override
   String get settings_delete_confirm_btn => 'Mukua Tuturu';
@@ -1411,7 +1452,8 @@ class AppLocalizationsMi extends AppLocalizations {
   String get onboard_welcome_headline => 'Nau mai ki Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Ko te whai oranga ngakau ngawari, i hangaia huri noa i to oranga.';
+  String get onboard_welcome_tagline =>
+      'Ko te whai oranga ngakau ngawari, i hangaia huri noa i to oranga.';
 
   @override
   String get onboard_step_about => 'Mō koe';
@@ -1450,25 +1492,29 @@ class AppLocalizationsMi extends AppLocalizations {
   String get notif_channel_hydration_name => 'Tutei Waiwai';
 
   @override
-  String get notif_channel_hydration_desc => 'Nga whakamaumahara wai ngawari puta noa i te ra';
+  String get notif_channel_hydration_desc =>
+      'Nga whakamaumahara wai ngawari puta noa i te ra';
 
   @override
   String get notif_channel_nutrition_name => 'Kai me te Whakamaumahara Kai';
 
   @override
-  String get notif_channel_nutrition_desc => 'He matohi whakamaumahara parakuihi, tina me te tina';
+  String get notif_channel_nutrition_desc =>
+      'He matohi whakamaumahara parakuihi, tina me te tina';
 
   @override
   String get notif_channel_steps_name => 'Hipanga Milestones';
 
   @override
-  String get notif_channel_steps_desc => 'Whakanuia ina eke ki nga taumata o ia ra';
+  String get notif_channel_steps_desc =>
+      'Whakanuia ina eke ki nga taumata o ia ra';
 
   @override
   String get notif_channel_vitals_name => 'Nga Tirohanga Hauora me te Ora';
 
   @override
-  String get notif_channel_vitals_desc => 'Ko nga whakamaumahara mo te taumaha me te moe mo te hau';
+  String get notif_channel_vitals_desc =>
+      'Ko nga whakamaumahara mo te taumaha me te moe mo te hau';
 
   @override
   String get notif_action_log_water => '💧 Rangitaki +250ml';

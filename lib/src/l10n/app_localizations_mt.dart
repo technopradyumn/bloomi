@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get offline => 'Modalità Offline';
 
   @override
-  String get offline_sub => 'Il-bidliet se jissinkronizzaw ladarba jerġgħu jiġu konnessi';
+  String get offline_sub =>
+      'Il-bidliet se jissinkronizzaw ladarba jerġgħu jiġu konnessi';
 
   @override
   String get undo => 'Ħoll';
@@ -301,7 +303,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get home_insights_title => 'L-Intuwizzjonijiet tal-lum';
 
   @override
-  String get home_quote => 'Għażliet b\'saħħithom żgħar joħolqu trasformazzjonijiet li jiffjorixxu.';
+  String get home_quote =>
+      'Għażliet b\'saħħithom żgħar joħolqu trasformazzjonijiet li jiffjorixxu.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI Coach';
@@ -355,13 +358,15 @@ class AppLocalizationsMt extends AppLocalizations {
   String get food_total_calories => 'Kaloriji totali';
 
   @override
-  String get food_empty_meal => 'Għadu l-ebda ikel ma illoggjat għal din l-ikla';
+  String get food_empty_meal =>
+      'Għadu l-ebda ikel ma illoggjat għal din l-ikla';
 
   @override
   String get food_empty_diary => 'Ebda ikliet illoggjati għal din il-ġurnata';
 
   @override
-  String get food_log_first_meal => 'Tektek + biex tilloggja l-ewwel ikla delizzjuża tiegħek';
+  String get food_log_first_meal =>
+      'Tektek + biex tilloggja l-ewwel ikla delizzjuża tiegħek';
 
   @override
   String get food_quick_add => 'Żid malajr';
@@ -388,7 +393,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get food_macro_summary => 'Tqassim tal-makronutrijenti';
 
   @override
-  String get food_delete_meal_confirm => 'Int żgur li trid tneħħi dan l-oġġett?';
+  String get food_delete_meal_confirm =>
+      'Int żgur li trid tneħħi dan l-oġġett?';
 
   @override
   String get food_item_deleted => 'Oġġett tal-ikel imneħħi';
@@ -423,7 +429,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get foodSearch_popular => 'Dixxijiet Popolari';
 
   @override
-  String get foodSearch_no_results => 'Ebda ikel li jaqbel mat-tfittxija tiegħek';
+  String get foodSearch_no_results =>
+      'Ebda ikel li jaqbel mat-tfittxija tiegħek';
 
   @override
   String get barcode_title => 'Skaner tal-Barcode';
@@ -435,7 +442,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get barcode_not_found => 'Prodott ma nstabx fid-database';
 
   @override
-  String get barcode_premium_feature => 'L-iskannjar tal-barcode huwa disponibbli bi Bloomi Pro';
+  String get barcode_premium_feature =>
+      'L-iskannjar tal-barcode huwa disponibbli bi Bloomi Pro';
 
   @override
   String get camera_title => 'Skaner tal-Ikel AI';
@@ -498,7 +506,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get water_custom_amount => 'Ammont tad-dwana';
 
   @override
-  String get water_reminder_tip => 'Ixrob l-ilma regolarment matul il-ġurnata għal enerġija kostanti.';
+  String get water_reminder_tip =>
+      'Ixrob l-ilma regolarment matul il-ġurnata għal enerġija kostanti.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +676,50 @@ class AppLocalizationsMt extends AppLocalizations {
   String get appearance_theme => 'Dehra u Tema';
 
   @override
-  String get appearance_theme_sub => 'Dlam, Dawl, Modalità tas-Sistema u Għażliet tal-Isfond tal-App';
+  String get appearance_theme_sub =>
+      'Dlam, Dawl, Modalità tas-Sistema u Għażliet tal-Isfond tal-App';
 
   @override
   String get permissions => 'Permessi u Aċċess għas-Sistema';
 
   @override
-  String get permissions_sub => 'Qabbad tas-Saħħa, Sensuri tal-Passi, GPS, Notifiki u Kamera';
+  String get permissions_sub =>
+      'Qabbad tas-Saħħa, Sensuri tal-Passi, GPS, Notifiki u Kamera';
 
   @override
   String get reminders_notifications => 'Tfakkiriet u Notifiki';
 
   @override
-  String get reminders_sub => 'Ħinijiet tal-ikel, ilma, check-in tal-piż u tfakkiriet ta’ ħin l-irqad';
+  String get reminders_sub =>
+      'Ħinijiet tal-ikel, ilma, check-in tal-piż u tfakkiriet ta’ ħin l-irqad';
 
   @override
   String get units_of_measurement => 'Unitajiet ta\' Kejl';
 
   @override
-  String get units_sub => 'Metriku (kg, ċm, ml, km) jew Imperjali (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metriku (kg, ċm, ml, km) jew Imperjali (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Lingwa tal-App';
 
   @override
-  String get language_sub => 'Ingliż, हिन्दी (Ħindi), Ħinglish u 195+ lingwa globali';
+  String get language_sub =>
+      'Ingliż, हिन्दी (Ħindi), Ħinglish u 195+ lingwa globali';
 
   @override
   String get home_screen_widgets => 'Widgets tal-Iskrin tad-Dar';
 
   @override
-  String get widgets_sub => 'Widgets Android ħajjin: Hub, Passi, Ilma, Nutrizzjoni u Mascot';
+  String get widgets_sub =>
+      'Widgets Android ħajjin: Hub, Passi, Ilma, Nutrizzjoni u Mascot';
 
   @override
   String get wear_os_watch_app => 'Ilbes OS Watch App';
 
   @override
-  String get wear_os_sub => 'Anëillari tal-ismartwatch, madum, kumplikazzjonijiet u vitali ħajjin';
+  String get wear_os_sub =>
+      'Anëillari tal-ismartwatch, madum, kumplikazzjonijiet u vitali ħajjin';
 
   @override
   String get goals_wellness => 'GĦANIJIET U WELLNESS INSIGHTS';
@@ -712,13 +728,15 @@ class AppLocalizationsMt extends AppLocalizations {
   String get nutrition_targets => 'Miri tan-Nutrizzjoni & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Mira ta\' kaloriji, proteini, karboidrati, xaħam u għan ta\' ilma';
+  String get nutrition_targets_sub =>
+      'Mira ta\' kaloriji, proteini, karboidrati, xaħam u għan ta\' ilma';
 
   @override
   String get weekly_recap => 'Rikap tal-Benessri ta’ kull ġimgħa';
 
   @override
-  String get weekly_recap_sub => 'Medja ta \'kaloriji ta\' 7 ijiem, proporzjon makro u l-aħjar jum';
+  String get weekly_recap_sub =>
+      'Medja ta \'kaloriji ta\' 7 ijiem, proporzjon makro u l-aħjar jum';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones';
@@ -733,19 +751,22 @@ class AppLocalizationsMt extends AppLocalizations {
   String get devices_hub => 'Apparat & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Inħawi u Temp';
 
   @override
-  String get surroundings_sub => 'Kwalità tal-arja (AQI), indiċi UV u pariri dwar l-idratazzjoni tat-temp';
+  String get surroundings_sub =>
+      'Kwalità tal-arja (AQI), indiċi UV u pariri dwar l-idratazzjoni tat-temp';
 
   @override
   String get bloomi_pro => 'Abbonament Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 widgets tal-iskrin tad-dar u traċċar tal-fatturi vitali';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 widgets tal-iskrin tad-dar u traċċar tal-fatturi vitali';
 
   @override
   String get about_security => 'DWAR & SIGURTÀ';
@@ -754,25 +775,29 @@ class AppLocalizationsMt extends AppLocalizations {
   String get about_bloomi => 'Dwar Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Ibni speċifikazzjonijiet, verżjoni, attribuzzjonijiet';
+  String get about_bloomi_sub =>
+      'Ibni speċifikazzjonijiet, verżjoni, attribuzzjonijiet';
 
   @override
   String get privacy_policy => 'Politika ta\' Privatezza';
 
   @override
-  String get privacy_policy_sub => 'L-ewwel offline, arkitettura tad-dejta fuq l-apparat';
+  String get privacy_policy_sub =>
+      'L-ewwel offline, arkitettura tad-dejta fuq l-apparat';
 
   @override
   String get terms_conditions => 'Termini u Kundizzjonijiet';
 
   @override
-  String get terms_conditions_sub => 'Termini tas-servizz u linji gwida dwar il-benessri';
+  String get terms_conditions_sub =>
+      'Termini tas-servizz u linji gwida dwar il-benessri';
 
   @override
   String get delete_account => 'Ħassar Kont u Data';
 
   @override
-  String get delete_account_sub => 'Ħassar b\'mod irreversibbli d-dejta lokali SQLite u l-backups tas-sħab';
+  String get delete_account_sub =>
+      'Ħassar b\'mod irreversibbli d-dejta lokali SQLite u l-backups tas-sħab';
 
   @override
   String get healthy_habits => 'Ibni drawwiet tal-benessri ġentili u dejjiema';
@@ -787,10 +812,12 @@ class AppLocalizationsMt extends AppLocalizations {
   String get languages_available => 'Lingwi Disponibbli';
 
   @override
-  String get no_matching_languages => 'Ma nstabet l-ebda lingwa li tikkorrispondi';
+  String get no_matching_languages =>
+      'Ma nstabet l-ebda lingwa li tikkorrispondi';
 
   @override
-  String get try_searching => 'Ipprova fittex b\'kitba indiġena jew ortografija bl-Ingliż';
+  String get try_searching =>
+      'Ipprova fittex b\'kitba indiġena jew ortografija bl-Ingliż';
 
   @override
   String get partially_translated => 'Tradott parzjalment';
@@ -819,7 +846,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get surroundings_humidity => 'Umdità';
 
   @override
-  String get surroundings_hydration_advice => 'Ibqa\' idratat tajjeb fil-kundizzjonijiet tat-temp attwali.';
+  String get surroundings_hydration_advice =>
+      'Ibqa\' idratat tajjeb fil-kundizzjonijiet tat-temp attwali.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +943,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get onboard_welcome => 'Merħba għal Bloomi';
 
   @override
-  String get onboard_sub => 'Is-sieħba tiegħek ta\' ħbiberija, offline-ewwel tas-saħħa u n-nutrizzjoni.';
+  String get onboard_sub =>
+      'Is-sieħba tiegħek ta\' ħbiberija, offline-ewwel tas-saħħa u n-nutrizzjoni.';
 
   @override
   String get onboard_get_started => 'Ibda';
@@ -927,7 +956,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get onboard_skip => 'Aqbeż';
 
   @override
-  String get onboard_choose_goal => 'X\'inhu l-għan primarju tal-benessri tiegħek?';
+  String get onboard_choose_goal =>
+      'X\'inhu l-għan primarju tal-benessri tiegħek?';
 
   @override
   String get onboard_goal_weight_loss => 'Telf ta \'Piż Ġentili';
@@ -951,13 +981,15 @@ class AppLocalizationsMt extends AppLocalizations {
   String get onboard_permissions_title => 'Permessi u Aċċess għas-Sistema';
 
   @override
-  String get onboard_permissions_sub => 'Agħti aċċess għas-sinkronizzazzjoni tal-passi, workouts, u tfakkiriet.';
+  String get onboard_permissions_sub =>
+      'Agħti aċċess għas-sinkronizzazzjoni tal-passi, workouts, u tfakkiriet.';
 
   @override
   String get onboard_plan_ready_title => 'Il-Pjan Custom tiegħek huwa Lest!';
 
   @override
-  String get onboard_plan_ready_sub => 'Ħdejna pjan direzzjonali dwar in-nutrizzjoni u l-benessri ġentili u personalizzati biss għalik.';
+  String get onboard_plan_ready_sub =>
+      'Ħdejna pjan direzzjonali dwar in-nutrizzjoni u l-benessri ġentili u personalizzati biss għalik.';
 
   @override
   String get onboard_enter_bloomi => 'Daħħal Bloomi';
@@ -1041,10 +1073,12 @@ class AppLocalizationsMt extends AppLocalizations {
   String get home_unable_load => 'Ma tistax tgħabbi d-dashboard';
 
   @override
-  String get home_health_permission_req => 'Permess tal-Konness tas-Saħħa Meħtieġa';
+  String get home_health_permission_req =>
+      'Permess tal-Konness tas-Saħħa Meħtieġa';
 
   @override
-  String get home_health_permission_desc => 'Bloomi teħtieġ permess ta\' Health Connect biex tiġbed passi reali, rata tal-qalb, u tissinkronizza widgets tad-dar mobbli f\'ħin reali.';
+  String get home_health_permission_desc =>
+      'Bloomi teħtieġ permess ta\' Health Connect biex tiġbed passi reali, rata tal-qalb, u tissinkronizza widgets tad-dar mobbli f\'ħin reali.';
 
   @override
   String get home_allow_health => 'Ħalli Health Connect';
@@ -1081,7 +1115,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get home_details => 'Dettalji';
 
   @override
-  String get home_upgrade_plan_desc => 'Aġġorna biex nisfruttaw miri personalizzati ta\' kuljum u pjan AI';
+  String get home_upgrade_plan_desc =>
+      'Aġġorna biex nisfruttaw miri personalizzati ta\' kuljum u pjan AI';
 
   @override
   String get home_unlock => 'Nisfruttaw 👑';
@@ -1123,7 +1158,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get food_barcode_found => 'Prodott misjub!';
 
   @override
-  String get food_barcode_not_found_desc => 'Ma stajniex insibu dan il-barcode fid-database miftuħa. Tista \'żżidha bħala ikel tad-dwana.';
+  String get food_barcode_not_found_desc =>
+      'Ma stajniex insibu dan il-barcode fid-database miftuħa. Tista \'żżidha bħala ikel tad-dwana.';
 
   @override
   String get food_add_custom_btn => 'Żid Custom Food';
@@ -1135,7 +1171,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get food_review_items => 'Reviżjoni Ikel Individwat';
 
   @override
-  String get food_review_hint => 'Aġġusta l-kwantitajiet jew neħħi kwalunkwe oġġett mhux rikonoxxut';
+  String get food_review_hint =>
+      'Aġġusta l-kwantitajiet jew neħħi kwalunkwe oġġett mhux rikonoxxut';
 
   @override
   String get food_log_selected => 'Log Ikel Magħżul';
@@ -1147,13 +1184,15 @@ class AppLocalizationsMt extends AppLocalizations {
   String get food_recent_title => 'Ikel riċenti';
 
   @override
-  String get food_no_favourites => 'S\'issa l-ebda ikel favorit. Tektek il-qalb fuq kwalunkwe ikel biex issalva hawn.';
+  String get food_no_favourites =>
+      'S\'issa l-ebda ikel favorit. Tektek il-qalb fuq kwalunkwe ikel biex issalva hawn.';
 
   @override
   String get food_no_recents => 'Ma nstab l-ebda ikel illoggjat reċentement.';
 
   @override
-  String get food_nutrition_details_title => 'Dettalji dwar in-Nutrizzjoni ta\' Kuljum';
+  String get food_nutrition_details_title =>
+      'Dettalji dwar in-Nutrizzjoni ta\' Kuljum';
 
   @override
   String get food_macro_protein_label => 'Tkissir tal-proteini';
@@ -1200,7 +1239,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get water_intake_history => 'Zkuk tal-Ilma tal-lum';
 
   @override
-  String get water_no_logs_today => 'Għadu m\'hemmx ilma illoggjat illum. Idrata u tektek buttuna ta\' żid malajr!';
+  String get water_no_logs_today =>
+      'Għadu m\'hemmx ilma illoggjat illum. Idrata u tektek buttuna ta\' żid malajr!';
 
   @override
   String get water_adjust_goal => 'Aġġusta l-Għan ta\' Kuljum';
@@ -1236,7 +1276,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get health_history_trends => 'Xejriet Storiċi';
 
   @override
-  String get health_sync_success => 'Id-dejta tas-saħħa ssinkronizzata b\'suċċess!';
+  String get health_sync_success =>
+      'Id-dejta tas-saħħa ssinkronizzata b\'suċċess!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1313,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get health_devices_title => 'Apparat Konnessi u Oġġetti li jintlibsu';
 
   @override
-  String get health_devices_desc => 'Immaniġġja smartwatches imqabbla, trackers tal-fitness, u sensuri tas-saħħa.';
+  String get health_devices_desc =>
+      'Immaniġġja smartwatches imqabbla, trackers tal-fitness, u sensuri tas-saħħa.';
 
   @override
   String get health_workout_editor_title => 'Edit Workout';
@@ -1290,7 +1332,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get health_workout_date_label => 'Data u Ħin';
 
   @override
-  String get plan_daily_wellness_roadmap => 'Il-Pjan Direzzjonali Personalizzat Tiegħek';
+  String get plan_daily_wellness_roadmap =>
+      'Il-Pjan Direzzjonali Personalizzat Tiegħek';
 
   @override
   String get plan_morning_routine => 'Rutina ta’ Filgħodu';
@@ -1357,7 +1400,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get profile_gender_other => 'Oħrajn / Nippreferi ma ngħidx';
 
   @override
-  String get profile_activity_sedentary => 'Sedentarja (Ftit jew xejn eżerċizzju)';
+  String get profile_activity_sedentary =>
+      'Sedentarja (Ftit jew xejn eżerċizzju)';
 
   @override
   String get profile_activity_light => 'Attiv ħafif (1-3 ijiem/ġimgħa)';
@@ -1372,13 +1416,15 @@ class AppLocalizationsMt extends AppLocalizations {
   String get settings_wear_os_header => 'Ilbes OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Installa l-madum Bloomi u l-kumplikazzjoni fuq l-arloġġ Wear OS tiegħek biex tagħti daqqa t\'għajn lejn il-kaloriji, l-ilma u l-passi.';
+  String get settings_wear_os_desc =>
+      'Installa l-madum Bloomi u l-kumplikazzjoni fuq l-arloġġ Wear OS tiegħek biex tagħti daqqa t\'għajn lejn il-kaloriji, l-ilma u l-passi.';
 
   @override
   String get settings_widgets_header => 'Widgets Android interattivi';
 
   @override
-  String get settings_widgets_desc => 'Pin widgets f\'ħin reali fuq l-iskrin tad-dar tat-tagħmir tiegħek għal aġġornamenti immedjati.';
+  String get settings_widgets_desc =>
+      'Pin widgets f\'ħin reali fuq l-iskrin tad-dar tat-tagħmir tiegħek għal aġġornamenti immedjati.';
 
   @override
   String get settings_about_header => 'Dwar Bloomi';
@@ -1390,7 +1436,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get settings_about_build => 'Ibni 100';
 
   @override
-  String get settings_about_credits => 'Magħmul b\'attenzjoni għal għajxien b\'saħħtu u konxju.';
+  String get settings_about_credits =>
+      'Magħmul b\'attenzjoni għal għajxien b\'saħħtu u konxju.';
 
   @override
   String get settings_terms_header => 'Termini u Kundizzjonijiet';
@@ -1402,7 +1449,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get settings_delete_header => 'Ħassar Kont u Data';
 
   @override
-  String get settings_delete_warning => 'Din l-azzjoni ma tistax titneħħa. L-ikliet, il-workouts, il-fatturi vitali u l-profil kollha tiegħek se jitħassru b\'mod permanenti.';
+  String get settings_delete_warning =>
+      'Din l-azzjoni ma tistax titneħħa. L-ikliet, il-workouts, il-fatturi vitali u l-profil kollha tiegħek se jitħassru b\'mod permanenti.';
 
   @override
   String get settings_delete_confirm_btn => 'Ħassar b\'mod permanenti';
@@ -1411,7 +1459,8 @@ class AppLocalizationsMt extends AppLocalizations {
   String get onboard_welcome_headline => 'Merħba għal Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Traċċar tal-benessri ġentili u konxju ddisinjat madwar ħajtek.';
+  String get onboard_welcome_tagline =>
+      'Traċċar tal-benessri ġentili u konxju ddisinjat madwar ħajtek.';
 
   @override
   String get onboard_step_about => 'Dwarek';
@@ -1450,19 +1499,23 @@ class AppLocalizationsMt extends AppLocalizations {
   String get notif_channel_hydration_name => 'Idratazzjoni Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Tfakkiriet tal-ilma ġentili matul il-ġurnata';
+  String get notif_channel_hydration_desc =>
+      'Tfakkiriet tal-ilma ġentili matul il-ġurnata';
 
   @override
-  String get notif_channel_nutrition_name => 'Tfakkiriet dwar l-Ikla u n-Nutrizzjoni';
+  String get notif_channel_nutrition_name =>
+      'Tfakkiriet dwar l-Ikla u n-Nutrizzjoni';
 
   @override
-  String get notif_channel_nutrition_desc => 'Twissijiet ta’ tfakkira għall-kolazzjon, ikla u pranzu';
+  String get notif_channel_nutrition_desc =>
+      'Twissijiet ta’ tfakkira għall-kolazzjon, ikla u pranzu';
 
   @override
   String get notif_channel_steps_name => 'Passi Tragwardi';
 
   @override
-  String get notif_channel_steps_desc => 'Ċelebrazzjonijiet meta jintlaħqu l-miri ta \'pass ta\' kuljum';
+  String get notif_channel_steps_desc =>
+      'Ċelebrazzjonijiet meta jintlaħqu l-miri ta \'pass ta\' kuljum';
 
   @override
   String get notif_channel_vitals_name => 'Kontrolli tas-Saħħa u tal-Vitali';

@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -673,7 +674,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get permissions => 'ፍቓድ & ስርዓት ምብጻሕ';
 
   @override
-  String get permissions_sub => 'Health Connect, Step Sensors, GPS, መፍለጢታትን ካሜራን';
+  String get permissions_sub =>
+      'Health Connect, Step Sensors, GPS, መፍለጢታትን ካሜራን';
 
   @override
   String get reminders_notifications => 'መዘኻኸሪታትን መፍለጢታትን';
@@ -685,7 +687,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get units_of_measurement => 'ኣሃዱታት መለክዒ';
 
   @override
-  String get units_sub => 'ሜትሪክ (ኪግ፡ ሴንቲ ሜተር፡ ሚሊ ሊትር፡ ኪ.ሜ) ወይ ኢምፔርያል (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'ሜትሪክ (ኪግ፡ ሴንቲ ሜተር፡ ሚሊ ሊትር፡ ኪ.ሜ) ወይ ኢምፔርያል (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'ኣፕ ቋንቋ';
@@ -739,7 +742,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get surroundings_weather => 'ከባቢ & ኩነታት ኣየር';
 
   @override
-  String get surroundings_sub => 'ጽሬት ኣየር (AQI)፡ UV index & ምኽርታት ሃይድሬሽን ኩነታት ኣየር';
+  String get surroundings_sub =>
+      'ጽሬት ኣየር (AQI)፡ UV index & ምኽርታት ሃይድሬሽን ኩነታት ኣየር';
 
   @override
   String get bloomi_pro => 'ብሉሚ ፕሮ ምዝገባ';
@@ -951,13 +955,15 @@ class AppLocalizationsTi extends AppLocalizations {
   String get onboard_permissions_title => 'ፍቓድ & ስርዓት ምብጻሕ';
 
   @override
-  String get onboard_permissions_sub => 'ናይ ምትእስሳር ስጉምትታት፡ ስፖርታዊ ምንቅስቓሳትን መዘኻኸሪታትን ምብጻሕ ምሃብ።';
+  String get onboard_permissions_sub =>
+      'ናይ ምትእስሳር ስጉምትታት፡ ስፖርታዊ ምንቅስቓሳትን መዘኻኸሪታትን ምብጻሕ ምሃብ።';
 
   @override
   String get onboard_plan_ready_title => 'ናትኩም ብሕታዊ ውጥን ድሉው እዩ!';
 
   @override
-  String get onboard_plan_ready_sub => 'ንዓኻትኩም ጥራይ ልኡምን ብሕታዊን ናይ ኣመጋግባን ጥዕናን ፍኖተ-ካርታ ሰሪሕና።';
+  String get onboard_plan_ready_sub =>
+      'ንዓኻትኩም ጥራይ ልኡምን ብሕታዊን ናይ ኣመጋግባን ጥዕናን ፍኖተ-ካርታ ሰሪሕና።';
 
   @override
   String get onboard_enter_bloomi => 'ብሉሚ ኣቲኻ';
@@ -1044,7 +1050,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get home_health_permission_req => 'ናይ ጥዕና ምትእስሳር ፍቓድ የድሊ';
 
   @override
-  String get home_health_permission_desc => 'ብሉሚ ሓቀኛ ስጉምትታት ንምስሓብ፡ ህርመት ልቢ፡ ከምኡ’ውን ንናይ ሞባይል ገዛ ዊጀት ኣብ ሓቀኛ ግዜ ንምስምማዕ ፍቓድ ሄልዝ ኮኔክት የድልዮ።';
+  String get home_health_permission_desc =>
+      'ብሉሚ ሓቀኛ ስጉምትታት ንምስሓብ፡ ህርመት ልቢ፡ ከምኡ’ውን ንናይ ሞባይል ገዛ ዊጀት ኣብ ሓቀኛ ግዜ ንምስምማዕ ፍቓድ ሄልዝ ኮኔክት የድልዮ።';
 
   @override
   String get home_allow_health => 'ንጥዕና ምትእስሳር ፍቐድ';
@@ -1123,7 +1130,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get food_barcode_found => 'ፍርያት ተረኺቡ!';
 
   @override
-  String get food_barcode_not_found_desc => 'ነዚ ባርኮድ ኣብቲ ክፉት ዳታቤዝ ክንረኽቦ ኣይከኣልናን። ከም ባህላዊ መግቢ ክትውስኾ ትኽእል ኢኻ።';
+  String get food_barcode_not_found_desc =>
+      'ነዚ ባርኮድ ኣብቲ ክፉት ዳታቤዝ ክንረኽቦ ኣይከኣልናን። ከም ባህላዊ መግቢ ክትውስኾ ትኽእል ኢኻ።';
 
   @override
   String get food_add_custom_btn => 'ብሕታዊ መግቢ ወስኹ';
@@ -1147,7 +1155,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get food_recent_title => 'ናይ ቀረባ እዋን መግብታት';
 
   @override
-  String get food_no_favourites => 'ክሳብ ሕጂ ዝፈትዎ መግቢ የለን። ኣብዚ ንምዕቃብ ኣብ ዝኾነ መግቢ ልቢ ጠውቕ።';
+  String get food_no_favourites =>
+      'ክሳብ ሕጂ ዝፈትዎ መግቢ የለን። ኣብዚ ንምዕቃብ ኣብ ዝኾነ መግቢ ልቢ ጠውቕ።';
 
   @override
   String get food_no_recents => 'ኣብ ቀረባ እዋን ዝተመዝገበ መግቢ ኣይተረኽበን።';
@@ -1200,7 +1209,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get water_intake_history => 'ናይ ሎሚ ማይ ሎግ';
 
   @override
-  String get water_no_logs_today => 'ሎሚ ክሳብ ሕጂ ማይ ኣይተመዝገበን። ሃይድሬት ጌርካ ቅልጡፍ ምውሳኽ መጠወቒ ምጥዋቕ!';
+  String get water_no_logs_today =>
+      'ሎሚ ክሳብ ሕጂ ማይ ኣይተመዝገበን። ሃይድሬት ጌርካ ቅልጡፍ ምውሳኽ መጠወቒ ምጥዋቕ!';
 
   @override
   String get water_adjust_goal => 'መዓልታዊ ዕላማ ኣስተኻኽል';
@@ -1272,7 +1282,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get health_devices_title => 'ዝተኣሳሰሩ መሳርሒታት & ዝኽደኑ';
 
   @override
-  String get health_devices_desc => 'ጽምዲ ስማርት ሰዓታት፡ መከታተሊ ብቕዓትን ዳህሳስ ጥዕናን ምምሕዳር።';
+  String get health_devices_desc =>
+      'ጽምዲ ስማርት ሰዓታት፡ መከታተሊ ብቕዓትን ዳህሳስ ጥዕናን ምምሕዳር።';
 
   @override
   String get health_workout_editor_title => 'ስፖርታዊ ምንቅስቓስ ኣርትዖት።';
@@ -1357,7 +1368,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get profile_gender_other => 'ካልእ / ዘይምባል ይመርጽ';
 
   @override
-  String get profile_activity_sedentary => 'ስቕ ኢልካ ምጽናሕ (ውሑድ ክሳብ ምንቅስቓስ ኣካላት ዘይብሉ)';
+  String get profile_activity_sedentary =>
+      'ስቕ ኢልካ ምጽናሕ (ውሑድ ክሳብ ምንቅስቓስ ኣካላት ዘይብሉ)';
 
   @override
   String get profile_activity_light => 'ቀሊል ንጡፍ (1-3 መዓልታት/ሰሙን)';
@@ -1372,13 +1384,15 @@ class AppLocalizationsTi extends AppLocalizations {
   String get settings_wear_os_header => 'ናይ ኦኤስ ብጻይ ኣፕ ተኸዲንካ';
 
   @override
-  String get settings_wear_os_desc => 'ኣብታ Wear OS ሰዓትካ Bloomi tile and complication ብምግጣም ካሎሪ፡ ማይን ስጉምትታትን ምጥማት።';
+  String get settings_wear_os_desc =>
+      'ኣብታ Wear OS ሰዓትካ Bloomi tile and complication ብምግጣም ካሎሪ፡ ማይን ስጉምትታትን ምጥማት።';
 
   @override
   String get settings_widgets_header => 'መስተጋብራዊ ኣንድሮይድ ዊጀትስ';
 
   @override
-  String get settings_widgets_desc => 'ንቕጽበታዊ ምዕባለታት ኣብ ናይ መሳርሒኻ ናይ መጀመርታ ስክሪን ናይ ሓቂ ግዜ ዊጀት ፒን ግበር።';
+  String get settings_widgets_desc =>
+      'ንቕጽበታዊ ምዕባለታት ኣብ ናይ መሳርሒኻ ናይ መጀመርታ ስክሪን ናይ ሓቂ ግዜ ዊጀት ፒን ግበር።';
 
   @override
   String get settings_about_header => 'ብዛዕባ ብሉሚ';
@@ -1402,7 +1416,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get settings_delete_header => 'Account & Data ምድምሳስ';
 
   @override
-  String get settings_delete_warning => 'እዚ ተግባር እዚ ክምለስ ኣይክእልን እዩ። ኩሉ መግቢኻ፡ ስፖርታዊ ምንቅስቓስካ፡ ቫይታላትካን ፕሮፋይልካን ንሓዋሩ ክስረዝ እዩ።';
+  String get settings_delete_warning =>
+      'እዚ ተግባር እዚ ክምለስ ኣይክእልን እዩ። ኩሉ መግቢኻ፡ ስፖርታዊ ምንቅስቓስካ፡ ቫይታላትካን ፕሮፋይልካን ንሓዋሩ ክስረዝ እዩ።';
 
   @override
   String get settings_delete_confirm_btn => 'ንሓዋሩ ምድምሳስ';
@@ -1411,7 +1426,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get onboard_welcome_headline => 'እንቋዕ ናብ ብሉሚ ✨ ብደሓን መጻእኩም';
 
   @override
-  String get onboard_welcome_tagline => 'ኣብ ዙርያ ህይወትካ ዝተነድፈ ልኡምን ኣእምሮኣዊን ምክትታል ጥዕና።';
+  String get onboard_welcome_tagline =>
+      'ኣብ ዙርያ ህይወትካ ዝተነድፈ ልኡምን ኣእምሮኣዊን ምክትታል ጥዕና።';
 
   @override
   String get onboard_step_about => 'ብዛዕባኻ';
@@ -1462,7 +1478,8 @@ class AppLocalizationsTi extends AppLocalizations {
   String get notif_channel_steps_name => 'ስጉምቲ ምዕራፋት።';
 
   @override
-  String get notif_channel_steps_desc => 'መዓልታዊ ስጉምቲ ሸቶታት ኣብ ዝበጽሓሉ እዋን ዝግበር ጽምብል';
+  String get notif_channel_steps_desc =>
+      'መዓልታዊ ስጉምቲ ሸቶታት ኣብ ዝበጽሓሉ እዋን ዝግበር ጽምብል';
 
   @override
   String get notif_channel_vitals_name => 'ናይ ጥዕናን ህይወትን ምፍታሽ';

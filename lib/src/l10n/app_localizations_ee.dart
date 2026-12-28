@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -301,7 +302,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get home_insights_title => 'Egbe ƒe Nugɔmesesewo';
 
   @override
-  String get home_quote => 'Tiatia sue siwo le lãmesẽ me hea tɔtrɔ siwo le seƒoƒo me vɛ.';
+  String get home_quote =>
+      'Tiatia sue siwo le lãmesẽ me hea tɔtrɔ siwo le seƒoƒo me vɛ.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi AI ƒe hehenala';
@@ -388,7 +390,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get food_macro_summary => 'Nunyiame Gãwo ƒe Gbegblẽ';
 
   @override
-  String get food_delete_meal_confirm => 'Èka ɖe edzi be yedi be yeaɖe nu sia ɖaa?';
+  String get food_delete_meal_confirm =>
+      'Èka ɖe edzi be yedi be yeaɖe nu sia ɖaa?';
 
   @override
   String get food_item_deleted => 'Nuɖuɖu ƒe nu si woɖe ɖa';
@@ -429,7 +432,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get barcode_title => 'Barcode Scanner ƒe mɔ̃';
 
   @override
-  String get barcode_align => 'Tsɔ barcode ɖo fotoɖemɔ̃a ƒe akpa si le eme la ɖe ɖoɖo nu';
+  String get barcode_align =>
+      'Tsɔ barcode ɖo fotoɖemɔ̃a ƒe akpa si le eme la ɖe ɖoɖo nu';
 
   @override
   String get barcode_not_found => 'Womekpɔ nusi wowɔ le nyatakakadzraɖoƒe o';
@@ -498,7 +502,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get water_custom_amount => 'Ga home si wowɔ ɖe ɖoɖo nu';
 
   @override
-  String get water_reminder_tip => 'No tsi edziedzi le ŋkekea me katã be ŋusẽ nanɔ ŋuwò.';
+  String get water_reminder_tip =>
+      'No tsi edziedzi le ŋkekea me katã be ŋusẽ nanɔ ŋuwò.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -586,7 +591,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get health_metric_detail => 'Metric Ŋuti Nyatakakawo';
 
   @override
-  String get health_connected_sensors => 'Lãmesẽnyawo Gbɔkpɔnu Siwo Do Ƒome Kplii';
+  String get health_connected_sensors =>
+      'Lãmesẽnyawo Gbɔkpɔnu Siwo Do Ƒome Kplii';
 
   @override
   String get plan_title => 'Gbesiagbe Ðoɖowɔɖi';
@@ -667,37 +673,43 @@ class AppLocalizationsEe extends AppLocalizations {
   String get appearance_theme => 'Dzedzeme & Tanya';
 
   @override
-  String get appearance_theme_sub => 'Viviti, Kekeli, System Mode & App Background Tiatiawɔblɔɖewo';
+  String get appearance_theme_sub =>
+      'Viviti, Kekeli, System Mode & App Background Tiatiawɔblɔɖewo';
 
   @override
   String get permissions => 'Mɔɖeɖewo & System Access';
 
   @override
-  String get permissions_sub => 'Lãmesẽ Kadodo, Afɔɖeɖe Sensors, GPS, Nyatakakawo & Fotoɖemɔ̃';
+  String get permissions_sub =>
+      'Lãmesẽ Kadodo, Afɔɖeɖe Sensors, GPS, Nyatakakawo & Fotoɖemɔ̃';
 
   @override
   String get reminders_notifications => 'Ŋkuɖodzinyawo & Nyatakakawo';
 
   @override
-  String get reminders_sub => 'Nuɖuɣiwo, tsi, kpekpeme kpɔkpɔ & ŋkuɖodzinyawo do ŋgɔ na alɔ̃dɔdɔ';
+  String get reminders_sub =>
+      'Nuɖuɣiwo, tsi, kpekpeme kpɔkpɔ & ŋkuɖodzinyawo do ŋgɔ na alɔ̃dɔdɔ';
 
   @override
   String get units_of_measurement => 'Dzidzenu ƒe Akpawo';
 
   @override
-  String get units_sub => 'Metric (kg, cm, ml, km) alo Fiaɖuƒe (lbs, ft/in, fl oz) .';
+  String get units_sub =>
+      'Metric (kg, cm, ml, km) alo Fiaɖuƒe (lbs, ft/in, fl oz) .';
 
   @override
   String get app_language => 'App Gbegbɔgblɔ';
 
   @override
-  String get language_sub => 'Eŋlisigbe, हिन्दी (Hindi), Hinglish & 195+ xexeame katã ƒe gbegbɔgblɔwo';
+  String get language_sub =>
+      'Eŋlisigbe, हिन्दी (Hindi), Hinglish & 195+ xexeame katã ƒe gbegbɔgblɔwo';
 
   @override
   String get home_screen_widgets => 'Aƒeme Nukpɔkpɔ ƒe Widgets';
 
   @override
-  String get widgets_sub => 'Live Android widgets: Hub, Afɔɖeɖewo, Tsi, Nuɖuɖu & Mascot';
+  String get widgets_sub =>
+      'Live Android widgets: Hub, Afɔɖeɖewo, Tsi, Nuɖuɖu & Mascot';
 
   @override
   String get wear_os_watch_app => 'Do OS Watch App';
@@ -712,19 +724,22 @@ class AppLocalizationsEe extends AppLocalizations {
   String get nutrition_targets => 'Nuɖuɖu Ŋuti Taɖodzinuwo & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Calorie taɖodzinu, protein, carbs, ami & tsi taɖodzinu';
+  String get nutrition_targets_sub =>
+      'Calorie taɖodzinu, protein, carbs, ami & tsi taɖodzinu';
 
   @override
   String get weekly_recap => 'Kwasiɖa sia Kwasiɖa ƒe Dzedzeme Gbugbɔgagblɔ';
 
   @override
-  String get weekly_recap_sub => '7-ŋkeke calorie mamã dedie, macro ratio & ŋkeke nyuitɔ kekeake';
+  String get weekly_recap_sub =>
+      '7-ŋkeke calorie mamã dedie, macro ratio & ŋkeke nyuitɔ kekeake';
 
   @override
   String get streaks_milestones => 'Streaks & Nu vevi siwo wowɔ';
 
   @override
-  String get streaks_sub => 'Active seƒoƒo streaks, akɔtagbalẽviwo & dzidzedzekpɔkpɔwo';
+  String get streaks_sub =>
+      'Active seƒoƒo streaks, akɔtagbalẽviwo & dzidzedzekpɔkpɔwo';
 
   @override
   String get connected_devices => 'MƆ̃WO ƑE ƑOMEDODO & ECOSYSTEM';
@@ -733,19 +748,22 @@ class AppLocalizationsEe extends AppLocalizations {
   String get devices_hub => 'Mɔ̃wo & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Lãmesẽ Kadodo, Galaxy Gaƒoɖokui, Pixel Gaƒoɖokui, Garmin';
+  String get devices_hub_sub =>
+      'Lãmesẽ Kadodo, Galaxy Gaƒoɖokui, Pixel Gaƒoɖokui, Garmin';
 
   @override
   String get surroundings_weather => 'Nusiwo ƒo xlãe & Yame ƒe Nɔnɔme';
 
   @override
-  String get surroundings_sub => 'Ya ƒe nyonyome (AQI), UV index & yame ƒe nɔnɔme ƒe tsidede ŋuti aɖaŋuɖoɖowo';
+  String get surroundings_sub =>
+      'Ya ƒe nyonyome (AQI), UV index & yame ƒe nɔnɔme ƒe tsidede ŋuti aɖaŋuɖoɖowo';
 
   @override
   String get bloomi_pro => 'Bloomi Pro ƒe Nudɔdɔ';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 aƒeme screen widgets & nu veviwo yometiti';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 aƒeme screen widgets & nu veviwo yometiti';
 
   @override
   String get about_security => 'NU SIWO KU ÐE & DEDIENƆNƆ ŊU';
@@ -760,22 +778,26 @@ class AppLocalizationsEe extends AppLocalizations {
   String get privacy_policy => 'Ameŋunyatakakawo Ŋuti Ðoɖo';
 
   @override
-  String get privacy_policy_sub => 'Offline-gbãtɔ, on-device nyatakakawo ƒe xɔtuɖaŋu';
+  String get privacy_policy_sub =>
+      'Offline-gbãtɔ, on-device nyatakakawo ƒe xɔtuɖaŋu';
 
   @override
   String get terms_conditions => 'Ðoɖowo Kple Nɔnɔmewo';
 
   @override
-  String get terms_conditions_sub => 'Subɔsubɔdɔ ƒe ɖoɖowo kple lãmesẽmenɔnɔ ŋuti mɔfiamewo';
+  String get terms_conditions_sub =>
+      'Subɔsubɔdɔ ƒe ɖoɖowo kple lãmesẽmenɔnɔ ŋuti mɔfiamewo';
 
   @override
   String get delete_account => 'Tsɔ Akɔntabubu & Nyatakakawo Tutu';
 
   @override
-  String get delete_account_sub => 'Tutu nutoa me SQLite nyatakakawo kple alilikpo me kɔpiwo ɖa le mɔ si womate ŋu atrɔ o nu';
+  String get delete_account_sub =>
+      'Tutu nutoa me SQLite nyatakakawo kple alilikpo me kɔpiwo ɖa le mɔ si womate ŋu atrɔ o nu';
 
   @override
-  String get healthy_habits => 'Tu lãmesẽmenɔnɔ ƒe numame fafɛ siwo nɔa anyi ɖaa ɖo';
+  String get healthy_habits =>
+      'Tu lãmesẽmenɔnɔ ƒe numame fafɛ siwo nɔa anyi ɖaa ɖo';
 
   @override
   String get all_logs => 'Nye Nyatakaka Siwo Wolé Kpɔ & Nuŋlɔɖiwo';
@@ -790,7 +812,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get no_matching_languages => 'Womekpɔ gbegbɔgblɔ siwo sɔ kplii o';
 
   @override
-  String get try_searching => 'Tee kpɔ nàdi nu le afimatɔwo ƒe nuŋɔŋlɔ alo Eŋlisigbe me ŋɔŋlɔdzesiwo nu';
+  String get try_searching =>
+      'Tee kpɔ nàdi nu le afimatɔwo ƒe nuŋɔŋlɔ alo Eŋlisigbe me ŋɔŋlɔdzesiwo nu';
 
   @override
   String get partially_translated => 'Woɖe eƒe akpa aɖe gɔme';
@@ -819,7 +842,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get surroundings_humidity => 'Fafa ƒe nɔnɔme';
 
   @override
-  String get surroundings_hydration_advice => 'Tsi nɔ eme nyuie le yame ƒe nɔnɔme siwo li fifia me.';
+  String get surroundings_hydration_advice =>
+      'Tsi nɔ eme nyuie le yame ƒe nɔnɔme siwo li fifia me.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +939,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get onboard_welcome => 'Míexɔ mi nyuie ɖe Bloomi';
 
   @override
-  String get onboard_sub => 'Wò zɔhɛ xɔlɔ̃wɔwɔtɔe, si mele Internet dzi o gbã le lãmesẽ kple nunyiame ŋuti zɔhɛ.';
+  String get onboard_sub =>
+      'Wò zɔhɛ xɔlɔ̃wɔwɔtɔe, si mele Internet dzi o gbã le lãmesẽ kple nunyiame ŋuti zɔhɛ.';
 
   @override
   String get onboard_get_started => 'Dze Egɔme';
@@ -927,7 +952,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get onboard_skip => 'Tsɔe ƒu gbe';
 
   @override
-  String get onboard_choose_goal => 'Nukae nye wò lãmesẽmenɔnɔ ƒe taɖodzinu vevitɔ?';
+  String get onboard_choose_goal =>
+      'Nukae nye wò lãmesẽmenɔnɔ ƒe taɖodzinu vevitɔ?';
 
   @override
   String get onboard_goal_weight_loss => 'Kpekpeme Dzi Ðeɖe Akpɔtɔ Fafɛ';
@@ -951,19 +977,23 @@ class AppLocalizationsEe extends AppLocalizations {
   String get onboard_permissions_title => 'Mɔɖeɖewo & System Access';
 
   @override
-  String get onboard_permissions_sub => 'Na mɔnukpɔkpɔ be nàwɔ ɖekawɔwɔ ƒe afɔɖeɖewo, kamededewo, kple ŋkuɖodzinyawo.';
+  String get onboard_permissions_sub =>
+      'Na mɔnukpɔkpɔ be nàwɔ ɖekawɔwɔ ƒe afɔɖeɖewo, kamededewo, kple ŋkuɖodzinyawo.';
 
   @override
-  String get onboard_plan_ready_title => 'Wò Ðoɖowɔɖi si Nàwɔ Ðe Ðoɖo Nu la Dzra Ðo!';
+  String get onboard_plan_ready_title =>
+      'Wò Ðoɖowɔɖi si Nàwɔ Ðe Ðoɖo Nu la Dzra Ðo!';
 
   @override
-  String get onboard_plan_ready_sub => 'Míewɔ nunyiame kple lãmesẽmenɔnɔ ŋuti mɔfiame fafɛ aɖe si sɔ na wò ŋutɔ na wò ko.';
+  String get onboard_plan_ready_sub =>
+      'Míewɔ nunyiame kple lãmesẽmenɔnɔ ŋuti mɔfiame fafɛ aɖe si sɔ na wò ŋutɔ na wò ko.';
 
   @override
   String get onboard_enter_bloomi => 'Ge ɖe Bloomi me';
 
   @override
-  String get insights_weekly_report => 'Kwasiɖa sia Kwasiɖa ƒe Dzedzeme Gbugbɔgagblɔ';
+  String get insights_weekly_report =>
+      'Kwasiɖa sia Kwasiɖa ƒe Dzedzeme Gbugbɔgagblɔ';
 
   @override
   String insights_best_day(Object day) {
@@ -1044,13 +1074,15 @@ class AppLocalizationsEe extends AppLocalizations {
   String get home_health_permission_req => 'Lãmesẽ Kadodo ƒe Mɔɖeɖe Hiã';
 
   @override
-  String get home_health_permission_desc => 'Bloomi bia mɔɖeɖe tso Health Connect gbɔ be wòahe afɔɖeɖe ŋutɔŋutɔwo, dzi ƒe tsotso, eye wòawɔ asitelefon dzi widgetwo le ɣeyiɣi ŋutɔŋutɔ me.';
+  String get home_health_permission_desc =>
+      'Bloomi bia mɔɖeɖe tso Health Connect gbɔ be wòahe afɔɖeɖe ŋutɔŋutɔwo, dzi ƒe tsotso, eye wòawɔ asitelefon dzi widgetwo le ɣeyiɣi ŋutɔŋutɔ me.';
 
   @override
   String get home_allow_health => 'Ðe mɔ na Lãmesẽnyawo Do Kadodo';
 
   @override
-  String get home_ready_mindful_day => 'Èdzra ɖo ɖe ŋkeke si dzi susu le ŋua? ✨';
+  String get home_ready_mindful_day =>
+      'Èdzra ɖo ɖe ŋkeke si dzi susu le ŋua? ✨';
 
   @override
   String get home_quick_add => 'Quick Add';
@@ -1081,13 +1113,15 @@ class AppLocalizationsEe extends AppLocalizations {
   String get home_details => 'Nyatakakawo tsitotsito';
 
   @override
-  String get home_upgrade_plan_desc => 'Do ŋgɔ be nàʋu gbesiagbe taɖodzinu siwo wowɔ na ame ŋutɔ & AI ɖoɖo';
+  String get home_upgrade_plan_desc =>
+      'Do ŋgɔ be nàʋu gbesiagbe taɖodzinu siwo wowɔ na ame ŋutɔ & AI ɖoɖo';
 
   @override
   String get home_unlock => 'Ʋuʋu 👑';
 
   @override
-  String get home_quick_log_hint => 'Ŋlɔ lãmesẽnyawo ŋuti nyatakaka aɖe ɖi kaba';
+  String get home_quick_log_hint =>
+      'Ŋlɔ lãmesẽnyawo ŋuti nyatakaka aɖe ɖi kaba';
 
   @override
   String get food_serving_size => 'Subɔsubɔdɔ ƒe Agbɔsɔsɔme';
@@ -1117,13 +1151,15 @@ class AppLocalizationsEe extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Serving Nuɖuɖu Ŋuti Nusɔsrɔ̃';
 
   @override
-  String get food_recipe_saved_toast => 'Wodzra nuɖuɖu siwo wowɔ ɖe ɖoɖo nu ɖo dzidzedzetɔe!';
+  String get food_recipe_saved_toast =>
+      'Wodzra nuɖuɖu siwo wowɔ ɖe ɖoɖo nu ɖo dzidzedzetɔe!';
 
   @override
   String get food_barcode_found => 'Wokpɔ Adzɔnu!';
 
   @override
-  String get food_barcode_not_found_desc => 'Míete ŋu ke ɖe barcode sia ŋu le nyatakakadzraɖoƒe si le ʋuʋu ɖi la me o. Àte ŋu atsɔe akpe ɖe eŋu abe nuɖuɖu si wowɔ ɖe ɖoɖo nu ene.';
+  String get food_barcode_not_found_desc =>
+      'Míete ŋu ke ɖe barcode sia ŋu le nyatakakadzraɖoƒe si le ʋuʋu ɖi la me o. Àte ŋu atsɔe akpe ɖe eŋu abe nuɖuɖu si wowɔ ɖe ɖoɖo nu ene.';
 
   @override
   String get food_add_custom_btn => 'Tsɔ Nuɖuɖu Siwo Wowɔ Ðe Ðoɖo Nu Tsɔ kpee';
@@ -1135,7 +1171,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get food_review_items => 'Dzro Nuɖuɖu Siwo Wokpɔ Me Me';
 
   @override
-  String get food_review_hint => 'Trɔ asi le agbɔsɔsɔme ŋu alo nàɖe nu ɖesiaɖe si mède dzesii o ɖa';
+  String get food_review_hint =>
+      'Trɔ asi le agbɔsɔsɔme ŋu alo nàɖe nu ɖesiaɖe si mède dzesii o ɖa';
 
   @override
   String get food_log_selected => 'Log Nuɖuɖu Tiatiawo';
@@ -1147,13 +1184,16 @@ class AppLocalizationsEe extends AppLocalizations {
   String get food_recent_title => 'Nuɖuɖu Siwo Wozã Nyitsɔ Laa';
 
   @override
-  String get food_no_favourites => 'Nuɖuɖu siwo melɔ̃na wu aɖeke meli haɖe o. Tap dzi ɖe nuɖuɖu ɖesiaɖe ŋu be nàdzra ɖo ɖe afisia.';
+  String get food_no_favourites =>
+      'Nuɖuɖu siwo melɔ̃na wu aɖeke meli haɖe o. Tap dzi ɖe nuɖuɖu ɖesiaɖe ŋu be nàdzra ɖo ɖe afisia.';
 
   @override
-  String get food_no_recents => 'Womekpɔ nuɖuɖu siwo woŋlɔ ɖe ati me nyitsɔ laa o.';
+  String get food_no_recents =>
+      'Womekpɔ nuɖuɖu siwo woŋlɔ ɖe ati me nyitsɔ laa o.';
 
   @override
-  String get food_nutrition_details_title => 'Gbesiagbe Nuɖuɖu Ŋuti Nyatakakawo';
+  String get food_nutrition_details_title =>
+      'Gbesiagbe Nuɖuɖu Ŋuti Nyatakakawo';
 
   @override
   String get food_macro_protein_label => 'Protein ƒe Gbegblẽ';
@@ -1168,7 +1208,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get food_macro_fiber_label => 'Fiber ƒe Gbegblẽ';
 
   @override
-  String get food_daily_target_comparison => 'Taɖodzinuwo tsɔtsɔ Sɔ Kple Wo Nɔewo';
+  String get food_daily_target_comparison =>
+      'Taɖodzinuwo tsɔtsɔ Sɔ Kple Wo Nɔewo';
 
   @override
   String food_target_label(Object target) {
@@ -1200,7 +1241,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get water_intake_history => 'Egbe ƒe Tsi Ŋuti Nuŋlɔɖiwo';
 
   @override
-  String get water_no_logs_today => 'Tsi aɖeke metso haɖe egbea o. Tsɔ tsi de eme eye nàzi kpeɖeŋutɔ ƒe dzesi si wotsɔ kpe ɖe eŋu kabakaba dzi!';
+  String get water_no_logs_today =>
+      'Tsi aɖeke metso haɖe egbea o. Tsɔ tsi de eme eye nàzi kpeɖeŋutɔ ƒe dzesi si wotsɔ kpe ɖe eŋu kabakaba dzi!';
 
   @override
   String get water_adjust_goal => 'Trɔ Asi Le Gbesiagbe Taɖodzinua Ŋu';
@@ -1236,7 +1278,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get health_history_trends => 'Ŋutinya me Nɔnɔmewo';
 
   @override
-  String get health_sync_success => 'Lãmesẽ ŋuti nyatakakawo wɔ ɖeka dzidzedzetɔe!';
+  String get health_sync_success =>
+      'Lãmesẽ ŋuti nyatakakawo wɔ ɖeka dzidzedzetɔe!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1312,12 @@ class AppLocalizationsEe extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Mɔ̃ Siwo Do Ƒome Kple Wo Nɔewo & Wearables';
+  String get health_devices_title =>
+      'Mɔ̃ Siwo Do Ƒome Kple Wo Nɔewo & Wearables';
 
   @override
-  String get health_devices_desc => 'Dzra smartwatch eve eve, kamedede ƒe mɔ̃ siwo léa ŋku ɖe ame ŋu, kple lãmesẽnyawo ŋuti nukpɔnu siwo wotsɔna dea dzesi nu ŋu dzi.';
+  String get health_devices_desc =>
+      'Dzra smartwatch eve eve, kamedede ƒe mɔ̃ siwo léa ŋku ɖe ame ŋu, kple lãmesẽnyawo ŋuti nukpɔnu siwo wotsɔna dea dzesi nu ŋu dzi.';
 
   @override
   String get health_workout_editor_title => 'Trɔ asi le Kamedede ŋu';
@@ -1311,7 +1356,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get plan_targets_title => 'Dzedzeme Taɖodzinuwo & Taɖodzinuwo';
 
   @override
-  String get plan_calorie_budget_label => 'Gbesiagbe Calorie ƒe Gazazã ƒe Gazazã';
+  String get plan_calorie_budget_label =>
+      'Gbesiagbe Calorie ƒe Gazazã ƒe Gazazã';
 
   @override
   String get plan_water_budget_label => 'Gbesiagbe Tsi ƒe Taɖodzinu';
@@ -1357,13 +1403,15 @@ class AppLocalizationsEe extends AppLocalizations {
   String get profile_gender_other => 'Bubuwo / Elɔ̃ be yemagblɔe o';
 
   @override
-  String get profile_activity_sedentary => 'Sedentary (Kamedede sue aɖe ko alo kamedede aɖeke manɔmee) .';
+  String get profile_activity_sedentary =>
+      'Sedentary (Kamedede sue aɖe ko alo kamedede aɖeke manɔmee) .';
 
   @override
   String get profile_activity_light => 'Dɔwɔwɔ Fafɛ (ŋkeke 1-3/kwasiɖa) .';
 
   @override
-  String get profile_activity_moderate => 'Dɔwɔwɔ le mɔ si sɔ nu (ŋkeke 3-5/kwasiɖa) .';
+  String get profile_activity_moderate =>
+      'Dɔwɔwɔ le mɔ si sɔ nu (ŋkeke 3-5/kwasiɖa) .';
 
   @override
   String get profile_activity_very => 'Ewɔa dɔ ŋutɔ (ŋkeke 6-7/kwasiɖa)';
@@ -1372,13 +1420,15 @@ class AppLocalizationsEe extends AppLocalizations {
   String get settings_wear_os_header => 'Do OS Habɔbɔ ƒe App';
 
   @override
-  String get settings_wear_os_desc => 'De Bloomi tile kple complication wò Wear OS gaƒoɖokui dzi be nàlé ŋku ɖe calorie, tsi, kple afɔɖeɖewo ŋu.';
+  String get settings_wear_os_desc =>
+      'De Bloomi tile kple complication wò Wear OS gaƒoɖokui dzi be nàlé ŋku ɖe calorie, tsi, kple afɔɖeɖewo ŋu.';
 
   @override
   String get settings_widgets_header => 'Android Widgets siwo wɔa dɔ aduadu';
 
   @override
-  String get settings_widgets_desc => 'Pin ɣeyiɣi ŋutɔŋutɔ me widgets ɖe wò mɔ̃a ƒe home screen dzi be nàkpɔ yeye enumake.';
+  String get settings_widgets_desc =>
+      'Pin ɣeyiɣi ŋutɔŋutɔ me widgets ɖe wò mɔ̃a ƒe home screen dzi be nàkpɔ yeye enumake.';
 
   @override
   String get settings_about_header => 'Le Bloomi ŋu';
@@ -1390,7 +1440,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get settings_about_build => 'Tu ame 100';
 
   @override
-  String get settings_about_credits => 'Wowɔe kple beléle be woanɔ agbe si me susu le, si me lãmesẽ le.';
+  String get settings_about_credits =>
+      'Wowɔe kple beléle be woanɔ agbe si me susu le, si me lãmesẽ le.';
 
   @override
   String get settings_terms_header => 'Ðoɖowo Kple Nɔnɔmewo';
@@ -1402,7 +1453,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get settings_delete_header => 'Tsɔ Akɔntabubu & Nyatakakawo Tutu';
 
   @override
-  String get settings_delete_warning => 'Womate ŋu atrɔ nuwɔna sia o. Woatutu wò nuɖuɖu, kamedede, vitals, kple profile katã ɖa tegbee.';
+  String get settings_delete_warning =>
+      'Womate ŋu atrɔ nuwɔna sia o. Woatutu wò nuɖuɖu, kamedede, vitals, kple profile katã ɖa tegbee.';
 
   @override
   String get settings_delete_confirm_btn => 'Tsɔe Tutu Tegbee';
@@ -1411,7 +1463,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get onboard_welcome_headline => 'Míexɔ mi nyuie ɖe Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Fafɛ, susu ƒe lãmesẽ kplɔkplɔ si ŋu wotrɔ asi le ƒo xlã wò agbe.';
+  String get onboard_welcome_tagline =>
+      'Fafɛ, susu ƒe lãmesẽ kplɔkplɔ si ŋu wotrɔ asi le ƒo xlã wò agbe.';
 
   @override
   String get onboard_step_about => 'Tso Wò Ŋu';
@@ -1438,7 +1491,8 @@ class AppLocalizationsEe extends AppLocalizations {
   String get onboard_notif_perm => 'Ŋkuɖodzinyawo & Nyatakakawo le Susu me';
 
   @override
-  String get onboard_camera_perm => 'Fotoɖemɔ̃ (Barcode & Nuɖuɖu Ŋuti Nukpɔmɔ̃) .';
+  String get onboard_camera_perm =>
+      'Fotoɖemɔ̃ (Barcode & Nuɖuɖu Ŋuti Nukpɔmɔ̃) .';
 
   @override
   String get onboard_grant_permissions => 'Na Mɔɖeɖewo';
@@ -1450,25 +1504,30 @@ class AppLocalizationsEe extends AppLocalizations {
   String get notif_channel_hydration_name => 'Tsidede Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Tsi ƒe ŋkuɖodzinya fafɛwo le ŋkekea me katã';
+  String get notif_channel_hydration_desc =>
+      'Tsi ƒe ŋkuɖodzinya fafɛwo le ŋkekea me katã';
 
   @override
-  String get notif_channel_nutrition_name => 'Nuɖuɖu & Nuɖuɖu Ŋuti Ŋkuɖodzinyawo';
+  String get notif_channel_nutrition_name =>
+      'Nuɖuɖu & Nuɖuɖu Ŋuti Ŋkuɖodzinyawo';
 
   @override
-  String get notif_channel_nutrition_desc => 'Ŋdi, ŋdɔ, kple fiẽnuɖuɖu ƒe ŋkuɖodzinyawo ŋuti nuxlɔ̃amewo';
+  String get notif_channel_nutrition_desc =>
+      'Ŋdi, ŋdɔ, kple fiẽnuɖuɖu ƒe ŋkuɖodzinyawo ŋuti nuxlɔ̃amewo';
 
   @override
   String get notif_channel_steps_name => 'Afɔɖeɖe veviwo';
 
   @override
-  String get notif_channel_steps_desc => 'Azãɖuɖuwo ne woɖo gbesiagbe afɔɖeɖe ƒe taɖodzinuwo gbɔ';
+  String get notif_channel_steps_desc =>
+      'Azãɖuɖuwo ne woɖo gbesiagbe afɔɖeɖe ƒe taɖodzinuwo gbɔ';
 
   @override
   String get notif_channel_vitals_name => 'Lãmesẽ & Vitals Dodokpɔwo';
 
   @override
-  String get notif_channel_vitals_desc => 'Kpekpeme kple yaƒoƒo ƒe ŋkuɖodzinyawo';
+  String get notif_channel_vitals_desc =>
+      'Kpekpeme kple yaƒoƒo ƒe ŋkuɖodzinyawo';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

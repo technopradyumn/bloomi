@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get offline => 'Mode ni sega ni initaneti';
 
   @override
-  String get offline_sub => 'Na veisau ena vakatautauvatataki ena gauna e semati tale kina';
+  String get offline_sub =>
+      'Na veisau ena vakatautauvatataki ena gauna e semati tale kina';
 
   @override
   String get undo => 'Vakasuka';
@@ -301,7 +303,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get home_insights_title => 'Na Vakasama Nikua';
 
   @override
-  String get home_quote => 'Na digidigi bulabula lalai e bulia na veisau bulabula.';
+  String get home_quote =>
+      'Na digidigi bulabula lalai e bulia na veisau bulabula.';
 
   @override
   String get home_ai_coach_tip => 'Dauniveivakatavulici ni AI ni Bloomi';
@@ -355,13 +358,15 @@ class AppLocalizationsFj extends AppLocalizations {
   String get food_total_calories => 'Kalori taucoko';
 
   @override
-  String get food_empty_meal => 'Se bera ni dua na kakana e volai me baleta na kakana oqo';
+  String get food_empty_meal =>
+      'Se bera ni dua na kakana e volai me baleta na kakana oqo';
 
   @override
   String get food_empty_diary => 'Sega ni dua na kakana e volai ena siga oqo';
 
   @override
-  String get food_log_first_meal => 'Tap + me volai kina na imatai ni nomu kakana kamikamica .';
+  String get food_log_first_meal =>
+      'Tap + me volai kina na imatai ni nomu kakana kamikamica .';
 
   @override
   String get food_quick_add => 'Vakacuruma totolo';
@@ -388,7 +393,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get food_macro_summary => 'Na veiwasei ni kakana lelevu';
 
   @override
-  String get food_delete_meal_confirm => 'O sa vakadeitaka ni o vinakata mo kauta laivi na iyaya oqo?';
+  String get food_delete_meal_confirm =>
+      'O sa vakadeitaka ni o vinakata mo kauta laivi na iyaya oqo?';
 
   @override
   String get food_item_deleted => 'Sa kau tani na kakana';
@@ -423,19 +429,22 @@ class AppLocalizationsFj extends AppLocalizations {
   String get foodSearch_popular => 'Kakana kilai levu';
 
   @override
-  String get foodSearch_no_results => 'Sega ni dua na kakana e veiganiti kei na nomu vakasaqaqara';
+  String get foodSearch_no_results =>
+      'Sega ni dua na kakana e veiganiti kei na nomu vakasaqaqara';
 
   @override
   String get barcode_title => 'Sikena ni Barcode';
 
   @override
-  String get barcode_align => 'Vakadodonutaka na barcode ena loma ni frame ni itaba';
+  String get barcode_align =>
+      'Vakadodonutaka na barcode ena loma ni frame ni itaba';
 
   @override
   String get barcode_not_found => 'Na iyaya e sega ni kune ena itukutuku';
 
   @override
-  String get barcode_premium_feature => 'Barcode vakadidike sa vakarautaki tu ena Bloomi Pro .';
+  String get barcode_premium_feature =>
+      'Barcode vakadidike sa vakarautaki tu ena Bloomi Pro .';
 
   @override
   String get camera_title => 'AI ni vakadidike ni kakana';
@@ -498,7 +507,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get water_custom_amount => 'iLavo Vakatautauvata';
 
   @override
-  String get water_reminder_tip => 'Gunu wai vakawasoma ena siga taucoko me rawa ni tudei na kaukauwa.';
+  String get water_reminder_tip =>
+      'Gunu wai vakawasoma ena siga taucoko me rawa ni tudei na kaukauwa.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -613,7 +623,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get plan_healthy_habits => 'Na itovo bulabula kei na ivakasala';
 
   @override
-  String get plan_coach_advice => 'Vakatutu ni dauniveivakatavulici ni Bloomi AI';
+  String get plan_coach_advice =>
+      'Vakatutu ni dauniveivakatavulici ni Bloomi AI';
 
   @override
   String get plan_generated_title => 'Tuvatuva ni Veisiga Vakatamata';
@@ -667,43 +678,50 @@ class AppLocalizationsFj extends AppLocalizations {
   String get appearance_theme => 'iRairai kei na Ulutaga';
 
   @override
-  String get appearance_theme_sub => 'Butobuto, Rarama, ivakarau ni ivakarau & Digidigi ni itukutuku ni App';
+  String get appearance_theme_sub =>
+      'Butobuto, Rarama, ivakarau ni ivakarau & Digidigi ni itukutuku ni App';
 
   @override
   String get permissions => 'Veivakadonui & Rawa ni Sistema';
 
   @override
-  String get permissions_sub => 'Veisemati ni bula, Sensor ni ikalawa, GPS, itukutuku & itaba';
+  String get permissions_sub =>
+      'Veisemati ni bula, Sensor ni ikalawa, GPS, itukutuku & itaba';
 
   @override
   String get reminders_notifications => 'Veivakananumi kei na itukutuku';
 
   @override
-  String get reminders_sub => 'Gauna ni kana, wai, bibi ni jeke-ena & veivakananumi ni gauna ni moce';
+  String get reminders_sub =>
+      'Gauna ni kana, wai, bibi ni jeke-ena & veivakananumi ni gauna ni moce';
 
   @override
   String get units_of_measurement => 'iunite ni veivakarautaki';
 
   @override
-  String get units_sub => 'Metric (kg, cm, ml, km) se vakaturaga (paudi, pie/ena, oz)';
+  String get units_sub =>
+      'Metric (kg, cm, ml, km) se vakaturaga (paudi, pie/ena, oz)';
 
   @override
   String get app_language => 'Vosa ni App';
 
   @override
-  String get language_sub => 'Vakavalagi, हिन्दी (Hindi), Vakavalagi & 195+ vosa ni vuravura raraba';
+  String get language_sub =>
+      'Vakavalagi, हिन्दी (Hindi), Vakavalagi & 195+ vosa ni vuravura raraba';
 
   @override
   String get home_screen_widgets => 'Widget ni sikirini ni vale';
 
   @override
-  String get widgets_sub => 'Widget ni Android bula: Hub, Kalawa, Wai, Kakana & Mascot';
+  String get widgets_sub =>
+      'Widget ni Android bula: Hub, Kalawa, Wai, Kakana & Mascot';
 
   @override
   String get wear_os_watch_app => 'Vakayagataka na OS sarasara App';
 
   @override
-  String get wear_os_sub => 'Itokani ni matailoilo vuku, taile, leqa & bula bibi';
+  String get wear_os_sub =>
+      'Itokani ni matailoilo vuku, taile, leqa & bula bibi';
 
   @override
   String get goals_wellness => 'TAKETE & VEIVAKADEITAKI NI BULA VINAKA';
@@ -712,19 +730,22 @@ class AppLocalizationsFj extends AppLocalizations {
   String get nutrition_targets => 'Takete ni kakana & Wasei ni Macro';
 
   @override
-  String get nutrition_targets_sub => 'Takete ni kalori, protein, carbs, uro & takete ni wai';
+  String get nutrition_targets_sub =>
+      'Takete ni kalori, protein, carbs, uro & takete ni wai';
 
   @override
   String get weekly_recap => 'Recap ni Bula Raraba ni Veimacawa';
 
   @override
-  String get weekly_recap_sub => '7-siga kalori ivakatautauvata, macro ratio & siga vinaka duadua';
+  String get weekly_recap_sub =>
+      '7-siga kalori ivakatautauvata, macro ratio & siga vinaka duadua';
 
   @override
   String get streaks_milestones => 'Veika kei na Maile';
 
   @override
-  String get streaks_sub => 'Na veisenikau bulabula, ivakatakilakila kei na rawaka';
+  String get streaks_sub =>
+      'Na veisenikau bulabula, ivakatakilakila kei na rawaka';
 
   @override
   String get connected_devices => 'VEIQARAVI VEIWEKANI & EKOSISTEMA';
@@ -733,19 +754,22 @@ class AppLocalizationsFj extends AppLocalizations {
   String get devices_hub => 'Na iyaya kei na matailoilo vuku';
 
   @override
-  String get devices_hub_sub => 'Veisemati ni bula, Vakaraica na kalokalo, Vakaraica na pixel, Garmin';
+  String get devices_hub_sub =>
+      'Veisemati ni bula, Vakaraica na kalokalo, Vakaraica na pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Na veika bula wavoliti keda kei na draki';
 
   @override
-  String get surroundings_sub => 'Na ivakarau ni cagi (AQI), ivakatakilakila ni UV kei na ivakasala ni draki';
+  String get surroundings_sub =>
+      'Na ivakarau ni cagi (AQI), ivakatakilakila ni UV kei na ivakasala ni draki';
 
   @override
   String get bloomi_pro => 'Sausaumi ni Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI ituvatuva ni dauniveivakatavulici, 5 na iyaya ni sikirini ni vale kei na vakamuri ni bibi';
+  String get bloomi_pro_sub =>
+      'AI ituvatuva ni dauniveivakatavulici, 5 na iyaya ni sikirini ni vale kei na vakamuri ni bibi';
 
   @override
   String get about_security => 'ME BALETA & VEITAQOMAKI';
@@ -754,25 +778,29 @@ class AppLocalizationsFj extends AppLocalizations {
   String get about_bloomi => 'Me baleta na Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Tara na ivakamacala, vakadewa, ivakatakilakila';
+  String get about_bloomi_sub =>
+      'Tara na ivakamacala, vakadewa, ivakatakilakila';
 
   @override
   String get privacy_policy => 'iTuvatuva ni itukutuku';
 
   @override
-  String get privacy_policy_sub => 'Offline-matai, ena-iyaya ni itukutuku ni droini';
+  String get privacy_policy_sub =>
+      'Offline-matai, ena-iyaya ni itukutuku ni droini';
 
   @override
   String get terms_conditions => 'Na ivakarau kei na ituvatuva';
 
   @override
-  String get terms_conditions_sub => 'Na ivakarau ni veiqaravi kei na idusidusi ni bula vinaka';
+  String get terms_conditions_sub =>
+      'Na ivakarau ni veiqaravi kei na idusidusi ni bula vinaka';
 
   @override
   String get delete_account => 'Bokoca na akaude kei na itukutuku';
 
   @override
-  String get delete_account_sub => 'Bokoca rawa na itukutuku ni SQLite ni vanua kei na veivakadeitaki ni o';
+  String get delete_account_sub =>
+      'Bokoca rawa na itukutuku ni SQLite ni vanua kei na veivakadeitaki ni o';
 
   @override
   String get healthy_habits => 'Tara cake na itovo ni bula vinaka ka tudei';
@@ -781,7 +809,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get all_logs => 'Na noqu itukutuku vakamuri & itukutuku';
 
   @override
-  String get search_language => 'Vakasaqara ena vosa se volavola vakaitaukei...';
+  String get search_language =>
+      'Vakasaqara ena vosa se volavola vakaitaukei...';
 
   @override
   String get languages_available => 'Vosa e tiko';
@@ -790,7 +819,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get no_matching_languages => 'E sega ni kune e dua na vosa veiganiti';
 
   @override
-  String get try_searching => 'Tovolea mo vakasaqara ena volavola ni vanua se sipeli ni vosa vakavavalagi';
+  String get try_searching =>
+      'Tovolea mo vakasaqara ena volavola ni vanua se sipeli ni vosa vakavavalagi';
 
   @override
   String get partially_translated => 'Vakadewataki vakatikina';
@@ -819,7 +849,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get surroundings_humidity => 'Na katakata';
 
   @override
-  String get surroundings_hydration_advice => 'Mo dau vakasuasuataki vinaka ena ituvaki ni draki ena gauna oqo.';
+  String get surroundings_hydration_advice =>
+      'Mo dau vakasuasuataki vinaka ena ituvaki ni draki ena gauna oqo.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +946,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get onboard_welcome => 'Vinaka vakalevu na Bloomi';
 
   @override
-  String get onboard_sub => 'Na nomu itokani, offline-matai ni bula kei na kakana.';
+  String get onboard_sub =>
+      'Na nomu itokani, offline-matai ni bula kei na kakana.';
 
   @override
   String get onboard_get_started => 'Tekivu';
@@ -927,7 +959,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get onboard_skip => 'Lako';
 
   @override
-  String get onboard_choose_goal => 'Na cava na nomu inaki taumada ni bula vinaka?';
+  String get onboard_choose_goal =>
+      'Na cava na nomu inaki taumada ni bula vinaka?';
 
   @override
   String get onboard_goal_weight_loss => 'Vakayalia na bibi malumu';
@@ -951,13 +984,16 @@ class AppLocalizationsFj extends AppLocalizations {
   String get onboard_permissions_title => 'Veivakadonui & Rawa ni Sistema';
 
   @override
-  String get onboard_permissions_sub => 'Solia na curu ki na ikalawa ni sync, cakacaka, kei na veivakananumi.';
+  String get onboard_permissions_sub =>
+      'Solia na curu ki na ikalawa ni sync, cakacaka, kei na veivakananumi.';
 
   @override
-  String get onboard_plan_ready_title => 'Sa vakarau tu na nomu ituvatuva ni itovo!';
+  String get onboard_plan_ready_title =>
+      'Sa vakarau tu na nomu ituvatuva ni itovo!';
 
   @override
-  String get onboard_plan_ready_sub => 'Keitou a bulia e dua na mape ni gaunisala ni kakana malumu, vakatamata kei na bula vinaka me baleti iko ga.';
+  String get onboard_plan_ready_sub =>
+      'Keitou a bulia e dua na mape ni gaunisala ni kakana malumu, vakatamata kei na bula vinaka me baleti iko ga.';
 
   @override
   String get onboard_enter_bloomi => 'Vakacuruma na Bloomi';
@@ -1041,16 +1077,19 @@ class AppLocalizationsFj extends AppLocalizations {
   String get home_unable_load => 'Sega ni rawa ni vakavodoki na papa';
 
   @override
-  String get home_health_permission_req => 'E gadrevi na veivakadonui ni veitaratara ni bula';
+  String get home_health_permission_req =>
+      'E gadrevi na veivakadonui ni veitaratara ni bula';
 
   @override
-  String get home_health_permission_desc => 'Bloomi e gadrevi kina na veivakadonui ni Bula ni Veisemati me dreta na ikalawa dina, na ivakarau ni yalo, kei na sync na widgets ni vale ni talevoni veikauyaki ena gauna dina.';
+  String get home_health_permission_desc =>
+      'Bloomi e gadrevi kina na veivakadonui ni Bula ni Veisemati me dreta na ikalawa dina, na ivakarau ni yalo, kei na sync na widgets ni vale ni talevoni veikauyaki ena gauna dina.';
 
   @override
   String get home_allow_health => 'Laiva na Veisemati ni Bula';
 
   @override
-  String get home_ready_mindful_day => 'Vakarau tu ki na dua na siga ni vakasama? ✨';
+  String get home_ready_mindful_day =>
+      'Vakarau tu ki na dua na siga ni vakasama? ✨';
 
   @override
   String get home_quick_add => 'Vakacuruma totolo';
@@ -1081,13 +1120,15 @@ class AppLocalizationsFj extends AppLocalizations {
   String get home_details => 'Matailalai';
 
   @override
-  String get home_upgrade_plan_desc => 'Vakatorocaketaka me dolava na takete ni veisiga vakatamata & ituvatuva ni AI';
+  String get home_upgrade_plan_desc =>
+      'Vakatorocaketaka me dolava na takete ni veisiga vakatamata & ituvatuva ni AI';
 
   @override
   String get home_unlock => 'Dolava 👑';
 
   @override
-  String get home_quick_log_hint => 'Totolo sara na kena volai e dua na curu ni bula vinaka .';
+  String get home_quick_log_hint =>
+      'Totolo sara na kena volai e dua na curu ni bula vinaka .';
 
   @override
   String get food_serving_size => 'Levu ni veiqaravi';
@@ -1117,13 +1158,15 @@ class AppLocalizationsFj extends AppLocalizations {
   String get food_recipe_per_serving => 'Ena dua na veiqaravi ni kakana';
 
   @override
-  String get food_recipe_saved_toast => 'Kakana vakaitaukei e vakabulai vinaka!';
+  String get food_recipe_saved_toast =>
+      'Kakana vakaitaukei e vakabulai vinaka!';
 
   @override
   String get food_barcode_found => 'Sa kunei na iyaya!';
 
   @override
-  String get food_barcode_not_found_desc => 'Keitou sega ni kunea rawa na barcode oqo ena itukutuku dolavi. E rawa ni o vakacuruma me vaka e dua na kakana vakaitaukei.';
+  String get food_barcode_not_found_desc =>
+      'Keitou sega ni kunea rawa na barcode oqo ena itukutuku dolavi. E rawa ni o vakacuruma me vaka e dua na kakana vakaitaukei.';
 
   @override
   String get food_add_custom_btn => 'Vakacuruma na kakana vakaitaukei';
@@ -1135,7 +1178,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get food_review_items => 'Railesuva na kakana e kunei';
 
   @override
-  String get food_review_hint => 'Veisautaka na levu se kauta laivi e dua na ka e sega ni kilai .';
+  String get food_review_hint =>
+      'Veisautaka na levu se kauta laivi e dua na ka e sega ni kilai .';
 
   @override
   String get food_log_selected => 'Log na kakana digitaki';
@@ -1147,13 +1191,16 @@ class AppLocalizationsFj extends AppLocalizations {
   String get food_recent_title => 'Kakana vou';
 
   @override
-  String get food_no_favourites => 'Sega ni dua na kakana taleitaki. Tap lomamu ena dua na kakana me maroroi eke.';
+  String get food_no_favourites =>
+      'Sega ni dua na kakana taleitaki. Tap lomamu ena dua na kakana me maroroi eke.';
 
   @override
-  String get food_no_recents => 'E sega ni kune e dua na kakana e se qai volai walega oqo.';
+  String get food_no_recents =>
+      'E sega ni kune e dua na kakana e se qai volai walega oqo.';
 
   @override
-  String get food_nutrition_details_title => 'Na itukutuku matailalai ni kakana ena veisiga';
+  String get food_nutrition_details_title =>
+      'Na itukutuku matailalai ni kakana ena veisiga';
 
   @override
   String get food_macro_protein_label => 'Na kena vakacacani na protein';
@@ -1200,7 +1247,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get water_intake_history => 'Na Loga ni Wai Nikua .';
 
   @override
-  String get water_no_logs_today => 'Se bera ni dua na wai e vakacurumi nikua. Hidrata ka tabaka e dua na ikuri ni totolo!';
+  String get water_no_logs_today =>
+      'Se bera ni dua na wai e vakacurumi nikua. Hidrata ka tabaka e dua na ikuri ni totolo!';
 
   @override
   String get water_adjust_goal => 'Veisautaka na Takete ni Veisiga .';
@@ -1236,7 +1284,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get health_history_trends => 'iTukutuku Makawa';
 
   @override
-  String get health_sync_success => 'Sa vakatautauvatataki vinaka na itukutuku ni bula!';
+  String get health_sync_success =>
+      'Sa vakatautauvatataki vinaka na itukutuku ni bula!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1321,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get health_devices_title => 'Na iyaya ni veitaratara kei na iyaya';
 
   @override
-  String get health_devices_desc => 'Lewa na matailoilo vuku veiwatini, dauvakadidike ni bulabula, kei na sensor ni bula.';
+  String get health_devices_desc =>
+      'Lewa na matailoilo vuku veiwatini, dauvakadidike ni bulabula, kei na sensor ni bula.';
 
   @override
   String get health_workout_editor_title => 'Edita na cakacaka';
@@ -1284,7 +1334,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get health_workout_duration_label => 'Balavu (miniti)';
 
   @override
-  String get health_workout_calories_label => 'Kalori vakatautauvatataki (kcal)';
+  String get health_workout_calories_label =>
+      'Kalori vakatautauvatataki (kcal)';
 
   @override
   String get health_workout_date_label => 'Siga kei na Gauna';
@@ -1329,7 +1380,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get profile_body_stats => 'Na ivakarau ni yago';
 
   @override
-  String get profile_app_preferences => 'Na veika e taleitaki & ituvatuva ni App';
+  String get profile_app_preferences =>
+      'Na veika e taleitaki & ituvatuva ni App';
 
   @override
   String get profile_edit_name_hint => 'Na yacamu .';
@@ -1357,13 +1409,16 @@ class AppLocalizationsFj extends AppLocalizations {
   String get profile_gender_other => 'Eso tale / Vinaka me kakua ni tukuna';
 
   @override
-  String get profile_activity_sedentary => 'Dabe (Lalai se sega na vakaukauwa yago)';
+  String get profile_activity_sedentary =>
+      'Dabe (Lalai se sega na vakaukauwa yago)';
 
   @override
-  String get profile_activity_light => 'Mamada na cakacaka (1-3 na siga/macawa)';
+  String get profile_activity_light =>
+      'Mamada na cakacaka (1-3 na siga/macawa)';
 
   @override
-  String get profile_activity_moderate => 'Vakatautauvatataka na cakacaka (3-5 na siga/macawa)';
+  String get profile_activity_moderate =>
+      'Vakatautauvatataka na cakacaka (3-5 na siga/macawa)';
 
   @override
   String get profile_activity_very => 'Gugumatua sara (6-7 na siga/macawa)';
@@ -1372,13 +1427,15 @@ class AppLocalizationsFj extends AppLocalizations {
   String get settings_wear_os_header => 'Vakayagataka na OS itokani App';
 
   @override
-  String get settings_wear_os_desc => 'Vakacuruma na tile ni Bloomi kei na vereverea ena nomu vakaraica na OS ni daramaka me raica na kalori, wai, kei na ikalawa.';
+  String get settings_wear_os_desc =>
+      'Vakacuruma na tile ni Bloomi kei na vereverea ena nomu vakaraica na OS ni daramaka me raica na kalori, wai, kei na ikalawa.';
 
   @override
   String get settings_widgets_header => 'Veitaratara ni Android';
 
   @override
-  String get settings_widgets_desc => 'Pin na widgets ni gauna dina ena nomu sikirini ni vale ni misini me baleta na veivakavoui totolo.';
+  String get settings_widgets_desc =>
+      'Pin na widgets ni gauna dina ena nomu sikirini ni vale ni misini me baleta na veivakavoui totolo.';
 
   @override
   String get settings_about_header => 'Me baleta na Bloomi';
@@ -1390,7 +1447,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get settings_about_build => 'Tara 100';
 
   @override
-  String get settings_about_credits => 'E caka ena qarauni me baleta na bula vakasama, bulabula.';
+  String get settings_about_credits =>
+      'E caka ena qarauni me baleta na bula vakasama, bulabula.';
 
   @override
   String get settings_terms_header => 'Na ivakarau kei na ituvatuva';
@@ -1402,7 +1460,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get settings_delete_header => 'Bokoca na akaude kei na itukutuku';
 
   @override
-  String get settings_delete_warning => 'Na cakacaka oqo e sega ni rawa ni vakasukai. Na nomu kakana kece, cakacaka, vitals, kei na itukutuku ena bokoci vakadua.';
+  String get settings_delete_warning =>
+      'Na cakacaka oqo e sega ni rawa ni vakasukai. Na nomu kakana kece, cakacaka, vitals, kei na itukutuku ena bokoci vakadua.';
 
   @override
   String get settings_delete_confirm_btn => 'Bokoca vakadua';
@@ -1411,7 +1470,8 @@ class AppLocalizationsFj extends AppLocalizations {
   String get onboard_welcome_headline => 'Vinaka vakalevu na Bloomi ✨ .';
 
   @override
-  String get onboard_welcome_tagline => 'Na malumu, vakasama ni bula vinaka ni vakamuri e vakarautaki wavolita na nomu bula.';
+  String get onboard_welcome_tagline =>
+      'Na malumu, vakasama ni bula vinaka ni vakamuri e vakarautaki wavolita na nomu bula.';
 
   @override
   String get onboard_step_about => 'Me baleti Kemuni';
@@ -1450,25 +1510,30 @@ class AppLocalizationsFj extends AppLocalizations {
   String get notif_channel_hydration_name => 'Veivakauqeti ni wai';
 
   @override
-  String get notif_channel_hydration_desc => 'Vakananumi wai malumu ena siga taucoko .';
+  String get notif_channel_hydration_desc =>
+      'Vakananumi wai malumu ena siga taucoko .';
 
   @override
-  String get notif_channel_nutrition_name => 'Na veivakananumi ni kakana kei na kakana';
+  String get notif_channel_nutrition_name =>
+      'Na veivakananumi ni kakana kei na kakana';
 
   @override
-  String get notif_channel_nutrition_desc => 'Na kakana ni mataka, kakana ni sigalevu, kei na kakana ni yakavi';
+  String get notif_channel_nutrition_desc =>
+      'Na kakana ni mataka, kakana ni sigalevu, kei na kakana ni yakavi';
 
   @override
   String get notif_channel_steps_name => 'Na iKalawa ni Maile';
 
   @override
-  String get notif_channel_steps_desc => 'Na marau ni sa yacovi na takete ni kalawa ni veisiga';
+  String get notif_channel_steps_desc =>
+      'Na marau ni sa yacovi na takete ni kalawa ni veisiga';
 
   @override
   String get notif_channel_vitals_name => 'Bula & Veika Bibi';
 
   @override
-  String get notif_channel_vitals_desc => 'Bibi kei na gauna ni moce cagi-sobu veivakananumi .';
+  String get notif_channel_vitals_desc =>
+      'Bibi kei na gauna ni moce cagi-sobu veivakananumi .';
 
   @override
   String get notif_action_log_water => '💧 Kau +250ml';

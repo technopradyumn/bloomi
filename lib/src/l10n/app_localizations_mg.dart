@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -355,13 +356,16 @@ class AppLocalizationsMg extends AppLocalizations {
   String get food_total_calories => 'Kaloria manontolo';
 
   @override
-  String get food_empty_meal => 'Tsy mbola nisy sakafo voarakitra ho an\'ity sakafo ity';
+  String get food_empty_meal =>
+      'Tsy mbola nisy sakafo voarakitra ho an\'ity sakafo ity';
 
   @override
-  String get food_empty_diary => 'Tsy misy sakafo voarakitra ho an\'ity andro ity';
+  String get food_empty_diary =>
+      'Tsy misy sakafo voarakitra ho an\'ity andro ity';
 
   @override
-  String get food_log_first_meal => 'Tsindrio + raha te hisoratra anarana ny sakafo matsiro voalohany anao';
+  String get food_log_first_meal =>
+      'Tsindrio + raha te hisoratra anarana ny sakafo matsiro voalohany anao';
 
   @override
   String get food_quick_add => 'Quick Add';
@@ -388,7 +392,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get food_macro_summary => 'Fahasimban\'ny macronutrient';
 
   @override
-  String get food_delete_meal_confirm => 'Tena te hanala an\'io singa io tokoa ve ianao?';
+  String get food_delete_meal_confirm =>
+      'Tena te hanala an\'io singa io tokoa ve ianao?';
 
   @override
   String get food_item_deleted => 'Nesorina ny sakafo';
@@ -423,7 +428,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get foodSearch_popular => 'Lovia malaza';
 
   @override
-  String get foodSearch_no_results => 'Tsy misy sakafo mifanaraka amin\'ny fikarohanao';
+  String get foodSearch_no_results =>
+      'Tsy misy sakafo mifanaraka amin\'ny fikarohanao';
 
   @override
   String get barcode_title => 'Barcode Scanner';
@@ -435,7 +441,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get barcode_not_found => 'Vokatra tsy hita ao anaty angon-drakitra';
 
   @override
-  String get barcode_premium_feature => 'Ny scan barcode dia misy amin\'ny Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Ny scan barcode dia misy amin\'ny Bloomi Pro';
 
   @override
   String get camera_title => 'AI Food Scanner';
@@ -498,7 +505,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get water_custom_amount => 'Vola manokana';
 
   @override
-  String get water_reminder_tip => 'Misotroa rano tsy tapaka mandritra ny andro mba hahazoana hery tsy tapaka.';
+  String get water_reminder_tip =>
+      'Misotroa rano tsy tapaka mandritra ny andro mba hahazoana hery tsy tapaka.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -533,7 +541,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get workout_empty => 'Tsy misy fanazaran-tena voarakitra androany';
 
   @override
-  String get workout_save_success => 'Voavonjy soa aman-tsara ny fanazaran-tena!';
+  String get workout_save_success =>
+      'Voavonjy soa aman-tsara ny fanazaran-tena!';
 
   @override
   String get workout_type => 'Karazana fanazaran-tena';
@@ -610,7 +619,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get plan_meal_suggestions => 'Soso-kevitra momba ny sakafo';
 
   @override
-  String get plan_healthy_habits => 'Fahazarana sy toro-hevitra ara-pahasalamana';
+  String get plan_healthy_habits =>
+      'Fahazarana sy toro-hevitra ara-pahasalamana';
 
   @override
   String get plan_coach_advice => 'Bloomi AI Coach Recommendations';
@@ -667,43 +677,50 @@ class AppLocalizationsMg extends AppLocalizations {
   String get appearance_theme => 'Fisehoana & Lohahevitra';
 
   @override
-  String get appearance_theme_sub => 'Maizina, Maivana, Safidy Rafitra & Safidy Background App';
+  String get appearance_theme_sub =>
+      'Maizina, Maivana, Safidy Rafitra & Safidy Background App';
 
   @override
   String get permissions => 'Fahazoan-dàlana sy fidirana amin\'ny rafitra';
 
   @override
-  String get permissions_sub => 'Health Connect, Step Sensors, GPS, Notifications & Camera';
+  String get permissions_sub =>
+      'Health Connect, Step Sensors, GPS, Notifications & Camera';
 
   @override
   String get reminders_notifications => 'Fampahatsiahivana & Fampandrenesana';
 
   @override
-  String get reminders_sub => 'Fotoana hisakafo, rano, fisavana lanja & fampahatsiahivana ny fotoana hatoriana';
+  String get reminders_sub =>
+      'Fotoana hisakafo, rano, fisavana lanja & fampahatsiahivana ny fotoana hatoriana';
 
   @override
   String get units_of_measurement => 'Unite de fandrefesana';
 
   @override
-  String get units_sub => 'Metrika (kg, cm, ml, km) na Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrika (kg, cm, ml, km) na Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'App Language';
 
   @override
-  String get language_sub => 'Anglisy, हिन्दी (Hindi), Hinglish & fiteny maneran-tany 195+';
+  String get language_sub =>
+      'Anglisy, हिन्दी (Hindi), Hinglish & fiteny maneran-tany 195+';
 
   @override
   String get home_screen_widgets => 'Widget efijery an-trano';
 
   @override
-  String get widgets_sub => 'Widget Android mivantana: Hub, dingana, rano, sakafo ary mascot';
+  String get widgets_sub =>
+      'Widget Android mivantana: Hub, dingana, rano, sakafo ary mascot';
 
   @override
   String get wear_os_watch_app => 'Wear OS Watch App';
 
   @override
-  String get wear_os_sub => 'Smartwatch mpiara-mitory, taila, fahasarotana & velona velona';
+  String get wear_os_sub =>
+      'Smartwatch mpiara-mitory, taila, fahasarotana & velona velona';
 
   @override
   String get goals_wellness => 'TANJONA SY FAHASALAMANA';
@@ -712,13 +729,15 @@ class AppLocalizationsMg extends AppLocalizations {
   String get nutrition_targets => 'Tanjona ara-tsakafo & Fizarana Macro';
 
   @override
-  String get nutrition_targets_sub => 'Tanjona kaloria, proteinina, karbônina, tavy & rano';
+  String get nutrition_targets_sub =>
+      'Tanjona kaloria, proteinina, karbônina, tavy & rano';
 
   @override
   String get weekly_recap => 'Recap isan-kerinandro momba ny fahasalamana';
 
   @override
-  String get weekly_recap_sub => '7 andro kalôria antonony, macro ratio & andro tsara indrindra';
+  String get weekly_recap_sub =>
+      '7 andro kalôria antonony, macro ratio & andro tsara indrindra';
 
   @override
   String get streaks_milestones => 'Diary & Milestones';
@@ -733,19 +752,22 @@ class AppLocalizationsMg extends AppLocalizations {
   String get devices_hub => 'Fitaovana & Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Ny manodidina sy ny toetrandro';
 
   @override
-  String get surroundings_sub => 'Ny kalitaon\'ny rivotra (AQI), ny tondro UV ary ny toro-hevitra momba ny fanadiovana ny toetr\'andro';
+  String get surroundings_sub =>
+      'Ny kalitaon\'ny rivotra (AQI), ny tondro UV ary ny toro-hevitra momba ny fanadiovana ny toetr\'andro';
 
   @override
   String get bloomi_pro => 'Famandrihana Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, Widget efi-trano 5 & fanaraha-maso zava-dehibe';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, Widget efi-trano 5 & fanaraha-maso zava-dehibe';
 
   @override
   String get about_security => 'MOMBA NY & FIANARANA';
@@ -754,28 +776,33 @@ class AppLocalizationsMg extends AppLocalizations {
   String get about_bloomi => 'Momba an\'i Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Manorina famaritana, dikan-teny, attributions';
+  String get about_bloomi_sub =>
+      'Manorina famaritana, dikan-teny, attributions';
 
   @override
   String get privacy_policy => 'Politika momba ny fiainana manokana';
 
   @override
-  String get privacy_policy_sub => 'Fikirakirana angon-drakitra an-tserasera voalohany amin\'ny fitaovana';
+  String get privacy_policy_sub =>
+      'Fikirakirana angon-drakitra an-tserasera voalohany amin\'ny fitaovana';
 
   @override
   String get terms_conditions => 'Fepetra sy fepetra';
 
   @override
-  String get terms_conditions_sub => 'Fepetra momba ny serivisy sy torolalana ara-pahasalamana';
+  String get terms_conditions_sub =>
+      'Fepetra momba ny serivisy sy torolalana ara-pahasalamana';
 
   @override
   String get delete_account => 'Fafao ny kaonty & angona';
 
   @override
-  String get delete_account_sub => 'Famafana tsy azo ovana ny angona SQLite eo an-toerana sy ny backup cloud';
+  String get delete_account_sub =>
+      'Famafana tsy azo ovana ny angona SQLite eo an-toerana sy ny backup cloud';
 
   @override
-  String get healthy_habits => 'Mamorona fahazarana ara-pahasalamana malefaka sy maharitra';
+  String get healthy_habits =>
+      'Mamorona fahazarana ara-pahasalamana malefaka sy maharitra';
 
   @override
   String get all_logs => 'Ny angon-draiko sy ny diako';
@@ -790,7 +817,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get no_matching_languages => 'Tsy misy fiteny mifanandrify hita';
 
   @override
-  String get try_searching => 'Andramo hikaroka amin\'ny alàlan\'ny soratra teratany na tsipelina anglisy';
+  String get try_searching =>
+      'Andramo hikaroka amin\'ny alàlan\'ny soratra teratany na tsipelina anglisy';
 
   @override
   String get partially_translated => 'Nadika ampahany';
@@ -819,7 +847,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get surroundings_humidity => 'Hamandoana';
 
   @override
-  String get surroundings_hydration_advice => 'Mijanòna tsara amin\'ny toetr\'andro amin\'izao fotoana izao.';
+  String get surroundings_hydration_advice =>
+      'Mijanòna tsara amin\'ny toetr\'andro amin\'izao fotoana izao.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +944,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get onboard_welcome => 'Tongasoa eto Bloomi';
 
   @override
-  String get onboard_sub => 'Sariaka, ivelan\'ny aterineto, mpiara-miasa amin\'ny fahasalamana sy sakafo.';
+  String get onboard_sub =>
+      'Sariaka, ivelan\'ny aterineto, mpiara-miasa amin\'ny fahasalamana sy sakafo.';
 
   @override
   String get onboard_get_started => 'Manomboha';
@@ -927,7 +957,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get onboard_skip => 'Skip';
 
   @override
-  String get onboard_choose_goal => 'Inona no tanjona voalohany amin\'ny fahasalamanao?';
+  String get onboard_choose_goal =>
+      'Inona no tanjona voalohany amin\'ny fahasalamanao?';
 
   @override
   String get onboard_goal_weight_loss => 'Malefaka lanja';
@@ -948,22 +979,26 @@ class AppLocalizationsMg extends AppLocalizations {
   String get onboard_lifestyle => 'Ny fanaonao isan\'andro';
 
   @override
-  String get onboard_permissions_title => 'Fahazoan-dàlana sy fidirana amin\'ny rafitra';
+  String get onboard_permissions_title =>
+      'Fahazoan-dàlana sy fidirana amin\'ny rafitra';
 
   @override
-  String get onboard_permissions_sub => 'Omeo fahafahana miditra amin\'ny dingana fampifanarahana, fanazaran-tena ary fampahatsiahivana.';
+  String get onboard_permissions_sub =>
+      'Omeo fahafahana miditra amin\'ny dingana fampifanarahana, fanazaran-tena ary fampahatsiahivana.';
 
   @override
   String get onboard_plan_ready_title => 'Vonona ny drafitra manokanao!';
 
   @override
-  String get onboard_plan_ready_sub => 'Nanamboatra tondrozotra ara-pahasalamana malefaka sy voatokana ho anao izahay.';
+  String get onboard_plan_ready_sub =>
+      'Nanamboatra tondrozotra ara-pahasalamana malefaka sy voatokana ho anao izahay.';
 
   @override
   String get onboard_enter_bloomi => 'Hiverina any amin\'ny Bloomi';
 
   @override
-  String get insights_weekly_report => 'Recap isan-kerinandro momba ny fahasalamana';
+  String get insights_weekly_report =>
+      'Recap isan-kerinandro momba ny fahasalamana';
 
   @override
   String insights_best_day(Object day) {
@@ -1041,10 +1076,12 @@ class AppLocalizationsMg extends AppLocalizations {
   String get home_unable_load => 'Tsy afaka mampiditra dashboard';
 
   @override
-  String get home_health_permission_req => 'Ilaina ny fahazoan-dàlana mifandray amin\'ny fahasalamana';
+  String get home_health_permission_req =>
+      'Ilaina ny fahazoan-dàlana mifandray amin\'ny fahasalamana';
 
   @override
-  String get home_health_permission_desc => 'Mila fahazoan-dàlana amin\'ny Health Connect i Bloomi mba hisintonana ny dingana tena izy, ny fitepon\'ny fo ary ny fampifanarahana ny widgets an-trano amin\'ny fotoana tena izy.';
+  String get home_health_permission_desc =>
+      'Mila fahazoan-dàlana amin\'ny Health Connect i Bloomi mba hisintonana ny dingana tena izy, ny fitepon\'ny fo ary ny fampifanarahana ny widgets an-trano amin\'ny fotoana tena izy.';
 
   @override
   String get home_allow_health => 'Avelao ny Health Connect';
@@ -1081,13 +1118,15 @@ class AppLocalizationsMg extends AppLocalizations {
   String get home_details => 'Details';
 
   @override
-  String get home_upgrade_plan_desc => 'Fanavaozana mba hamaha ny tanjona isan\'andro manokana & drafitra AI';
+  String get home_upgrade_plan_desc =>
+      'Fanavaozana mba hamaha ny tanjona isan\'andro manokana & drafitra AI';
 
   @override
   String get home_unlock => 'Sokafy 👑';
 
   @override
-  String get home_quick_log_hint => 'Raketo haingana ny fidirana ara-pahasalamana';
+  String get home_quick_log_hint =>
+      'Raketo haingana ny fidirana ara-pahasalamana';
 
   @override
   String get food_serving_size => 'Haben\'ny fanompoana';
@@ -1117,13 +1156,15 @@ class AppLocalizationsMg extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Serving Nutrition';
 
   @override
-  String get food_recipe_saved_toast => 'Voatahiry soa aman-tsara ny sakafo mahazatra!';
+  String get food_recipe_saved_toast =>
+      'Voatahiry soa aman-tsara ny sakafo mahazatra!';
 
   @override
   String get food_barcode_found => 'Vokatra hita!';
 
   @override
-  String get food_barcode_not_found_desc => 'Tsy hitanay tao anaty angon-drakitra misokatra ity barcode ity. Azonao atao ny manampy azy ho sakafo mahazatra.';
+  String get food_barcode_not_found_desc =>
+      'Tsy hitanay tao anaty angon-drakitra misokatra ity barcode ity. Azonao atao ny manampy azy ho sakafo mahazatra.';
 
   @override
   String get food_add_custom_btn => 'Ampio sakafo mahazatra';
@@ -1135,7 +1176,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get food_review_items => 'Avereno jerena ny sakafo hita';
 
   @override
-  String get food_review_hint => 'Ahitsio ny fatra na esory izay entana tsy fantatra';
+  String get food_review_hint =>
+      'Ahitsio ny fatra na esory izay entana tsy fantatra';
 
   @override
   String get food_log_selected => 'Log voafantina sakafo';
@@ -1147,13 +1189,15 @@ class AppLocalizationsMg extends AppLocalizations {
   String get food_recent_title => 'Sakafo vao haingana';
 
   @override
-  String get food_no_favourites => 'Tsy mbola misy sakafo ankafizina. Tsindrio ny fo amin\'izay sakafo hotehirizina eto.';
+  String get food_no_favourites =>
+      'Tsy mbola misy sakafo ankafizina. Tsindrio ny fo amin\'izay sakafo hotehirizina eto.';
 
   @override
   String get food_no_recents => 'Tsy nisy sakafo voarakitra vao haingana.';
 
   @override
-  String get food_nutrition_details_title => 'Ny antsipirian\'ny sakafo isan\'andro';
+  String get food_nutrition_details_title =>
+      'Ny antsipirian\'ny sakafo isan\'andro';
 
   @override
   String get food_macro_protein_label => 'Fahasimban\'ny proteinina';
@@ -1200,7 +1244,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get water_intake_history => 'Loharanon-drano androany';
 
   @override
-  String get water_no_logs_today => 'Tsy mbola nisy rano tafavoaka androany. Manaova rano ary kitiho ny bokotra manampy haingana!';
+  String get water_no_logs_today =>
+      'Tsy mbola nisy rano tafavoaka androany. Manaova rano ary kitiho ny bokotra manampy haingana!';
 
   @override
   String get water_adjust_goal => 'Ahitsio ny tanjona isan\'andro';
@@ -1209,7 +1254,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get health_connect_banner => 'Mifandray amin\'ny Health Connect';
 
   @override
-  String get health_vitals_summary => 'Zava-dehibe ara-pahasalamana isan\'andro';
+  String get health_vitals_summary =>
+      'Zava-dehibe ara-pahasalamana isan\'andro';
 
   @override
   String get health_latest_heart_rate => 'Ny tahan\'ny fo farany';
@@ -1272,7 +1318,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get health_devices_title => 'Fitaovana mifandray & azo ampiasaina';
 
   @override
-  String get health_devices_desc => 'Tantano ny famantaranandro maranitra, mpanara-maso ara-batana ary sensor ara-pahasalamana.';
+  String get health_devices_desc =>
+      'Tantano ny famantaranandro maranitra, mpanara-maso ara-batana ary sensor ara-pahasalamana.';
 
   @override
   String get health_workout_editor_title => 'Ahitsio Fanazaran-tena';
@@ -1357,13 +1404,16 @@ class AppLocalizationsMg extends AppLocalizations {
   String get profile_gender_other => 'Hafa / Aleo tsy miteny';
 
   @override
-  String get profile_activity_sedentary => 'Mipetrapetraka (kely na tsy manao fanatanjahan-tena)';
+  String get profile_activity_sedentary =>
+      'Mipetrapetraka (kely na tsy manao fanatanjahan-tena)';
 
   @override
-  String get profile_activity_light => 'Mavitrika maivana (1-3 andro/herinandro)';
+  String get profile_activity_light =>
+      'Mavitrika maivana (1-3 andro/herinandro)';
 
   @override
-  String get profile_activity_moderate => 'Mavitrika antonony (3-5 andro/herinandro)';
+  String get profile_activity_moderate =>
+      'Mavitrika antonony (3-5 andro/herinandro)';
 
   @override
   String get profile_activity_very => 'Tena mavitrika (6-7 andro / herinandro)';
@@ -1372,13 +1422,15 @@ class AppLocalizationsMg extends AppLocalizations {
   String get settings_wear_os_header => 'Wear OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Ampidiro ny taila Bloomi sy ny fahasarotana amin\'ny famantaranandro Wear OS mba hijery ny kaloria, ny rano ary ny dingana.';
+  String get settings_wear_os_desc =>
+      'Ampidiro ny taila Bloomi sy ny fahasarotana amin\'ny famantaranandro Wear OS mba hijery ny kaloria, ny rano ary ny dingana.';
 
   @override
   String get settings_widgets_header => 'Widget Android Interactive';
 
   @override
-  String get settings_widgets_desc => 'Ampidiro ny widget amin\'ny fotoana tena izy eo amin\'ny efijerin\'ny fitaovanao mba hahazoana fanavaozana eo noho eo.';
+  String get settings_widgets_desc =>
+      'Ampidiro ny widget amin\'ny fotoana tena izy eo amin\'ny efijerin\'ny fitaovanao mba hahazoana fanavaozana eo noho eo.';
 
   @override
   String get settings_about_header => 'Momba an\'i Bloomi';
@@ -1390,7 +1442,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get settings_about_build => 'Manangana 100';
 
   @override
-  String get settings_about_credits => 'Namboarina tamim-pitandremana ho an\'ny fiainana misaina sy salama.';
+  String get settings_about_credits =>
+      'Namboarina tamim-pitandremana ho an\'ny fiainana misaina sy salama.';
 
   @override
   String get settings_terms_header => 'Fepetra sy fepetra';
@@ -1402,7 +1455,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get settings_delete_header => 'Fafao ny kaonty & angona';
 
   @override
-  String get settings_delete_warning => 'Tsy azo averina io hetsika io. Ny sakafonao, ny fanazaran-tena, ny zava-manan\'aina ary ny mombamomba anao dia ho voafafa mandrakizay.';
+  String get settings_delete_warning =>
+      'Tsy azo averina io hetsika io. Ny sakafonao, ny fanazaran-tena, ny zava-manan\'aina ary ny mombamomba anao dia ho voafafa mandrakizay.';
 
   @override
   String get settings_delete_confirm_btn => 'Fafao Maharitra';
@@ -1411,7 +1465,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get onboard_welcome_headline => 'Tongasoa eto Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Fanaraha-maso ara-pahasalamana malefaka sy saina natao manodidina ny fiainanao.';
+  String get onboard_welcome_tagline =>
+      'Fanaraha-maso ara-pahasalamana malefaka sy saina natao manodidina ny fiainanao.';
 
   @override
   String get onboard_step_about => 'Momba Anao';
@@ -1438,7 +1493,8 @@ class AppLocalizationsMg extends AppLocalizations {
   String get onboard_notif_perm => 'Fampahatsiahivana & Fampandrenesana';
 
   @override
-  String get onboard_camera_perm => 'Fakan-tsary (Kaody barazy & Scanner sakafo)';
+  String get onboard_camera_perm =>
+      'Fakan-tsary (Kaody barazy & Scanner sakafo)';
 
   @override
   String get onboard_grant_permissions => 'Omeo alalana';
@@ -1450,25 +1506,30 @@ class AppLocalizationsMg extends AppLocalizations {
   String get notif_channel_hydration_name => 'Hydration Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Fampahatsiahivana rano malefaka mandritra ny andro';
+  String get notif_channel_hydration_desc =>
+      'Fampahatsiahivana rano malefaka mandritra ny andro';
 
   @override
-  String get notif_channel_nutrition_name => 'Fampahatsiahivana sakafo sy sakafo';
+  String get notif_channel_nutrition_name =>
+      'Fampahatsiahivana sakafo sy sakafo';
 
   @override
-  String get notif_channel_nutrition_desc => 'Fampandrenesana fampahatsiahivana sakafo maraina, atoandro ary sakafo hariva';
+  String get notif_channel_nutrition_desc =>
+      'Fampandrenesana fampahatsiahivana sakafo maraina, atoandro ary sakafo hariva';
 
   @override
   String get notif_channel_steps_name => 'Dingana Milestones';
 
   @override
-  String get notif_channel_steps_desc => 'Fankalazana rehefa mahatratra ny tanjona isan\'andro';
+  String get notif_channel_steps_desc =>
+      'Fankalazana rehefa mahatratra ny tanjona isan\'andro';
 
   @override
   String get notif_channel_vitals_name => 'Fahasalamana & Vitals Checks';
 
   @override
-  String get notif_channel_vitals_desc => 'Fampahatsiahivana fampahatsiahivana ny lanja sy ny fotoana hatoriana';
+  String get notif_channel_vitals_desc =>
+      'Fampahatsiahivana fampahatsiahivana ny lanja sy ny fotoana hatoriana';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

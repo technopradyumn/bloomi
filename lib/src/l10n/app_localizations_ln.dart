@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get offline => 'Mode hors ligne';
 
   @override
-  String get offline_sub => 'Mbongwana ekosala synchronisation mbala moko ezongisami na boyokani';
+  String get offline_sub =>
+      'Mbongwana ekosala synchronisation mbala moko ezongisami na boyokani';
 
   @override
   String get undo => 'Kozongisa nsima';
@@ -301,7 +303,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get home_insights_title => 'Ba Insights ya Lelo';
 
   @override
-  String get home_quote => 'Ba choix ya mike mike ya santé esala ba transformations ya fleur.';
+  String get home_quote =>
+      'Ba choix ya mike mike ya santé esala ba transformations ya fleur.';
 
   @override
   String get home_ai_coach_tip => 'Bloomi Molakisi ya AI';
@@ -361,7 +364,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get food_empty_diary => 'Bilei moko te ekomamaki mpo na mokolo oyo';
 
   @override
-  String get food_log_first_meal => 'Finá + mpo na kokɔtisa bilei na yo ya liboso ya elengi';
+  String get food_log_first_meal =>
+      'Finá + mpo na kokɔtisa bilei na yo ya liboso ya elengi';
 
   @override
   String get food_quick_add => 'Bakisa ya mbangu';
@@ -388,7 +392,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get food_macro_summary => 'Bokabwani ya ba macronutriments';
 
   @override
-  String get food_delete_meal_confirm => 'Ozali na ntembe te ete olingi kolongola eloko oyo?';
+  String get food_delete_meal_confirm =>
+      'Ozali na ntembe te ete olingi kolongola eloko oyo?';
 
   @override
   String get food_item_deleted => 'Eloko ya kolia elongolami';
@@ -414,7 +419,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get foodSearch_take_photo => 'Snap Biloko ya kolia Photo';
 
   @override
-  String get foodSearch_custom_food => 'Salá Bilei oyo esalemi na kolanda bamposa ya moto';
+  String get foodSearch_custom_food =>
+      'Salá Bilei oyo esalemi na kolanda bamposa ya moto';
 
   @override
   String get foodSearch_recent_searches => 'Bolukiluki ya sika';
@@ -423,7 +429,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get foodSearch_popular => 'Bilei oyo bato mingi balingaka';
 
   @override
-  String get foodSearch_no_results => 'Bilei oyo ekokani na bolukiluki na yo te';
+  String get foodSearch_no_results =>
+      'Bilei oyo ekokani na bolukiluki na yo te';
 
   @override
   String get barcode_title => 'Scanner ya code barre';
@@ -435,7 +442,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get barcode_not_found => 'Produit ezwami te na base de données';
 
   @override
-  String get barcode_premium_feature => 'Scanning ya code barre ezali na Bloomi Pro';
+  String get barcode_premium_feature =>
+      'Scanning ya code barre ezali na Bloomi Pro';
 
   @override
   String get camera_title => 'Scanner ya Bilei ya AI';
@@ -498,7 +506,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get water_custom_amount => 'Montant personnalisé';
 
   @override
-  String get water_reminder_tip => 'Melá mai mbala na mbala mokolo mobimba mpo na kozala na makasi ya kokita te.';
+  String get water_reminder_tip =>
+      'Melá mai mbala na mbala mokolo mobimba mpo na kozala na makasi ya kokita te.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -616,7 +625,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get plan_coach_advice => 'Bloomi AI Ba Recommandations ya Entraîneur';
 
   @override
-  String get plan_generated_title => 'Programme ya mokolo na mokolo oyo ebongisami mpo na moto ye moko';
+  String get plan_generated_title =>
+      'Programme ya mokolo na mokolo oyo ebongisami mpo na moto ye moko';
 
   @override
   String get profile_title => 'Profil ya makambo';
@@ -667,43 +677,50 @@ class AppLocalizationsLn extends AppLocalizations {
   String get appearance_theme => 'Emonani & Motó ya likambo';
 
   @override
-  String get appearance_theme_sub => 'Molili, Pole, Mode Système & Options ya Fond ya App';
+  String get appearance_theme_sub =>
+      'Molili, Pole, Mode Système & Options ya Fond ya App';
 
   @override
   String get permissions => 'Ndingisa & Accès na Système';
 
   @override
-  String get permissions_sub => 'Connexion ya Santé, Capteurs ya pas, GPS, Notifications & Caméra';
+  String get permissions_sub =>
+      'Connexion ya Santé, Capteurs ya pas, GPS, Notifications & Caméra';
 
   @override
   String get reminders_notifications => 'Makundoli & Mayebisi';
 
   @override
-  String get reminders_sub => 'Tango ya kolia, mayi, check-in ya kilo & ba rappels ya kolala';
+  String get reminders_sub =>
+      'Tango ya kolia, mayi, check-in ya kilo & ba rappels ya kolala';
 
   @override
   String get units_of_measurement => 'Ba Unités ya Mesure';
 
   @override
-  String get units_sub => 'Métrique (kg, cm, ml, km) to Impérial (lbs, ft/in, fl oz) .';
+  String get units_sub =>
+      'Métrique (kg, cm, ml, km) to Impérial (lbs, ft/in, fl oz) .';
 
   @override
   String get app_language => 'Monoko ya App';
 
   @override
-  String get language_sub => 'Lingelesi, हिन्दी (Hindi), Hinglish & 195+ minoko ya mokili mobimba';
+  String get language_sub =>
+      'Lingelesi, हिन्दी (Hindi), Hinglish & 195+ minoko ya mokili mobimba';
 
   @override
   String get home_screen_widgets => 'Widgets ya Écran d\'accueil';
 
   @override
-  String get widgets_sub => 'Widgets Android en direct: Hub, Matambe, Mai, Nutrition & Mascotte';
+  String get widgets_sub =>
+      'Widgets Android en direct: Hub, Matambe, Mai, Nutrition & Mascotte';
 
   @override
   String get wear_os_watch_app => 'Lata App ya Montre ya OS';
 
   @override
-  String get wear_os_sub => 'Compagnon Smartwatch, carreaux, complications & vitals en direct';
+  String get wear_os_sub =>
+      'Compagnon Smartwatch, carreaux, complications & vitals en direct';
 
   @override
   String get goals_wellness => 'MAKAMBO & BA INSIGHTS YA BIEN-ENNEMENT';
@@ -712,19 +729,22 @@ class AppLocalizationsLn extends AppLocalizations {
   String get nutrition_targets => 'Cibles ya Nutrition & Bokabwani ya Macro';
 
   @override
-  String get nutrition_targets_sub => 'Cible ya calories, proteine, carbs, mafuta & mayi but';
+  String get nutrition_targets_sub =>
+      'Cible ya calories, proteine, carbs, mafuta & mayi but';
 
   @override
   String get weekly_recap => 'Recap ya Bien-être ya Poso na Poso';
 
   @override
-  String get weekly_recap_sub => '7-jours moyenne ya calories, macro ratio & mokolo ya malamu koleka';
+  String get weekly_recap_sub =>
+      '7-jours moyenne ya calories, macro ratio & mokolo ya malamu koleka';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones ya kosala';
 
   @override
-  String get streaks_sub => 'Ba streaks ya fleur active, ba badges & ba réussites';
+  String get streaks_sub =>
+      'Ba streaks ya fleur active, ba badges & ba réussites';
 
   @override
   String get connected_devices => 'BILOKO YA KOBONGISA & ÉCOSYSTÈME';
@@ -733,19 +753,22 @@ class AppLocalizationsLn extends AppLocalizations {
   String get devices_hub => 'Appareils & Hub ya Smartwatch';
 
   @override
-  String get devices_hub_sub => 'Connexion ya santé, Montre Galaxy, Montre Pixel, Garmin';
+  String get devices_hub_sub =>
+      'Connexion ya santé, Montre Galaxy, Montre Pixel, Garmin';
 
   @override
   String get surroundings_weather => 'Environnement & Météo';
 
   @override
-  String get surroundings_sub => 'Qualité ya mopepe (AQI), indice UV & ba conseils ya hydration météo';
+  String get surroundings_sub =>
+      'Qualité ya mopepe (AQI), indice UV & ba conseils ya hydration météo';
 
   @override
   String get bloomi_pro => 'Abonnement ya Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 widgets ya écran d\'accueil & suivi ya ba vitals';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 widgets ya écran d\'accueil & suivi ya ba vitals';
 
   @override
   String get about_security => 'NA LILOBA YA & SÉCURITÉ';
@@ -754,28 +777,33 @@ class AppLocalizationsLn extends AppLocalizations {
   String get about_bloomi => 'Na ntina na Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Kotonga ba spécifications, version, ba attributs';
+  String get about_bloomi_sub =>
+      'Kotonga ba spécifications, version, ba attributs';
 
   @override
   String get privacy_policy => 'Politiki ya kobatela makambo ya moto ye moko';
 
   @override
-  String get privacy_policy_sub => 'Architecture ya ba données hors ligne-ya liboso, na dispositif';
+  String get privacy_policy_sub =>
+      'Architecture ya ba données hors ligne-ya liboso, na dispositif';
 
   @override
   String get terms_conditions => 'Mibeko mpe Makambo';
 
   @override
-  String get terms_conditions_sub => 'Mibeko ya mosala mpe malako ya bolamu ya nzoto';
+  String get terms_conditions_sub =>
+      'Mibeko ya mosala mpe malako ya bolamu ya nzoto';
 
   @override
   String get delete_account => 'Bolongola Compte & Ba Données';
 
   @override
-  String get delete_account_sub => 'Effacer irreversiblement ba données SQLite locales na ba sauvegarde ya cloud';
+  String get delete_account_sub =>
+      'Effacer irreversiblement ba données SQLite locales na ba sauvegarde ya cloud';
 
   @override
-  String get healthy_habits => 'Tongela mimeseno ya bolamu ya boboto, ya koumela';
+  String get healthy_habits =>
+      'Tongela mimeseno ya bolamu ya boboto, ya koumela';
 
   @override
   String get all_logs => 'Données & Logs na ngai oyo elandami';
@@ -790,7 +818,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get no_matching_languages => 'Minɔkɔ oyo ekokani na yango ezwami te';
 
   @override
-  String get try_searching => 'Meká koluka na nzela ya makomi ya mboka to na ndenge ya kokoma Lingelesi';
+  String get try_searching =>
+      'Meká koluka na nzela ya makomi ya mboka to na ndenge ya kokoma Lingelesi';
 
   @override
   String get partially_translated => 'Ebongolami ndambo';
@@ -819,7 +848,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get surroundings_humidity => 'Humidité na yango';
 
   @override
-  String get surroundings_hydration_advice => 'Tikala hydraté malamu na ba conditions météorologiques ya lelo.';
+  String get surroundings_hydration_advice =>
+      'Tikala hydraté malamu na ba conditions météorologiques ya lelo.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +945,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get onboard_welcome => 'Boyei malamu na Bloomi';
 
   @override
-  String get onboard_sub => 'Moninga na yo ya boninga, oyo azali na internet te oyo azali liboso ya bokolongono mpe ya bopesi bilei.';
+  String get onboard_sub =>
+      'Moninga na yo ya boninga, oyo azali na internet te oyo azali liboso ya bokolongono mpe ya bopesi bilei.';
 
   @override
   String get onboard_get_started => 'Kobanda';
@@ -927,7 +958,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get onboard_skip => 'Koleka';
 
   @override
-  String get onboard_choose_goal => 'Mokano na yo ya libosoliboso ya kozala na nzoto kolɔngɔnɔ ezali nini?';
+  String get onboard_choose_goal =>
+      'Mokano na yo ya libosoliboso ya kozala na nzoto kolɔngɔnɔ ezali nini?';
 
   @override
   String get onboard_goal_weight_loss => 'Kokita ya kilo na malɛmbɛ';
@@ -951,13 +983,16 @@ class AppLocalizationsLn extends AppLocalizations {
   String get onboard_permissions_title => 'Ndingisa & Accès na Système';
 
   @override
-  String get onboard_permissions_sub => 'Pesa nzela ya kosala ba étapes ya synchronisation, ba entraînements, mpe ba rappels.';
+  String get onboard_permissions_sub =>
+      'Pesa nzela ya kosala ba étapes ya synchronisation, ba entraînements, mpe ba rappels.';
 
   @override
-  String get onboard_plan_ready_title => 'Plan na yo ya Personnalisé ezali Prêt!';
+  String get onboard_plan_ready_title =>
+      'Plan na yo ya Personnalisé ezali Prêt!';
 
   @override
-  String get onboard_plan_ready_sub => 'Tosalaki feuille de route ya nutrition mpe bien-être ya doux, personnalisé kaka pona bino.';
+  String get onboard_plan_ready_sub =>
+      'Tosalaki feuille de route ya nutrition mpe bien-être ya doux, personnalisé kaka pona bino.';
 
   @override
   String get onboard_enter_bloomi => 'Kota na Bloomi';
@@ -1038,13 +1073,16 @@ class AppLocalizationsLn extends AppLocalizations {
   String get units_imperial => 'Impérial (lbs, na, fl oz) .';
 
   @override
-  String get home_unable_load => 'Ezali na makoki te ya ko charger tableau de bord';
+  String get home_unable_load =>
+      'Ezali na makoki te ya ko charger tableau de bord';
 
   @override
-  String get home_health_permission_req => 'Ndingisa ya Connexion ya Santé esengeli';
+  String get home_health_permission_req =>
+      'Ndingisa ya Connexion ya Santé esengeli';
 
   @override
-  String get home_health_permission_desc => 'Bloomi esengaka ndingisa ya Health Connect mpo na kobenda matambe ya solo, rythme cardiaque, mpe synchronisation ya ba widgets ya ndako ya telefone na tango ya solo.';
+  String get home_health_permission_desc =>
+      'Bloomi esengaka ndingisa ya Health Connect mpo na kobenda matambe ya solo, rythme cardiaque, mpe synchronisation ya ba widgets ya ndako ya telefone na tango ya solo.';
 
   @override
   String get home_allow_health => 'Tika Santé ezala na boyokani';
@@ -1070,7 +1108,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get home_tap_water_tracker => 'Robinet pona Tracker ya Mai 💧';
 
   @override
-  String get home_water_goal_reached => 'Mokano ya mokolo na mokolo ekokisami 🎉';
+  String get home_water_goal_reached =>
+      'Mokano ya mokolo na mokolo ekokisami 🎉';
 
   @override
   String home_water_to_daily_goal(Object remaining) {
@@ -1081,7 +1120,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get home_details => 'Makambo ya mikemike';
 
   @override
-  String get home_upgrade_plan_desc => 'Upgrade pona ko débloquer ba cibles ya mokolo na mokolo personnalisés & plan AI';
+  String get home_upgrade_plan_desc =>
+      'Upgrade pona ko débloquer ba cibles ya mokolo na mokolo personnalisés & plan AI';
 
   @override
   String get home_unlock => 'Débloquer 👑';
@@ -1117,13 +1157,15 @@ class AppLocalizationsLn extends AppLocalizations {
   String get food_recipe_per_serving => 'Per Serving Nutrition ya kolia';
 
   @override
-  String get food_recipe_saved_toast => 'Bilei ya kosala na kolanda bamposa ya moto ebombami malamu!';
+  String get food_recipe_saved_toast =>
+      'Bilei ya kosala na kolanda bamposa ya moto ebombami malamu!';
 
   @override
   String get food_barcode_found => 'Produit Ezwami!';
 
   @override
-  String get food_barcode_not_found_desc => 'Tozwaki te code barre oyo na base de données oyo ezali polele. Okoki kobakisa yango lokola bilei oyo basali na kolanda bamposa ya moto.';
+  String get food_barcode_not_found_desc =>
+      'Tozwaki te code barre oyo na base de données oyo ezali polele. Okoki kobakisa yango lokola bilei oyo basali na kolanda bamposa ya moto.';
 
   @override
   String get food_add_custom_btn => 'Bakisa Bilei ya Momeseno';
@@ -1135,7 +1177,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get food_review_items => 'Talá lisusu Bilei oyo Bamoni';
 
   @override
-  String get food_review_hint => 'Bongisa motuya to longola eloko nyonso oyo oyebi te';
+  String get food_review_hint =>
+      'Bongisa motuya to longola eloko nyonso oyo oyebi te';
 
   @override
   String get food_log_selected => 'Log Bilei oyo eponami';
@@ -1147,13 +1190,15 @@ class AppLocalizationsLn extends AppLocalizations {
   String get food_recent_title => 'Bilei oyo euti kosalema kala mingi te';
 
   @override
-  String get food_no_favourites => 'Bilei oyo olingaka mingi naino te. Tap motema na biloko nionso ya kolia pona ko sauver awa.';
+  String get food_no_favourites =>
+      'Bilei oyo olingaka mingi naino te. Tap motema na biloko nionso ya kolia pona ko sauver awa.';
 
   @override
   String get food_no_recents => 'Bilei oyo euti kokatama na banzete ezwami te.';
 
   @override
-  String get food_nutrition_details_title => 'Détails ya nutrition ya mokolo na mokolo';
+  String get food_nutrition_details_title =>
+      'Détails ya nutrition ya mokolo na mokolo';
 
   @override
   String get food_macro_protein_label => 'Kopanzana ya Protéine';
@@ -1200,7 +1245,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get water_intake_history => 'Ba Logs ya Mai ya lelo';
 
   @override
-  String get water_no_logs_today => 'Mai moko te ekangami naino lelo. Hydrater mpe finá bouton ya kobakisa ya mbangu!';
+  String get water_no_logs_today =>
+      'Mai moko te ekangami naino lelo. Hydrater mpe finá bouton ya kobakisa ya mbangu!';
 
   @override
   String get water_adjust_goal => 'Bongisá Mokano ya Mokolo na Mokolo';
@@ -1236,7 +1282,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get health_history_trends => 'Tendances ya lisolo ya bato';
 
   @override
-  String get health_sync_success => 'Ba données ya santé e synchronisé na succès!';
+  String get health_sync_success =>
+      'Ba données ya santé e synchronisé na succès!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1272,7 +1319,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get health_devices_title => 'Ba Appareils Connexés & Ba Wearables';
 
   @override
-  String get health_devices_desc => 'Gérer ba smartwatches mibale mibale, ba trackers ya fitness, na ba capteurs ya santé.';
+  String get health_devices_desc =>
+      'Gérer ba smartwatches mibale mibale, ba trackers ya fitness, na ba capteurs ya santé.';
 
   @override
   String get health_workout_editor_title => 'Edit Entraînement ya kosala';
@@ -1290,7 +1338,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get health_workout_date_label => 'Mokolo mpe Ngonga';
 
   @override
-  String get plan_daily_wellness_roadmap => 'Feuille de route na yo personnalisée';
+  String get plan_daily_wellness_roadmap =>
+      'Feuille de route na yo personnalisée';
 
   @override
   String get plan_morning_routine => 'Routine ya tongo';
@@ -1311,7 +1360,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get plan_targets_title => 'Bien-être Cibles & Mikano';
 
   @override
-  String get plan_calorie_budget_label => 'Budget ya Calories ya mokolo na mokolo';
+  String get plan_calorie_budget_label =>
+      'Budget ya Calories ya mokolo na mokolo';
 
   @override
   String get plan_water_budget_label => 'Cible ya Mai ya Mokolo na Mokolo';
@@ -1357,13 +1407,15 @@ class AppLocalizationsLn extends AppLocalizations {
   String get profile_gender_other => 'Mosusu / Preferer koloba te';
 
   @override
-  String get profile_activity_sedentary => 'Kofanda kofanda (Exercice moke to kozanga kosala ngalasisi) .';
+  String get profile_activity_sedentary =>
+      'Kofanda kofanda (Exercice moke to kozanga kosala ngalasisi) .';
 
   @override
   String get profile_activity_light => 'Active légèrement (1-3 mikolo/poso)';
 
   @override
-  String get profile_activity_moderate => 'Moderatement Active (3-5 mikolo/poso)';
+  String get profile_activity_moderate =>
+      'Moderatement Active (3-5 mikolo/poso)';
 
   @override
   String get profile_activity_very => 'Très Active (6-7 mikolo/poso)';
@@ -1372,13 +1424,15 @@ class AppLocalizationsLn extends AppLocalizations {
   String get settings_wear_os_header => 'Lata App ya Moninga ya OS';
 
   @override
-  String get settings_wear_os_desc => 'Botia carreau ya Bloomi mpe complication na montre na yo ya Wear OS mpo na kotala ba calories, mayi, mpe ba étapes.';
+  String get settings_wear_os_desc =>
+      'Botia carreau ya Bloomi mpe complication na montre na yo ya Wear OS mpo na kotala ba calories, mayi, mpe ba étapes.';
 
   @override
   String get settings_widgets_header => 'Widgets ya Android interactifs';
 
   @override
-  String get settings_widgets_desc => 'Pin ba widgets en temps réel na écran d’accueil ya appareil na yo pona ba mises à jour ya mbala moko.';
+  String get settings_widgets_desc =>
+      'Pin ba widgets en temps réel na écran d’accueil ya appareil na yo pona ba mises à jour ya mbala moko.';
 
   @override
   String get settings_about_header => 'Na ntina na Bloomi';
@@ -1390,19 +1444,22 @@ class AppLocalizationsLn extends AppLocalizations {
   String get settings_about_build => 'Tongela bato 100';
 
   @override
-  String get settings_about_credits => 'Esalemi na bokebi mpo na bomoi ya makanisi, ya nzoto kolɔngɔnɔ.';
+  String get settings_about_credits =>
+      'Esalemi na bokebi mpo na bomoi ya makanisi, ya nzoto kolɔngɔnɔ.';
 
   @override
   String get settings_terms_header => 'Mibeko mpe Makambo';
 
   @override
-  String get settings_privacy_header => 'Politiki ya kobatela makambo ya moto ye moko';
+  String get settings_privacy_header =>
+      'Politiki ya kobatela makambo ya moto ye moko';
 
   @override
   String get settings_delete_header => 'Bolongola Compte & Ba Données';
 
   @override
-  String get settings_delete_warning => 'Action oyo ekoki kozongisama sima te. Bilei na yo nyonso, ngalasisi na yo, ba vitals, mpe profil na yo ekolongolama mpo na libela.';
+  String get settings_delete_warning =>
+      'Action oyo ekoki kozongisama sima te. Bilei na yo nyonso, ngalasisi na yo, ba vitals, mpe profil na yo ekolongolama mpo na libela.';
 
   @override
   String get settings_delete_confirm_btn => 'Bolongola mpo na libela';
@@ -1411,7 +1468,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get onboard_welcome_headline => 'Boyei malamu na Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Douce, mindful wellness tracking oyo ebongisami zingazinga ya bomoi na yo.';
+  String get onboard_welcome_tagline =>
+      'Douce, mindful wellness tracking oyo ebongisami zingazinga ya bomoi na yo.';
 
   @override
   String get onboard_step_about => 'Na ntina na Yo';
@@ -1438,7 +1496,8 @@ class AppLocalizationsLn extends AppLocalizations {
   String get onboard_notif_perm => 'Makundoli & Mayebisi ya makanisi';
 
   @override
-  String get onboard_camera_perm => 'Caméra (Scanner ya code barre & Biloko ya kolia)';
+  String get onboard_camera_perm =>
+      'Caméra (Scanner ya code barre & Biloko ya kolia)';
 
   @override
   String get onboard_grant_permissions => 'Kopesa Ndingisa';
@@ -1450,25 +1509,29 @@ class AppLocalizationsLn extends AppLocalizations {
   String get notif_channel_hydration_name => 'Ba Nudges ya Hydration';
 
   @override
-  String get notif_channel_hydration_desc => 'Makundoli ya mai ya malembe na boumeli ya mokolo mobimba';
+  String get notif_channel_hydration_desc =>
+      'Makundoli ya mai ya malembe na boumeli ya mokolo mobimba';
 
   @override
   String get notif_channel_nutrition_name => 'Makundoli ya Bilei & Bolei';
 
   @override
-  String get notif_channel_nutrition_desc => 'Makebi ya makundoli ya bilei ya ntongo, ya midi, mpe ya mpokwa';
+  String get notif_channel_nutrition_desc =>
+      'Makebi ya makundoli ya bilei ya ntongo, ya midi, mpe ya mpokwa';
 
   @override
   String get notif_channel_steps_name => 'Milestones ya Etape';
 
   @override
-  String get notif_channel_steps_desc => 'Ba fêtes tango ekokisaka ba objectifs ya étape ya mokolo na mokolo';
+  String get notif_channel_steps_desc =>
+      'Ba fêtes tango ekokisaka ba objectifs ya étape ya mokolo na mokolo';
 
   @override
   String get notif_channel_vitals_name => 'Ba Vérifications ya Santé & Vitales';
 
   @override
-  String get notif_channel_vitals_desc => 'Kilo mpe makundoli ya mopepe-na nse liboso ya kolala';
+  String get notif_channel_vitals_desc =>
+      'Kilo mpe makundoli ya mopepe-na nse liboso ya kolala';
 
   @override
   String get notif_action_log_water => '💧 Log +250ml';

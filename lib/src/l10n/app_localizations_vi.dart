@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -114,7 +115,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get offline => 'Chế độ ngoại tuyến';
 
   @override
-  String get offline_sub => 'Các thay đổi sẽ đồng bộ hóa sau khi được kết nối lại';
+  String get offline_sub =>
+      'Các thay đổi sẽ đồng bộ hóa sau khi được kết nối lại';
 
   @override
   String get undo => 'Hoàn tác';
@@ -301,7 +303,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get home_insights_title => 'Thông tin chi tiết ngày nay';
 
   @override
-  String get home_quote => 'Những lựa chọn nhỏ lành mạnh sẽ tạo ra những biến đổi nở rộ.';
+  String get home_quote =>
+      'Những lựa chọn nhỏ lành mạnh sẽ tạo ra những biến đổi nở rộ.';
 
   @override
   String get home_ai_coach_tip => 'Huấn luyện viên AI của Bloomi';
@@ -355,13 +358,15 @@ class AppLocalizationsVi extends AppLocalizations {
   String get food_total_calories => 'Tổng lượng calo';
 
   @override
-  String get food_empty_meal => 'Chưa có món ăn nào được ghi lại cho bữa ăn này';
+  String get food_empty_meal =>
+      'Chưa có món ăn nào được ghi lại cho bữa ăn này';
 
   @override
   String get food_empty_diary => 'Không có bữa ăn nào được ghi vào ngày này';
 
   @override
-  String get food_log_first_meal => 'Nhấn + để ghi lại bữa ăn ngon đầu tiên của bạn';
+  String get food_log_first_meal =>
+      'Nhấn + để ghi lại bữa ăn ngon đầu tiên của bạn';
 
   @override
   String get food_quick_add => 'Thêm nhanh';
@@ -388,7 +393,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get food_macro_summary => 'Phân tích dinh dưỡng đa lượng';
 
   @override
-  String get food_delete_meal_confirm => 'Bạn có chắc chắn muốn xóa mục này không?';
+  String get food_delete_meal_confirm =>
+      'Bạn có chắc chắn muốn xóa mục này không?';
 
   @override
   String get food_item_deleted => 'Mặt hàng thực phẩm đã bị loại bỏ';
@@ -423,7 +429,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get foodSearch_popular => 'Món ăn phổ biến';
 
   @override
-  String get foodSearch_no_results => 'Không có thực phẩm phù hợp với tìm kiếm của bạn';
+  String get foodSearch_no_results =>
+      'Không có thực phẩm phù hợp với tìm kiếm của bạn';
 
   @override
   String get barcode_title => 'Máy quét mã vạch';
@@ -498,7 +505,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get water_custom_amount => 'Số tiền tùy chỉnh';
 
   @override
-  String get water_reminder_tip => 'Uống nước thường xuyên trong ngày để có năng lượng ổn định.';
+  String get water_reminder_tip =>
+      'Uống nước thường xuyên trong ngày để có năng lượng ổn định.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +675,50 @@ class AppLocalizationsVi extends AppLocalizations {
   String get appearance_theme => 'Ngoại hình & Chủ đề';
 
   @override
-  String get appearance_theme_sub => 'Tùy chọn nền tối, sáng, hệ thống và ứng dụng';
+  String get appearance_theme_sub =>
+      'Tùy chọn nền tối, sáng, hệ thống và ứng dụng';
 
   @override
   String get permissions => 'Quyền & quyền truy cập hệ thống';
 
   @override
-  String get permissions_sub => 'Health Connect, Cảm biến bước đi, GPS, Thông báo & Camera';
+  String get permissions_sub =>
+      'Health Connect, Cảm biến bước đi, GPS, Thông báo & Camera';
 
   @override
   String get reminders_notifications => 'Nhắc nhở & Thông báo';
 
   @override
-  String get reminders_sub => 'Nhắc nhở giờ ăn, nước, kiểm tra cân nặng và giờ đi ngủ';
+  String get reminders_sub =>
+      'Nhắc nhở giờ ăn, nước, kiểm tra cân nặng và giờ đi ngủ';
 
   @override
   String get units_of_measurement => 'Đơn vị đo lường';
 
   @override
-  String get units_sub => 'Hệ mét (kg, cm, ml, km) hoặc hệ Anh (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Hệ mét (kg, cm, ml, km) hoặc hệ Anh (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Ngôn ngữ ứng dụng';
 
   @override
-  String get language_sub => 'Tiếng Anh, हिन्दी (Hindi), Hinglish và hơn 195 ngôn ngữ toàn cầu';
+  String get language_sub =>
+      'Tiếng Anh, हिन्दी (Hindi), Hinglish và hơn 195 ngôn ngữ toàn cầu';
 
   @override
   String get home_screen_widgets => 'Tiện ích màn hình chính';
 
   @override
-  String get widgets_sub => 'Các tiện ích Android trực tiếp: Hub, Bậc thang, Nước, Dinh dưỡng & Linh vật';
+  String get widgets_sub =>
+      'Các tiện ích Android trực tiếp: Hub, Bậc thang, Nước, Dinh dưỡng & Linh vật';
 
   @override
   String get wear_os_watch_app => 'Ứng dụng đồng hồ Wear OS';
 
   @override
-  String get wear_os_sub => 'Đồng hành với đồng hồ thông minh, các ô, chức năng và chỉ số sống';
+  String get wear_os_sub =>
+      'Đồng hành với đồng hồ thông minh, các ô, chức năng và chỉ số sống';
 
   @override
   String get goals_wellness => 'MỤC TIÊU & SỨC KHỎE TÌM HIỂU';
@@ -712,13 +727,15 @@ class AppLocalizationsVi extends AppLocalizations {
   String get nutrition_targets => 'Mục tiêu dinh dưỡng & Phân chia vĩ mô';
 
   @override
-  String get nutrition_targets_sub => 'Mục tiêu về lượng calo, protein, carbs, chất béo và nước';
+  String get nutrition_targets_sub =>
+      'Mục tiêu về lượng calo, protein, carbs, chất béo và nước';
 
   @override
   String get weekly_recap => 'Tóm tắt sức khỏe hàng tuần';
 
   @override
-  String get weekly_recap_sub => 'Lượng calo trung bình trong 7 ngày, tỷ lệ vĩ mô và ngày tốt nhất';
+  String get weekly_recap_sub =>
+      'Lượng calo trung bình trong 7 ngày, tỷ lệ vĩ mô và ngày tốt nhất';
 
   @override
   String get streaks_milestones => 'Chuỗi & cột mốc quan trọng';
@@ -733,19 +750,22 @@ class AppLocalizationsVi extends AppLocalizations {
   String get devices_hub => 'Thiết bị & Trung tâm Smartwatch';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Môi trường xung quanh & Thời tiết';
 
   @override
-  String get surroundings_sub => 'Chất lượng không khí (AQI), chỉ số UV và mẹo bổ sung nước theo thời tiết';
+  String get surroundings_sub =>
+      'Chất lượng không khí (AQI), chỉ số UV và mẹo bổ sung nước theo thời tiết';
 
   @override
   String get bloomi_pro => 'Đăng ký Bloomi Pro';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Coach, 5 tiện ích trên màn hình chính và theo dõi sức sống';
+  String get bloomi_pro_sub =>
+      'AI Plan Coach, 5 tiện ích trên màn hình chính và theo dõi sức sống';
 
   @override
   String get about_security => 'GIỚI THIỆU & BẢO MẬT';
@@ -754,28 +774,33 @@ class AppLocalizationsVi extends AppLocalizations {
   String get about_bloomi => 'Giới thiệu về Bloomi';
 
   @override
-  String get about_bloomi_sub => 'Xây dựng thông số kỹ thuật, phiên bản, thuộc tính';
+  String get about_bloomi_sub =>
+      'Xây dựng thông số kỹ thuật, phiên bản, thuộc tính';
 
   @override
   String get privacy_policy => 'Chính sách bảo mật';
 
   @override
-  String get privacy_policy_sub => 'Kiến trúc dữ liệu ngoại tuyến trên thiết bị';
+  String get privacy_policy_sub =>
+      'Kiến trúc dữ liệu ngoại tuyến trên thiết bị';
 
   @override
   String get terms_conditions => 'Điều khoản & Điều kiện';
 
   @override
-  String get terms_conditions_sub => 'Điều khoản dịch vụ và hướng dẫn chăm sóc sức khỏe';
+  String get terms_conditions_sub =>
+      'Điều khoản dịch vụ và hướng dẫn chăm sóc sức khỏe';
 
   @override
   String get delete_account => 'Xóa tài khoản & dữ liệu';
 
   @override
-  String get delete_account_sub => 'Xóa vĩnh viễn dữ liệu SQLite cục bộ và bản sao lưu đám mây';
+  String get delete_account_sub =>
+      'Xóa vĩnh viễn dữ liệu SQLite cục bộ và bản sao lưu đám mây';
 
   @override
-  String get healthy_habits => 'Xây dựng thói quen chăm sóc sức khỏe nhẹ nhàng, lâu dài';
+  String get healthy_habits =>
+      'Xây dựng thói quen chăm sóc sức khỏe nhẹ nhàng, lâu dài';
 
   @override
   String get all_logs => 'Dữ liệu & nhật ký được theo dõi của tôi';
@@ -790,7 +815,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get no_matching_languages => 'Không tìm thấy ngôn ngữ phù hợp';
 
   @override
-  String get try_searching => 'Hãy thử tìm kiếm bằng chữ viết gốc hoặc chính tả tiếng Anh';
+  String get try_searching =>
+      'Hãy thử tìm kiếm bằng chữ viết gốc hoặc chính tả tiếng Anh';
 
   @override
   String get partially_translated => 'Đã dịch một phần';
@@ -819,7 +845,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get surroundings_humidity => 'Độ ẩm';
 
   @override
-  String get surroundings_hydration_advice => 'Giữ nước tốt trong điều kiện thời tiết hiện tại.';
+  String get surroundings_hydration_advice =>
+      'Giữ nước tốt trong điều kiện thời tiết hiện tại.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +942,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get onboard_welcome => 'Chào mừng đến với Bloomi';
 
   @override
-  String get onboard_sub => 'Người bạn đồng hành thân thiện với sức khỏe và dinh dưỡng ngoại tuyến đầu tiên của bạn.';
+  String get onboard_sub =>
+      'Người bạn đồng hành thân thiện với sức khỏe và dinh dưỡng ngoại tuyến đầu tiên của bạn.';
 
   @override
   String get onboard_get_started => 'Bắt đầu';
@@ -927,7 +955,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get onboard_skip => 'Bỏ qua';
 
   @override
-  String get onboard_choose_goal => 'Mục tiêu chăm sóc sức khỏe chính của bạn là gì?';
+  String get onboard_choose_goal =>
+      'Mục tiêu chăm sóc sức khỏe chính của bạn là gì?';
 
   @override
   String get onboard_goal_weight_loss => 'Giảm cân nhẹ nhàng';
@@ -951,13 +980,16 @@ class AppLocalizationsVi extends AppLocalizations {
   String get onboard_permissions_title => 'Quyền & quyền truy cập hệ thống';
 
   @override
-  String get onboard_permissions_sub => 'Cấp quyền truy cập để đồng bộ hóa các bước, bài tập và lời nhắc.';
+  String get onboard_permissions_sub =>
+      'Cấp quyền truy cập để đồng bộ hóa các bước, bài tập và lời nhắc.';
 
   @override
-  String get onboard_plan_ready_title => 'Kế hoạch tùy chỉnh của bạn đã sẵn sàng!';
+  String get onboard_plan_ready_title =>
+      'Kế hoạch tùy chỉnh của bạn đã sẵn sàng!';
 
   @override
-  String get onboard_plan_ready_sub => 'Chúng tôi đã xây dựng lộ trình dinh dưỡng và sức khỏe nhẹ nhàng, được cá nhân hóa dành riêng cho bạn.';
+  String get onboard_plan_ready_sub =>
+      'Chúng tôi đã xây dựng lộ trình dinh dưỡng và sức khỏe nhẹ nhàng, được cá nhân hóa dành riêng cho bạn.';
 
   @override
   String get onboard_enter_bloomi => 'Nhập Bloomi';
@@ -1044,7 +1076,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get home_health_permission_req => 'Cần có quyền của Health Connect';
 
   @override
-  String get home_health_permission_desc => 'Bloomi yêu cầu quyền Health Connect để lấy số bước thực, nhịp tim và đồng bộ hóa các tiện ích trong nhà di động trong thời gian thực.';
+  String get home_health_permission_desc =>
+      'Bloomi yêu cầu quyền Health Connect để lấy số bước thực, nhịp tim và đồng bộ hóa các tiện ích trong nhà di động trong thời gian thực.';
 
   @override
   String get home_allow_health => 'Cho phép kết nối sức khỏe';
@@ -1081,13 +1114,15 @@ class AppLocalizationsVi extends AppLocalizations {
   String get home_details => 'Chi tiết';
 
   @override
-  String get home_upgrade_plan_desc => 'Nâng cấp để mở khóa các mục tiêu hàng ngày và kế hoạch AI được cá nhân hóa';
+  String get home_upgrade_plan_desc =>
+      'Nâng cấp để mở khóa các mục tiêu hàng ngày và kế hoạch AI được cá nhân hóa';
 
   @override
   String get home_unlock => 'Mở khóa 👑';
 
   @override
-  String get home_quick_log_hint => 'Nhanh chóng ghi lại một mục chăm sóc sức khỏe';
+  String get home_quick_log_hint =>
+      'Nhanh chóng ghi lại một mục chăm sóc sức khỏe';
 
   @override
   String get food_serving_size => 'Kích thước phục vụ';
@@ -1123,7 +1158,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get food_barcode_found => 'Đã tìm thấy sản phẩm!';
 
   @override
-  String get food_barcode_not_found_desc => 'Chúng tôi không thể tìm thấy mã vạch này trong cơ sở dữ liệu mở. Bạn có thể thêm nó như một món ăn tùy chỉnh.';
+  String get food_barcode_not_found_desc =>
+      'Chúng tôi không thể tìm thấy mã vạch này trong cơ sở dữ liệu mở. Bạn có thể thêm nó như một món ăn tùy chỉnh.';
 
   @override
   String get food_add_custom_btn => 'Thêm thực phẩm tùy chỉnh';
@@ -1135,7 +1171,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get food_review_items => 'Xem lại thực phẩm được phát hiện';
 
   @override
-  String get food_review_hint => 'Điều chỉnh số lượng hoặc xóa bất kỳ mục nào không được nhận dạng';
+  String get food_review_hint =>
+      'Điều chỉnh số lượng hoặc xóa bất kỳ mục nào không được nhận dạng';
 
   @override
   String get food_log_selected => 'Ghi nhật ký thực phẩm đã chọn';
@@ -1147,10 +1184,12 @@ class AppLocalizationsVi extends AppLocalizations {
   String get food_recent_title => 'Thực phẩm gần đây';
 
   @override
-  String get food_no_favourites => 'Chưa có món ăn yêu thích. Nhấn vào trái tim trên bất kỳ thực phẩm nào để lưu ở đây.';
+  String get food_no_favourites =>
+      'Chưa có món ăn yêu thích. Nhấn vào trái tim trên bất kỳ thực phẩm nào để lưu ở đây.';
 
   @override
-  String get food_no_recents => 'Không tìm thấy thực phẩm được đăng nhập gần đây.';
+  String get food_no_recents =>
+      'Không tìm thấy thực phẩm được đăng nhập gần đây.';
 
   @override
   String get food_nutrition_details_title => 'Chi tiết dinh dưỡng hàng ngày';
@@ -1200,7 +1239,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get water_intake_history => 'Nhật ký nước ngày nay';
 
   @override
-  String get water_no_logs_today => 'Hôm nay chưa có nước đăng nhập. Hydrat hóa và nhấn vào nút thêm nhanh!';
+  String get water_no_logs_today =>
+      'Hôm nay chưa có nước đăng nhập. Hydrat hóa và nhấn vào nút thêm nhanh!';
 
   @override
   String get water_adjust_goal => 'Điều chỉnh mục tiêu hàng ngày';
@@ -1236,7 +1276,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get health_history_trends => 'Xu hướng lịch sử';
 
   @override
-  String get health_sync_success => 'Dữ liệu sức khỏe được đồng bộ hóa thành công!';
+  String get health_sync_success =>
+      'Dữ liệu sức khỏe được đồng bộ hóa thành công!';
 
   @override
   String health_metric_sleep_hours(Object hours, Object mins) {
@@ -1269,10 +1310,12 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get health_devices_title => 'Thiết bị được kết nối và thiết bị đeo được';
+  String get health_devices_title =>
+      'Thiết bị được kết nối và thiết bị đeo được';
 
   @override
-  String get health_devices_desc => 'Quản lý đồng hồ thông minh được ghép nối, thiết bị theo dõi thể dục và cảm biến sức khỏe.';
+  String get health_devices_desc =>
+      'Quản lý đồng hồ thông minh được ghép nối, thiết bị theo dõi thể dục và cảm biến sức khỏe.';
 
   @override
   String get health_workout_editor_title => 'Chỉnh sửa bài tập';
@@ -1357,7 +1400,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get profile_gender_other => 'Khác / Không muốn nói';
 
   @override
-  String get profile_activity_sedentary => 'Ít vận động (Ít hoặc không tập thể dục)';
+  String get profile_activity_sedentary =>
+      'Ít vận động (Ít hoặc không tập thể dục)';
 
   @override
   String get profile_activity_light => 'Hoạt động nhẹ (1-3 ngày/tuần)';
@@ -1372,13 +1416,15 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settings_wear_os_header => 'Ứng dụng đồng hành Wear OS';
 
   @override
-  String get settings_wear_os_desc => 'Cài đặt ô Bloomi và tổ hợp trên đồng hồ Wear OS của bạn để xem lượng calo, nước và số bước.';
+  String get settings_wear_os_desc =>
+      'Cài đặt ô Bloomi và tổ hợp trên đồng hồ Wear OS của bạn để xem lượng calo, nước và số bước.';
 
   @override
   String get settings_widgets_header => 'Widget Android tương tác';
 
   @override
-  String get settings_widgets_desc => 'Ghim các tiện ích thời gian thực trên màn hình chính của thiết bị để cập nhật tức thì.';
+  String get settings_widgets_desc =>
+      'Ghim các tiện ích thời gian thực trên màn hình chính của thiết bị để cập nhật tức thì.';
 
   @override
   String get settings_about_header => 'Giới thiệu về Bloomi';
@@ -1390,7 +1436,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settings_about_build => 'Xây dựng 100';
 
   @override
-  String get settings_about_credits => 'Được chế tạo với sự quan tâm cho cuộc sống chánh niệm, lành mạnh.';
+  String get settings_about_credits =>
+      'Được chế tạo với sự quan tâm cho cuộc sống chánh niệm, lành mạnh.';
 
   @override
   String get settings_terms_header => 'Điều khoản và Điều kiện';
@@ -1402,7 +1449,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settings_delete_header => 'Xóa tài khoản & dữ liệu';
 
   @override
-  String get settings_delete_warning => 'Không thể hoàn tác hành động này. Tất cả các bữa ăn, bài tập, sức sống và hồ sơ của bạn sẽ bị xóa vĩnh viễn.';
+  String get settings_delete_warning =>
+      'Không thể hoàn tác hành động này. Tất cả các bữa ăn, bài tập, sức sống và hồ sơ của bạn sẽ bị xóa vĩnh viễn.';
 
   @override
   String get settings_delete_confirm_btn => 'Xóa vĩnh viễn';
@@ -1411,7 +1459,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get onboard_welcome_headline => 'Chào mừng đến với Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Theo dõi sức khỏe nhẹ nhàng, có chánh niệm được thiết kế xung quanh cuộc sống của bạn.';
+  String get onboard_welcome_tagline =>
+      'Theo dõi sức khỏe nhẹ nhàng, có chánh niệm được thiết kế xung quanh cuộc sống của bạn.';
 
   @override
   String get onboard_step_about => 'Giới thiệu về bạn';
@@ -1450,19 +1499,22 @@ class AppLocalizationsVi extends AppLocalizations {
   String get notif_channel_hydration_name => 'Thúc đẩy hydrat hóa';
 
   @override
-  String get notif_channel_hydration_desc => 'Nhắc nhở uống nước nhẹ nhàng suốt cả ngày';
+  String get notif_channel_hydration_desc =>
+      'Nhắc nhở uống nước nhẹ nhàng suốt cả ngày';
 
   @override
   String get notif_channel_nutrition_name => 'Nhắc nhở bữa ăn & dinh dưỡng';
 
   @override
-  String get notif_channel_nutrition_desc => 'Cảnh báo nhắc nhở bữa sáng, bữa trưa và bữa tối';
+  String get notif_channel_nutrition_desc =>
+      'Cảnh báo nhắc nhở bữa sáng, bữa trưa và bữa tối';
 
   @override
   String get notif_channel_steps_name => 'Bước quan trọng';
 
   @override
-  String get notif_channel_steps_desc => 'Ăn mừng khi đạt mục tiêu số bước hàng ngày';
+  String get notif_channel_steps_desc =>
+      'Ăn mừng khi đạt mục tiêu số bước hàng ngày';
 
   @override
   String get notif_channel_vitals_name => 'Kiểm tra sức khỏe & sức sống';

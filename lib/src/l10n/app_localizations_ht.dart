@@ -1,5 +1,6 @@
 // ignore: unused_import
 import 'package:intl/intl.dart' as intl;
+
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -355,7 +356,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get food_total_calories => 'Kalori total';
 
   @override
-  String get food_empty_meal => 'Pa gen okenn manje ki konekte pou repa sa a ankò';
+  String get food_empty_meal =>
+      'Pa gen okenn manje ki konekte pou repa sa a ankò';
 
   @override
   String get food_empty_diary => 'Pa gen manje ki konekte pou jou sa a';
@@ -388,7 +390,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get food_macro_summary => 'Pann makronutriman';
 
   @override
-  String get food_delete_meal_confirm => 'Èske w sèten ou vle retire atik sa a?';
+  String get food_delete_meal_confirm =>
+      'Èske w sèten ou vle retire atik sa a?';
 
   @override
   String get food_item_deleted => 'Atik manje retire';
@@ -498,7 +501,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get water_custom_amount => 'Montan Custom';
 
   @override
-  String get water_reminder_tip => 'Bwè dlo regilyèman pandan tout jounen an pou enèji fiks.';
+  String get water_reminder_tip =>
+      'Bwè dlo regilyèman pandan tout jounen an pou enèji fiks.';
 
   @override
   String water_logged_toast(Object amount) {
@@ -667,43 +671,50 @@ class AppLocalizationsHt extends AppLocalizations {
   String get appearance_theme => 'Aparans & Tèm';
 
   @override
-  String get appearance_theme_sub => 'Fè nwa, limyè, mòd sistèm ak opsyon background aplikasyon an';
+  String get appearance_theme_sub =>
+      'Fè nwa, limyè, mòd sistèm ak opsyon background aplikasyon an';
 
   @override
   String get permissions => 'Otorizasyon ak Aksè Sistèm';
 
   @override
-  String get permissions_sub => 'Health Connect, Detèktè Etap, GPS, Notifikasyon ak Kamera';
+  String get permissions_sub =>
+      'Health Connect, Detèktè Etap, GPS, Notifikasyon ak Kamera';
 
   @override
   String get reminders_notifications => 'Rapèl ak Notifikasyon';
 
   @override
-  String get reminders_sub => 'Lè repa yo, dlo, chèk-nan pwa ak rapèl lè yo dòmi';
+  String get reminders_sub =>
+      'Lè repa yo, dlo, chèk-nan pwa ak rapèl lè yo dòmi';
 
   @override
   String get units_of_measurement => 'Inite Mezi';
 
   @override
-  String get units_sub => 'Metrik (kg, cm, ml, km) oswa Imperial (lbs, ft/in, fl oz)';
+  String get units_sub =>
+      'Metrik (kg, cm, ml, km) oswa Imperial (lbs, ft/in, fl oz)';
 
   @override
   String get app_language => 'Lang aplikasyon an';
 
   @override
-  String get language_sub => 'Angle, हिन्दी (Hindi), Hinglish & plis pase 195 lang mondyal';
+  String get language_sub =>
+      'Angle, हिन्दी (Hindi), Hinglish & plis pase 195 lang mondyal';
 
   @override
   String get home_screen_widgets => 'Widgets Ekran Kay';
 
   @override
-  String get widgets_sub => 'Widget android ap viv: Hub, Etap, Dlo, Nitrisyon & Mascot';
+  String get widgets_sub =>
+      'Widget android ap viv: Hub, Etap, Dlo, Nitrisyon & Mascot';
 
   @override
   String get wear_os_watch_app => 'Mete OS Watch App';
 
   @override
-  String get wear_os_sub => 'Smartwatch konpayon, mozayik, konplikasyon ak vital vital';
+  String get wear_os_sub =>
+      'Smartwatch konpayon, mozayik, konplikasyon ak vital vital';
 
   @override
   String get goals_wellness => 'OBJEKTIF AK BÈNÈT INSIGHTS';
@@ -712,13 +723,15 @@ class AppLocalizationsHt extends AppLocalizations {
   String get nutrition_targets => 'Objektif Nitrisyon & Macro Split';
 
   @override
-  String get nutrition_targets_sub => 'Objektif kalori, pwoteyin, glusid, grès ak dlo';
+  String get nutrition_targets_sub =>
+      'Objektif kalori, pwoteyin, glusid, grès ak dlo';
 
   @override
   String get weekly_recap => 'Rezime Byennèt chak semèn';
 
   @override
-  String get weekly_recap_sub => 'Mwayèn kalori 7 jou, rapò macro ak pi bon jou';
+  String get weekly_recap_sub =>
+      'Mwayèn kalori 7 jou, rapò macro ak pi bon jou';
 
   @override
   String get streaks_milestones => 'Streaks & Milestones';
@@ -733,19 +746,22 @@ class AppLocalizationsHt extends AppLocalizations {
   String get devices_hub => 'Aparèy ak Smartwatch Hub';
 
   @override
-  String get devices_hub_sub => 'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
+  String get devices_hub_sub =>
+      'Health Connect, Galaxy Watch, Pixel Watch, Garmin';
 
   @override
   String get surroundings_weather => 'Anviwònman & Tan';
 
   @override
-  String get surroundings_sub => 'Kalite lè (AQI), endèks UV ak konsèy sou idratasyon move tan';
+  String get surroundings_sub =>
+      'Kalite lè (AQI), endèks UV ak konsèy sou idratasyon move tan';
 
   @override
   String get bloomi_pro => 'Bloomi Pro Abònman';
 
   @override
-  String get bloomi_pro_sub => 'AI Plan Antrenè, 5 widgets ekran lakay ak swiv vital';
+  String get bloomi_pro_sub =>
+      'AI Plan Antrenè, 5 widgets ekran lakay ak swiv vital';
 
   @override
   String get about_security => 'SOU & SEKIRITE';
@@ -760,7 +776,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get privacy_policy => 'Règleman sou enfòmasyon prive';
 
   @override
-  String get privacy_policy_sub => 'Offline-premye, sou-achitekti done sou aparèy';
+  String get privacy_policy_sub =>
+      'Offline-premye, sou-achitekti done sou aparèy';
 
   @override
   String get terms_conditions => 'Tèm & Kondisyon yo';
@@ -772,7 +789,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get delete_account => 'Efase Kont ak Done yo';
 
   @override
-  String get delete_account_sub => 'Efase done SQLite lokal yo ak sovgad nwaj yo san pwoblèm';
+  String get delete_account_sub =>
+      'Efase done SQLite lokal yo ak sovgad nwaj yo san pwoblèm';
 
   @override
   String get healthy_habits => 'Bati abitid byennèt dou, dirab';
@@ -790,7 +808,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get no_matching_languages => 'Pa jwenn okenn lang ki matche';
 
   @override
-  String get try_searching => 'Eseye fè rechèch pa script natif natal oswa òtograf angle';
+  String get try_searching =>
+      'Eseye fè rechèch pa script natif natal oswa òtograf angle';
 
   @override
   String get partially_translated => 'Pasyèlman tradui';
@@ -819,7 +838,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get surroundings_humidity => 'Imidite';
 
   @override
-  String get surroundings_hydration_advice => 'Rete byen idrate nan kondisyon metewolojik aktyèl yo.';
+  String get surroundings_hydration_advice =>
+      'Rete byen idrate nan kondisyon metewolojik aktyèl yo.';
 
   @override
   String get surroundings_refresh => 'Update Environmental Data';
@@ -915,7 +935,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get onboard_welcome => 'Byenveni nan Bloomi';
 
   @override
-  String get onboard_sub => 'Zanmitay ou, offline-premye konpayon sante ak nitrisyon.';
+  String get onboard_sub =>
+      'Zanmitay ou, offline-premye konpayon sante ak nitrisyon.';
 
   @override
   String get onboard_get_started => 'Kòmanse';
@@ -951,13 +972,15 @@ class AppLocalizationsHt extends AppLocalizations {
   String get onboard_permissions_title => 'Otorizasyon ak Aksè Sistèm';
 
   @override
-  String get onboard_permissions_sub => 'Bay aksè a etap senkronize, antrennman, ak rapèl.';
+  String get onboard_permissions_sub =>
+      'Bay aksè a etap senkronize, antrennman, ak rapèl.';
 
   @override
   String get onboard_plan_ready_title => 'Plan Custom ou pare!';
 
   @override
-  String get onboard_plan_ready_sub => 'Nou te kreye yon plan nitrisyon dou, pèsonalize ak byennèt jis pou ou.';
+  String get onboard_plan_ready_sub =>
+      'Nou te kreye yon plan nitrisyon dou, pèsonalize ak byennèt jis pou ou.';
 
   @override
   String get onboard_enter_bloomi => 'Antre nan Bloomi';
@@ -1044,7 +1067,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get home_health_permission_req => 'Health Connect Pèmisyon Obligatwa';
 
   @override
-  String get home_health_permission_desc => 'Bloomi mande pou Health Connect pèmisyon pou rale etap reyèl, batman kè, ak senkronize widgets kay mobil an tan reyèl.';
+  String get home_health_permission_desc =>
+      'Bloomi mande pou Health Connect pèmisyon pou rale etap reyèl, batman kè, ak senkronize widgets kay mobil an tan reyèl.';
 
   @override
   String get home_allow_health => 'Pèmèt Health Connect';
@@ -1081,7 +1105,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get home_details => 'Detay yo';
 
   @override
-  String get home_upgrade_plan_desc => 'Upgrade pou déblotché sib pèsonalize chak jou ak plan AI';
+  String get home_upgrade_plan_desc =>
+      'Upgrade pou déblotché sib pèsonalize chak jou ak plan AI';
 
   @override
   String get home_unlock => 'Debloke 👑';
@@ -1123,7 +1148,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get food_barcode_found => 'Pwodwi jwenn!';
 
   @override
-  String get food_barcode_not_found_desc => 'Nou pa t \'kapab jwenn kòd bar sa a nan baz done a louvri. Ou ka ajoute li kòm yon manje koutim.';
+  String get food_barcode_not_found_desc =>
+      'Nou pa t \'kapab jwenn kòd bar sa a nan baz done a louvri. Ou ka ajoute li kòm yon manje koutim.';
 
   @override
   String get food_add_custom_btn => 'Ajoute Manje Custom';
@@ -1135,7 +1161,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get food_review_items => 'Revize Manje Detekte';
 
   @override
-  String get food_review_hint => 'Ajiste kantite oswa retire nenpòt atik ki pa rekonèt';
+  String get food_review_hint =>
+      'Ajiste kantite oswa retire nenpòt atik ki pa rekonèt';
 
   @override
   String get food_log_selected => 'Log Manje Chwazi yo';
@@ -1147,7 +1174,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get food_recent_title => 'Manje ki sot pase yo';
 
   @override
-  String get food_no_favourites => 'Pa gen manje pi renmen ankò. Tape kè sou nenpòt manje pou konsève pou isit la.';
+  String get food_no_favourites =>
+      'Pa gen manje pi renmen ankò. Tape kè sou nenpòt manje pou konsève pou isit la.';
 
   @override
   String get food_no_recents => 'Pa gen okenn manje ki fèk konekte.';
@@ -1200,7 +1228,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get water_intake_history => 'Jounal dlo jodi a';
 
   @override
-  String get water_no_logs_today => 'Pa gen dlo konekte jodi a ankò. Idrate epi tape yon bouton ajoute rapid!';
+  String get water_no_logs_today =>
+      'Pa gen dlo konekte jodi a ankò. Idrate epi tape yon bouton ajoute rapid!';
 
   @override
   String get water_adjust_goal => 'Ajiste objektif chak jou';
@@ -1272,7 +1301,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get health_devices_title => 'Aparèy Konekte ak Wearables';
 
   @override
-  String get health_devices_desc => 'Jere smartwatch pè, trackers Fitness, ak detèktè sante.';
+  String get health_devices_desc =>
+      'Jere smartwatch pè, trackers Fitness, ak detèktè sante.';
 
   @override
   String get health_workout_editor_title => 'Edit antrennman';
@@ -1372,13 +1402,15 @@ class AppLocalizationsHt extends AppLocalizations {
   String get settings_wear_os_header => 'Mete OS Companion App';
 
   @override
-  String get settings_wear_os_desc => 'Enstale mozayik Bloomi ak konplikasyon sou mont Wear OS ou a pou w gade kalori, dlo, ak etap yo.';
+  String get settings_wear_os_desc =>
+      'Enstale mozayik Bloomi ak konplikasyon sou mont Wear OS ou a pou w gade kalori, dlo, ak etap yo.';
 
   @override
   String get settings_widgets_header => 'Widget android entèaktif';
 
   @override
-  String get settings_widgets_desc => 'Mete widgets an tan reyèl sou ekran lakay aparèy ou an pou mizajou enstantane.';
+  String get settings_widgets_desc =>
+      'Mete widgets an tan reyèl sou ekran lakay aparèy ou an pou mizajou enstantane.';
 
   @override
   String get settings_about_header => 'Konsènan Bloomi';
@@ -1390,7 +1422,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get settings_about_build => 'Bati 100';
 
   @override
-  String get settings_about_credits => 'Fèt ak swen pou yon vi ki ansante, ki an sante.';
+  String get settings_about_credits =>
+      'Fèt ak swen pou yon vi ki ansante, ki an sante.';
 
   @override
   String get settings_terms_header => 'Tèm ak Kondisyon yo';
@@ -1402,7 +1435,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get settings_delete_header => 'Efase Kont ak Done yo';
 
   @override
-  String get settings_delete_warning => 'Aksyon sa a pa ka defèt. Tout manje, antrennman, vital, ak pwofil ou yo pral efase pou tout tan.';
+  String get settings_delete_warning =>
+      'Aksyon sa a pa ka defèt. Tout manje, antrennman, vital, ak pwofil ou yo pral efase pou tout tan.';
 
   @override
   String get settings_delete_confirm_btn => 'Efase nèt ale';
@@ -1411,7 +1445,8 @@ class AppLocalizationsHt extends AppLocalizations {
   String get onboard_welcome_headline => 'Byenveni nan Bloomi ✨';
 
   @override
-  String get onboard_welcome_tagline => 'Suivi byennèt dou ak atansyon ki fèt alantou lavi ou.';
+  String get onboard_welcome_tagline =>
+      'Suivi byennèt dou ak atansyon ki fèt alantou lavi ou.';
 
   @override
   String get onboard_step_about => 'Sou ou';
@@ -1450,19 +1485,22 @@ class AppLocalizationsHt extends AppLocalizations {
   String get notif_channel_hydration_name => 'Idratasyon Nudges';
 
   @override
-  String get notif_channel_hydration_desc => 'Rapèl dlo dou pandan tout jounen an';
+  String get notif_channel_hydration_desc =>
+      'Rapèl dlo dou pandan tout jounen an';
 
   @override
   String get notif_channel_nutrition_name => 'Rapèl manje ak nitrisyon';
 
   @override
-  String get notif_channel_nutrition_desc => 'Alèt rapèl manje maten, manje midi ak dine';
+  String get notif_channel_nutrition_desc =>
+      'Alèt rapèl manje maten, manje midi ak dine';
 
   @override
   String get notif_channel_steps_name => 'Etap Jalons';
 
   @override
-  String get notif_channel_steps_desc => 'Selebrasyon lè yo rive nan objektif etap chak jou';
+  String get notif_channel_steps_desc =>
+      'Selebrasyon lè yo rive nan objektif etap chak jou';
 
   @override
   String get notif_channel_vitals_name => 'Chèk Sante ak Vital';
